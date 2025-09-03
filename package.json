@@ -1,0 +1,23 @@
+{
+  "name": "ol-study-app",
+  "private": true,
+  "packageManager": "pnpm@9.15.4",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "build": "pnpm --filter web build",
+    "lint": "pnpm --filter web lint",
+    "typecheck": "pnpm --filter web typecheck",
+    "test": "pnpm --filter web test",
+    "service:dev": "cd services/content && python -m uvicorn content_service.main:app --reload --port 8000",
+    "service:test": "cd services/content && python -m pytest -q",
+    "db:start": "supabase start",
+    "db:reset": "supabase db reset",
+    "db:test": "supabase test db",
+    "db:check": "npm --prefix tools/db-check install --no-audit --no-fund --silent && node tools/db-check/run.mjs",
+    "db:types": "npm --prefix tools/db-check install --no-audit --no-fund --silent && node tools/db-check/gen-types.mjs",
+    "db:perf": "npm --prefix tools/db-check install --no-audit --no-fund --silent && node tools/db-check/perf.mjs"
+  }
+}
