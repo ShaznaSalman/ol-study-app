@@ -1,0 +1,768 @@
+{
+"1": [
+[
+"SL_OL.ICT.G10.C01.Q001",
+"Numbers, words, images or symbols that have no meaning on their own are,",
+[
+"information",
+"data",
+"systems",
+"reports"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C01.Q007",
+"A combination of components that work together to fulfil a task is a,",
+[
+"program",
+"system",
+"file",
+"network"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C01.Q016",
+"Which is NOT a characteristic of quality information?",
+[
+"relevancy",
+"accuracy",
+"timeliness",
+"confusion"
+],
+3
+],
+[
+"SL_OL.ICT.G10.C01.Q022",
+"Exchanging information among people or systems is called,",
+[
+"processing",
+"communication",
+"storage",
+"input"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C01.Q024",
+"When a government uses ICT to communicate with citizens and others, it is,",
+[
+"e-commerce",
+"e-Government",
+"e-banking",
+"e-learning"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C01.Q029",
+"A machine that makes 3-D images of body parts for diagnosis is the,",
+[
+"ECG",
+"CAT (Computerized Axial Tomography)",
+"ATM",
+"RFID"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C01.Q034",
+"ICT controls light, moisture and air for crops inside a,",
+[
+"greenhouse",
+"trawler",
+"classroom",
+"bank"
+],
+0
+]
+],
+"2": [
+[
+"SL_OL.ICT.G10.C02.Q001",
+"A computer is an electronic device that accepts data, processes it according to instructions and produces,",
+[
+"electricity",
+"the desired output",
+"heat",
+"sound only"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C02.Q007",
+"The most powerful, large and expensive computers used for science and the military are,",
+[
+"micro computers",
+"super computers",
+"mini computers",
+"laptops"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C02.Q012",
+"Computers that use continuously varying signals (speed, pressure, temperature) are,",
+[
+"digital computers",
+"analog computers",
+"hybrid computers",
+"super computers"
+],
+1
+]
+],
+"3": [
+[
+"SL_OL.ICT.G10.C03.Q001",
+"The number system the computer uses internally is the,",
+[
+"decimal system",
+"binary system",
+"octal system",
+"hexadecimal system"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C03.Q011",
+"In a computer circuit, the digit 1 represents,",
+[
+"the OFF / low voltage state",
+"the ON / high voltage state",
+"no signal",
+"an error"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C03.Q014",
+"The value of a digit depends on its ___ within the number.",
+[
+"colour",
+"position",
+"size",
+"base only"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C03.Q017",
+"In the number 329, the Most Significant Digit (MSD) is,",
+[
+"3",
+"2",
+"9",
+"0"
+],
+0
+],
+[
+"SL_OL.ICT.G10.C03.Q021",
+"The binary number 101 equals the decimal,",
+[
+"3",
+"5",
+"6",
+"7"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C03.Q029",
+"To convert a decimal number to binary, repeatedly divide by,",
+[
+"2",
+"8",
+"10",
+"16"
+],
+0
+],
+[
+"SL_OL.ICT.G10.C03.Q037",
+"The octal number 10 equals the decimal,",
+[
+"2",
+"8",
+"10",
+"16"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C03.Q044",
+"To convert binary to octal, the bits are grouped in,",
+[
+"twos",
+"threes",
+"fours",
+"fives"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C03.Q053",
+"The smallest unit of data storage is the,",
+[
+"byte",
+"bit",
+"nibble",
+"kilobyte"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C03.Q062",
+"A code system that represents one decimal digit with 4 bits is,",
+[
+"ASCII",
+"BCD (Binary Coded Decimal)",
+"Unicode",
+"EBCDIC"
+],
+1
+]
+],
+"4": [
+[
+"SL_OL.ICT.G10.C04.Q001",
+"Circuits that make logical decisions using binary values are,",
+[
+"analog circuits",
+"logic circuits",
+"power circuits",
+"storage circuits"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C04.Q007",
+"An AND gate gives output 1 only when,",
+[
+"any input is 1",
+"all inputs are 1",
+"all inputs are 0",
+"any input is 0"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C04.Q013",
+"An OR gate gives output 1 when,",
+[
+"all inputs are 0",
+"at least one input is 1",
+"all inputs are 1 only",
+"no input is 1"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C04.Q020",
+"A NOT gate gives the ___ of its input.",
+[
+"sum",
+"complement (opposite)",
+"product",
+"square"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C04.Q025",
+"A NAND gate is the complement of which gate?",
+[
+"OR",
+"AND",
+"NOT",
+"XOR"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C04.Q030",
+"A NOR gate is the complement of which gate?",
+[
+"AND",
+"OR",
+"NOT",
+"NAND"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C04.Q035",
+"A logic gate with 2 inputs has how many rows in its truth table?",
+[
+"2",
+"4",
+"6",
+"8"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C04.Q039",
+"Which gate gives output 1 ONLY when both inputs are 1?",
+[
+"OR",
+"AND",
+"NAND",
+"NOR"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C04.Q044",
+"In Boolean algebra, AND is shown by the symbol,",
+[
+"+",
+".",
+" ' ",
+"⊕"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C04.Q049",
+"A circuit designed for a function with transistors, resistors and diodes packed small is a(n),",
+[
+"logic gate",
+"integrated circuit (IC)",
+"motherboard",
+"CPU socket"
+],
+1
+]
+],
+"5": [
+[
+"SL_OL.ICT.G10.C05.Q001",
+"The physical components of a computer are called,",
+[
+"software",
+"hardware",
+"firmware",
+"malware"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C05.Q005",
+"The process of loading the operating system into RAM is called,",
+[
+"formatting",
+"booting",
+"defragmentation",
+"partitioning"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C05.Q010",
+"The three types of system software are the OS, utility software and,",
+[
+"games",
+"language translators",
+"browsers",
+"spreadsheets"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C05.Q017",
+"The software that lets the user interact with the hardware is the,",
+[
+"browser",
+"operating system",
+"compiler",
+"spreadsheet"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C05.Q023",
+"An OS that serves only one person at a time is a,",
+[
+"multi-user OS",
+"single-user OS",
+"real-time OS",
+"network OS"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C05.Q029",
+"The two main services of an operating system are managing the hardware and providing a,",
+[
+"printer",
+"user interface",
+"browser",
+"network cable"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C05.Q038",
+"The two types of user interface are the GUI and the,",
+[
+"CLI (Command Line Interface)",
+"CPU",
+"RAM",
+"MBR"
+],
+0
+],
+[
+"SL_OL.ICT.G10.C05.Q044",
+"A utility that copies files to protect against loss is,",
+[
+"backup software",
+"a browser",
+"a compiler",
+"a game"
+],
+0
+],
+[
+"SL_OL.ICT.G10.C05.Q050",
+"Dividing one physical drive into several logical drives is,",
+[
+"formatting",
+"disk partitioning",
+"defragmentation",
+"compression"
+],
+1
+]
+],
+"6": [
+[
+"SL_OL.ICT.G10.C06.Q001",
+"Preparing documents such as letters and reports in different styles is called,",
+[
+"spreadsheet work",
+"word processing",
+"database work",
+"programming"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C06.Q005",
+"Which is a word-processing software?",
+[
+"Microsoft Word",
+"Microsoft Excel",
+"Google Chrome",
+"Windows"
+],
+0
+],
+[
+"SL_OL.ICT.G10.C06.Q010",
+"The bar that shows the name of the open document is the,",
+[
+"status bar",
+"title bar",
+"scroll bar",
+"ribbon"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C06.Q018",
+"The first step in preparing a document is usually,",
+[
+"printing",
+"page setup",
+"mail merge",
+"spell check"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C06.Q023",
+"To select the WHOLE document quickly, press,",
+[
+"Ctrl + A",
+"Ctrl + C",
+"Ctrl + S",
+"Ctrl + P"
+],
+0
+],
+[
+"SL_OL.ICT.G10.C06.Q027",
+"Making letters darker/thicker is,",
+[
+"italic",
+"bold",
+"underline",
+"subscript"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C06.Q032",
+"The four text alignments are left, centre, right and,",
+[
+"justify",
+"bold",
+"indent",
+"shade"
+],
+0
+],
+[
+"SL_OL.ICT.G10.C06.Q037",
+"A list that uses symbols (dots) in front of items is a,",
+[
+"numbered list",
+"bullet list",
+"multilevel list",
+"table"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C06.Q046",
+"The tool that suggests synonyms (words of similar meaning) is the,",
+[
+"thesaurus",
+"dictionary only",
+"clipboard",
+"ruler"
+],
+0
+]
+],
+"7": [
+[
+"SL_OL.ICT.G10.C07.Q001",
+"An application made of rows and columns for calculations is an,",
+[
+"word processor",
+"electronic spreadsheet",
+"web browser",
+"operating system"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C07.Q005",
+"The grid of rows and columns where you work is a,",
+[
+"worksheet",
+"document",
+"slide",
+"record"
+],
+0
+],
+[
+"SL_OL.ICT.G10.C07.Q015",
+"The range of cells from B2 down to B5 is written,",
+[
+"B2-B5",
+"B2:B5",
+"B2;B5",
+"B2.B5"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C07.Q019",
+"Text entries (like names) in a spreadsheet are called,",
+[
+"values",
+"labels",
+"formulae",
+"charts"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C07.Q025",
+"In a spreadsheet, the operator for multiplication is,",
+[
+"x",
+"*",
+".",
+" × "
+],
+1
+],
+[
+"SL_OL.ICT.G10.C07.Q031",
+"=2+4*3 gives,",
+[
+"18",
+"14",
+"24",
+"9"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C07.Q043",
+"The function that adds the values in a range is,",
+[
+"=AVERAGE()",
+"=SUM()",
+"=MAX()",
+"=COUNT()"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C07.Q055",
+"A normal cell address like A1 that changes when a formula is copied is a,",
+[
+"absolute reference",
+"relative reference",
+"range",
+"function"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C07.Q063",
+"Presenting data as a picture for easy comparison uses a,",
+[
+"formula",
+"chart",
+"label",
+"macro"
+],
+1
+]
+],
+"8": [
+[
+"SL_OL.ICT.G10.C08.Q001",
+"Sharing ideas and knowledge with a group using slides is a,",
+[
+"spreadsheet",
+"presentation",
+"database",
+"formula"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C08.Q007",
+"The recommended number of lines per slide is about,",
+[
+"1–2",
+"6–9",
+"20–30",
+"50"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C08.Q015",
+"Which is presentation software?",
+[
+"Microsoft PowerPoint",
+"Microsoft Excel",
+"Google Chrome",
+"Windows"
+],
+0
+],
+[
+"SL_OL.ICT.G10.C08.Q019",
+"A single screen of a presentation is called a,",
+[
+"cell",
+"slide",
+"record",
+"sheet"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C08.Q026",
+"The view used to create and edit a slide is the,",
+[
+"Slide Sorter view",
+"Normal view",
+"Reading view",
+"Slide Show"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C08.Q031",
+"A ready-made arrangement of placeholders on a slide is a,",
+[
+"slide layout",
+"slide show",
+"transition",
+"macro"
+],
+0
+],
+[
+"SL_OL.ICT.G10.C08.Q036",
+"To type text anywhere on a slide, insert a,",
+[
+"text box",
+"chart",
+"macro",
+"field"
+],
+0
+],
+[
+"SL_OL.ICT.G10.C08.Q040",
+"An effect that controls how one slide changes to the next is a,",
+[
+"animation",
+"slide transition",
+"theme",
+"layout"
+],
+1
+]
+],
+"9": [
+[
+"SL_OL.ICT.G10.C09.Q001",
+"A collection of organized data is a,",
+[
+"chart",
+"database",
+"formula",
+"slide"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C09.Q007",
+"Storing the same data in several tables is called,",
+[
+"data consistency",
+"data redundancy",
+"encryption",
+"validation"
+],
+1
+],
+[
+"SL_OL.ICT.G10.C09.Q013",
+"A single column of a table (one attribute) is a,",
+[
+"record",
+"field",
+"table",
+"query"
+],
+1
+]
+]
+}
