@@ -1,0 +1,113 @@
+# -*- coding: utf-8 -*-
+import sys, os
+sys.path.insert(0, os.path.dirname(__file__))
+from build_practical import build_practical
+
+meta = {"book": "Grade 10 ICT",
+        "chapter": "Chapter 3: Data Representation Methods"}
+
+intro = ("Number-base conversions are a key skill in ICT. Study each worked example, then try the practice "
+         "problems and check your answers against the key at the end.")
+
+sections = [
+ {"heading":"1. Binary → Decimal (positional method)",
+  "method":["Write the weighting factor (2^0, 2^1, 2^2 …) under each bit from the right.",
+            "Multiply each bit by its weighting factor and add the results."],
+  "worked":[("Convert 1011 (binary) to decimal.",
+             ["Bits:   1   0   1   1",
+              "Weight: 8   4   2   1",
+              "= (1×8) + (0×4) + (1×2) + (1×1)",
+              "= 8 + 0 + 2 + 1"],
+             "11")],
+  "practice":[("Convert 110 to decimal.","6"),
+              ("Convert 1001 to decimal.","9"),
+              ("Convert 1101 to decimal.","13"),
+              ("Convert 10101 to decimal.","21"),
+              ("Convert 11110 to decimal.","30")]},
+
+ {"heading":"2. Decimal → Binary (repeated division by 2)",
+  "method":["Divide the number by 2 repeatedly, writing the remainder each time.",
+            "Read the remainders from the LAST up to the FIRST — that is the binary number."],
+  "worked":[("Convert 13 (decimal) to binary.",
+             ["13 ÷ 2 = 6 remainder 1",
+              "6 ÷ 2 = 3 remainder 0",
+              "3 ÷ 2 = 1 remainder 1",
+              "1 ÷ 2 = 0 remainder 1",
+              "Read bottom-up: 1 1 0 1"],
+             "1101")],
+  "practice":[("Convert 10 to binary.","1010"),
+              ("Convert 7 to binary.","111"),
+              ("Convert 20 to binary.","10100"),
+              ("Convert 25 to binary.","11001"),
+              ("Convert 32 to binary.","100000")]},
+
+ {"heading":"3. Octal / Hex → Decimal (positional method)",
+  "method":["Octal weighting factors: 8^0, 8^1, 8^2 …    Hex weighting factors: 16^0, 16^1, 16^2 …",
+            "In hex, A=10, B=11, C=12, D=13, E=14, F=15."],
+  "worked":[("Convert 236 (octal) to decimal.",
+             ["Digits: 2   3   6",
+              "Weight: 64  8   1",
+              "= (2×64) + (3×8) + (6×1) = 128 + 24 + 6"],
+             "158"),
+            ("Convert 1F (hex) to decimal.",
+             ["Digits: 1   F(=15)",
+              "Weight: 16  1",
+              "= (1×16) + (15×1) = 16 + 15"],
+             "31")],
+  "practice":[("Convert 17 (octal) to decimal.","15"),
+              ("Convert 25 (octal) to decimal.","21"),
+              ("Convert 2A (hex) to decimal.","42"),
+              ("Convert FF (hex) to decimal.","255"),
+              ("Convert 100 (hex) to decimal.","256")]},
+
+ {"heading":"4. Binary → Octal (group the bits in 3s)",
+  "method":["Starting from the RIGHT, split the binary number into groups of 3 bits.",
+            "Write the octal digit for each group (000=0 … 111=7)."],
+  "worked":[("Convert 111011 (binary) to octal.",
+             ["Group in 3s:  111 | 011",
+              "111 = 7,   011 = 3"],
+             "73 (octal)")],
+  "practice":[("Convert 101010 to octal.","52"),
+              ("Convert 110111 to octal.","67"),
+              ("Convert 11001 to octal.","31"),
+              ("Convert 111111 to octal.","77")]},
+
+ {"heading":"5. Binary → Hexadecimal (group the bits in 4s)",
+  "method":["Starting from the RIGHT, split the binary number into groups of 4 bits.",
+            "Write the hex digit for each group (1010=A … 1111=F)."],
+  "worked":[("Convert 11101101 (binary) to hexadecimal.",
+             ["Group in 4s:  1110 | 1101",
+              "1110 = E,   1101 = D"],
+             "ED (hex)")],
+  "practice":[("Convert 10101111 to hex.","AF"),
+              ("Convert 11110000 to hex.","F0"),
+              ("Convert 10011010 to hex.","9A"),
+              ("Convert 11111111 to hex.","FF")]},
+
+ {"heading":"6. Hex / Octal → Binary (expand each digit)",
+  "method":["Write each hex digit as 4 bits, or each octal digit as 3 bits.",
+            "Join the groups together."],
+  "worked":[("Convert 2F (hex) to binary.",
+             ["2 = 0010,   F = 1111",
+              "Join: 0010 1111"],
+             "00101111")],
+  "practice":[("Convert A3 (hex) to binary.","10100011"),
+              ("Convert 7 (octal) to binary (3 bits).","111"),
+              ("Convert 52 (octal) to binary.","101010"),
+              ("Convert 1C (hex) to binary.","00011100")]},
+
+ {"heading":"7. Storage & Coding",
+  "method":["1 byte = 8 bits; 1 nibble = 4 bits; 1 KB = 1024 bytes; 1 MB = 1024 KB; 1 GB = 1024 MB.",
+            "ASCII = 7 bits/char (128); EBCDIC = 8 bits (256); Unicode = 16 bits (65,536); BCD = 4 bits/decimal digit."],
+  "worked":[("How many bits are needed to store the word 'ICT' in 7-bit ASCII?",
+             ["3 characters × 7 bits each"],
+             "21 bits")],
+  "practice":[("How many bits are in 2 bytes?","16 bits"),
+              ("How many bytes are in 1 KB?","1024 bytes"),
+              ("How many characters can 7-bit ASCII represent?","128"),
+              ("Write the BCD code for decimal 37.","0011 0111"),
+              ("How many characters can Unicode (16-bit) represent?","65,536")]},
+]
+
+if __name__ == "__main__":
+    build_practical(meta, intro, sections, sys.argv[1])
