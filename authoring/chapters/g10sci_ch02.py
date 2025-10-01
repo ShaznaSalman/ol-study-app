@@ -1,0 +1,222 @@
+# -*- coding: utf-8 -*-
+import sys, os
+sys.path.insert(0, os.path.dirname(__file__))
+from build_paper import build
+FIG = "C:/Users/SHAZNA~1/AppData/Local/Temp/claude/f224e0d10885f10a/761221c2-a5cf-4409-a976-2fa326c38f3c/figs2/"
+
+spec = {
+ "book": "Grade 10 Science \u2014 Part I",
+ "chapter": "Chapter 2: Motion in a Straight Line",
+ "strands": "Physics",
+ "note": "Covers 2.1\u20132.7: distance/displacement, scalars/vectors, speed, velocity, acceleration, motion graphs and gravitational acceleration.",
+ "exp_title": "NUMERICAL PROBLEMS",
+ "exp_title_short": "Numerical Problems",
+ "exp_instr": "Work out each problem and write the final answer with its unit on the line.",
+
+ "mcqs": [
+  {"group":"Distance & Displacement","q":"The distance travelled between two points depends on,","opts":["only the starting point","only the end point","the path taken between the points","neither the path nor the points"],"ans":2},
+  {"q":"The change of position of a body from one point to another in a particular direction is called,","opts":["distance","displacement","speed","acceleration"],"ans":1},
+  {"q":"The magnitude of the displacement between two points is,","opts":["the longest path between them","the shortest (straight-line) distance between them","the sum of all paths","always zero"],"ans":1},
+  {"q":"A child travels from A to B along three different paths of 320 m, 200 m and 240 m. The displacement from A to B (straight line, 160 m east) is,","opts":["different for each path","320 m","the same (160 m east) for every path","the average of the three"],"ans":2},
+  {"q":"Which statement about distance is correct?","opts":["It has magnitude and direction","It has only magnitude","It is always equal to displacement","It can be negative"],"ans":1},
+  {"q":"A child walks 100 m, 400 m and 200 m along three connected sections (total 700 m) but the straight-line distance from start to finish is 500 m. The magnitude of the displacement is,","opts":["700 m","500 m","200 m","1200 m"],"ans":1},
+  {"q":"Two displacements in the same direction are combined by,","opts":["ordinary addition","always subtracting","multiplying","ignoring one of them"],"ans":0},
+  {"q":"A child walks 60 m from A to B, then 40 m back towards A. The total displacement is,","opts":["100 m","20 m","40 m","0 m"],"ans":1},
+  {"q":"A child walks 60 m forward and then 60 m back along the same line. The displacement is,","opts":["120 m","60 m","0 m","30 m"],"ans":2},
+  {"q":"A child walks 40 m east (A\u2192B) then 30 m north (B\u2192C). The total distance travelled is,","opts":["50 m","70 m","10 m","1200 m"],"ans":1},
+  {"q":"For the child who walks 40 m east then 30 m north, the magnitude of the displacement (A\u2192C) is,","opts":["70 m","50 m","35 m","10 m"],"ans":1},
+
+  {"group":"Scalars & Vectors","q":"A physical quantity described only by its magnitude is a,","opts":["vector quantity","scalar quantity","derived quantity","base quantity"],"ans":1},
+  {"q":"A physical quantity described by both magnitude and direction is a,","opts":["scalar quantity","vector quantity","fundamental quantity","dimensionless quantity"],"ans":1},
+  {"q":"Which of the following is a scalar quantity?","opts":["Displacement","Velocity","Speed","Acceleration"],"ans":2},
+  {"q":"Which of the following is a vector quantity?","opts":["Distance","Speed","Time","Velocity"],"ans":3},
+  {"q":"Which group contains only scalar quantities?","opts":["Speed, mass, time, distance","Displacement, velocity, weight","Acceleration, velocity, displacement","Weight, velocity, speed"],"ans":0},
+  {"q":"Which group contains only vector quantities?","opts":["Distance, speed, mass","Displacement, acceleration, velocity, weight","Time, distance, speed","Mass, time, speed"],"ans":1},
+  {"q":"Distance is a scalar because,","opts":["it has a direction","it is measured in metres","direction is not taken into account when measuring it","it is always large"],"ans":2},
+
+  {"group":"2.2 Speed","q":"Speed is defined as,","opts":["the displacement per unit time","the distance traversed in a unit time","the change of velocity per unit time","the area under a graph"],"ans":1},
+  {"q":"The correct expression for speed is,","opts":["distance \u00d7 time","distance / time","time / distance","displacement / time"],"ans":1},
+  {"q":"The SI unit of speed is,","opts":["m s^{-2}","m s^{-1}","m^{2} s","s m^{-1}"],"ans":1},
+  {"q":"If an object travels equal distances in equal time intervals, its motion is described as having,","opts":["uniform speed","non-uniform speed","zero speed","increasing speed"],"ans":0},
+  {"q":"The instrument that indicates the speed of a vehicle at a particular instant is the,","opts":["odometer","speedometer","barometer","manometer"],"ans":1},
+  {"q":"When the speed of an object changes from one interval to another, we usually calculate its,","opts":["instantaneous speed","mean (average) speed","maximum speed","vector speed"],"ans":1},
+  {"q":"The average speed is found by,","opts":["dividing total distance by total time","multiplying distance by time","dividing time by distance","adding distance and time"],"ans":0},
+  {"q":"An object travels 18 m in 6 s at a steady rate of 3 m each second. Its speed is,","opts":["3 m s^{-1}","6 m s^{-1}","18 m s^{-1}","0.3 m s^{-1}"],"ans":0},
+  {"q":"A vehicle travels 100 km in 2 hours. Its average speed is,","opts":["200 km/h","100 km/h","50 km/h","25 km/h"],"ans":2},
+
+  {"group":"2.3 Velocity","q":"Velocity is defined as the,","opts":["rate of change of distance","rate of change of displacement","total distance / total time","area under a graph"],"ans":1},
+  {"q":"Velocity is obtained by,","opts":["displacement / time","distance / time","time / displacement","displacement \u00d7 time"],"ans":0},
+  {"q":"Velocity is a,","opts":["scalar quantity","vector quantity","dimensionless quantity","derived scalar"],"ans":1},
+  {"q":"When a body moves at constant velocity,","opts":["only its speed changes","only its direction changes","neither its magnitude nor direction changes","both increase steadily"],"ans":2},
+  {"q":"For a body moving at constant velocity, the displacement is found by,","opts":["velocity / time","velocity \u00d7 time","time / velocity","velocity + time"],"ans":1},
+  {"q":"A body moves at a constant velocity of 6 m s^{-1} for 5 s. Its displacement is,","opts":["11 m","30 m","1.2 m","60 m"],"ans":1},
+  {"q":"If the displacement of a body increases by the same amount each second, the body moves at,","opts":["non-uniform velocity","uniform (constant) velocity","increasing acceleration","zero velocity"],"ans":1},
+  {"q":"A body has a displacement of 12 m in 4 s with changing values each second. Its mean velocity is,","opts":["48 m s^{-1}","3 m s^{-1}","16 m s^{-1}","0.3 m s^{-1}"],"ans":1},
+
+  {"group":"2.4 Acceleration & Deceleration","q":"The rate of change of velocity is called,","opts":["speed","displacement","acceleration","distance"],"ans":2},
+  {"q":"The SI unit of acceleration is,","opts":["m s^{-1}","m s^{-2}","m^{2} s^{-1}","s^{-2}"],"ans":1},
+  {"q":"A positive acceleration implies that the velocity is,","opts":["decreasing","increasing","constant","zero"],"ans":1},
+  {"q":"A negative acceleration (the velocity is decreasing) is called,","opts":["gravitation","deceleration / retardation","uniform velocity","momentum"],"ans":1},
+  {"q":"A body's velocity changes from 0 to 12 m s^{-1} in 6 s. Its acceleration is,","opts":["2 m s^{-2}","6 m s^{-2}","12 m s^{-2}","72 m s^{-2}"],"ans":0},
+  {"q":"If a body has an acceleration of 2 m s^{-2}, its velocity changes each second by,","opts":["0.5 m s^{-1}","2 m s^{-1}","4 m s^{-1}","2 m s^{-2}"],"ans":1},
+  {"q":"A body's velocity falls from 12 m s^{-1} to 0 in 4 s. Its acceleration is,","opts":["+3 m s^{-2}","\u22123 m s^{-2}","\u221248 m s^{-2}","+48 m s^{-2}"],"ans":1},
+  {"q":"If a body has an acceleration of \u22123 m s^{-2}, it has a deceleration of,","opts":["3 m s^{-2}","\u22123 m s^{-2}","6 m s^{-2}","0"],"ans":0},
+  {"q":"If the velocity increases or decreases by the same amount every second, the body has,","opts":["non-uniform acceleration","uniform acceleration (or deceleration)","zero acceleration","variable deceleration"],"ans":1},
+  {"q":"For a body moving with uniform acceleration, the displacement = ,","opts":["final velocity \u00d7 time","mean velocity \u00d7 time","acceleration \u00d7 time","initial velocity \u00d7 time"],"ans":1},
+  {"q":"For uniform acceleration, the mean velocity equals,","opts":["(initial + final velocity) / 2","final velocity \u00d7 2","initial velocity / 2","(final \u2212 initial) velocity"],"ans":0},
+  {"q":"A body starting from rest reaches 12 m s^{-1} after uniform acceleration for 6 s. Its displacement is,","opts":["72 m","36 m","6 m","144 m"],"ans":1},
+
+  {"group":"2.5 Displacement\u2013Time Graphs","q":"In a displacement\u2013time graph, the quantity plotted on the y-axis is,","opts":["time","velocity","displacement","acceleration"],"ans":2},
+  {"q":"In a displacement\u2013time graph, the gradient (slope) gives the,","opts":["acceleration","velocity","distance","time"],"ans":1},
+  {"q":"A straight-line displacement\u2013time graph represents motion at,","opts":["uniform velocity","non-uniform velocity","increasing acceleration","rest"],"ans":0},
+  {"q":"A curved displacement\u2013time graph represents,","opts":["uniform velocity","non-uniform velocity","zero velocity","constant displacement"],"ans":1},
+  {"q":"The gradient of a straight line is found by,","opts":["(difference in y) / (difference in x)","(difference in x) / (difference in y)","y \u00d7 x","y + x"],"ans":0},
+  {"q":"On a displacement\u2013time graph, two points give \u0394s = 12 m over \u0394t = 4 s. The velocity is,","opts":["48 m s^{-1}","3 m s^{-1}","0.3 m s^{-1}","16 m s^{-1}"],"ans":1},
+  {"q":"A horizontal (flat) line on a displacement\u2013time graph means the body is,","opts":["accelerating","moving at constant velocity","at rest (not moving)","decelerating"],"ans":2},
+
+  {"group":"2.6 Velocity\u2013Time Graphs","q":"In a velocity\u2013time graph, the gradient (slope) gives the,","opts":["displacement","velocity","acceleration","distance"],"ans":2},
+  {"q":"In a velocity\u2013time graph, the area under the line gives the,","opts":["acceleration","displacement","velocity","time"],"ans":1},
+  {"q":"A straight sloping line on a velocity\u2013time graph represents motion with,","opts":["uniform (constant) acceleration","constant velocity","zero velocity","changing acceleration"],"ans":0},
+  {"q":"A velocity\u2013time graph that is a straight line parallel to the x-axis represents,","opts":["uniform acceleration","motion at constant velocity","a body at rest from the start","deceleration"],"ans":1},
+  {"q":"On a velocity\u2013time graph the velocity rises from 0 to 18 m s^{-1} in 6 s. The acceleration is,","opts":["3 m s^{-2}","108 m s^{-2}","0.3 m s^{-2}","18 m s^{-2}"],"ans":0},
+  {"q":"A body moves at a constant 6 m s^{-1} for 8 s. The area under its velocity\u2013time graph (its displacement) is,","opts":["14 m","48 m","0.75 m","6 m"],"ans":1},
+  {"q":"A body accelerates uniformly from rest to 12 m s^{-1} in 4 s. The displacement (area of the triangle) is,","opts":["48 m","24 m","6 m","3 m"],"ans":1},
+  {"q":"A body with initial velocity 8 m s^{-1} decelerates uniformly to rest in 4 s. Its displacement (triangle area) is,","opts":["32 m","16 m","2 m","12 m"],"ans":1},
+
+  {"group":"2.7 Gravitational Acceleration","q":"The acceleration produced by the earth's gravitational attraction is denoted by the symbol,","opts":["a","v","g","s"],"ans":2},
+  {"q":"The average value of gravitational acceleration at sea level is about,","opts":["8.9 m s^{-2}","9.8 m s^{-2}","98 m s^{-2}","0.98 m s^{-2}"],"ans":1},
+  {"q":"For a freely falling body, the velocity increases every second by about,","opts":["9.8 m s^{-1}","9.8 m s^{-2}","19.6 m s^{-1}","4.9 m s^{-1}"],"ans":0},
+  {"q":"For a body moving vertically upwards, the gravitational acceleration is taken as,","opts":["+9.8 m s^{-2}","\u22129.8 m s^{-2}","zero","+19.6 m s^{-2}"],"ans":1},
+  {"q":"A force must act on a body to produce an acceleration. The force acting on a falling body is,","opts":["friction","the earth's gravitational force","air resistance only","the normal force"],"ans":1},
+  {"q":"A body falls from rest. Its velocity at the end of 2 s is (g = 9.8 m s^{-2}),","opts":["9.8 m s^{-1}","19.6 m s^{-1}","4.9 m s^{-1}","39.2 m s^{-1}"],"ans":1},
+  {"q":"A body falling from rest reaches the ground in 4 s. Its velocity on reaching the ground is (g = 9.8 m s^{-2}),","opts":["9.8 m s^{-1}","29.4 m s^{-1}","39.2 m s^{-1}","78.4 m s^{-1}"],"ans":2},
+  {"q":"A body projected upwards at 20 m s^{-1} (g = 10 m s^{-2}) reaches maximum height after,","opts":["1 s","2 s","20 s","0.5 s"],"ans":1},
+  {"q":"At the maximum height of an object thrown straight up, its velocity is,","opts":["maximum","equal to g","zero","equal to the initial velocity"],"ans":2},
+  {"q":"When taking upward velocities as positive, the gravitational acceleration appears on the velocity\u2013time graph as a,","opts":["positive acceleration","negative acceleration","zero gradient","curve"],"ans":1},
+
+  {"group":"Mixed Numerical Reasoning","q":"An object's velocity increases uniformly from 0 to 12 m s^{-1} in 6 s. Its acceleration is,","opts":["2 m s^{-2}","72 m s^{-2}","0.5 m s^{-2}","6 m s^{-2}"],"ans":0},
+  {"q":"An object's velocity decreases uniformly from 16 m s^{-1} to 4 m s^{-1} in 4 s. The deceleration is,","opts":["12 m s^{-2}","3 m s^{-2}","48 m s^{-2}","5 m s^{-2}"],"ans":1},
+  {"q":"Starting from rest with acceleration 0.5 m s^{-2} for 10 s, the final velocity is,","opts":["5 m s^{-1}","0.05 m s^{-1}","20 m s^{-1}","50 m s^{-1}"],"ans":0},
+  {"q":"A body's velocity changes from 2 m s^{-1} to 6 m s^{-1} in 4 s. The acceleration is,","opts":["1 m s^{-2}","4 m s^{-2}","8 m s^{-2}","2 m s^{-2}"],"ans":0},
+  {"q":"A body accelerates from rest to 12 m s^{-1} in 4 s, moves at 12 m s^{-1} for 4 s, then stops in 2 s. The total displacement is,","opts":["48 m","84 m","24 m","120 m"],"ans":1},
+  {"q":"In the motion above, the deceleration during the last 2 s is,","opts":["3 m s^{-2}","6 m s^{-2}","12 m s^{-2}","2 m s^{-2}"],"ans":1},
+  {"q":"An object from rest reaches 15 m s^{-1} in 6 s (uniform acceleration). The acceleration is,","opts":["2.5 m s^{-2}","90 m s^{-2}","0.4 m s^{-2}","5 m s^{-2}"],"ans":0},
+  {"q":"For that object, the displacement during the first 6 s (triangle area) is,","opts":["90 m","45 m","15 m","22.5 m"],"ans":1},
+  {"q":"That object then travels at 15 m s^{-1} for 6 s. The displacement during this part is,","opts":["45 m","90 m","2.5 m","21 m"],"ans":1},
+  {"q":"A body projected upwards at 30 m s^{-1} (g = 10 m s^{-2}) reaches maximum height after,","opts":["3 s","30 s","10 s","0.3 s"],"ans":0},
+  {"q":"The maximum height reached by that body (area under v\u2013t graph) is,","opts":["90 m","45 m","30 m","300 m"],"ans":1},
+
+  {"group":"Chapter Exercise-based","q":"For a body moving at uniform velocity, which graph is a straight line through the origin?","opts":["acceleration\u2013time","displacement\u2013time","force\u2013time","mass\u2013time"],"ans":1},
+  {"q":"The displacement of a body moving under uniform acceleration equals the,","opts":["gradient of the velocity\u2013time graph","area under the velocity\u2013time graph","gradient of the displacement\u2013time graph","y-intercept of the graph"],"ans":1},
+  {"q":"Which of the following best describes a body whose velocity\u2013time graph is a horizontal straight line above the x-axis?","opts":["It is accelerating","It moves at a constant velocity","It is at rest","It is decelerating"],"ans":1},
+  {"q":"Reducing speed frequently in heavy traffic and then speeding up again mainly causes,","opts":["an increase in displacement","an energy loss (extra power needed)","a gain of fuel","a decrease in distance"],"ans":1},
+  {"q":"A fruit detaches and falls for 4 s. Its velocity on reaching the ground is (g = 9.8 m s^{-2}),","opts":["9.8 m s^{-1}","39.2 m s^{-1}","4.9 m s^{-1}","78.4 m s^{-1}"],"ans":1},
+  {"q":"On a velocity\u2013time graph for uniformly accelerated motion starting from rest, the shape under which displacement is read is a,","opts":["rectangle","triangle","circle","trapezium only"],"ans":1},
+  {"q":"For a trapezoidal velocity\u2013time graph (accelerate, constant, decelerate), the total displacement is the area of the,","opts":["triangle only","rectangle only","trapezium","straight line"],"ans":2},
+  {"q":"Average speed and average velocity of a journey have equal magnitudes only when,","opts":["the body changes direction","the motion is along a straight line without reversing","the body returns to the start","the speed is zero"],"ans":1},
+  {"q":"A velocity of \u22124 m s^{-1} means a velocity of,","opts":["4 m s^{-1} in the same direction","4 m s^{-1} in the opposite direction","zero velocity","an acceleration of 4 m s^{-2}"],"ans":1},
+  {"q":"Which pair is correctly matched (quantity \u2192 type)?","opts":["Speed \u2192 vector","Velocity \u2192 scalar","Displacement \u2192 vector","Distance \u2192 vector"],"ans":2},
+  {"group":"Further Concepts","q":"An athlete runs 200 m along a track from A to B, where the straight line AB is 160 m. The magnitude of the athlete's displacement is,","opts":["200 m","160 m","360 m","40 m"],"ans":1},
+  {"q":"A displacement is stated as '160 m in the direction 70\u00b0 from north to west'. The '70\u00b0 from north to west' specifies the,","opts":["magnitude","direction","speed","time"],"ans":1},
+  {"q":"The speed shown by a vehicle's speedometer is the,","opts":["average speed of the whole journey","speed at a particular instant","maximum possible speed","displacement per hour"],"ans":1},
+  {"q":"'Mean speed' is also known as,","opts":["instantaneous speed","average speed","maximum speed","uniform speed"],"ans":1},
+  {"q":"To obtain a more accurate value for the gradient of a straight-line graph, you should choose,","opts":["two very close points","two fairly distant points","only the origin","a single point"],"ans":1},
+  {"q":"When two displacements act in opposite directions, they are combined by,","opts":["adding their magnitudes","subtracting (adding with opposite signs)","multiplying them","taking the larger only"],"ans":1},
+  {"q":"The graphical (area) method gives us,","opts":["the only way to find velocity","another way of finding the displacement of an object","a way to find mass","the direction of motion"],"ans":1},
+ ],
+
+ "oneword": [
+  {"group":"Definitions","q":"The length of the actual path travelled (a scalar).","a":"Distance"},
+  {"q":"Change of position in a particular direction (a vector).","a":"Displacement"},
+  {"q":"A quantity with magnitude only.","a":"Scalar quantity"},
+  {"q":"A quantity with both magnitude and direction.","a":"Vector quantity"},
+  {"q":"Distance travelled per unit time.","a":"Speed"},
+  {"q":"Rate of change of displacement.","a":"Velocity"},
+  {"q":"Rate of change of velocity.","a":"Acceleration"},
+  {"q":"A negative acceleration (velocity decreasing).","a":"Deceleration / Retardation"},
+  {"q":"Acceleration caused by the earth's gravity.","a":"Gravitational acceleration (g)"},
+  {"group":"Facts & Units","q":"SI unit of speed and velocity.","a":"m s^{-1}"},
+  {"q":"SI unit of acceleration.","a":"m s^{-2}"},
+  {"q":"Formula for speed.","a":"Speed = distance / time"},
+  {"q":"Formula for velocity.","a":"Velocity = displacement / time"},
+  {"q":"Formula for acceleration.","a":"Acceleration = change of velocity / time"},
+  {"q":"Displacement of a body at constant velocity = ____.","a":"velocity \u00d7 time"},
+  {"q":"Displacement of a body at uniform acceleration = ____.","a":"mean velocity \u00d7 time"},
+  {"q":"Approximate value of g at sea level.","a":"9.8 m s^{-2}"},
+  {"q":"Velocity gained each second by a freely falling body.","a":"9.8 m s^{-1}"},
+  {"q":"Sign of gravitational acceleration for a body moving upwards.","a":"Negative (\u22129.8 m s^{-2})"},
+  {"q":"Give one example of a scalar quantity.","a":"Speed / mass / time / distance"},
+  {"q":"Give one example of a vector quantity.","a":"Velocity / displacement / acceleration / weight"},
+  {"group":"Graphs","q":"The gradient of a displacement\u2013time graph gives the ____.","a":"Velocity"},
+  {"q":"The gradient of a velocity\u2013time graph gives the ____.","a":"Acceleration"},
+  {"q":"The area under a velocity\u2013time graph gives the ____.","a":"Displacement"},
+  {"q":"Shape of a displacement\u2013time graph for uniform velocity.","a":"A straight line"},
+  {"q":"Shape of a displacement\u2013time graph for non-uniform velocity.","a":"A curve"},
+  {"q":"Shape of a velocity\u2013time graph for uniform acceleration.","a":"A straight (sloping) line"},
+  {"q":"A velocity\u2013time graph parallel to the time axis represents motion at ____.","a":"Constant velocity"},
+  {"q":"A horizontal displacement\u2013time line (zero gradient) means the body is ____.","a":"At rest"},
+  {"group":"Quick Calculations","q":"Average speed of a vehicle travelling 100 km in 2 h.","a":"50 km/h"},
+  {"q":"Acceleration if velocity goes 0 \u2192 12 m s^{-1} in 6 s.","a":"2 m s^{-2}"},
+  {"q":"Displacement at constant 6 m s^{-1} for 5 s.","a":"30 m"},
+  {"q":"Velocity of a body falling from rest after 2 s (g = 9.8).","a":"19.6 m s^{-1}"},
+  {"q":"Time for a body thrown up at 20 m s^{-1} to reach the top (g = 10).","a":"2 s"},
+  {"q":"Velocity of an object at its maximum height.","a":"Zero"},
+ ],
+
+ "experiments": [
+  {"group":"From the chapter exercises","q":"A child walks 40 m east (A\u2192B) then 30 m north (B\u2192C). Find (a) the total distance and (b) the magnitude of the displacement.","a":"(a) 70 m  (b) 50 m"},
+  {"q":"The velocity of an object increases uniformly from 0 to 12 m s^{-1} in 6 s. Find the acceleration.","a":"2 m s^{-2}"},
+  {"q":"The velocity of an object decreases uniformly from 16 m s^{-1} to 4 m s^{-1} in 4 s. Find the deceleration.","a":"3 m s^{-2}"},
+  {"q":"Starting from rest, an object accelerates at 0.5 m s^{-2} for 10 s. Find its final velocity.","a":"5 m s^{-1}"},
+  {"q":"An object's velocity changes from 2 m s^{-1} to 6 m s^{-1} after accelerating for 4 s. Find the acceleration.","a":"1 m s^{-2}"},
+  {"q":"A body from rest reaches 12 m s^{-1} in 4 s, moves at 12 m s^{-1} for 4 s, then stops in 2 s. Find the total displacement.","a":"84 m (24 + 48 + 12)"},
+  {"q":"An object from rest reaches 15 m s^{-1} in 6 s, moves at 15 m s^{-1} for 6 s, then stops in 3 s. Find the total displacement.","a":"157.5 m (45 + 90 + 22.5)"},
+  {"q":"A body falls from rest and takes 4 s to reach the ground (g = 9.8 m s^{-2}). Find (a) the final velocity and (b) the height fallen.","a":"(a) 39.2 m s^{-1}  (b) 78.4 m"},
+  {"q":"An object is projected vertically upward at 30 m s^{-1} (g = 10 m s^{-2}). Find (a) the time to reach maximum height and (b) the maximum height.","a":"(a) 3 s  (b) 45 m"},
+  {"q":"If the velocity of a body varied uniformly from 10 m s^{-1} to 25 m s^{-1} in 5 s, find the acceleration.","a":"3 m s^{-2}"},
+ ],
+
+ "diagrams": [
+  {"img": FIG+"g_dt_uniform.png", "width_mm": 95,
+   "caption": "A displacement–time graph (passes through the origin and (5,15))",
+   "qs": [
+     {"q":"What physical quantity does the gradient (slope) of this graph give?","a":"Velocity"},
+     {"q":"Because the graph is a straight line, the velocity is described as,","a":"Uniform (constant)"},
+     {"q":"Using the points (1,3) and (5,15), calculate the velocity.","a":"(15−3)/(5−1) = 12/4 = 3 m s^{-1}"},
+   ]},
+  {"img": FIG+"g_vt_accel.png", "width_mm": 95,
+   "caption": "Velocity–time graph A (a straight line from the origin to (6,18))",
+   "qs": [
+     {"q":"What does the gradient of a velocity–time graph give?","a":"Acceleration"},
+     {"q":"Calculate the acceleration shown (velocity rises 0 → 18 m s^{-1} in 6 s).","a":"18/6 = 3 m s^{-1}"},
+     {"q":"What does the area under a velocity–time graph give?","a":"Displacement"},
+   ]},
+  {"img": FIG+"g_vt_const.png", "width_mm": 95,
+   "caption": "Velocity–time graph B (constant velocity 6 m s^{-1} for 8 s)",
+   "qs": [
+     {"q":"What kind of motion does this horizontal line represent?","a":"Motion at constant velocity"},
+     {"q":"Find the displacement (the shaded area = velocity × time).","a":"6 × 8 = 48 m"},
+   ]},
+  {"img": FIG+"g_vt_triangle.png", "width_mm": 95,
+   "caption": "Velocity–time graph C (from rest to 12 m s^{-1} in 4 s)",
+   "qs": [
+     {"q":"This graph represents motion with,","a":"Uniform acceleration"},
+     {"q":"Find the acceleration (0 → 12 m s^{-1} in 4 s).","a":"12/4 = 3 m s^{-2}"},
+     {"q":"Find the displacement (area of the triangle = ½ × base × height).","a":"½ × 4 × 12 = 24 m"},
+   ]},
+ ],
+}
+
+# shuffle option order so correct answers are spread over A-D
+import random as _r
+_rng = _r.Random(3010)
+for _it in spec["mcqs"]:
+    _c = _it["opts"][_it["ans"]]
+    _fixed = [o for o in _it["opts"] if o.strip().lower() in ("all of the above", "none of the above", "all of them")]
+    _rest = [o for o in _it["opts"] if o not in _fixed]
+    _rng.shuffle(_rest); _it["opts"] = _rest + _fixed; _it["ans"] = _it["opts"].index(_c)
+
+if __name__ == "__main__":
+    out = sys.argv[1]
+    ans = sys.argv[2] if len(sys.argv) > 2 else out[:-4] + " - ANSWERS.pdf"
+    build(spec, out, ans)
