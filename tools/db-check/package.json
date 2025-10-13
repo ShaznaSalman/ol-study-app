@@ -1,0 +1,10 @@
+{
+  "name": "db-check",
+  "private": true,
+  "type": "module",
+  "description": "Run Supabase migrations and pgTAP tests on PGlite without Docker.",
+  "dependencies": {
+    "@electric-sql/pglite": "0.3.2",
+    "ol-study-app": "file:../.."
+  }
+}
