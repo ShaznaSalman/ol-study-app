@@ -1,0 +1,2378 @@
+{
+ "chapter": {
+  "id": "SL_OL.ICT.G10.C02",
+  "curriculum": "SL_OL",
+  "subject": "ICT",
+  "grade": "G10",
+  "part": null,
+  "number": 2,
+  "title": "Fundamentals of a Computer System",
+  "strands": "ICT",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 2.1–2.5: features & classification of computers; the function of a computer system; input, output, CPU, memory & storage devices; computer ports; and data communication, network devices, types and topologies.",
+  "questions": [
+   {
+    "id": "SL_OL.ICT.G10.C02.Q001",
+    "kind": "mcq",
+    "topic": "What is a Computer?",
+    "difficulty": 1,
+    "stem": "A computer is an electronic device that accepts data, processes it according to instructions and produces,",
+    "options": [
+     "electricity",
+     "the desired output",
+     "sound only",
+     "heat"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q002",
+    "kind": "mcq",
+    "topic": "What is a Computer?",
+    "difficulty": 1,
+    "stem": "The feature that lets a computer execute over a million instructions per second is its,",
+    "options": [
+     "storage",
+     "accuracy",
+     "colour",
+     "speed"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q003",
+    "kind": "mcq",
+    "topic": "What is a Computer?",
+    "difficulty": 1,
+    "stem": "A computer gives correct output only when given correct,",
+    "options": [
+     "electricity",
+     "sounds",
+     "instructions and data",
+     "colours"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q004",
+    "kind": "mcq",
+    "topic": "What is a Computer?",
+    "difficulty": 1,
+    "stem": "The ability of a computer to work round the clock without tiring is its,",
+    "options": [
+     "speed",
+     "accuracy",
+     "efficiency",
+     "versatility"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q005",
+    "kind": "mcq",
+    "topic": "What is a Computer?",
+    "difficulty": 1,
+    "stem": "The ability to perform many different tasks is a computer's,",
+    "options": [
+     "accuracy",
+     "storage",
+     "versatility",
+     "speed"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q006",
+    "kind": "mcq",
+    "topic": "What is a Computer?",
+    "difficulty": 1,
+    "stem": "Which is NOT a feature of a computer?",
+    "options": [
+     "accuracy",
+     "storing & retrieving",
+     "getting tired",
+     "speed"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q007",
+    "kind": "mcq",
+    "topic": "Classification by Size",
+    "difficulty": 1,
+    "stem": "The most powerful, large and expensive computers used for science and the military are,",
+    "options": [
+     "mini computers",
+     "micro computers",
+     "super computers",
+     "laptops"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q008",
+    "kind": "mcq",
+    "topic": "Classification by Size",
+    "difficulty": 1,
+    "stem": "Computers in which many users connect through terminals in large businesses are,",
+    "options": [
+     "micro computers",
+     "tablets",
+     "mainframe computers",
+     "super computers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q009",
+    "kind": "mcq",
+    "topic": "Classification by Size",
+    "difficulty": 1,
+    "stem": "Small computers meant for personal use (laptops, smart phones) are,",
+    "options": [
+     "micro (personal) computers",
+     "mainframe computers",
+     "super computers",
+     "mini computers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q010",
+    "kind": "mcq",
+    "topic": "Classification by Size",
+    "difficulty": 1,
+    "stem": "Mainframe and mini computers are nowadays called,",
+    "options": [
+     "tablets",
+     "server computers",
+     "laptops",
+     "super computers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q011",
+    "kind": "mcq",
+    "topic": "Classification by Size",
+    "difficulty": 1,
+    "stem": "Which type is used in medium-scale institutions such as banks (a few terminals)?",
+    "options": [
+     "super computers",
+     "mini computers",
+     "smart phones",
+     "micro computers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q012",
+    "kind": "mcq",
+    "topic": "Classification by Technology",
+    "difficulty": 1,
+    "stem": "Computers that use continuously varying signals (speed, pressure, temperature) are,",
+    "options": [
+     "digital computers",
+     "hybrid computers",
+     "super computers",
+     "analog computers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q013",
+    "kind": "mcq",
+    "topic": "Classification by Technology",
+    "difficulty": 1,
+    "stem": "The computers we use in daily life, using digital signals, are,",
+    "options": [
+     "digital computers",
+     "mainframes",
+     "hybrid computers",
+     "analog computers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q014",
+    "kind": "mcq",
+    "topic": "Classification by Technology",
+    "difficulty": 1,
+    "stem": "A computer combining analog and digital features (e.g. an ECG machine) is a,",
+    "options": [
+     "super computer",
+     "micro computer",
+     "hybrid computer",
+     "mini computer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q015",
+    "kind": "mcq",
+    "topic": "Classification by Technology",
+    "difficulty": 1,
+    "stem": "A speedometer is an example of a(n),",
+    "options": [
+     "digital computer",
+     "hybrid computer",
+     "server",
+     "analog computer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q016",
+    "kind": "mcq",
+    "topic": "Function of a Computer System",
+    "difficulty": 1,
+    "stem": "Data entered through an input device first goes to the,",
+    "options": [
+     "output device",
+     "secondary storage",
+     "printer",
+     "primary memory"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q017",
+    "kind": "mcq",
+    "topic": "Function of a Computer System",
+    "difficulty": 1,
+    "stem": "Which unit sends control signals to all the devices of the computer?",
+    "options": [
+     "ALU",
+     "monitor",
+     "RAM",
+     "Control Unit"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q018",
+    "kind": "mcq",
+    "topic": "Function of a Computer System",
+    "difficulty": 1,
+    "stem": "Data and information to be kept permanently are sent to the,",
+    "options": [
+     "secondary storage device",
+     "keyboard",
+     "monitor",
+     "RAM"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q019",
+    "kind": "mcq",
+    "topic": "Input Devices",
+    "difficulty": 1,
+    "stem": "The most common input device, designed like a typewriter, is the,",
+    "options": [
+     "keyboard",
+     "monitor",
+     "mouse",
+     "scanner"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q020",
+    "kind": "mcq",
+    "topic": "Input Devices",
+    "difficulty": 1,
+    "stem": "Which is a pointing device?",
+    "options": [
+     "speaker",
+     "mouse",
+     "RAM",
+     "printer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q021",
+    "kind": "mcq",
+    "topic": "Input Devices",
+    "difficulty": 1,
+    "stem": "A device used mainly in computer games to move the cursor is the,",
+    "options": [
+     "scanner",
+     "webcam",
+     "light pen",
+     "joystick"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q022",
+    "kind": "mcq",
+    "topic": "Input Devices",
+    "difficulty": 1,
+    "stem": "A light pen is mostly used in,",
+    "options": [
+     "networking",
+     "Computer Aided Design (CAD)",
+     "gaming",
+     "printing"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q023",
+    "kind": "mcq",
+    "topic": "Input Devices",
+    "difficulty": 1,
+    "stem": "A device that captures photos/videos as input is a,",
+    "options": [
+     "printer",
+     "speaker",
+     "plotter",
+     "digital camera"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q024",
+    "kind": "mcq",
+    "topic": "Input Devices",
+    "difficulty": 1,
+    "stem": "A scanner that works like a photocopier to capture a document is a,",
+    "options": [
+     "MICR",
+     "barcode reader",
+     "flatbed scanner",
+     "OMR"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q025",
+    "kind": "mcq",
+    "topic": "Input Devices",
+    "difficulty": 1,
+    "stem": "The device that reads the numbers at the bottom of a cheque in banks is the,",
+    "options": [
+     "barcode reader",
+     "OCR",
+     "MICR (Magnetic Ink Character Reader)",
+     "OMR"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q026",
+    "kind": "mcq",
+    "topic": "Input Devices",
+    "difficulty": 1,
+    "stem": "The device used to check pencil/pen marks (e.g. MCQ answer sheets) is the,",
+    "options": [
+     "OCR",
+     "MICR",
+     "OMR (Optical Mark Recognition)",
+     "barcode reader"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q027",
+    "kind": "mcq",
+    "topic": "Input Devices",
+    "difficulty": 1,
+    "stem": "The device that captures printed text so it can be edited is the,",
+    "options": [
+     "OCR (Optical Character Recognition)",
+     "mouse",
+     "OMR",
+     "MICR"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q028",
+    "kind": "mcq",
+    "topic": "Input Devices",
+    "difficulty": 1,
+    "stem": "A microphone is used to feed ___ into a computer.",
+    "options": [
+     "images",
+     "sound",
+     "video",
+     "text"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q029",
+    "kind": "mcq",
+    "topic": "Input Devices",
+    "difficulty": 1,
+    "stem": "A touch screen is a device that acts as,",
+    "options": [
+     "only output",
+     "only input",
+     "neither",
+     "both input and output"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q030",
+    "kind": "mcq",
+    "topic": "Output Devices",
+    "difficulty": 1,
+    "stem": "Output shown on a screen is called a,",
+    "options": [
+     "hard copy",
+     "print out",
+     "soft copy",
+     "file"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q031",
+    "kind": "mcq",
+    "topic": "Output Devices",
+    "difficulty": 1,
+    "stem": "A tangible (paper) output is called a,",
+    "options": [
+     "signal",
+     "soft copy",
+     "backup",
+     "hard copy"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q032",
+    "kind": "mcq",
+    "topic": "Output Devices",
+    "difficulty": 1,
+    "stem": "Which monitor type is large and uses more electricity?",
+    "options": [
+     "plasma",
+     "LCD",
+     "CRT (Cathode Ray Tube)",
+     "LED"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q033",
+    "kind": "mcq",
+    "topic": "Output Devices",
+    "difficulty": 1,
+    "stem": "A flat screen using polarizing sheets and a liquid crystal solution is a(n),",
+    "options": [
+     "CRT",
+     "LCD",
+     "LED",
+     "projector"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q034",
+    "kind": "mcq",
+    "topic": "Output Devices",
+    "difficulty": 1,
+    "stem": "Screens made with light emitting diodes, used for billboards, are,",
+    "options": [
+     "LED",
+     "plotter",
+     "CRT",
+     "LCD"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q035",
+    "kind": "mcq",
+    "topic": "Output Devices",
+    "difficulty": 1,
+    "stem": "A device that projects output onto a wide screen for many viewers is a,",
+    "options": [
+     "printer",
+     "speaker",
+     "plotter",
+     "multimedia projector"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q036",
+    "kind": "mcq",
+    "topic": "Output Devices",
+    "difficulty": 1,
+    "stem": "Printers that strike a head against an ink ribbon are ___ printers.",
+    "options": [
+     "impact",
+     "laser",
+     "non-impact",
+     "thermal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q037",
+    "kind": "mcq",
+    "topic": "Output Devices",
+    "difficulty": 1,
+    "stem": "Which is an IMPACT printer?",
+    "options": [
+     "thermal printer",
+     "laser printer",
+     "inkjet printer",
+     "dot matrix printer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q038",
+    "kind": "mcq",
+    "topic": "Output Devices",
+    "difficulty": 1,
+    "stem": "A laser printer uses ___ to produce the print.",
+    "options": [
+     "toner (dried ink)",
+     "heat only",
+     "a pen",
+     "a ribbon"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q039",
+    "kind": "mcq",
+    "topic": "Output Devices",
+    "difficulty": 1,
+    "stem": "A printer that uses heat to print receipts (e.g. in ATMs) is a,",
+    "options": [
+     "thermal printer",
+     "dot matrix",
+     "plotter",
+     "laser printer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q040",
+    "kind": "mcq",
+    "topic": "Output Devices",
+    "difficulty": 1,
+    "stem": "The device that draws plans by moving a pen on paper (for architecture) is a,",
+    "options": [
+     "scanner",
+     "laser printer",
+     "projector",
+     "plotter"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q041",
+    "kind": "mcq",
+    "topic": "Output Devices",
+    "difficulty": 1,
+    "stem": "The output device that gives sound is the,",
+    "options": [
+     "printer",
+     "monitor",
+     "scanner",
+     "speaker"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q042",
+    "kind": "mcq",
+    "topic": "CPU",
+    "difficulty": 1,
+    "stem": "The 'brain' of the computer is the,",
+    "options": [
+     "RAM",
+     "monitor",
+     "hard disk",
+     "CPU (Central Processing Unit)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q043",
+    "kind": "mcq",
+    "topic": "CPU",
+    "difficulty": 1,
+    "stem": "The CPU part that performs all mathematical and logical operations is the,",
+    "options": [
+     "cache",
+     "Control Unit",
+     "registers",
+     "ALU (Arithmetic & Logical Unit)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q044",
+    "kind": "mcq",
+    "topic": "CPU",
+    "difficulty": 1,
+    "stem": "The CPU part that controls all the devices is the,",
+    "options": [
+     "registers",
+     "RAM",
+     "ALU",
+     "Control Unit (CU)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q045",
+    "kind": "mcq",
+    "topic": "CPU",
+    "difficulty": 1,
+    "stem": "Small, very fast storage inside the CPU for temporary data is the,",
+    "options": [
+     "memory registers",
+     "DVD",
+     "ROM",
+     "hard disk"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q046",
+    "kind": "mcq",
+    "topic": "CPU",
+    "difficulty": 1,
+    "stem": "Computer (clock) speed is measured in,",
+    "options": [
+     "hertz (MHz, GHz)",
+     "volts",
+     "bytes",
+     "metres"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q047",
+    "kind": "mcq",
+    "topic": "Memory",
+    "difficulty": 1,
+    "stem": "Memory the CPU can access directly is called,",
+    "options": [
+     "backup memory",
+     "primary memory",
+     "secondary memory",
+     "external memory"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q048",
+    "kind": "mcq",
+    "topic": "Memory",
+    "difficulty": 1,
+    "stem": "Memory that is erased when the computer is switched off (volatile) is,",
+    "options": [
+     "ROM",
+     "hard disk",
+     "RAM",
+     "DVD"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q049",
+    "kind": "mcq",
+    "topic": "Memory",
+    "difficulty": 1,
+    "stem": "Memory that keeps its data when the power is off and holds the BIOS is,",
+    "options": [
+     "cache",
+     "registers",
+     "RAM",
+     "ROM"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q050",
+    "kind": "mcq",
+    "topic": "Memory",
+    "difficulty": 1,
+    "stem": "The boot-up commands stored in ROM are called,",
+    "options": [
+     "RAM",
+     "URL",
+     "GUI",
+     "BIOS"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q051",
+    "kind": "mcq",
+    "topic": "Memory",
+    "difficulty": 1,
+    "stem": "Small, very fast memory between the CPU and RAM is,",
+    "options": [
+     "DVD",
+     "ROM",
+     "hard disk",
+     "cache memory"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q052",
+    "kind": "mcq",
+    "topic": "Memory",
+    "difficulty": 1,
+    "stem": "RAM differs from ROM because RAM has,",
+    "options": [
+     "no power",
+     "no storage",
+     "only read facility",
+     "both read and write facility"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q053",
+    "kind": "mcq",
+    "topic": "Secondary Storage",
+    "difficulty": 1,
+    "stem": "Storage that keeps data permanently (non-volatile) is,",
+    "options": [
+     "secondary storage",
+     "registers",
+     "cache",
+     "RAM"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q054",
+    "kind": "mcq",
+    "topic": "Secondary Storage",
+    "difficulty": 1,
+    "stem": "Which is a magnetic storage device?",
+    "options": [
+     "USB flash drive",
+     "hard disk",
+     "DVD",
+     "CD-ROM"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q055",
+    "kind": "mcq",
+    "topic": "Secondary Storage",
+    "difficulty": 1,
+    "stem": "CDs, DVDs and Blu-ray discs are ___ storage media.",
+    "options": [
+     "magnetic",
+     "optical",
+     "solid state",
+     "registers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q056",
+    "kind": "mcq",
+    "topic": "Secondary Storage",
+    "difficulty": 1,
+    "stem": "A USB flash drive and SD memory card are ___ devices.",
+    "options": [
+     "magnetic",
+     "impact",
+     "solid state",
+     "optical"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q057",
+    "kind": "mcq",
+    "topic": "Secondary Storage",
+    "difficulty": 1,
+    "stem": "A CD that can only be read (not written) is a,",
+    "options": [
+     "DVD-RW",
+     "CD-R",
+     "CD-ROM",
+     "CD-RW"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q058",
+    "kind": "mcq",
+    "topic": "Secondary Storage",
+    "difficulty": 1,
+    "stem": "A disc that can be written once until full is a,",
+    "options": [
+     "CD-ROM",
+     "CD-R (write once)",
+     "CD-RW",
+     "DVD-ROM"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q059",
+    "kind": "mcq",
+    "topic": "Secondary Storage",
+    "difficulty": 1,
+    "stem": "A disc whose data can be erased and re-written is a,",
+    "options": [
+     "CD-ROM",
+     "DVD-ROM",
+     "CD-RW (rewritable)",
+     "CD-R"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q060",
+    "kind": "mcq",
+    "topic": "Secondary Storage",
+    "difficulty": 1,
+    "stem": "Which storage has the LARGEST capacity (25–128 GB)?",
+    "options": [
+     "DVD",
+     "CD",
+     "Blu-ray disc",
+     "floppy disk"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q061",
+    "kind": "mcq",
+    "topic": "Secondary Storage",
+    "difficulty": 1,
+    "stem": "The part of a hard disk on which data is stored is the,",
+    "options": [
+     "platter",
+     "head",
+     "actuator",
+     "spindle"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q062",
+    "kind": "mcq",
+    "topic": "Secondary Storage",
+    "difficulty": 1,
+    "stem": "The hard-disk part that reads and writes data on the platter is the,",
+    "options": [
+     "actuator arm",
+     "head",
+     "spindle",
+     "IDE connector"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q063",
+    "kind": "mcq",
+    "topic": "Secondary Storage",
+    "difficulty": 1,
+    "stem": "Magnetic tape is mostly used in server computers for,",
+    "options": [
+     "display",
+     "backup (large capacity)",
+     "printing",
+     "fast gaming"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q064",
+    "kind": "mcq",
+    "topic": "Computer Ports",
+    "difficulty": 1,
+    "stem": "Interfaces that connect the computer to its devices are called,",
+    "options": [
+     "cables",
+     "ports",
+     "drivers",
+     "buses"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q065",
+    "kind": "mcq",
+    "topic": "Computer Ports",
+    "difficulty": 1,
+    "stem": "The port used to connect a printer (25 holes) is the,",
+    "options": [
+     "audio port",
+     "HDMI port",
+     "USB port",
+     "parallel port"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q066",
+    "kind": "mcq",
+    "topic": "Computer Ports",
+    "difficulty": 1,
+    "stem": "The port used to connect a computer to a network router/switch is the,",
+    "options": [
+     "serial port",
+     "RJ-45 port",
+     "PS/2 port",
+     "VGA port"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q067",
+    "kind": "mcq",
+    "topic": "Computer Ports",
+    "difficulty": 1,
+    "stem": "The port that connects monitors, projectors and digital TVs (common on laptops) is the,",
+    "options": [
+     "HDMI",
+     "serial",
+     "audio",
+     "PS/2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q068",
+    "kind": "mcq",
+    "topic": "Computer Ports",
+    "difficulty": 1,
+    "stem": "The versatile port used for many input/output devices today is the,",
+    "options": [
+     "parallel port",
+     "PS/2 port",
+     "serial port",
+     "USB (Universal Serial Bus) port"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q069",
+    "kind": "mcq",
+    "topic": "Computer Ports",
+    "difficulty": 1,
+    "stem": "On audio ports, the pink jack is for the,",
+    "options": [
+     "headphone",
+     "speaker",
+     "microphone",
+     "monitor"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q070",
+    "kind": "mcq",
+    "topic": "Computer Ports",
+    "difficulty": 1,
+    "stem": "The VGA (video/graphic) port has how many holes?",
+    "options": [
+     "9",
+     "4",
+     "15",
+     "25"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q071",
+    "kind": "mcq",
+    "topic": "Data Communication",
+    "difficulty": 1,
+    "stem": "Transmitting data between devices is called,",
+    "options": [
+     "processing",
+     "storage",
+     "booting",
+     "data communication"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q072",
+    "kind": "mcq",
+    "topic": "Data Communication",
+    "difficulty": 1,
+    "stem": "The three basic components of data communication are sender, medium and,",
+    "options": [
+     "printer",
+     "router",
+     "receiver",
+     "firewall"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q073",
+    "kind": "mcq",
+    "topic": "Data Communication",
+    "difficulty": 1,
+    "stem": "Transmission in ONE direction only (e.g. radio, TV) is ___ mode.",
+    "options": [
+     "mesh",
+     "simplex",
+     "full-duplex",
+     "half-duplex"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q074",
+    "kind": "mcq",
+    "topic": "Data Communication",
+    "difficulty": 1,
+    "stem": "Transmission in one direction at a time (e.g. walkie-talkie) is ___ mode.",
+    "options": [
+     "star",
+     "half-duplex",
+     "full-duplex",
+     "simplex"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q075",
+    "kind": "mcq",
+    "topic": "Data Communication",
+    "difficulty": 1,
+    "stem": "Transmission in BOTH directions at the same time (e.g. telephone) is ___ mode.",
+    "options": [
+     "full-duplex",
+     "ring",
+     "half-duplex",
+     "simplex"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q076",
+    "kind": "mcq",
+    "topic": "Data Communication",
+    "difficulty": 1,
+    "stem": "Which is a GUIDED (wired) transmission medium?",
+    "options": [
+     "radio waves",
+     "microwaves",
+     "infrared",
+     "fiber optic cable"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q077",
+    "kind": "mcq",
+    "topic": "Data Communication",
+    "difficulty": 1,
+    "stem": "The fastest data-transmission medium at present is,",
+    "options": [
+     "radio waves",
+     "twisted pair",
+     "fiber optics",
+     "coaxial cable"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q078",
+    "kind": "mcq",
+    "topic": "Data Communication",
+    "difficulty": 1,
+    "stem": "Wi-Fi and Bluetooth use which wireless medium?",
+    "options": [
+     "microwaves",
+     "infrared",
+     "radio waves",
+     "fiber optics"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q079",
+    "kind": "mcq",
+    "topic": "Data Communication",
+    "difficulty": 1,
+    "stem": "A TV remote control transmits using,",
+    "options": [
+     "fiber optics",
+     "radio waves",
+     "infrared",
+     "microwaves"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q080",
+    "kind": "mcq",
+    "topic": "Data Communication",
+    "difficulty": 1,
+    "stem": "Satellite communication uses,",
+    "options": [
+     "twisted pair",
+     "microwaves",
+     "infrared",
+     "coaxial"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q081",
+    "kind": "mcq",
+    "topic": "Network Devices & Types",
+    "difficulty": 1,
+    "stem": "A device that converts digital signals to analog and back (for internet over phone lines) is a,",
+    "options": [
+     "modem",
+     "firewall",
+     "router",
+     "switch"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q082",
+    "kind": "mcq",
+    "topic": "Network Devices & Types",
+    "difficulty": 1,
+    "stem": "The word MODEM comes from,",
+    "options": [
+     "Mobile Modem",
+     "MOdulation – DEModulation",
+     "Modern Demo",
+     "Monitor Device"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q083",
+    "kind": "mcq",
+    "topic": "Network Devices & Types",
+    "difficulty": 1,
+    "stem": "A device that connects two or more different networks (also called a gateway) is a,",
+    "options": [
+     "hub",
+     "modem",
+     "NIC",
+     "router"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q084",
+    "kind": "mcq",
+    "topic": "Network Devices & Types",
+    "difficulty": 1,
+    "stem": "Which device sends data only to the relevant computer (full-duplex)?",
+    "options": [
+     "switch",
+     "firewall",
+     "hub",
+     "modem"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q085",
+    "kind": "mcq",
+    "topic": "Network Devices & Types",
+    "difficulty": 1,
+    "stem": "A security barrier between a network and the internet is a,",
+    "options": [
+     "modem",
+     "router",
+     "switch",
+     "firewall"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q086",
+    "kind": "mcq",
+    "topic": "Network Devices & Types",
+    "difficulty": 1,
+    "stem": "A network covering one building or a few rooms is a,",
+    "options": [
+     "MAN",
+     "LAN",
+     "WAN",
+     "PAN"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q087",
+    "kind": "mcq",
+    "topic": "Network Devices & Types",
+    "difficulty": 1,
+    "stem": "The best example of a Wide Area Network (WAN) is the,",
+    "options": [
+     "internet",
+     "home Wi-Fi",
+     "school network",
+     "office LAN"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q088",
+    "kind": "mcq",
+    "topic": "Network Devices & Types",
+    "difficulty": 1,
+    "stem": "A network of several LANs covering a city (< 16 miles) is a,",
+    "options": [
+     "LAN",
+     "PAN",
+     "MAN",
+     "WAN"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q089",
+    "kind": "mcq",
+    "topic": "Network Devices & Types",
+    "difficulty": 1,
+    "stem": "In a client/server network, the computer that provides data is the,",
+    "options": [
+     "modem",
+     "router",
+     "client",
+     "server"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q090",
+    "kind": "mcq",
+    "topic": "Network Topologies & Networking",
+    "difficulty": 1,
+    "stem": "The topology where all computers connect to a central switch/hub is,",
+    "options": [
+     "ring topology",
+     "bus topology",
+     "star topology",
+     "mesh topology"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q091",
+    "kind": "mcq",
+    "topic": "Network Topologies & Networking",
+    "difficulty": 1,
+    "stem": "The topology where all computers connect to a single backbone cable is,",
+    "options": [
+     "bus",
+     "star",
+     "ring",
+     "mesh"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q092",
+    "kind": "mcq",
+    "topic": "Network Topologies & Networking",
+    "difficulty": 1,
+    "stem": "The topology where computers form a circle and data moves around it is,",
+    "options": [
+     "star",
+     "bus",
+     "tree",
+     "ring"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q093",
+    "kind": "mcq",
+    "topic": "Network Topologies & Networking",
+    "difficulty": 1,
+    "stem": "The topology combining star and bus features is,",
+    "options": [
+     "ring",
+     "tree",
+     "mesh",
+     "star"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q094",
+    "kind": "mcq",
+    "topic": "Network Topologies & Networking",
+    "difficulty": 1,
+    "stem": "The topology where every computer connects to every other is,",
+    "options": [
+     "mesh",
+     "ring",
+     "star",
+     "bus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q095",
+    "kind": "mcq",
+    "topic": "Network Topologies & Networking",
+    "difficulty": 1,
+    "stem": "Which is a benefit of networking?",
+    "options": [
+     "sharing data and resources",
+     "higher cost",
+     "security risks",
+     "spreading viruses"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q096",
+    "kind": "mcq",
+    "topic": "Network Topologies & Networking",
+    "difficulty": 1,
+    "stem": "Which is a DISADVANTAGE of networking?",
+    "options": [
+     "viruses can spread between computers",
+     "e-mail",
+     "sharing a printer",
+     "central software"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q097",
+    "kind": "mcq",
+    "topic": "Network Topologies & Networking",
+    "difficulty": 1,
+    "stem": "A person who tries to access data without permission is a,",
+    "options": [
+     "server",
+     "hacker",
+     "router",
+     "client"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q098",
+    "kind": "mcq",
+    "topic": "Network Topologies & Networking",
+    "difficulty": 1,
+    "stem": "The device built into the motherboard with an RJ-45 port to join a network is the,",
+    "options": [
+     "firewall",
+     "Network Interface Card (NIC)",
+     "router",
+     "modem"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q099",
+    "kind": "mcq",
+    "topic": "Network Topologies & Networking",
+    "difficulty": 1,
+    "stem": "A hub sends data to ___, which can cause congestion.",
+    "options": [
+     "no computer",
+     "only the relevant computer",
+     "the router only",
+     "all the computers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q100",
+    "kind": "mcq",
+    "topic": "Network Topologies & Networking",
+    "difficulty": 1,
+    "stem": "Fiber-optic cable transmits data by reflecting,",
+    "options": [
+     "heat",
+     "electricity",
+     "light",
+     "sound"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q101",
+    "kind": "mcq",
+    "topic": "Network Topologies & Networking",
+    "difficulty": 1,
+    "stem": "In the ring topology, a breakdown of one computer or cable can,",
+    "options": [
+     "improve security",
+     "add storage",
+     "break down the whole network",
+     "speed up the network"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.Q102",
+    "kind": "mcq",
+    "topic": "Network Topologies & Networking",
+    "difficulty": 1,
+    "stem": "UTP (unshielded twisted pair) cable is suitable for a maximum distance of about,",
+    "options": [
+     "10 m",
+     "1 km",
+     "36000 km",
+     "100 m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.W001",
+    "kind": "one_word",
+    "topic": "Computer & Classification",
+    "difficulty": 1,
+    "stem": "Device that accepts data, processes it and gives output.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.W002",
+    "kind": "one_word",
+    "topic": "Computer & Classification",
+    "difficulty": 1,
+    "stem": "Five features of a computer.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.W003",
+    "kind": "one_word",
+    "topic": "Computer & Classification",
+    "difficulty": 1,
+    "stem": "Largest, most powerful type of computer.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.W004",
+    "kind": "one_word",
+    "topic": "Computer & Classification",
+    "difficulty": 1,
+    "stem": "Small computer for personal use (laptop, phone).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.W005",
+    "kind": "one_word",
+    "topic": "Computer & Classification",
+    "difficulty": 1,
+    "stem": "Computer using continuously varying signals.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.W006",
+    "kind": "one_word",
+    "topic": "Computer & Classification",
+    "difficulty": 1,
+    "stem": "Computer combining analog and digital (e.g. ECG).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.W007",
+    "kind": "one_word",
+    "topic": "Components",
+    "difficulty": 1,
+    "stem": "The 'brain' of the computer.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.W008",
+    "kind": "one_word",
+    "topic": "Components",
+    "difficulty": 1,
+    "stem": "CPU part for mathematical & logical operations.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.W009",
+    "kind": "one_word",
+    "topic": "Components",
+    "difficulty": 1,
+    "stem": "Volatile main memory erased when power is off.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.W010",
+    "kind": "one_word",
+    "topic": "Components",
+    "difficulty": 1,
+    "stem": "Non-volatile memory holding BIOS / boot commands.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.W011",
+    "kind": "one_word",
+    "topic": "Components",
+    "difficulty": 1,
+    "stem": "Fast memory between CPU and RAM.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.W012",
+    "kind": "one_word",
+    "topic": "Components",
+    "difficulty": 1,
+    "stem": "Output shown on screen.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.W013",
+    "kind": "one_word",
+    "topic": "Components",
+    "difficulty": 1,
+    "stem": "Printed (paper) output.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.W014",
+    "kind": "one_word",
+    "topic": "Storage & Ports",
+    "difficulty": 1,
+    "stem": "Three kinds of secondary storage media.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.W015",
+    "kind": "one_word",
+    "topic": "Storage & Ports",
+    "difficulty": 1,
+    "stem": "Portable solid-state storage device.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.W016",
+    "kind": "one_word",
+    "topic": "Storage & Ports",
+    "difficulty": 1,
+    "stem": "Interfaces that connect devices to the computer.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.W017",
+    "kind": "one_word",
+    "topic": "Storage & Ports",
+    "difficulty": 1,
+    "stem": "Port used to connect to a network router.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.W018",
+    "kind": "one_word",
+    "topic": "Storage & Ports",
+    "difficulty": 1,
+    "stem": "Versatile port for many devices today.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.W019",
+    "kind": "one_word",
+    "topic": "Communication & Networks",
+    "difficulty": 1,
+    "stem": "Three components of data communication.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.W020",
+    "kind": "one_word",
+    "topic": "Communication & Networks",
+    "difficulty": 1,
+    "stem": "Transmission mode of a telephone call.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.W021",
+    "kind": "one_word",
+    "topic": "Communication & Networks",
+    "difficulty": 1,
+    "stem": "Fastest data transmission medium.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.W022",
+    "kind": "one_word",
+    "topic": "Communication & Networks",
+    "difficulty": 1,
+    "stem": "Device that modulates/demodulates signals.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.W023",
+    "kind": "one_word",
+    "topic": "Communication & Networks",
+    "difficulty": 1,
+    "stem": "Security barrier between network and internet.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.W024",
+    "kind": "one_word",
+    "topic": "Communication & Networks",
+    "difficulty": 1,
+    "stem": "Network type: the whole internet is an example.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.W025",
+    "kind": "one_word",
+    "topic": "Communication & Networks",
+    "difficulty": 1,
+    "stem": "Topology where all computers join a central hub.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.S001",
+    "kind": "structured",
+    "topic": "Classification",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "Classify computers by physical size and by technology.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.S002",
+    "kind": "structured",
+    "topic": "Classification",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "State the three parts of the CPU and one function of each.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.S003",
+    "kind": "structured",
+    "topic": "Memory",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "State two differences between RAM and ROM.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.S004",
+    "kind": "structured",
+    "topic": "Memory",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "Name the three categories of secondary storage with one example of each.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.S005",
+    "kind": "structured",
+    "topic": "Input/Output",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "Match: MICR, OMR, OCR to their uses.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.S006",
+    "kind": "structured",
+    "topic": "Input/Output",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "Give one impact and one non-impact printer and a difference between them.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.S007",
+    "kind": "structured",
+    "topic": "Communication",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "Name the three data-transmission modes with an example of each.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.S008",
+    "kind": "structured",
+    "topic": "Communication",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "Give two guided and two unguided transmission media.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.S009",
+    "kind": "structured",
+    "topic": "Networks",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "Name the three types of computer network by area.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C02.S010",
+    "kind": "structured",
+    "topic": "Networks",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "List two benefits and two disadvantages of networking.",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "A **computer** accepts data, processes it by instructions and gives output. This chapter covers its **types**, **hardware** (input, CPU, memory, output, ports) and **data communication & networks**.",
+   "sections": [
+    {
+     "heading": "1. Computer & its Features",
+     "points": [
+      "A **computer** accepts data, **processes** it by instructions and gives the desired **output**.",
+      "Features: **[[Speed]]**, **Accuracy**, **Efficiency**, **Versatility**, **Storing & retrieving**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "2. Classification of Computers",
+     "points": [
+      "By **size**: **Super** (most powerful) → **Mainframe** → **Mini** → **Micro** (personal: laptop, phone).",
+      "By **technology**: **Analog** (varying signals), **Digital** (everyday), **Hybrid** (both — e.g. ECG)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "3. The Computer System",
+     "points": [
+      "Flow: **Input → Primary memory → CPU → Output**; permanent data → **secondary storage**.",
+      "**CPU** = the 'brain': **ALU** (maths/logic), **Control Unit** (controls devices), **Registers** (temp store).",
+      "Speed is measured in **hertz** (MHz, GHz)."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/ICT/G10/ch02/ic2_system.png",
+       "caption": "Computer system block diagram"
+      }
+     ]
+    },
+    {
+     "heading": "4. Input & Output Devices",
+     "points": [
+      "**Input:** keyboard, mouse/touchpad, joystick, **light pen** (CAD), camera/webcam, **scanner, MICR** (cheques), **OMR** (marks), **OCR** (text), microphone.",
+      "**Output – soft copy** (screen): **CRT, LCD, LED** monitors, projector.",
+      "**Output – hard copy** (paper): **impact** (dot-matrix, line) and **non-impact** (**laser**, inkjet, thermal) printers, plotter; **speaker** = sound."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "5. Memory & Storage",
+     "points": [
+      "**Primary:** **[[RAM]]** (volatile, read-write), **ROM** (non-volatile, holds **BIOS**), **cache** (fast, between CPU & RAM).",
+      "**Secondary** (permanent): **magnetic** (hard disk, tape), **optical** (CD/DVD/Blu-ray), **solid-state** (USB, SD card).",
+      "CD-ROM = read only; CD-R = write once; CD-RW = rewritable. Blu-ray holds the most (25–128 GB)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "6. Ports",
+     "points": [
+      "**Ports** connect devices to the computer: **USB** (versatile), **RJ-45** (network), **HDMI** (monitor/TV), **VGA** (monitor), PS/2, parallel (printer), audio, serial."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "7. Data Communication",
+     "points": [
+      "Needs a **sender, medium, receiver**. Modes: **simplex** (one way), **half-duplex** (one way at a time), **full-duplex** (both at once).",
+      "Media: **guided** (twisted pair, coaxial, **fibre optics – fastest**) and **unguided** (radio/Wi-Fi, microwave/satellite, infrared)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "8. Networks & Topologies",
+     "points": [
+      "Devices: **NIC, switch/hub, router (gateway), modem (MOdulate–DEModulate), firewall**.",
+      "Types by area: **LAN** (building), **MAN** (city), **WAN** (the internet).",
+      "**Topologies:** star (hub), bus (backbone), ring (circle), tree (star+bus), mesh (all linked).",
+      "Benefits: share data/resources; Drawbacks: security/hackers, virus spread."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/ICT/G10/ch02/ic2_topologies.png",
+       "caption": "Network topologies"
+      }
+     ]
+    }
+   ]
+  },
+  "activities": [],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.ICT.G10.C02.Q001": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q002": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q003": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q004": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q005": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q006": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q007": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q008": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q009": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q010": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q011": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q012": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q013": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q014": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q015": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q016": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q017": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q018": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q019": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q020": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q021": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q022": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q023": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q024": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q025": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q026": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q027": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q028": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q029": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q030": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q031": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q032": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q033": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q034": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q035": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q036": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q037": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q038": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q039": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q040": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q041": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q042": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q043": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q044": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q045": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q046": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q047": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q048": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q049": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q050": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q051": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q052": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q053": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q054": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q055": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q056": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q057": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q058": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q059": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q060": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q061": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q062": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q063": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q064": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q065": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q066": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q067": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q068": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q069": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q070": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q071": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q072": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q073": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q074": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q075": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q076": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q077": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q078": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q079": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q080": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q081": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q082": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q083": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q084": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q085": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q086": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q087": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q088": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q089": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q090": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q091": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q092": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q093": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q094": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q095": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q096": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q097": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q098": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q099": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q100": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q101": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.Q102": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C02.W001": {
+   "correct_text": "Computer"
+  },
+  "SL_OL.ICT.G10.C02.W002": {
+   "correct_text": "Speed, accuracy, efficiency, versatility, storing & retrieving"
+  },
+  "SL_OL.ICT.G10.C02.W003": {
+   "correct_text": "Super computer"
+  },
+  "SL_OL.ICT.G10.C02.W004": {
+   "correct_text": "Micro (personal) computer"
+  },
+  "SL_OL.ICT.G10.C02.W005": {
+   "correct_text": "Analog computer"
+  },
+  "SL_OL.ICT.G10.C02.W006": {
+   "correct_text": "Hybrid computer"
+  },
+  "SL_OL.ICT.G10.C02.W007": {
+   "correct_text": "CPU (Central Processing Unit)"
+  },
+  "SL_OL.ICT.G10.C02.W008": {
+   "correct_text": "ALU (Arithmetic & Logical Unit)"
+  },
+  "SL_OL.ICT.G10.C02.W009": {
+   "correct_text": "RAM"
+  },
+  "SL_OL.ICT.G10.C02.W010": {
+   "correct_text": "ROM"
+  },
+  "SL_OL.ICT.G10.C02.W011": {
+   "correct_text": "Cache memory"
+  },
+  "SL_OL.ICT.G10.C02.W012": {
+   "correct_text": "Soft copy"
+  },
+  "SL_OL.ICT.G10.C02.W013": {
+   "correct_text": "Hard copy"
+  },
+  "SL_OL.ICT.G10.C02.W014": {
+   "correct_text": "Magnetic, optical and solid-state"
+  },
+  "SL_OL.ICT.G10.C02.W015": {
+   "correct_text": "USB flash drive"
+  },
+  "SL_OL.ICT.G10.C02.W016": {
+   "correct_text": "Ports"
+  },
+  "SL_OL.ICT.G10.C02.W017": {
+   "correct_text": "RJ-45 port"
+  },
+  "SL_OL.ICT.G10.C02.W018": {
+   "correct_text": "USB port"
+  },
+  "SL_OL.ICT.G10.C02.W019": {
+   "correct_text": "Sender, medium, receiver"
+  },
+  "SL_OL.ICT.G10.C02.W020": {
+   "correct_text": "Full-duplex"
+  },
+  "SL_OL.ICT.G10.C02.W021": {
+   "correct_text": "Fibre optics"
+  },
+  "SL_OL.ICT.G10.C02.W022": {
+   "correct_text": "Modem"
+  },
+  "SL_OL.ICT.G10.C02.W023": {
+   "correct_text": "Firewall"
+  },
+  "SL_OL.ICT.G10.C02.W024": {
+   "correct_text": "WAN (Wide Area Network)"
+  },
+  "SL_OL.ICT.G10.C02.W025": {
+   "correct_text": "Star topology"
+  },
+  "SL_OL.ICT.G10.C02.S001": {
+   "correct_text": "By size: super, mainframe, mini, micro (personal). By technology: analog, digital, hybrid."
+  },
+  "SL_OL.ICT.G10.C02.S002": {
+   "correct_text": "ALU – maths/logic; Control Unit – controls devices; Registers – temporarily hold data for the ALU."
+  },
+  "SL_OL.ICT.G10.C02.S003": {
+   "correct_text": "RAM is volatile (erased when off) and read-write; ROM is non-volatile (keeps data) and holds the BIOS."
+  },
+  "SL_OL.ICT.G10.C02.S004": {
+   "correct_text": "Magnetic – hard disk; optical – CD/DVD; solid-state – USB flash drive."
+  },
+  "SL_OL.ICT.G10.C02.S005": {
+   "correct_text": "MICR – reads cheque numbers in banks; OMR – reads pencil marks (MCQ sheets); OCR – captures printed text for editing."
+  },
+  "SL_OL.ICT.G10.C02.S006": {
+   "correct_text": "Impact – dot matrix (noisy, cheap ribbon); non-impact – laser (quiet, better quality, costlier)."
+  },
+  "SL_OL.ICT.G10.C02.S007": {
+   "correct_text": "Simplex – radio/TV; half-duplex – walkie-talkie; full-duplex – telephone."
+  },
+  "SL_OL.ICT.G10.C02.S008": {
+   "correct_text": "Guided: twisted pair, coaxial, fibre optics. Unguided: radio waves, microwaves, infrared."
+  },
+  "SL_OL.ICT.G10.C02.S009": {
+   "correct_text": "LAN (building), MAN (city, several LANs), WAN (wide area — e.g. the internet)."
+  },
+  "SL_OL.ICT.G10.C02.S010": {
+   "correct_text": "Benefits: sharing data/resources, central software, e-mail. Disadvantages: security/hacker risks, virus spread, breakdowns affect others."
+  }
+ }
+}

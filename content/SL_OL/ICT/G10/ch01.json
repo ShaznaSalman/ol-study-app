@@ -1,0 +1,2321 @@
+{
+ "chapter": {
+  "id": "SL_OL.ICT.G10.C01",
+  "curriculum": "SL_OL",
+  "subject": "ICT",
+  "grade": "G10",
+  "part": null,
+  "number": 1,
+  "title": "Information and Communication Technology",
+  "strands": "ICT",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 1.1–1.6: data & information; information systems (input–process–output); quality of information; ICT and its applications (e-Government, education, health, agriculture, business, transport, entertainment); demerits of ICT; and the evolution & generations of the computer.",
+  "questions": [
+   {
+    "id": "SL_OL.ICT.G10.C01.Q001",
+    "kind": "mcq",
+    "topic": "Data & Information",
+    "difficulty": 1,
+    "stem": "Numbers, words, images or symbols that have no meaning on their own are,",
+    "options": [
+     "systems",
+     "information",
+     "reports",
+     "data"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q002",
+    "kind": "mcq",
+    "topic": "Data & Information",
+    "difficulty": 1,
+    "stem": "Processed, meaningful, useful facts are called,",
+    "options": [
+     "data",
+     "information",
+     "symbols",
+     "input"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q003",
+    "kind": "mcq",
+    "topic": "Data & Information",
+    "difficulty": 1,
+    "stem": "Information is obtained by ___ data.",
+    "options": [
+     "deleting",
+     "hiding",
+     "storing only",
+     "processing"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q004",
+    "kind": "mcq",
+    "topic": "Data & Information",
+    "difficulty": 1,
+    "stem": "In a table of marks, the total, average and rank are examples of,",
+    "options": [
+     "information",
+     "symbols",
+     "data",
+     "input devices"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q005",
+    "kind": "mcq",
+    "topic": "Data & Information",
+    "difficulty": 1,
+    "stem": "Information is mainly used to,",
+    "options": [
+     "draw pictures",
+     "waste time",
+     "store files",
+     "make decisions"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q006",
+    "kind": "mcq",
+    "topic": "Data & Information",
+    "difficulty": 1,
+    "stem": "From a National Identity Card number, one can work out a person's,",
+    "options": [
+     "name and address",
+     "age and gender",
+     "blood group",
+     "bank balance"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q007",
+    "kind": "mcq",
+    "topic": "Information Systems",
+    "difficulty": 1,
+    "stem": "A combination of components that work together to fulfil a task is a,",
+    "options": [
+     "program",
+     "file",
+     "system",
+     "network"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q008",
+    "kind": "mcq",
+    "topic": "Information Systems",
+    "difficulty": 1,
+    "stem": "Submitting data for processing is called,",
+    "options": [
+     "storage",
+     "input",
+     "output",
+     "feedback"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q009",
+    "kind": "mcq",
+    "topic": "Information Systems",
+    "difficulty": 1,
+    "stem": "The result obtained after processing is called,",
+    "options": [
+     "data",
+     "output",
+     "input",
+     "a system"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q010",
+    "kind": "mcq",
+    "topic": "Information Systems",
+    "difficulty": 1,
+    "stem": "The correct order of operations in an information system is,",
+    "options": [
+     "input → process → output",
+     "store → output → input",
+     "output → process → input",
+     "process → input → output"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q011",
+    "kind": "mcq",
+    "topic": "Information Systems",
+    "difficulty": 1,
+    "stem": "An ATM gives account information after processing data from the,",
+    "options": [
+     "scanner",
+     "ATM card and keypad",
+     "speaker",
+     "printer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q012",
+    "kind": "mcq",
+    "topic": "Information Systems",
+    "difficulty": 1,
+    "stem": "A fingerprint reader used to record attendance is an example of a(n),",
+    "options": [
+     "information system",
+     "storage device",
+     "output device only",
+     "barcode"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q013",
+    "kind": "mcq",
+    "topic": "Information Systems",
+    "difficulty": 1,
+    "stem": "A code scanned by a smart phone to get more details from a website is a,",
+    "options": [
+     "PIN",
+     "QR code",
+     "ISBN",
+     "barcode"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q014",
+    "kind": "mcq",
+    "topic": "Information Systems",
+    "difficulty": 1,
+    "stem": "The code scanned at a supermarket cashier on items is a,",
+    "options": [
+     "QR code",
+     "ISBN",
+     "NIC",
+     "barcode"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q015",
+    "kind": "mcq",
+    "topic": "Information Systems",
+    "difficulty": 1,
+    "stem": "The code found at the back of books to identify them is the,",
+    "options": [
+     "barcode",
+     "PIN",
+     "ISBN",
+     "QR code"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q016",
+    "kind": "mcq",
+    "topic": "Quality of Information",
+    "difficulty": 1,
+    "stem": "Which is NOT a characteristic of quality information?",
+    "options": [
+     "accuracy",
+     "timeliness",
+     "confusion",
+     "relevancy"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q017",
+    "kind": "mcq",
+    "topic": "Quality of Information",
+    "difficulty": 1,
+    "stem": "Information that is up to date shows the quality of,",
+    "options": [
+     "accuracy",
+     "relevancy",
+     "cost effectiveness",
+     "timeliness"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q018",
+    "kind": "mcq",
+    "topic": "Quality of Information",
+    "difficulty": 1,
+    "stem": "Giving only the information actually needed shows,",
+    "options": [
+     "relevancy",
+     "completeness",
+     "cost",
+     "accuracy"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q019",
+    "kind": "mcq",
+    "topic": "Quality of Information",
+    "difficulty": 1,
+    "stem": "Wrong information about a patient's health is a failure of,",
+    "options": [
+     "relevancy",
+     "accuracy",
+     "cost",
+     "timeliness"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q020",
+    "kind": "mcq",
+    "topic": "Quality of Information",
+    "difficulty": 1,
+    "stem": "Taking data from too small a group to find a country's income fails on,",
+    "options": [
+     "cost",
+     "timeliness",
+     "accuracy",
+     "completeness"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q021",
+    "kind": "mcq",
+    "topic": "Quality of Information",
+    "difficulty": 1,
+    "stem": "Spending more to collect information than the profit it brings fails on,",
+    "options": [
+     "cost effectiveness",
+     "timeliness",
+     "accuracy",
+     "relevancy"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q022",
+    "kind": "mcq",
+    "topic": "ICT",
+    "difficulty": 1,
+    "stem": "Exchanging information among people or systems is called,",
+    "options": [
+     "storage",
+     "input",
+     "processing",
+     "communication"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q023",
+    "kind": "mcq",
+    "topic": "ICT",
+    "difficulty": 1,
+    "stem": "Using technology to turn data into information and exchange it is,",
+    "options": [
+     "Information and Communication Technology (ICT)",
+     "biology",
+     "accounting",
+     "mathematics"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q024",
+    "kind": "mcq",
+    "topic": "e-Government & Education",
+    "difficulty": 1,
+    "stem": "When a government uses ICT to communicate with citizens and others, it is,",
+    "options": [
+     "e-commerce",
+     "e-banking",
+     "e-learning",
+     "e-Government"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q025",
+    "kind": "mcq",
+    "topic": "e-Government & Education",
+    "difficulty": 1,
+    "stem": "Learning by contacting a teacher over the internet is called,",
+    "options": [
+     "CCTV",
+     "GUI",
+     "WBT (Web Based Training)",
+     "RFID"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q026",
+    "kind": "mcq",
+    "topic": "e-Government & Education",
+    "difficulty": 1,
+    "stem": "A system used to manage schooling and online learning materials is a,",
+    "options": [
+     "ATM",
+     "ECG",
+     "CAT",
+     "LMS (Learning Management System)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q027",
+    "kind": "mcq",
+    "topic": "e-Government & Education",
+    "difficulty": 1,
+    "stem": "Pursuing a university course over the internet from home is called,",
+    "options": [
+     "e-banking",
+     "video conferencing",
+     "desktop publishing",
+     "online distance learning"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q028",
+    "kind": "mcq",
+    "topic": "e-Government & Education",
+    "difficulty": 1,
+    "stem": "Which is a benefit of using ICT in education?",
+    "options": [
+     "slower learning",
+     "learning anytime, anywhere",
+     "more travel costs",
+     "fewer resources"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q029",
+    "kind": "mcq",
+    "topic": "ICT in Health",
+    "difficulty": 1,
+    "stem": "A machine that makes 3-D images of body parts for diagnosis is the,",
+    "options": [
+     "RFID",
+     "CAT (Computerized Axial Tomography)",
+     "ATM",
+     "ECG"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q030",
+    "kind": "mcq",
+    "topic": "ICT in Health",
+    "difficulty": 1,
+    "stem": "MRI makes images of internal organs using strong magnetic fields and,",
+    "options": [
+     "x-rays",
+     "radio waves",
+     "sound only",
+     "heat"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q031",
+    "kind": "mcq",
+    "topic": "ICT in Health",
+    "difficulty": 1,
+    "stem": "The machine used to monitor the heartbeat is the,",
+    "options": [
+     "EEG",
+     "ECG (Electrocardiogram)",
+     "CAT",
+     "MRI"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q032",
+    "kind": "mcq",
+    "topic": "ICT in Health",
+    "difficulty": 1,
+    "stem": "EEG is a machine used to record the activities of the,",
+    "options": [
+     "brain",
+     "kidney",
+     "lungs",
+     "heart"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q033",
+    "kind": "mcq",
+    "topic": "ICT in Health",
+    "difficulty": 1,
+    "stem": "Which is an application of ICT in the health sector?",
+    "options": [
+     "online shopping",
+     "greenhouse control",
+     "traffic light control",
+     "diagnosis using CAT/MRI"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q034",
+    "kind": "mcq",
+    "topic": "ICT in Agriculture & Farming",
+    "difficulty": 1,
+    "stem": "ICT controls light, moisture and air for crops inside a,",
+    "options": [
+     "greenhouse",
+     "bank",
+     "classroom",
+     "trawler"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q035",
+    "kind": "mcq",
+    "topic": "ICT in Agriculture & Farming",
+    "difficulty": 1,
+    "stem": "RFID (Radio Frequency Identification) is used on a farm to,",
+    "options": [
+     "water plants",
+     "harvest crops",
+     "milk cows by hand",
+     "identify and count animals"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q036",
+    "kind": "mcq",
+    "topic": "ICT in Agriculture & Farming",
+    "difficulty": 1,
+    "stem": "In the fishing industry, sensors in the sea send information about ___ to trawlers.",
+    "options": [
+     "ship speed",
+     "wave height only",
+     "weather only",
+     "fish concentration"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q037",
+    "kind": "mcq",
+    "topic": "ICT in Business & Transport",
+    "difficulty": 1,
+    "stem": "Which is a benefit of using robots in manufacturing?",
+    "options": [
+     "they are slow",
+     "they need rest",
+     "they get tired",
+     "24-hour service, accuracy and hygiene"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q038",
+    "kind": "mcq",
+    "topic": "ICT in Business & Transport",
+    "difficulty": 1,
+    "stem": "Holding face-to-face meetings between distant people over the internet is,",
+    "options": [
+     "e-banking",
+     "online shopping",
+     "video conferencing",
+     "desktop publishing"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q039",
+    "kind": "mcq",
+    "topic": "ICT in Business & Transport",
+    "difficulty": 1,
+    "stem": "Buying and selling goods over the internet is called,",
+    "options": [
+     "online shopping (e-commerce)",
+     "WBT",
+     "video conferencing",
+     "e-Government"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q040",
+    "kind": "mcq",
+    "topic": "ICT in Business & Transport",
+    "difficulty": 1,
+    "stem": "Banking done over the internet or at ATMs is called,",
+    "options": [
+     "e-banking",
+     "RFID",
+     "e-Government",
+     "e-learning"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q041",
+    "kind": "mcq",
+    "topic": "ICT in Business & Transport",
+    "difficulty": 1,
+    "stem": "Which ICT system helps control road traffic at junctions?",
+    "options": [
+     "MRI",
+     "traffic light control system",
+     "RFID",
+     "LMS"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q042",
+    "kind": "mcq",
+    "topic": "ICT in Business & Transport",
+    "difficulty": 1,
+    "stem": "CCTV in transport is used to,",
+    "options": [
+     "monitor road traffic and accidents",
+     "play music",
+     "milk cows",
+     "print bills"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q043",
+    "kind": "mcq",
+    "topic": "Entertainment & Demerits",
+    "difficulty": 1,
+    "stem": "Which is an entertainment use of ICT?",
+    "options": [
+     "diagnosing diseases",
+     "milking cows",
+     "traffic control",
+     "watching movies and social media"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q044",
+    "kind": "mcq",
+    "topic": "Entertainment & Demerits",
+    "difficulty": 1,
+    "stem": "Which is a DEMERIT (bad effect) of ICT?",
+    "options": [
+     "easy learning",
+     "faster communication",
+     "better health care",
+     "addiction to games and internet"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q045",
+    "kind": "mcq",
+    "topic": "Entertainment & Demerits",
+    "difficulty": 1,
+    "stem": "Spending too long on a computer can cause,",
+    "options": [
+     "stronger bones",
+     "sore eyes, back pain and headaches",
+     "better eyesight",
+     "more exercise"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q046",
+    "kind": "mcq",
+    "topic": "Entertainment & Demerits",
+    "difficulty": 1,
+    "stem": "Which is NOT a demerit of ICT?",
+    "options": [
+     "copyright violation",
+     "obesity from inactivity",
+     "computer virus infection",
+     "quick access to information"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q047",
+    "kind": "mcq",
+    "topic": "Evolution of the Computer",
+    "difficulty": 1,
+    "stem": "The ancient device invented about 5000 years ago to add numbers is the,",
+    "options": [
+     "ENIAC",
+     "transistor",
+     "abacus",
+     "MARK 1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q048",
+    "kind": "mcq",
+    "topic": "Evolution of the Computer",
+    "difficulty": 1,
+    "stem": "The first mechanical adding machine (1642) was invented by,",
+    "options": [
+     "Blaise Pascal",
+     "Ada Lovelace",
+     "Charles Babbage",
+     "Leibnitz"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q049",
+    "kind": "mcq",
+    "topic": "Evolution of the Computer",
+    "difficulty": 1,
+    "stem": "Leibnitz improved Pascal's machine so it could also do,",
+    "options": [
+     "only adding",
+     "nothing new",
+     "multiplication and division",
+     "only subtraction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q050",
+    "kind": "mcq",
+    "topic": "Evolution of the Computer",
+    "difficulty": 1,
+    "stem": "The 'father of computing', who designed the Analytical Engine, is,",
+    "options": [
+     "Charles Babbage",
+     "Blaise Pascal",
+     "Joseph Jacquard",
+     "Howard Aiken"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q051",
+    "kind": "mcq",
+    "topic": "Evolution of the Computer",
+    "difficulty": 1,
+    "stem": "The world's first programmer is considered to be,",
+    "options": [
+     "Blaise Pascal",
+     "Charles Babbage",
+     "Ada Augusta Lovelace",
+     "Howard Aiken"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q052",
+    "kind": "mcq",
+    "topic": "Evolution of the Computer",
+    "difficulty": 1,
+    "stem": "The Analytical Engine was based on the concepts input, process, output and,",
+    "options": [
+     "delete",
+     "scan",
+     "print",
+     "store"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q053",
+    "kind": "mcq",
+    "topic": "Evolution of the Computer",
+    "difficulty": 1,
+    "stem": "MARK 1 (1944) was invented by,",
+    "options": [
+     "Howard Aiken",
+     "Jacquard",
+     "Pascal",
+     "Babbage"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q054",
+    "kind": "mcq",
+    "topic": "Evolution of the Computer",
+    "difficulty": 1,
+    "stem": "Joseph Jacquard invented a mechanical loom using the,",
+    "options": [
+     "microprocessor",
+     "vacuum tube",
+     "transistor",
+     "punch card system"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q055",
+    "kind": "mcq",
+    "topic": "Computer Generations",
+    "difficulty": 1,
+    "stem": "The main hardware of FIRST generation computers was the,",
+    "options": [
+     "transistor",
+     "microprocessor",
+     "vacuum tube",
+     "integrated circuit"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q056",
+    "kind": "mcq",
+    "topic": "Computer Generations",
+    "difficulty": 1,
+    "stem": "SECOND generation computers used ___ instead of vacuum tubes.",
+    "options": [
+     "ICs",
+     "transistors",
+     "punch cards",
+     "microprocessors"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q057",
+    "kind": "mcq",
+    "topic": "Computer Generations",
+    "difficulty": 1,
+    "stem": "THIRD generation computers used ___ for their circuitry.",
+    "options": [
+     "vacuum tubes",
+     "microprocessors",
+     "transistors",
+     "integrated circuits (IC)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q058",
+    "kind": "mcq",
+    "topic": "Computer Generations",
+    "difficulty": 1,
+    "stem": "The microprocessor was the key hardware of ___ generation computers.",
+    "options": [
+     "first",
+     "second",
+     "third",
+     "fourth"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q059",
+    "kind": "mcq",
+    "topic": "Computer Generations",
+    "difficulty": 1,
+    "stem": "The Operating System (OS) was born in which generation?",
+    "options": [
+     "second",
+     "first",
+     "fifth",
+     "third"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q060",
+    "kind": "mcq",
+    "topic": "Computer Generations",
+    "difficulty": 1,
+    "stem": "First generation computers were,",
+    "options": [
+     "handheld",
+     "large, hot and slow",
+     "cheap",
+     "small and portable"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q061",
+    "kind": "mcq",
+    "topic": "Computer Generations",
+    "difficulty": 1,
+    "stem": "AI, voice and handwriting recognition belong to which generation?",
+    "options": [
+     "first",
+     "third",
+     "second",
+     "fifth"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q062",
+    "kind": "mcq",
+    "topic": "Computer Generations",
+    "difficulty": 1,
+    "stem": "Which generation first used an OS with a Graphical User Interface (GUI)?",
+    "options": [
+     "second",
+     "third",
+     "first",
+     "fourth"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q063",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "A computer processes data to produce,",
+    "options": [
+     "more data",
+     "heat only",
+     "information",
+     "electricity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q064",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which is TRUE about a computer?",
+    "options": [
+     "it is just a calculator",
+     "it only plays games",
+     "it is an information system",
+     "it cannot store data"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q065",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which pair is correctly matched?",
+    "options": [
+     "CAT – banking",
+     "LMS – farming",
+     "ECG – heart monitoring",
+     "RFID – cooking"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q066",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The five qualities of good information are relevancy, completeness, accuracy, timeliness and,",
+    "options": [
+     "size",
+     "colour",
+     "cost effectiveness",
+     "speed"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q067",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Robots used in industry are valued for accuracy, hygiene and,",
+    "options": [
+     "high cost of labour",
+     "slow speed",
+     "getting tired",
+     "working 24 hours without rest"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q068",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Online learning, e-banking and e-shopping all depend on the,",
+    "options": [
+     "internet",
+     "vacuum tube",
+     "punch card",
+     "abacus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q069",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which is the correct sequence of computer development?",
+    "options": [
+     "Analytical Engine → abacus",
+     "modern computer → abacus",
+     "abacus → Analytical Engine → MARK 1 → modern computer",
+     "MARK 1 → abacus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q070",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Using ICT responsibly means avoiding,",
+    "options": [
+     "addiction and copyright violation",
+     "learning online",
+     "video conferencing",
+     "e-banking"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q071",
+    "kind": "mcq",
+    "topic": "More Data & Systems",
+    "difficulty": 1,
+    "stem": "The marks 78, 90, 67 written on their own are an example of,",
+    "options": [
+     "a decision",
+     "data",
+     "a report",
+     "information"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q072",
+    "kind": "mcq",
+    "topic": "More Data & Systems",
+    "difficulty": 1,
+    "stem": "An important task of an information system besides input/process/output is,",
+    "options": [
+     "drawing",
+     "deleting",
+     "storing data",
+     "printing only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q073",
+    "kind": "mcq",
+    "topic": "More Data & Systems",
+    "difficulty": 1,
+    "stem": "We call the computer an information system because it,",
+    "options": [
+     "only connects to internet",
+     "only prints",
+     "receives, processes, stores data and gives results",
+     "only stores files"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q074",
+    "kind": "mcq",
+    "topic": "More Data & Systems",
+    "difficulty": 1,
+    "stem": "Good quality information is important so that we can make correct,",
+    "options": [
+     "decisions",
+     "mistakes",
+     "deletions",
+     "copies"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q075",
+    "kind": "mcq",
+    "topic": "More Data & Systems",
+    "difficulty": 1,
+    "stem": "Images of separate people become meaningful information when,",
+    "options": [
+     "properly arranged (e.g. as a family)",
+     "ignored",
+     "deleted",
+     "printed separately"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q076",
+    "kind": "mcq",
+    "topic": "More Applications",
+    "difficulty": 1,
+    "stem": "Web Based Training (WBT) mainly helps learners by,",
+    "options": [
+     "contacting a teacher via the internet",
+     "removing computers",
+     "stopping study",
+     "increasing travel"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q077",
+    "kind": "mcq",
+    "topic": "More Applications",
+    "difficulty": 1,
+    "stem": "Which health machine determines the blood glucose level?",
+    "options": [
+     "blood sugar testing machine",
+     "CAT",
+     "ECG",
+     "MRI"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q078",
+    "kind": "mcq",
+    "topic": "More Applications",
+    "difficulty": 1,
+    "stem": "Automated milking machines on a farm help monitor cows' ___ and milk quality.",
+    "options": [
+     "colour",
+     "age only",
+     "health status",
+     "names"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q079",
+    "kind": "mcq",
+    "topic": "More Applications",
+    "difficulty": 1,
+    "stem": "CCTV connected by Wi-Fi lets a farm be monitored,",
+    "options": [
+     "from far away",
+     "without power",
+     "only at night",
+     "only on site"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q080",
+    "kind": "mcq",
+    "topic": "More Applications",
+    "difficulty": 1,
+    "stem": "A parking placard on a windshield works with ___ at the gate.",
+    "options": [
+     "keyboards",
+     "sensors",
+     "speakers",
+     "printers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q081",
+    "kind": "mcq",
+    "topic": "More Applications",
+    "difficulty": 1,
+    "stem": "e-Banking lets people withdraw cash anytime at,",
+    "options": [
+     "ATMs",
+     "post offices",
+     "schools",
+     "shops only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q082",
+    "kind": "mcq",
+    "topic": "More Applications",
+    "difficulty": 1,
+    "stem": "Robots replacing human hands in factories are used because they are,",
+    "options": [
+     "efficient, accurate and tireless",
+     "expensive to run daily",
+     "unhygienic",
+     "slow and tired"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q083",
+    "kind": "mcq",
+    "topic": "More Applications",
+    "difficulty": 1,
+    "stem": "A greenhouse uses ICT to protect crops from,",
+    "options": [
+     "customers",
+     "profit",
+     "electricity",
+     "natural disasters like too much sun, rain and pests"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q084",
+    "kind": "mcq",
+    "topic": "More Applications",
+    "difficulty": 1,
+    "stem": "Learning games that teach while entertaining are called,",
+    "options": [
+     "e-banking",
+     "e-Government",
+     "RFID",
+     "edutainment"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q085",
+    "kind": "mcq",
+    "topic": "More Applications",
+    "difficulty": 1,
+    "stem": "Which is an example of ICT making data communication easier today?",
+    "options": [
+     "using an abacus",
+     "hand-copying records",
+     "exchanging information instantly over the internet",
+     "sending letters by post only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q086",
+    "kind": "mcq",
+    "topic": "More Evolution & Generations",
+    "difficulty": 1,
+    "stem": "Early computers before automation were ___ in nature.",
+    "options": [
+     "optical",
+     "electronic",
+     "digital",
+     "mechanical"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q087",
+    "kind": "mcq",
+    "topic": "More Evolution & Generations",
+    "difficulty": 1,
+    "stem": "First-generation computers used which software?",
+    "options": [
+     "machine and assembly language",
+     "GUI operating systems",
+     "AI",
+     "internet apps"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q088",
+    "kind": "mcq",
+    "topic": "More Evolution & Generations",
+    "difficulty": 1,
+    "stem": "Punch cards were used for input/output/storage in which generation?",
+    "options": [
+     "fifth",
+     "fourth",
+     "third",
+     "first"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q089",
+    "kind": "mcq",
+    "topic": "More Evolution & Generations",
+    "difficulty": 1,
+    "stem": "Second-generation computers were ___ than first-generation ones.",
+    "options": [
+     "smaller and faster",
+     "larger and slower",
+     "heavier",
+     "hotter"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q090",
+    "kind": "mcq",
+    "topic": "More Evolution & Generations",
+    "difficulty": 1,
+    "stem": "The keyboard and mouse for input became common from the ___ generation.",
+    "options": [
+     "second",
+     "first",
+     "fifth",
+     "third"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q091",
+    "kind": "mcq",
+    "topic": "More Evolution & Generations",
+    "difficulty": 1,
+    "stem": "Fourth-generation computers are described as,",
+    "options": [
+     "vacuum-tube based",
+     "mechanical",
+     "large and immobile",
+     "very small, portable and upgradable"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q092",
+    "kind": "mcq",
+    "topic": "More Evolution & Generations",
+    "difficulty": 1,
+    "stem": "ENIAC and UNIVAC are examples of ___ generation computers.",
+    "options": [
+     "third",
+     "fourth",
+     "first",
+     "fifth"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q093",
+    "kind": "mcq",
+    "topic": "More Evolution & Generations",
+    "difficulty": 1,
+    "stem": "The IBM PC and Apple II belong to the ___ generation.",
+    "options": [
+     "first",
+     "fourth",
+     "third",
+     "second"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q094",
+    "kind": "mcq",
+    "topic": "More Evolution & Generations",
+    "difficulty": 1,
+    "stem": "Which generation introduced the internet widely?",
+    "options": [
+     "third",
+     "first",
+     "second",
+     "fifth"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q095",
+    "kind": "mcq",
+    "topic": "More Evolution & Generations",
+    "difficulty": 1,
+    "stem": "Integrated Circuits (ICs) made computers of the third generation,",
+    "options": [
+     "mechanical",
+     "smaller and faster",
+     "larger",
+     "slower"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q096",
+    "kind": "mcq",
+    "topic": "More Review",
+    "difficulty": 1,
+    "stem": "The two parts of 'ICT' that mean turning data to information and sharing it are,",
+    "options": [
+     "Information and Communication",
+     "Images and Codes",
+     "Internet and Computer",
+     "Input and Control"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q097",
+    "kind": "mcq",
+    "topic": "More Review",
+    "difficulty": 1,
+    "stem": "Which is an e-Government resource in Sri Lanka?",
+    "options": [
+     "Apple II",
+     "ENIAC",
+     "ICTA / gov.lk portal",
+     "the abacus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q098",
+    "kind": "mcq",
+    "topic": "More Review",
+    "difficulty": 1,
+    "stem": "A modern car, washing machine and bus ticket machine all contain,",
+    "options": [
+     "computer systems",
+     "only mechanical parts",
+     "an abacus",
+     "no electronics"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q099",
+    "kind": "mcq",
+    "topic": "More Review",
+    "difficulty": 1,
+    "stem": "Which best describes 'communication of information'?",
+    "options": [
+     "exchanging information between people or systems",
+     "storing files",
+     "printing",
+     "deleting data"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.Q100",
+    "kind": "mcq",
+    "topic": "More Review",
+    "difficulty": 1,
+    "stem": "The overall purpose of a system is to receive data, process and store them, and provide,",
+    "options": [
+     "results when required",
+     "heat",
+     "noise",
+     "errors"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.W001",
+    "kind": "one_word",
+    "topic": "Data & Systems",
+    "difficulty": 1,
+    "stem": "Raw numbers/words/symbols with no meaning alone.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.W002",
+    "kind": "one_word",
+    "topic": "Data & Systems",
+    "difficulty": 1,
+    "stem": "Processed, meaningful, useful facts.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.W003",
+    "kind": "one_word",
+    "topic": "Data & Systems",
+    "difficulty": 1,
+    "stem": "A combination of components working together for a task.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.W004",
+    "kind": "one_word",
+    "topic": "Data & Systems",
+    "difficulty": 1,
+    "stem": "Submitting data to be processed.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.W005",
+    "kind": "one_word",
+    "topic": "Data & Systems",
+    "difficulty": 1,
+    "stem": "The result after processing.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.W006",
+    "kind": "one_word",
+    "topic": "Data & Systems",
+    "difficulty": 1,
+    "stem": "Code scanned by a phone to open a website.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.W007",
+    "kind": "one_word",
+    "topic": "Data & Systems",
+    "difficulty": 1,
+    "stem": "Code scanned at a shop cashier.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.W008",
+    "kind": "one_word",
+    "topic": "Data & Systems",
+    "difficulty": 1,
+    "stem": "Code identifying a book.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.W009",
+    "kind": "one_word",
+    "topic": "Quality & ICT",
+    "difficulty": 1,
+    "stem": "The five qualities of good information.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.W010",
+    "kind": "one_word",
+    "topic": "Quality & ICT",
+    "difficulty": 1,
+    "stem": "Exchanging information between people or systems.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.W011",
+    "kind": "one_word",
+    "topic": "Quality & ICT",
+    "difficulty": 1,
+    "stem": "Technology to process and exchange information.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.W012",
+    "kind": "one_word",
+    "topic": "Applications",
+    "difficulty": 1,
+    "stem": "Government using ICT to serve citizens.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.W013",
+    "kind": "one_word",
+    "topic": "Applications",
+    "difficulty": 1,
+    "stem": "System to manage learning materials online.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.W014",
+    "kind": "one_word",
+    "topic": "Applications",
+    "difficulty": 1,
+    "stem": "Health machine that makes 3-D body images.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.W015",
+    "kind": "one_word",
+    "topic": "Applications",
+    "difficulty": 1,
+    "stem": "Health machine that monitors the heartbeat.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.W016",
+    "kind": "one_word",
+    "topic": "Applications",
+    "difficulty": 1,
+    "stem": "Device that identifies and counts farm animals.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.W017",
+    "kind": "one_word",
+    "topic": "Applications",
+    "difficulty": 1,
+    "stem": "Buying/selling goods over the internet.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.W018",
+    "kind": "one_word",
+    "topic": "Applications",
+    "difficulty": 1,
+    "stem": "Face-to-face meetings over the internet.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.W019",
+    "kind": "one_word",
+    "topic": "Evolution",
+    "difficulty": 1,
+    "stem": "Ancient adding device (~5000 years old).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.W020",
+    "kind": "one_word",
+    "topic": "Evolution",
+    "difficulty": 1,
+    "stem": "Inventor of the first adding machine (1642).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.W021",
+    "kind": "one_word",
+    "topic": "Evolution",
+    "difficulty": 1,
+    "stem": "The 'father of computing'.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.W022",
+    "kind": "one_word",
+    "topic": "Evolution",
+    "difficulty": 1,
+    "stem": "The world's first programmer.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.W023",
+    "kind": "one_word",
+    "topic": "Evolution",
+    "difficulty": 1,
+    "stem": "Hardware of first-generation computers.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.W024",
+    "kind": "one_word",
+    "topic": "Evolution",
+    "difficulty": 1,
+    "stem": "Hardware that defined fourth-generation computers.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.S001",
+    "kind": "structured",
+    "topic": "Data vs Information",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "Explain, with an example, the difference between data and information.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.S002",
+    "kind": "structured",
+    "topic": "Data vs Information",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "Name the three basic functions of an information system in order.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.S003",
+    "kind": "structured",
+    "topic": "Quality of Information",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "List the five characteristics of quality information.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.S004",
+    "kind": "structured",
+    "topic": "Quality of Information",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "Give one example that shows why 'accuracy' matters.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.S005",
+    "kind": "structured",
+    "topic": "Applications of ICT",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "Name one ICT application in each of: health, agriculture and transport.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.S006",
+    "kind": "structured",
+    "topic": "Applications of ICT",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "State two advantages of online distance learning.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.S007",
+    "kind": "structured",
+    "topic": "Applications of ICT",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "Give three demerits of ICT.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.S008",
+    "kind": "structured",
+    "topic": "Evolution",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "Name the hardware technology of the first four computer generations.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.S009",
+    "kind": "structured",
+    "topic": "Evolution",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "Why is Charles Babbage called the father of computing?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C01.S010",
+    "kind": "structured",
+    "topic": "Evolution",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "State two features of fifth-generation computers.",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "**Data** are raw facts; **information** is processed, meaningful data used to make decisions. **ICT** uses technology to process and share information.",
+   "sections": [
+    {
+     "heading": "1. Data & Information",
+     "points": [
+      "**[[Data]]** = numbers, words, images or symbols with **no meaning alone** (e.g. marks 78, 90).",
+      "**[[Information]]** = **processed** data that is meaningful (e.g. total, average, rank) — used for **decisions**.",
+      "Example: a National Identity Card number gives a person's **age and gender**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "2. Information Systems",
+     "points": [
+      "A **[[system]]** is a set of components working together for a task.",
+      "Flow: **Input (data) → Process → Output (information)**, with **storage** supporting it.",
+      "The **computer** is an information system. Examples: ATM, fingerprint reader, QR code."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/ICT/G10/ch01/ic1_system.png",
+       "caption": "An information system"
+      }
+     ]
+    },
+    {
+     "heading": "3. Quality of Information",
+     "points": [
+      "Good information has five qualities: **[[Relevancy]]**, **Completeness**, **Accuracy**, **Timeliness** and **Cost effectiveness**.",
+      "Codes to identify things: **QR code** (phone → website), **barcode** (shop cashier), **ISBN** (books)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "4. What is ICT?",
+     "points": [
+      "**Communication** = exchanging information between people or systems.",
+      "**[[ICT]]** = using technology to **convert data into information** and **exchange** it."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "5. Applications of ICT",
+     "points": [
+      "**e-Government** (gov serves citizens), **Education** (LMS, WBT, distance learning).",
+      "**Health** (CAT, MRI, ECG, EEG for diagnosis), **Agriculture** (greenhouse, farm robots, RFID).",
+      "**Business** (robots, video conferencing, e-banking, online shopping), **Transport** (traffic lights, CCTV), **Entertainment** (music, movies, social media)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "6. Demerits of ICT",
+     "points": [
+      "**Addiction** to games/internet → sore eyes, back pain, poor studies.",
+      "**Computer viruses**, harmful websites, copyright violation, **obesity** and isolation.",
+      "So ICT must be used **responsibly**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "7. Evolution of the Computer",
+     "points": [
+      "**Abacus** (≈5000 yrs) → **Pascal's** adding machine (1642) → **Leibnitz** (×, ÷) → **Babbage's** Analytical Engine (**father of computing**) → **Ada Lovelace** (first programmer) → **MARK 1** (Aiken, 1944).",
+      "Generations: **1st vacuum tubes → 2nd transistors → 3rd ICs (OS born) → 4th microprocessor (PC, GUI) → 5th internet & AI**."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/ICT/G10/ch01/ic1_generations.png",
+       "caption": "Computer generations"
+      }
+     ]
+    }
+   ]
+  },
+  "activities": [],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.ICT.G10.C01.Q001": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q002": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q003": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q004": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q005": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q006": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q007": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q008": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q009": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q010": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q011": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q012": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q013": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q014": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q015": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q016": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q017": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q018": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q019": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q020": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q021": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q022": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q023": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q024": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q025": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q026": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q027": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q028": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q029": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q030": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q031": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q032": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q033": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q034": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q035": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q036": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q037": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q038": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q039": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q040": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q041": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q042": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q043": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q044": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q045": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q046": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q047": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q048": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q049": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q050": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q051": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q052": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q053": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q054": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q055": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q056": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q057": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q058": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q059": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q060": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q061": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q062": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q063": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q064": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q065": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q066": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q067": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q068": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q069": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q070": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q071": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q072": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q073": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q074": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q075": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q076": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q077": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q078": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q079": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q080": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q081": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q082": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q083": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q084": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q085": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q086": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q087": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q088": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q089": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q090": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q091": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q092": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q093": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q094": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q095": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q096": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q097": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q098": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q099": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.Q100": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C01.W001": {
+   "correct_text": "Data"
+  },
+  "SL_OL.ICT.G10.C01.W002": {
+   "correct_text": "Information"
+  },
+  "SL_OL.ICT.G10.C01.W003": {
+   "correct_text": "A system"
+  },
+  "SL_OL.ICT.G10.C01.W004": {
+   "correct_text": "Input"
+  },
+  "SL_OL.ICT.G10.C01.W005": {
+   "correct_text": "Output"
+  },
+  "SL_OL.ICT.G10.C01.W006": {
+   "correct_text": "QR code"
+  },
+  "SL_OL.ICT.G10.C01.W007": {
+   "correct_text": "Barcode"
+  },
+  "SL_OL.ICT.G10.C01.W008": {
+   "correct_text": "ISBN"
+  },
+  "SL_OL.ICT.G10.C01.W009": {
+   "correct_text": "Relevancy, completeness, accuracy, timeliness, cost effectiveness"
+  },
+  "SL_OL.ICT.G10.C01.W010": {
+   "correct_text": "Communication"
+  },
+  "SL_OL.ICT.G10.C01.W011": {
+   "correct_text": "ICT"
+  },
+  "SL_OL.ICT.G10.C01.W012": {
+   "correct_text": "e-Government"
+  },
+  "SL_OL.ICT.G10.C01.W013": {
+   "correct_text": "Learning Management System (LMS)"
+  },
+  "SL_OL.ICT.G10.C01.W014": {
+   "correct_text": "CAT"
+  },
+  "SL_OL.ICT.G10.C01.W015": {
+   "correct_text": "ECG"
+  },
+  "SL_OL.ICT.G10.C01.W016": {
+   "correct_text": "RFID"
+  },
+  "SL_OL.ICT.G10.C01.W017": {
+   "correct_text": "Online shopping (e-commerce)"
+  },
+  "SL_OL.ICT.G10.C01.W018": {
+   "correct_text": "Video conferencing"
+  },
+  "SL_OL.ICT.G10.C01.W019": {
+   "correct_text": "Abacus"
+  },
+  "SL_OL.ICT.G10.C01.W020": {
+   "correct_text": "Blaise Pascal"
+  },
+  "SL_OL.ICT.G10.C01.W021": {
+   "correct_text": "Charles Babbage"
+  },
+  "SL_OL.ICT.G10.C01.W022": {
+   "correct_text": "Ada (Augusta) Lovelace"
+  },
+  "SL_OL.ICT.G10.C01.W023": {
+   "correct_text": "Vacuum tubes"
+  },
+  "SL_OL.ICT.G10.C01.W024": {
+   "correct_text": "Microprocessor"
+  },
+  "SL_OL.ICT.G10.C01.S001": {
+   "correct_text": "Data are raw items with no meaning alone (e.g. the marks 78, 90); information is processed data that is meaningful (e.g. a student's total, average and rank)."
+  },
+  "SL_OL.ICT.G10.C01.S002": {
+   "correct_text": "Input → Processing → Output (with storage supporting them)."
+  },
+  "SL_OL.ICT.G10.C01.S003": {
+   "correct_text": "Relevancy, completeness, accuracy, timeliness and cost effectiveness."
+  },
+  "SL_OL.ICT.G10.C01.S004": {
+   "correct_text": "If a doctor gets wrong (inaccurate) information about a patient, it could harm the patient."
+  },
+  "SL_OL.ICT.G10.C01.S005": {
+   "correct_text": "Health – CAT/MRI/ECG for diagnosis; Agriculture – greenhouse control or farm robots; Transport – traffic-light control or CCTV."
+  },
+  "SL_OL.ICT.G10.C01.S006": {
+   "correct_text": "Any two: learn anytime/anywhere, low cost, digital library, online quizzes, contact a teacher online."
+  },
+  "SL_OL.ICT.G10.C01.S007": {
+   "correct_text": "Any three: addiction, computer viruses, obesity/isolation, copyright violation, harmful websites/relationships."
+  },
+  "SL_OL.ICT.G10.C01.S008": {
+   "correct_text": "1st: vacuum tubes; 2nd: transistors; 3rd: integrated circuits; 4th: microprocessors."
+  },
+  "SL_OL.ICT.G10.C01.S009": {
+   "correct_text": "He designed the Analytical Engine, based on input, process, output and store — the concept behind modern computers."
+  },
+  "SL_OL.ICT.G10.C01.S010": {
+   "correct_text": "Any two: internet & multimedia, AI / voice / handwriting recognition, ULSI chips, very high capacity disks, portable and reliable."
+  }
+ }
+}
