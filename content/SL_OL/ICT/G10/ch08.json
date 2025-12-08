@@ -1,0 +1,2462 @@
+{
+ "chapter": {
+  "id": "SL_OL.ICT.G10.C08",
+  "curriculum": "SL_OL",
+  "subject": "ICT",
+  "grade": "G10",
+  "part": null,
+  "number": 8,
+  "title": "Electronic Presentations",
+  "strands": "ICT",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 8.1–8.6: what a presentation is and its tools; the characteristics of a good presentation; presentation software; the interface, panes & views; creating slides (layouts, themes, backgrounds); inserting text, images & objects; animations & slide transitions; adding audio/video; and printing.",
+  "questions": [
+   {
+    "id": "SL_OL.ICT.G10.C08.Q001",
+    "kind": "mcq",
+    "topic": "Presentations & Tools",
+    "difficulty": 1,
+    "stem": "Sharing ideas and knowledge with a group using slides is a,",
+    "options": [
+     "spreadsheet",
+     "formula",
+     "presentation",
+     "database"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q002",
+    "kind": "mcq",
+    "topic": "Presentations & Tools",
+    "difficulty": 1,
+    "stem": "An old tool that used transparent sheets written on with a pen is the,",
+    "options": [
+     "Overhead Projector (OHP)",
+     "computer",
+     "multimedia projector",
+     "printer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q003",
+    "kind": "mcq",
+    "topic": "Presentations & Tools",
+    "difficulty": 1,
+    "stem": "Which was NOT possible with an OHP or a slide projector?",
+    "options": [
+     "showing text",
+     "writing notes",
+     "showing audio and video",
+     "showing images"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q004",
+    "kind": "mcq",
+    "topic": "Presentations & Tools",
+    "difficulty": 1,
+    "stem": "A presentation that includes text, images, audio and video is a,",
+    "options": [
+     "database",
+     "multimedia electronic presentation",
+     "word document",
+     "spreadsheet"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q005",
+    "kind": "mcq",
+    "topic": "Presentations & Tools",
+    "difficulty": 1,
+    "stem": "The modern device used to show computer presentations to a large audience is the,",
+    "options": [
+     "multimedia projector",
+     "slide projector",
+     "OHP",
+     "printer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q006",
+    "kind": "mcq",
+    "topic": "Presentations & Tools",
+    "difficulty": 1,
+    "stem": "An advantage of a multimedia projector over an OHP is that it can,",
+    "options": [
+     "not show images",
+     "include audio and video",
+     "not be erased",
+     "only show text"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q007",
+    "kind": "mcq",
+    "topic": "Good Presentation",
+    "difficulty": 1,
+    "stem": "The recommended number of lines per slide is about,",
+    "options": [
+     "20–30",
+     "6–9",
+     "1–2",
+     "50"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q008",
+    "kind": "mcq",
+    "topic": "Good Presentation",
+    "difficulty": 1,
+    "stem": "The recommended minimum font size for a slide is about,",
+    "options": [
+     "8 points",
+     "1 point",
+     "32 points",
+     "12 points"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q009",
+    "kind": "mcq",
+    "topic": "Good Presentation",
+    "difficulty": 1,
+    "stem": "How many images/graphs should you put on one slide at most?",
+    "options": [
+     "ten",
+     "as many as possible",
+     "twenty",
+     "two"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q010",
+    "kind": "mcq",
+    "topic": "Good Presentation",
+    "difficulty": 1,
+    "stem": "How many animations/videos is it ideal to use per slide?",
+    "options": [
+     "ten",
+     "five",
+     "one",
+     "many"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q011",
+    "kind": "mcq",
+    "topic": "Good Presentation",
+    "difficulty": 1,
+    "stem": "Using dark red throughout a slide is a bad idea because it,",
+    "options": [
+     "cannot be printed",
+     "is uncomfortable for the eyes",
+     "is too small",
+     "is cheap"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q012",
+    "kind": "mcq",
+    "topic": "Good Presentation",
+    "difficulty": 1,
+    "stem": "To make certain words stand out, you can use,",
+    "options": [
+     "no colour",
+     "bold or a different colour",
+     "more lines",
+     "a tiny font"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q013",
+    "kind": "mcq",
+    "topic": "Good Presentation",
+    "difficulty": 1,
+    "stem": "Good contrast means choosing suitable ___ and foreground colours.",
+    "options": [
+     "font name",
+     "sound",
+     "background",
+     "animation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q014",
+    "kind": "mcq",
+    "topic": "Good Presentation",
+    "difficulty": 1,
+    "stem": "Too many animations on a slide can,",
+    "options": [
+     "divert the audience's attention",
+     "save time",
+     "reduce file size",
+     "help the audience"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q015",
+    "kind": "mcq",
+    "topic": "Presentation Software",
+    "difficulty": 1,
+    "stem": "Which is presentation software?",
+    "options": [
+     "Google Chrome",
+     "Microsoft PowerPoint",
+     "Windows",
+     "Microsoft Excel"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q016",
+    "kind": "mcq",
+    "topic": "Presentation Software",
+    "difficulty": 1,
+    "stem": "Which is free & open-source presentation software?",
+    "options": [
+     "LibreOffice Impress",
+     "MS PowerPoint",
+     "Apple Keynote",
+     "Corel Presentation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q017",
+    "kind": "mcq",
+    "topic": "Presentation Software",
+    "difficulty": 1,
+    "stem": "Making a presentation online without installed software (e.g. Google Slides) uses,",
+    "options": [
+     "a typewriter",
+     "an OHP",
+     "cloud computing",
+     "a printer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q018",
+    "kind": "mcq",
+    "topic": "Presentation Software",
+    "difficulty": 1,
+    "stem": "MS PowerPoint and Apple Keynote are examples of ___ software.",
+    "options": [
+     "operating system",
+     "firmware",
+     "open-source",
+     "proprietary (commercial)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q019",
+    "kind": "mcq",
+    "topic": "Interface & Panes",
+    "difficulty": 1,
+    "stem": "A single screen of a presentation is called a,",
+    "options": [
+     "sheet",
+     "cell",
+     "slide",
+     "record"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q020",
+    "kind": "mcq",
+    "topic": "Interface & Panes",
+    "difficulty": 1,
+    "stem": "The pane on the left showing small versions of all slides is the,",
+    "options": [
+     "slide pane",
+     "status bar",
+     "task pane",
+     "notes pane"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q021",
+    "kind": "mcq",
+    "topic": "Interface & Panes",
+    "difficulty": 1,
+    "stem": "The area where you actually build the current slide is the,",
+    "options": [
+     "status bar",
+     "title bar",
+     "workspace",
+     "slide pane"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q022",
+    "kind": "mcq",
+    "topic": "Interface & Panes",
+    "difficulty": 1,
+    "stem": "The pane used to type speaker notes (not shown to the audience) is the,",
+    "options": [
+     "notes pane",
+     "slide pane",
+     "task pane",
+     "status bar"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q023",
+    "kind": "mcq",
+    "topic": "Interface & Panes",
+    "difficulty": 1,
+    "stem": "Speaker notes typed in the notes pane are,",
+    "options": [
+     "not shown to the audience",
+     "printed on the slide",
+     "deleted",
+     "shown to the audience"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q024",
+    "kind": "mcq",
+    "topic": "Interface & Panes",
+    "difficulty": 1,
+    "stem": "The bar that shows the slide number and total slides is the,",
+    "options": [
+     "title bar",
+     "status bar",
+     "ribbon",
+     "task pane"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q025",
+    "kind": "mcq",
+    "topic": "Interface & Panes",
+    "difficulty": 1,
+    "stem": "In LibreOffice Impress, Master Pages, Layouts and Custom Animation are found in the,",
+    "options": [
+     "ruler",
+     "status bar",
+     "title bar",
+     "tasks pane"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q026",
+    "kind": "mcq",
+    "topic": "Views",
+    "difficulty": 1,
+    "stem": "The view used to create and edit a slide is the,",
+    "options": [
+     "Slide Show",
+     "Slide Sorter view",
+     "Normal view",
+     "Reading view"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q027",
+    "kind": "mcq",
+    "topic": "Views",
+    "difficulty": 1,
+    "stem": "The view that shows all slides as mini slides so you can reorder them is the,",
+    "options": [
+     "Slide Show",
+     "Slide Sorter view",
+     "Normal view",
+     "Reading view"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q028",
+    "kind": "mcq",
+    "topic": "Views",
+    "difficulty": 1,
+    "stem": "The view that shows a slide full-screen to run the presentation is the,",
+    "options": [
+     "Normal view",
+     "Slide Show",
+     "Slide Sorter view",
+     "Outline view"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q029",
+    "kind": "mcq",
+    "topic": "Views",
+    "difficulty": 1,
+    "stem": "Which key starts the Slide Show from the first slide?",
+    "options": [
+     "F1",
+     "Enter",
+     "Esc",
+     "F5"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q030",
+    "kind": "mcq",
+    "topic": "Views",
+    "difficulty": 1,
+    "stem": "Which key exits Reading view or the Slide Show?",
+    "options": [
+     "Enter",
+     "Esc",
+     "Tab",
+     "F5"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q031",
+    "kind": "mcq",
+    "topic": "Creating Slides",
+    "difficulty": 1,
+    "stem": "A ready-made arrangement of placeholders on a slide is a,",
+    "options": [
+     "slide layout",
+     "macro",
+     "slide show",
+     "transition"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q032",
+    "kind": "mcq",
+    "topic": "Creating Slides",
+    "difficulty": 1,
+    "stem": "A ready-made design (colours and fonts) for a presentation is a,",
+    "options": [
+     "formula",
+     "chart",
+     "theme / template",
+     "field"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q033",
+    "kind": "mcq",
+    "topic": "Creating Slides",
+    "difficulty": 1,
+    "stem": "To add a new slide in PowerPoint, use,",
+    "options": [
+     "Design → Page Setup",
+     "Home → New Slide",
+     "File → Print",
+     "Insert → Chart"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q034",
+    "kind": "mcq",
+    "topic": "Creating Slides",
+    "difficulty": 1,
+    "stem": "Changing the colour behind the slide content uses the ___ feature.",
+    "options": [
+     "background styles",
+     "zoom",
+     "status bar",
+     "notes pane"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q035",
+    "kind": "mcq",
+    "topic": "Creating Slides",
+    "difficulty": 1,
+    "stem": "The slide size/orientation is set from,",
+    "options": [
+     "Insert → Audio",
+     "File → Print",
+     "Design → Page Setup",
+     "Home → Bold"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q036",
+    "kind": "mcq",
+    "topic": "Inserting Objects",
+    "difficulty": 1,
+    "stem": "To type text anywhere on a slide, insert a,",
+    "options": [
+     "macro",
+     "field",
+     "text box",
+     "chart"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q037",
+    "kind": "mcq",
+    "topic": "Inserting Objects",
+    "difficulty": 1,
+    "stem": "Pictures, shapes and clip art are added using the ___ tab/menu.",
+    "options": [
+     "Review",
+     "Home",
+     "Design",
+     "Insert"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q038",
+    "kind": "mcq",
+    "topic": "Inserting Objects",
+    "difficulty": 1,
+    "stem": "A set of photos turned into slides automatically is a,",
+    "options": [
+     "macro",
+     "photo album",
+     "text box",
+     "transition"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q039",
+    "kind": "mcq",
+    "topic": "Inserting Objects",
+    "difficulty": 1,
+    "stem": "Objects should be added so they ___ the message.",
+    "options": [
+     "delete",
+     "support",
+     "replace",
+     "hide"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q040",
+    "kind": "mcq",
+    "topic": "Animation & Transition",
+    "difficulty": 1,
+    "stem": "An effect that controls how one slide changes to the next is a,",
+    "options": [
+     "theme",
+     "layout",
+     "animation",
+     "slide transition"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q041",
+    "kind": "mcq",
+    "topic": "Animation & Transition",
+    "difficulty": 1,
+    "stem": "An effect applied to text or an object ON a slide is a(n),",
+    "options": [
+     "layout",
+     "animation",
+     "background",
+     "slide transition"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q042",
+    "kind": "mcq",
+    "topic": "Animation & Transition",
+    "difficulty": 1,
+    "stem": "Which is an animation category (how an object appears)?",
+    "options": [
+     "Field",
+     "Entrance",
+     "Printer",
+     "Sheet"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q043",
+    "kind": "mcq",
+    "topic": "Animation & Transition",
+    "difficulty": 1,
+    "stem": "You can set an animation to start automatically or,",
+    "options": [
+     "on a mouse click",
+     "on print",
+     "never",
+     "on shut down"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q044",
+    "kind": "mcq",
+    "topic": "Animation & Transition",
+    "difficulty": 1,
+    "stem": "Transitions and animations should be used,",
+    "options": [
+     "on every object heavily",
+     "never",
+     "in moderation so they don't distract",
+     "only in red"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q045",
+    "kind": "mcq",
+    "topic": "Audio, Video & Printing",
+    "difficulty": 1,
+    "stem": "Audio is added to a slide using,",
+    "options": [
+     "Insert → Media → Audio",
+     "File → Save",
+     "Design → Theme",
+     "Home → Bold"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q046",
+    "kind": "mcq",
+    "topic": "Audio, Video & Printing",
+    "difficulty": 1,
+    "stem": "A video can be inserted from a file, from a web site or from,",
+    "options": [
+     "clip art",
+     "a printer",
+     "the status bar",
+     "a formula"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q047",
+    "kind": "mcq",
+    "topic": "Audio, Video & Printing",
+    "difficulty": 1,
+    "stem": "You can record your own narration using a,",
+    "options": [
+     "printer",
+     "microphone",
+     "projector",
+     "scanner"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q048",
+    "kind": "mcq",
+    "topic": "Audio, Video & Printing",
+    "difficulty": 1,
+    "stem": "To print a presentation, use,",
+    "options": [
+     "File → Print",
+     "Design → Theme",
+     "Home → New Slide",
+     "Insert → Audio"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q049",
+    "kind": "mcq",
+    "topic": "Audio, Video & Printing",
+    "difficulty": 1,
+    "stem": "A printed copy of slides with space for the audience to take notes is a,",
+    "options": [
+     "macro",
+     "transition",
+     "handout",
+     "theme"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q050",
+    "kind": "mcq",
+    "topic": "Audio, Video & Printing",
+    "difficulty": 1,
+    "stem": "When printing, you can choose to print all slides or,",
+    "options": [
+     "only the title bar",
+     "nothing",
+     "only the notes pane",
+     "only selected slides"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q051",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which pair are both presentation software?",
+    "options": [
+     "Chrome and Firefox",
+     "Windows and Ubuntu",
+     "Word and Excel",
+     "PowerPoint and Impress"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q052",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The main purpose of a presentation is to,",
+    "options": [
+     "do calculations",
+     "share ideas clearly with an audience",
+     "store data",
+     "browse the web"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q053",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "To run a presentation to an audience, you use,",
+    "options": [
+     "the notes pane",
+     "Slide Show",
+     "Normal view",
+     "Page Setup"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q054",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Keeping slides simple with few lines and large fonts makes them,",
+    "options": [
+     "harder to read",
+     "very long",
+     "easy to read from a distance",
+     "impossible to print"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q055",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which should you check before presenting?",
+    "options": [
+     "the printer brand",
+     "the IP address",
+     "the CPU speed",
+     "spelling and grammar"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q056",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "A presentation file is made up of a series of,",
+    "options": [
+     "records",
+     "cells",
+     "slides",
+     "formulae"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q057",
+    "kind": "mcq",
+    "topic": "More Tools & Quality",
+    "difficulty": 1,
+    "stem": "On an OHP, transparent sheets once written on can,",
+    "options": [
+     "not be erased and reused",
+     "play video",
+     "record audio",
+     "be erased and reused"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q058",
+    "kind": "mcq",
+    "topic": "More Tools & Quality",
+    "difficulty": 1,
+    "stem": "Slide-projector slides are made from photos prepared in a,",
+    "options": [
+     "browser",
+     "kitchen",
+     "lab",
+     "printer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q059",
+    "kind": "mcq",
+    "topic": "More Tools & Quality",
+    "difficulty": 1,
+    "stem": "Which content type can a modern e-presentation include?",
+    "options": [
+     "only numbers",
+     "text, images, audio and video",
+     "only text",
+     "only pictures"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q060",
+    "kind": "mcq",
+    "topic": "More Tools & Quality",
+    "difficulty": 1,
+    "stem": "If the audience sits far from the screen, the font should be,",
+    "options": [
+     "larger",
+     "removed",
+     "the same",
+     "smaller"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q061",
+    "kind": "mcq",
+    "topic": "More Tools & Quality",
+    "difficulty": 1,
+    "stem": "Putting too many lines on a slide makes the font,",
+    "options": [
+     "bold",
+     "too small / hard to read",
+     "larger and clearer",
+     "coloured"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q062",
+    "kind": "mcq",
+    "topic": "More Tools & Quality",
+    "difficulty": 1,
+    "stem": "Why should you not put many images on one slide?",
+    "options": [
+     "it looks empty",
+     "images cannot be printed",
+     "it becomes confusing",
+     "it is illegal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q063",
+    "kind": "mcq",
+    "topic": "More Software",
+    "difficulty": 1,
+    "stem": "Which is NOT presentation software?",
+    "options": [
+     "OpenOffice Impress",
+     "Apple Keynote",
+     "Corel Presentation",
+     "Mozilla Firefox"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q064",
+    "kind": "mcq",
+    "topic": "More Software",
+    "difficulty": 1,
+    "stem": "Office 365 PowerPoint and Google Slides let you save work in the,",
+    "options": [
+     "OHP",
+     "printer",
+     "hard disk only",
+     "cloud (internet)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q065",
+    "kind": "mcq",
+    "topic": "More Software",
+    "difficulty": 1,
+    "stem": "The two categories of presentation software are proprietary and,",
+    "options": [
+     "firmware",
+     "free & open-source",
+     "malware",
+     "hardware"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q066",
+    "kind": "mcq",
+    "topic": "More Interface",
+    "difficulty": 1,
+    "stem": "The toolbar in PowerPoint with tabs and icon commands is the,",
+    "options": [
+     "notes pane",
+     "status bar",
+     "ribbon",
+     "slide pane"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q067",
+    "kind": "mcq",
+    "topic": "More Interface",
+    "difficulty": 1,
+    "stem": "Clicking a mini-slide in the slide pane shows it enlarged in the,",
+    "options": [
+     "workspace",
+     "notes pane",
+     "title bar",
+     "status bar"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q068",
+    "kind": "mcq",
+    "topic": "More Interface",
+    "difficulty": 1,
+    "stem": "The Quick Access Toolbar holds,",
+    "options": [
+     "the audience notes",
+     "frequently used commands",
+     "the printer",
+     "the slides"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q069",
+    "kind": "mcq",
+    "topic": "More Interface",
+    "difficulty": 1,
+    "stem": "In Impress, 'Slide Transition' and 'Custom Animation' are opened from the,",
+    "options": [
+     "ruler",
+     "status bar",
+     "title bar",
+     "tasks pane"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q070",
+    "kind": "mcq",
+    "topic": "More Views & Creating",
+    "difficulty": 1,
+    "stem": "To clearly read all the text of a slide on screen, use,",
+    "options": [
+     "the notes pane",
+     "Page Setup",
+     "Reading view",
+     "Slide Sorter view"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q071",
+    "kind": "mcq",
+    "topic": "More Views & Creating",
+    "difficulty": 1,
+    "stem": "In Slide Sorter view you can,",
+    "options": [
+     "type long paragraphs",
+     "change the order of slides",
+     "record audio",
+     "print only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q072",
+    "kind": "mcq",
+    "topic": "More Views & Creating",
+    "difficulty": 1,
+    "stem": "Double-clicking a mini slide in Slide Sorter view returns you to,",
+    "options": [
+     "Print",
+     "Reading view",
+     "Normal view",
+     "Slide Show"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q073",
+    "kind": "mcq",
+    "topic": "More Views & Creating",
+    "difficulty": 1,
+    "stem": "Choosing a layout decides where the ___ go on a slide.",
+    "options": [
+     "file name",
+     "title and content placeholders",
+     "CPU",
+     "printer settings"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q074",
+    "kind": "mcq",
+    "topic": "More Views & Creating",
+    "difficulty": 1,
+    "stem": "Applying a theme changes the slide's,",
+    "options": [
+     "IP address",
+     "CPU",
+     "printer",
+     "colours and fonts"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q075",
+    "kind": "mcq",
+    "topic": "More Views & Creating",
+    "difficulty": 1,
+    "stem": "To save a presentation, use,",
+    "options": [
+     "Insert → Audio",
+     "File → Save As",
+     "View → Zoom",
+     "Home → Bold"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q076",
+    "kind": "mcq",
+    "topic": "More Objects & Effects",
+    "difficulty": 1,
+    "stem": "A shape (arrow, star, box) is added from,",
+    "options": [
+     "File → Print",
+     "Home → Font",
+     "Insert → Shape",
+     "View → Zoom"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q077",
+    "kind": "mcq",
+    "topic": "More Objects & Effects",
+    "difficulty": 1,
+    "stem": "Clip art is inserted using,",
+    "options": [
+     "Home → Bold",
+     "Insert → Clip Art",
+     "File → Save",
+     "Design → Theme"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q078",
+    "kind": "mcq",
+    "topic": "More Objects & Effects",
+    "difficulty": 1,
+    "stem": "An animation that makes an object LEAVE the slide is in the ___ category.",
+    "options": [
+     "Motion Path",
+     "Emphasis",
+     "Exit",
+     "Entrance"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q079",
+    "kind": "mcq",
+    "topic": "More Objects & Effects",
+    "difficulty": 1,
+    "stem": "An animation that makes an object APPEAR is in the ___ category.",
+    "options": [
+     "Emphasis",
+     "Misc",
+     "Entrance",
+     "Exit"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q080",
+    "kind": "mcq",
+    "topic": "More Objects & Effects",
+    "difficulty": 1,
+    "stem": "A slide transition decides the ___ between slides.",
+    "options": [
+     "printer",
+     "file size",
+     "visual effect",
+     "font"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q081",
+    "kind": "mcq",
+    "topic": "More Objects & Effects",
+    "difficulty": 1,
+    "stem": "You can set the speed and sound of a slide,",
+    "options": [
+     "cell",
+     "field",
+     "formula",
+     "transition"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q082",
+    "kind": "mcq",
+    "topic": "More Objects & Effects",
+    "difficulty": 1,
+    "stem": "To draw lines and shapes directly on an Impress slide, use the,",
+    "options": [
+     "drawing toolbar",
+     "status bar",
+     "name box",
+     "formula bar"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q083",
+    "kind": "mcq",
+    "topic": "More Audio/Video & Output",
+    "difficulty": 1,
+    "stem": "Inserting a sound clip lets the presentation play,",
+    "options": [
+     "only images",
+     "nothing",
+     "audio",
+     "only text"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q084",
+    "kind": "mcq",
+    "topic": "More Audio/Video & Output",
+    "difficulty": 1,
+    "stem": "A video inserted from a web site needs a(n),",
+    "options": [
+     "printer",
+     "floppy disk",
+     "OHP",
+     "internet connection"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q085",
+    "kind": "mcq",
+    "topic": "More Audio/Video & Output",
+    "difficulty": 1,
+    "stem": "Narration recorded with a microphone is saved to the,",
+    "options": [
+     "printer",
+     "computer's memory",
+     "OHP",
+     "title bar"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q086",
+    "kind": "mcq",
+    "topic": "More Audio/Video & Output",
+    "difficulty": 1,
+    "stem": "Handouts printed for the audience help them to,",
+    "options": [
+     "print more",
+     "play games",
+     "delete slides",
+     "follow along and take notes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q087",
+    "kind": "mcq",
+    "topic": "More Audio/Video & Output",
+    "difficulty": 1,
+    "stem": "To print only slides 2 to 4, choose ___ in the Print box.",
+    "options": [
+     "selected/range of slides",
+     "the notes pane",
+     "All slides",
+     "the title"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q088",
+    "kind": "mcq",
+    "topic": "More Audio/Video & Output",
+    "difficulty": 1,
+    "stem": "You can change the ___ of the printout on the paper.",
+    "options": [
+     "IP",
+     "size",
+     "CPU",
+     "RAM"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q089",
+    "kind": "mcq",
+    "topic": "More Review",
+    "difficulty": 1,
+    "stem": "The best way to emphasise a key word on a slide is to,",
+    "options": [
+     "delete it",
+     "hide it",
+     "make it bold or a bright colour",
+     "make it tiny"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q090",
+    "kind": "mcq",
+    "topic": "More Review",
+    "difficulty": 1,
+    "stem": "A presentation that keeps the audience focused on the objective is a,",
+    "options": [
+     "poor presentation",
+     "blank presentation",
+     "good presentation",
+     "printout"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q091",
+    "kind": "mcq",
+    "topic": "More Review",
+    "difficulty": 1,
+    "stem": "Which should be checked by reading slides carefully before presenting?",
+    "options": [
+     "the ports",
+     "the network",
+     "grammar and spelling",
+     "the CPU"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q092",
+    "kind": "mcq",
+    "topic": "More Review",
+    "difficulty": 1,
+    "stem": "Slides are shown to the audience in which mode?",
+    "options": [
+     "Print preview",
+     "Slide Show",
+     "Normal view",
+     "Page Setup"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q093",
+    "kind": "mcq",
+    "topic": "More Review",
+    "difficulty": 1,
+    "stem": "To move to the next slide during a show, you usually,",
+    "options": [
+     "press Esc",
+     "print",
+     "click the mouse or press a key",
+     "switch off"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q094",
+    "kind": "mcq",
+    "topic": "More Review",
+    "difficulty": 1,
+    "stem": "Which is good practice for slide colours?",
+    "options": [
+     "no colour at all",
+     "good contrast between background and text",
+     "dark red everywhere",
+     "many clashing colours"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q095",
+    "kind": "mcq",
+    "topic": "More Review",
+    "difficulty": 1,
+    "stem": "The order of slides can be changed in,",
+    "options": [
+     "Slide Sorter view",
+     "the notes pane",
+     "Page Setup",
+     "Print preview"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q096",
+    "kind": "mcq",
+    "topic": "More Review",
+    "difficulty": 1,
+    "stem": "A theme/template saves time because it provides a ready-made,",
+    "options": [
+     "network",
+     "printer",
+     "design",
+     "CPU"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q097",
+    "kind": "mcq",
+    "topic": "More Review",
+    "difficulty": 1,
+    "stem": "A presentation's slides are usually built in,",
+    "options": [
+     "the notes pane",
+     "Normal view",
+     "Print preview",
+     "Slide Show"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q098",
+    "kind": "mcq",
+    "topic": "More Review",
+    "difficulty": 1,
+    "stem": "Which tool lets you type speaker reminders you don't want the audience to see?",
+    "options": [
+     "ribbon",
+     "workspace",
+     "title bar",
+     "notes pane"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q099",
+    "kind": "mcq",
+    "topic": "More Review",
+    "difficulty": 1,
+    "stem": "A multimedia presentation is so called because it uses,",
+    "options": [
+     "only one medium",
+     "no media",
+     "only paper",
+     "several types of media"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.Q100",
+    "kind": "mcq",
+    "topic": "More Review",
+    "difficulty": 1,
+    "stem": "Keeping animations and transitions simple helps the audience,",
+    "options": [
+     "get distracted",
+     "stay focused on the message",
+     "leave",
+     "fall asleep"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.W001",
+    "kind": "one_word",
+    "topic": "Tools & Quality",
+    "difficulty": 1,
+    "stem": "Old tool using transparent sheets.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.W002",
+    "kind": "one_word",
+    "topic": "Tools & Quality",
+    "difficulty": 1,
+    "stem": "Modern device to show computer presentations.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.W003",
+    "kind": "one_word",
+    "topic": "Tools & Quality",
+    "difficulty": 1,
+    "stem": "Presentation with text, images, audio & video.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.W004",
+    "kind": "one_word",
+    "topic": "Tools & Quality",
+    "difficulty": 1,
+    "stem": "Recommended lines per slide.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.W005",
+    "kind": "one_word",
+    "topic": "Tools & Quality",
+    "difficulty": 1,
+    "stem": "Recommended minimum font size.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.W006",
+    "kind": "one_word",
+    "topic": "Tools & Quality",
+    "difficulty": 1,
+    "stem": "Ideal number of animations/videos per slide.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.W007",
+    "kind": "one_word",
+    "topic": "Software & Interface",
+    "difficulty": 1,
+    "stem": "Two example presentation programs.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.W008",
+    "kind": "one_word",
+    "topic": "Software & Interface",
+    "difficulty": 1,
+    "stem": "A single screen of a presentation.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.W009",
+    "kind": "one_word",
+    "topic": "Software & Interface",
+    "difficulty": 1,
+    "stem": "Pane showing small versions of all slides.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.W010",
+    "kind": "one_word",
+    "topic": "Software & Interface",
+    "difficulty": 1,
+    "stem": "Pane for speaker notes (hidden from audience).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.W011",
+    "kind": "one_word",
+    "topic": "Software & Interface",
+    "difficulty": 1,
+    "stem": "Where the current slide is built.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.W012",
+    "kind": "one_word",
+    "topic": "Views & Features",
+    "difficulty": 1,
+    "stem": "View used to create/edit a slide.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.W013",
+    "kind": "one_word",
+    "topic": "Views & Features",
+    "difficulty": 1,
+    "stem": "View to reorder slides as mini slides.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.W014",
+    "kind": "one_word",
+    "topic": "Views & Features",
+    "difficulty": 1,
+    "stem": "View/mode to run the presentation full-screen.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.W015",
+    "kind": "one_word",
+    "topic": "Views & Features",
+    "difficulty": 1,
+    "stem": "Key that starts the slide show from slide 1.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.W016",
+    "kind": "one_word",
+    "topic": "Views & Features",
+    "difficulty": 1,
+    "stem": "Ready-made placeholder arrangement.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.W017",
+    "kind": "one_word",
+    "topic": "Views & Features",
+    "difficulty": 1,
+    "stem": "Ready-made design of colours & fonts.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.W018",
+    "kind": "one_word",
+    "topic": "Effects & Output",
+    "difficulty": 1,
+    "stem": "Effect for how one slide changes to the next.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.W019",
+    "kind": "one_word",
+    "topic": "Effects & Output",
+    "difficulty": 1,
+    "stem": "Effect applied to text/objects on a slide.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.W020",
+    "kind": "one_word",
+    "topic": "Effects & Output",
+    "difficulty": 1,
+    "stem": "Menu path to insert audio/video.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.W021",
+    "kind": "one_word",
+    "topic": "Effects & Output",
+    "difficulty": 1,
+    "stem": "Printed slides with space for audience notes.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.W022",
+    "kind": "one_word",
+    "topic": "Effects & Output",
+    "difficulty": 1,
+    "stem": "Device used to record narration.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.S001",
+    "kind": "structured",
+    "topic": "Tools & Quality",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "State two ways an electronic presentation is better than an OHP.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.S002",
+    "kind": "structured",
+    "topic": "Tools & Quality",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "List four characteristics of a good-quality slide.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.S003",
+    "kind": "structured",
+    "topic": "Interface & Views",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "What is the notes pane used for, and who sees it?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.S004",
+    "kind": "structured",
+    "topic": "Interface & Views",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "Name the view used to (a) create a slide and (b) reorder slides.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.S005",
+    "kind": "structured",
+    "topic": "Interface & Views",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "How do you start the slide show from the first slide, and how do you exit it?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.S006",
+    "kind": "structured",
+    "topic": "Creating & Effects",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "What is the difference between a slide transition and an animation?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.S007",
+    "kind": "structured",
+    "topic": "Creating & Effects",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "Name two animation categories (how an object behaves).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.S008",
+    "kind": "structured",
+    "topic": "Creating & Effects",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "Give the menu path to insert a picture and to insert a video.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.S009",
+    "kind": "structured",
+    "topic": "Output",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "What is a handout and why is it useful?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C08.S010",
+    "kind": "structured",
+    "topic": "Output",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "State two options available in the Print dialogue box.",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "**Presentation software** (PowerPoint, LibreOffice Impress) builds **slides** with text, images, audio and video to share ideas clearly with an audience.",
+   "sections": [
+    {
+     "heading": "1. Presentations & Tools",
+     "points": [
+      "A **presentation** shares ideas with a group using **slides**.",
+      "Old tools: **OHP** (transparent sheets — no audio/video, can't erase) and **slide projector**.",
+      "Modern: the **multimedia projector** — fast, and can include **audio & video** (a **multimedia e-presentation**)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "2. A Good Presentation",
+     "points": [
+      "About **6–9 lines** per slide; font **≥ 32 pt**; at most **2 images**; **one animation** per slide.",
+      "Check **spelling & grammar**; use good **colour contrast** (avoid dark red everywhere); keep the **audience** focused."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "3. Software",
+     "points": [
+      "**MS PowerPoint, Keynote** (proprietary); **LibreOffice/OpenOffice Impress** (**open-source**).",
+      "Online (cloud): **Office 365, Google Slides** — no install, save on the internet."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "4. The Interface",
+     "points": [
+      "**Slide pane** (mini slides), **workspace** (build the slide), **task pane** (animations/transitions).",
+      "**Notes pane** = speaker notes, **not** shown to the audience. **Status bar** shows the slide number."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/ICT/G10/ch08/ic8_interface.png",
+       "caption": "The presentation workspace"
+      }
+     ]
+    },
+    {
+     "heading": "5. Views",
+     "points": [
+      "**Normal** = create/edit; **Slide Sorter** = reorder mini slides; **Reading** = read text clearly.",
+      "**Slide Show** = full screen for the audience (**F5** to start, **Esc** to exit)."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/ICT/G10/ch08/ic8_views.png",
+       "caption": "The four views"
+      }
+     ]
+    },
+    {
+     "heading": "6. Building & Showing",
+     "points": [
+      "Use **layouts** (placeholder arrangement) and **themes/templates** (colours & fonts); set the **background**.",
+      "**Insert** tab: text boxes, pictures, shapes, clip art, **audio/video** (Insert → Media).",
+      "**[[Slide transition]]** = how one slide changes to the next; **[[animation]]** = effect on an object (Entrance, Emphasis, Exit).",
+      "**File → Print** to print slides or **handouts** (with space for the audience to take notes)."
+     ],
+     "equations": [],
+     "images": []
+    }
+   ]
+  },
+  "activities": [],
+  "practical": {
+   "intro": "Open a presentation program (PowerPoint or LibreOffice Impress) and build a short presentation by completing these tasks. The 'Answer' gives the menu/tool you should use.",
+   "sections": [
+    {
+     "heading": "1. Create & Save a Presentation",
+     "method": [
+      "Start the program; a title slide opens. Add slides with Home → New Slide.",
+      "Save with File → Save As."
+     ],
+     "worked": [
+      {
+       "problem": "Make a 4-slide presentation (title, two content slides, conclusion) and save it.",
+       "steps": [
+        "1. Type a title and subtitle on slide 1.",
+        "2. Home → New Slide, choose a layout, add content; repeat.",
+        "3. Add a conclusion slide.",
+        "4. File → Save As → name it 'MyFirstPresentation'."
+       ],
+       "answer": "Home → New Slide; File → Save As"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Create a new presentation and add a title slide with your topic.",
+       "answer": "Title slide layout"
+      },
+      {
+       "problem": "Add three more slides, each with a heading and a few points.",
+       "answer": "Home → New Slide"
+      },
+      {
+       "problem": "Save the presentation in your folder.",
+       "answer": "File → Save As"
+      },
+      {
+       "problem": "Apply a theme/template to change the colours & fonts.",
+       "answer": "Design → Theme"
+      }
+     ]
+    },
+    {
+     "heading": "2. Format a Slide",
+     "method": [
+      "Keep it readable: 6–9 lines, font 32 pt or more, at most 2 images, good colour contrast."
+     ],
+     "worked": [
+      {
+       "problem": "Make a slide readable from the back of the room.",
+       "steps": [
+        "1. Keep to about 6–9 short lines.",
+        "2. Set the font size to 32 pt or more.",
+        "3. Use a dark text on a light background (good contrast)."
+       ],
+       "answer": "Large font, few lines, good contrast"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Change a heading's colour to make it stand out.",
+       "answer": "Font colour"
+      },
+      {
+       "problem": "Change the slide background colour.",
+       "answer": "Design → Background Styles"
+      },
+      {
+       "problem": "Insert a text box and type a caption.",
+       "answer": "Insert → Text Box"
+      },
+      {
+       "problem": "Check the spelling and grammar of your slides.",
+       "answer": "Review / Tools → Spelling"
+      }
+     ]
+    },
+    {
+     "heading": "3. Insert Objects",
+     "method": [
+      "Use the Insert tab/menu for pictures, shapes, clip art, audio and video."
+     ],
+     "worked": [
+      {
+       "problem": "Add a picture and a shape to a slide.",
+       "steps": [
+        "1. Insert → Picture → choose the image file.",
+        "2. Insert → Shape → draw the shape on the slide."
+       ],
+       "answer": "Insert → Picture / Shape"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Insert a picture from a file.",
+       "answer": "Insert → Picture"
+      },
+      {
+       "problem": "Insert a sound clip.",
+       "answer": "Insert → Media → Audio"
+      },
+      {
+       "problem": "Insert a short video.",
+       "answer": "Insert → Media → Video"
+      },
+      {
+       "problem": "Insert a shape (e.g. an arrow).",
+       "answer": "Insert → Shape"
+      }
+     ]
+    },
+    {
+     "heading": "4. Animation & Transitions",
+     "method": [
+      "Transition = how a whole slide changes to the next. Animation = effect on an object (Entrance, Emphasis, Exit).",
+      "Use them sparingly so they don't distract."
+     ],
+     "worked": [
+      {
+       "problem": "Add a transition between slides and an entrance animation to a title.",
+       "steps": [
+        "1. Transitions tab → choose a transition (set speed/sound).",
+        "2. Select the title → Animations → add an Entrance effect.",
+        "3. Set it to start on a mouse click or automatically."
+       ],
+       "answer": "Transitions tab + Animations tab"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Apply a transition to one slide.",
+       "answer": "Transitions → choose effect"
+      },
+      {
+       "problem": "Add an 'Entrance' animation to a picture.",
+       "answer": "Animations → Entrance"
+      },
+      {
+       "problem": "Set an animation to start automatically.",
+       "answer": "Animation → Timing → Start"
+      },
+      {
+       "problem": "What is the difference between a transition and an animation?",
+       "answer": "Transition = whole slide; animation = object on a slide"
+      }
+     ]
+    },
+    {
+     "heading": "5. Run & Print",
+     "method": [
+      "Run with Slide Show (F5). Print with File → Print; choose handouts for the audience."
+     ],
+     "worked": [],
+     "practice": [
+      {
+       "problem": "Start the slide show from the first slide.",
+       "answer": "Slide Show / press F5"
+      },
+      {
+       "problem": "Exit the slide show.",
+       "answer": "Press Esc"
+      },
+      {
+       "problem": "Reorder your slides.",
+       "answer": "Slide Sorter view"
+      },
+      {
+       "problem": "Print the slides as handouts for the audience.",
+       "answer": "File → Print → Handouts"
+      },
+      {
+       "problem": "Print only slides 2 to 4.",
+       "answer": "File → Print → Slides 2-4"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "answer_keys": {
+  "SL_OL.ICT.G10.C08.Q001": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q002": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q003": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q004": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q005": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q006": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q007": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q008": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q009": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q010": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q011": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q012": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q013": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q014": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q015": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q016": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q017": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q018": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q019": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q020": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q021": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q022": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q023": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q024": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q025": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q026": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q027": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q028": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q029": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q030": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q031": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q032": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q033": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q034": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q035": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q036": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q037": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q038": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q039": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q040": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q041": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q042": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q043": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q044": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q045": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q046": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q047": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q048": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q049": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q050": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q051": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q052": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q053": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q054": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q055": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q056": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q057": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q058": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q059": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q060": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q061": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q062": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q063": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q064": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q065": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q066": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q067": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q068": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q069": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q070": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q071": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q072": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q073": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q074": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q075": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q076": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q077": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q078": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q079": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q080": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q081": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q082": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q083": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q084": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q085": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q086": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q087": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q088": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q089": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q090": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q091": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q092": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q093": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q094": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q095": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q096": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q097": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q098": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q099": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.Q100": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C08.W001": {
+   "correct_text": "Overhead Projector (OHP)"
+  },
+  "SL_OL.ICT.G10.C08.W002": {
+   "correct_text": "Multimedia projector"
+  },
+  "SL_OL.ICT.G10.C08.W003": {
+   "correct_text": "Multimedia electronic presentation"
+  },
+  "SL_OL.ICT.G10.C08.W004": {
+   "correct_text": "6–9"
+  },
+  "SL_OL.ICT.G10.C08.W005": {
+   "correct_text": "32 points"
+  },
+  "SL_OL.ICT.G10.C08.W006": {
+   "correct_text": "One"
+  },
+  "SL_OL.ICT.G10.C08.W007": {
+   "correct_text": "MS PowerPoint, LibreOffice Impress"
+  },
+  "SL_OL.ICT.G10.C08.W008": {
+   "correct_text": "Slide"
+  },
+  "SL_OL.ICT.G10.C08.W009": {
+   "correct_text": "Slide pane"
+  },
+  "SL_OL.ICT.G10.C08.W010": {
+   "correct_text": "Notes pane"
+  },
+  "SL_OL.ICT.G10.C08.W011": {
+   "correct_text": "Workspace"
+  },
+  "SL_OL.ICT.G10.C08.W012": {
+   "correct_text": "Normal view"
+  },
+  "SL_OL.ICT.G10.C08.W013": {
+   "correct_text": "Slide Sorter view"
+  },
+  "SL_OL.ICT.G10.C08.W014": {
+   "correct_text": "Slide Show"
+  },
+  "SL_OL.ICT.G10.C08.W015": {
+   "correct_text": "F5"
+  },
+  "SL_OL.ICT.G10.C08.W016": {
+   "correct_text": "Slide layout"
+  },
+  "SL_OL.ICT.G10.C08.W017": {
+   "correct_text": "Theme / template"
+  },
+  "SL_OL.ICT.G10.C08.W018": {
+   "correct_text": "Slide transition"
+  },
+  "SL_OL.ICT.G10.C08.W019": {
+   "correct_text": "Animation"
+  },
+  "SL_OL.ICT.G10.C08.W020": {
+   "correct_text": "Insert → Media"
+  },
+  "SL_OL.ICT.G10.C08.W021": {
+   "correct_text": "Handout"
+  },
+  "SL_OL.ICT.G10.C08.W022": {
+   "correct_text": "Microphone"
+  },
+  "SL_OL.ICT.G10.C08.S001": {
+   "correct_text": "It can be made quickly on a computer and can include multimedia (audio and video); slides can be edited and reused."
+  },
+  "SL_OL.ICT.G10.C08.S002": {
+   "correct_text": "Any four: 6–9 lines, font ≥ 32 pt, correct spelling/grammar, ≤ 2 images, good colour contrast, one animation."
+  },
+  "SL_OL.ICT.G10.C08.S003": {
+   "correct_text": "To type speaker notes about a slide; they are NOT shown to the audience during the slide show."
+  },
+  "SL_OL.ICT.G10.C08.S004": {
+   "correct_text": "(a) Normal view; (b) Slide Sorter view."
+  },
+  "SL_OL.ICT.G10.C08.S005": {
+   "correct_text": "Press F5 to start; press Esc to exit."
+  },
+  "SL_OL.ICT.G10.C08.S006": {
+   "correct_text": "A transition is how one whole slide changes to the next; an animation is an effect on text/objects within a slide."
+  },
+  "SL_OL.ICT.G10.C08.S007": {
+   "correct_text": "Any two: Entrance, Emphasis, Exit, Motion Paths."
+  },
+  "SL_OL.ICT.G10.C08.S008": {
+   "correct_text": "Insert → Picture; Insert → Media → Video (from file, web or clip art)."
+  },
+  "SL_OL.ICT.G10.C08.S009": {
+   "correct_text": "A printed copy of the slides with space beside them for the audience to write notes."
+  },
+  "SL_OL.ICT.G10.C08.S010": {
+   "correct_text": "Choose the printer; print all or only selected slides; set the number of copies; change the print size."
+  }
+ }
+}

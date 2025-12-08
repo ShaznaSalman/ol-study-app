@@ -1,0 +1,2470 @@
+{
+ "chapter": {
+  "id": "SL_OL.ICT.G10.C07",
+  "curriculum": "SL_OL",
+  "subject": "ICT",
+  "grade": "G10",
+  "part": null,
+  "number": 7,
+  "title": "Electronic Spreadsheet",
+  "strands": "ICT",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 7.1–7.7: spreadsheet basics & interface; worksheets, cells & ranges; labels, values & formulae; mathematical operators and precedence; functions (SUM, AVERAGE, MAX, MIN, COUNT); formatting; relative & absolute cell references; and creating charts.",
+  "questions": [
+   {
+    "id": "SL_OL.ICT.G10.C07.Q001",
+    "kind": "mcq",
+    "topic": "Spreadsheet Basics",
+    "difficulty": 1,
+    "stem": "An application made of rows and columns for calculations is an,",
+    "options": [
+     "operating system",
+     "electronic spreadsheet",
+     "web browser",
+     "word processor"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q002",
+    "kind": "mcq",
+    "topic": "Spreadsheet Basics",
+    "difficulty": 1,
+    "stem": "Which is spreadsheet software?",
+    "options": [
+     "Windows",
+     "Microsoft Word",
+     "Microsoft Excel",
+     "Google Chrome"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q003",
+    "kind": "mcq",
+    "topic": "Spreadsheet Basics",
+    "difficulty": 1,
+    "stem": "Which is a free & open-source spreadsheet program?",
+    "options": [
+     "LibreOffice Calc",
+     "Apple Numbers",
+     "Microsoft Excel",
+     "Windows"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q004",
+    "kind": "mcq",
+    "topic": "Spreadsheet Basics",
+    "difficulty": 1,
+    "stem": "Which is NOT a task a spreadsheet does well?",
+    "options": [
+     "complex calculations",
+     "drawing charts",
+     "editing a video",
+     "sorting data"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q005",
+    "kind": "mcq",
+    "topic": "Worksheet & Cells",
+    "difficulty": 1,
+    "stem": "The grid of rows and columns where you work is a,",
+    "options": [
+     "record",
+     "slide",
+     "document",
+     "worksheet"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q006",
+    "kind": "mcq",
+    "topic": "Worksheet & Cells",
+    "difficulty": 1,
+    "stem": "Columns in a worksheet are named with,",
+    "options": [
+     "numbers",
+     "English letters",
+     "colours",
+     "symbols"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q007",
+    "kind": "mcq",
+    "topic": "Worksheet & Cells",
+    "difficulty": 1,
+    "stem": "Rows in a worksheet are named with,",
+    "options": [
+     "letters",
+     "colours",
+     "symbols",
+     "numbers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q008",
+    "kind": "mcq",
+    "topic": "Worksheet & Cells",
+    "difficulty": 1,
+    "stem": "The box where a column and a row meet is a,",
+    "options": [
+     "tab",
+     "chart",
+     "cell",
+     "range"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q009",
+    "kind": "mcq",
+    "topic": "Worksheet & Cells",
+    "difficulty": 1,
+    "stem": "The address of the cell in column D, row 3 is,",
+    "options": [
+     "3D",
+     "D3",
+     "DD3",
+     "D-3"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q010",
+    "kind": "mcq",
+    "topic": "Worksheet & Cells",
+    "difficulty": 1,
+    "stem": "The currently selected cell (with a thick border) is the,",
+    "options": [
+     "name box",
+     "range",
+     "active cell",
+     "sheet tab"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q011",
+    "kind": "mcq",
+    "topic": "Worksheet & Cells",
+    "difficulty": 1,
+    "stem": "The box that shows the address of the active cell is the,",
+    "options": [
+     "title bar",
+     "name box",
+     "status bar",
+     "formula bar"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q012",
+    "kind": "mcq",
+    "topic": "Worksheet & Cells",
+    "difficulty": 1,
+    "stem": "The bar that shows a cell's contents or formula is the,",
+    "options": [
+     "menu bar",
+     "formula bar",
+     "title bar",
+     "status bar"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q013",
+    "kind": "mcq",
+    "topic": "Worksheet & Cells",
+    "difficulty": 1,
+    "stem": "Each separate page in a spreadsheet file is shown by a,",
+    "options": [
+     "scroll bar",
+     "sheet tab",
+     "name box",
+     "ribbon"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q014",
+    "kind": "mcq",
+    "topic": "Worksheet & Cells",
+    "difficulty": 1,
+    "stem": "A cell address like A1 is made of a,",
+    "options": [
+     "two numbers",
+     "row then column",
+     "column letter then row number",
+     "two letters"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q015",
+    "kind": "mcq",
+    "topic": "Ranges & Navigation",
+    "difficulty": 1,
+    "stem": "The range of cells from B2 down to B5 is written,",
+    "options": [
+     "B2;B5",
+     "B2:B5",
+     "B2.B5",
+     "B2-B5"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q016",
+    "kind": "mcq",
+    "topic": "Ranges & Navigation",
+    "difficulty": 1,
+    "stem": "The range A3 to C3 (across a row) is written,",
+    "options": [
+     "A:C3",
+     "3A:3C",
+     "A3:C3",
+     "A3-C3"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q017",
+    "kind": "mcq",
+    "topic": "Ranges & Navigation",
+    "difficulty": 1,
+    "stem": "Pressing Ctrl + Home moves the active cell to,",
+    "options": [
+     "the next sheet",
+     "A1",
+     "column A",
+     "the last cell"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q018",
+    "kind": "mcq",
+    "topic": "Ranges & Navigation",
+    "difficulty": 1,
+    "stem": "Pressing the arrow keys moves the active cell,",
+    "options": [
+     "to A1",
+     "to another sheet",
+     "one cell at a time",
+     "to the last cell"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q019",
+    "kind": "mcq",
+    "topic": "Labels, Values & Formulae",
+    "difficulty": 1,
+    "stem": "Text entries (like names) in a spreadsheet are called,",
+    "options": [
+     "values",
+     "labels",
+     "charts",
+     "formulae"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q020",
+    "kind": "mcq",
+    "topic": "Labels, Values & Formulae",
+    "difficulty": 1,
+    "stem": "Labels are usually ___ aligned in a cell.",
+    "options": [
+     "centre",
+     "left",
+     "top",
+     "right"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q021",
+    "kind": "mcq",
+    "topic": "Labels, Values & Formulae",
+    "difficulty": 1,
+    "stem": "Numbers entered in a spreadsheet are called,",
+    "options": [
+     "values",
+     "labels",
+     "formulae",
+     "ranges"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q022",
+    "kind": "mcq",
+    "topic": "Labels, Values & Formulae",
+    "difficulty": 1,
+    "stem": "Values are usually ___ aligned in a cell.",
+    "options": [
+     "right",
+     "left",
+     "centre",
+     "bottom"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q023",
+    "kind": "mcq",
+    "topic": "Labels, Values & Formulae",
+    "difficulty": 1,
+    "stem": "Every formula in a spreadsheet must begin with,",
+    "options": [
+     "a space",
+     "an equals sign (=)",
+     "a number",
+     "a letter"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q024",
+    "kind": "mcq",
+    "topic": "Labels, Values & Formulae",
+    "difficulty": 1,
+    "stem": "When a formula is entered, the cell shows the ___ and the formula bar shows the ___.",
+    "options": [
+     "result ; formula",
+     "formula ; result",
+     "label ; value",
+     "value ; label"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q025",
+    "kind": "mcq",
+    "topic": "Operators",
+    "difficulty": 1,
+    "stem": "In a spreadsheet, the operator for multiplication is,",
+    "options": [
+     "*",
+     " × ",
+     "x",
+     "."
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q026",
+    "kind": "mcq",
+    "topic": "Operators",
+    "difficulty": 1,
+    "stem": "The operator for division is,",
+    "options": [
+     "/",
+     "÷",
+     "-",
+     "\\"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q027",
+    "kind": "mcq",
+    "topic": "Operators",
+    "difficulty": 1,
+    "stem": "The operator for 'to the power of' (exponentiation) is,",
+    "options": [
+     "*",
+     "^",
+     "//",
+     "**"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q028",
+    "kind": "mcq",
+    "topic": "Operators",
+    "difficulty": 1,
+    "stem": "Which operator is evaluated FIRST?",
+    "options": [
+     "+",
+     "-",
+     "*",
+     "^ (power)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q029",
+    "kind": "mcq",
+    "topic": "Operators",
+    "difficulty": 1,
+    "stem": "After powers, the next operators evaluated are,",
+    "options": [
+     "+ and -",
+     "brackets",
+     "= signs",
+     "* and /"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q030",
+    "kind": "mcq",
+    "topic": "Operators",
+    "difficulty": 1,
+    "stem": "To change the order of evaluation, you use,",
+    "options": [
+     "colons",
+     "brackets ( )",
+     "commas",
+     "quotes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q031",
+    "kind": "mcq",
+    "topic": "Evaluating Formulae",
+    "difficulty": 1,
+    "stem": "=2+4*3 gives,",
+    "options": [
+     "24",
+     "14",
+     "18",
+     "9"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q032",
+    "kind": "mcq",
+    "topic": "Evaluating Formulae",
+    "difficulty": 1,
+    "stem": "=(2+4)*3 gives,",
+    "options": [
+     "24",
+     "18",
+     "10",
+     "14"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q033",
+    "kind": "mcq",
+    "topic": "Evaluating Formulae",
+    "difficulty": 1,
+    "stem": "=4*3^2 gives,",
+    "options": [
+     "36",
+     "48",
+     "24",
+     "144"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q034",
+    "kind": "mcq",
+    "topic": "Evaluating Formulae",
+    "difficulty": 1,
+    "stem": "=(4*3)^2 gives,",
+    "options": [
+     "48",
+     "36",
+     "24",
+     "144"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q035",
+    "kind": "mcq",
+    "topic": "Evaluating Formulae",
+    "difficulty": 1,
+    "stem": "=10-2*3 gives,",
+    "options": [
+     "14",
+     "4",
+     "6",
+     "24"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q036",
+    "kind": "mcq",
+    "topic": "Evaluating Formulae",
+    "difficulty": 1,
+    "stem": "=6/2+1 gives,",
+    "options": [
+     "2",
+     "4",
+     "6",
+     "3"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q037",
+    "kind": "mcq",
+    "topic": "Evaluating Formulae",
+    "difficulty": 1,
+    "stem": "=2^3 gives,",
+    "options": [
+     "8",
+     "6",
+     "5",
+     "9"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q038",
+    "kind": "mcq",
+    "topic": "Evaluating Formulae",
+    "difficulty": 1,
+    "stem": "=5+2*3 gives,",
+    "options": [
+     "21",
+     "17",
+     "11",
+     "13"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q039",
+    "kind": "mcq",
+    "topic": "Evaluating Formulae",
+    "difficulty": 1,
+    "stem": "=8-3+2 gives (left to right),",
+    "options": [
+     "3",
+     "7",
+     "13",
+     "9"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q040",
+    "kind": "mcq",
+    "topic": "Evaluating Formulae",
+    "difficulty": 1,
+    "stem": "=20/(2+3) gives,",
+    "options": [
+     "2",
+     "13",
+     "10",
+     "4"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q041",
+    "kind": "mcq",
+    "topic": "Evaluating Formulae",
+    "difficulty": 1,
+    "stem": "=3+4*2-1 gives,",
+    "options": [
+     "14",
+     "9",
+     "10",
+     "13"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q042",
+    "kind": "mcq",
+    "topic": "Evaluating Formulae",
+    "difficulty": 1,
+    "stem": "=2*3^2 gives,",
+    "options": [
+     "48",
+     "18",
+     "36",
+     "12"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q043",
+    "kind": "mcq",
+    "topic": "Functions",
+    "difficulty": 1,
+    "stem": "The function that adds the values in a range is,",
+    "options": [
+     "=MAX()",
+     "=AVERAGE()",
+     "=COUNT()",
+     "=SUM()"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q044",
+    "kind": "mcq",
+    "topic": "Functions",
+    "difficulty": 1,
+    "stem": "The function that finds the average of a range is,",
+    "options": [
+     "=SUM()",
+     "=AVERAGE()",
+     "=COUNT()",
+     "=MIN()"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q045",
+    "kind": "mcq",
+    "topic": "Functions",
+    "difficulty": 1,
+    "stem": "The function that finds the LARGEST value is,",
+    "options": [
+     "=SUM()",
+     "=MIN()",
+     "=BIG()",
+     "=MAX()"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q046",
+    "kind": "mcq",
+    "topic": "Functions",
+    "difficulty": 1,
+    "stem": "The function that finds the SMALLEST value is,",
+    "options": [
+     "=LOW()",
+     "=SUM()",
+     "=MIN()",
+     "=MAX()"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q047",
+    "kind": "mcq",
+    "topic": "Functions",
+    "difficulty": 1,
+    "stem": "The function that counts how many cells contain numbers is,",
+    "options": [
+     "=SUM()",
+     "=COUNT()",
+     "=NUM()",
+     "=TOTAL()"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q048",
+    "kind": "mcq",
+    "topic": "Functions",
+    "difficulty": 1,
+    "stem": "=SUM(A1:A10) is the same as,",
+    "options": [
+     "=A1/A10",
+     "=A1-A10",
+     "=A1+A2+...+A10",
+     "=A1*A10"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q049",
+    "kind": "mcq",
+    "topic": "Functions",
+    "difficulty": 1,
+    "stem": "If A1=5, A2=10, A3=15, then =SUM(A1:A3) gives,",
+    "options": [
+     "30",
+     "15",
+     "10",
+     "25"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q050",
+    "kind": "mcq",
+    "topic": "Functions",
+    "difficulty": 1,
+    "stem": "If A1=5, A2=10, A3=15, then =AVERAGE(A1:A3) gives,",
+    "options": [
+     "15",
+     "5",
+     "10",
+     "30"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q051",
+    "kind": "mcq",
+    "topic": "Functions",
+    "difficulty": 1,
+    "stem": "If A1=5, A2=10, A3=15, then =MAX(A1:A3) gives,",
+    "options": [
+     "15",
+     "30",
+     "5",
+     "10"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q052",
+    "kind": "mcq",
+    "topic": "Functions",
+    "difficulty": 1,
+    "stem": "If A1=5, A2=10, A3=15, then =MIN(A1:A3) gives,",
+    "options": [
+     "10",
+     "5",
+     "15",
+     "0"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q053",
+    "kind": "mcq",
+    "topic": "Functions",
+    "difficulty": 1,
+    "stem": "If A1=5, A2=10, A3=15, then =COUNT(A1:A3) gives,",
+    "options": [
+     "30",
+     "3",
+     "1",
+     "15"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q054",
+    "kind": "mcq",
+    "topic": "Functions",
+    "difficulty": 1,
+    "stem": "In =SUM(A1:A10), you only need to give the ___ cell addresses.",
+    "options": [
+     "first and last",
+     "all 10",
+     "last only",
+     "first only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q055",
+    "kind": "mcq",
+    "topic": "Relative & Absolute References",
+    "difficulty": 1,
+    "stem": "A normal cell address like A1 that changes when a formula is copied is a,",
+    "options": [
+     "absolute reference",
+     "function",
+     "range",
+     "relative reference"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q056",
+    "kind": "mcq",
+    "topic": "Relative & Absolute References",
+    "difficulty": 1,
+    "stem": "The symbol used to make a cell reference absolute is,",
+    "options": [
+     "@",
+     "#",
+     "$",
+     "%"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q057",
+    "kind": "mcq",
+    "topic": "Relative & Absolute References",
+    "difficulty": 1,
+    "stem": "The reference $A$1 is,",
+    "options": [
+     "row absolute only",
+     "row and column absolute",
+     "column absolute only",
+     "fully relative"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q058",
+    "kind": "mcq",
+    "topic": "Relative & Absolute References",
+    "difficulty": 1,
+    "stem": "In A$1, which part stays fixed when copied?",
+    "options": [
+     "neither",
+     "both",
+     "the column A",
+     "the row 1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q059",
+    "kind": "mcq",
+    "topic": "Relative & Absolute References",
+    "difficulty": 1,
+    "stem": "In $A1, which part stays fixed when copied?",
+    "options": [
+     "neither",
+     "both",
+     "the row 1",
+     "the column A"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q060",
+    "kind": "mcq",
+    "topic": "Relative & Absolute References",
+    "difficulty": 1,
+    "stem": "The small black square at the corner of a cell, used to copy formulae, is the,",
+    "options": [
+     "fill handle",
+     "active cell",
+     "chart",
+     "name box"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q061",
+    "kind": "mcq",
+    "topic": "Relative & Absolute References",
+    "difficulty": 1,
+    "stem": "When you copy =A1+B1 down a column, the references,",
+    "options": [
+     "change relatively (A2+B2, A3+B3 …)",
+     "become absolute",
+     "stay the same",
+     "disappear"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q062",
+    "kind": "mcq",
+    "topic": "Relative & Absolute References",
+    "difficulty": 1,
+    "stem": "To keep cell B2 fixed while copying a formula down, write it as,",
+    "options": [
+     "2B",
+     "B2",
+     "B$2",
+     "(B2)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q063",
+    "kind": "mcq",
+    "topic": "Charts",
+    "difficulty": 1,
+    "stem": "Presenting data as a picture for easy comparison uses a,",
+    "options": [
+     "macro",
+     "label",
+     "formula",
+     "chart"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q064",
+    "kind": "mcq",
+    "topic": "Charts",
+    "difficulty": 1,
+    "stem": "A chart that shows parts of a whole as percentages is a,",
+    "options": [
+     "column chart",
+     "line chart",
+     "scatter chart",
+     "pie chart"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q065",
+    "kind": "mcq",
+    "topic": "Charts",
+    "difficulty": 1,
+    "stem": "A chart best for showing a trend over time is a,",
+    "options": [
+     "line chart",
+     "pie only",
+     "none",
+     "pie chart"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q066",
+    "kind": "mcq",
+    "topic": "Charts",
+    "difficulty": 1,
+    "stem": "A chart that compares groups using vertical bars is a,",
+    "options": [
+     "column chart",
+     "area only",
+     "pie chart",
+     "scatter chart"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q067",
+    "kind": "mcq",
+    "topic": "Charts",
+    "difficulty": 1,
+    "stem": "A chart that compares pairs of values (x, y) is a,",
+    "options": [
+     "column chart",
+     "XY scatter chart",
+     "bar only",
+     "pie chart"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q068",
+    "kind": "mcq",
+    "topic": "Charts",
+    "difficulty": 1,
+    "stem": "Charts are added using the ___ tab/menu.",
+    "options": [
+     "Insert",
+     "Home",
+     "Review",
+     "File"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q069",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which is a label?",
+    "options": [
+     "100.5",
+     "Name",
+     "25",
+     "=A1+B1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q070",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which is a formula?",
+    "options": [
+     "=SUM(B2:B6)",
+     "Science",
+     "District",
+     "78"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q071",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "How many columns does Excel 2010 have (2^14)?",
+    "options": [
+     "65536",
+     "1024",
+     "256",
+     "16384"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q072",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The cell reference that never changes when copied is,",
+    "options": [
+     "$A$1",
+     "A$1",
+     "$A1",
+     "A1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q073",
+    "kind": "mcq",
+    "topic": "More Formula Evaluation",
+    "difficulty": 1,
+    "stem": "=12/4/3 gives (left to right),",
+    "options": [
+     "16",
+     "9",
+     "4",
+     "1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q074",
+    "kind": "mcq",
+    "topic": "More Formula Evaluation",
+    "difficulty": 1,
+    "stem": "=2+3*4-5 gives,",
+    "options": [
+     "20",
+     "15",
+     "9",
+     "5"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q075",
+    "kind": "mcq",
+    "topic": "More Formula Evaluation",
+    "difficulty": 1,
+    "stem": "=(6-2)*(3+1) gives,",
+    "options": [
+     "16",
+     "24",
+     "10",
+     "8"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q076",
+    "kind": "mcq",
+    "topic": "More Formula Evaluation",
+    "difficulty": 1,
+    "stem": "=100/10/2 gives,",
+    "options": [
+     "50",
+     "20",
+     "1000",
+     "5"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q077",
+    "kind": "mcq",
+    "topic": "More Formula Evaluation",
+    "difficulty": 1,
+    "stem": "=3^2+1 gives,",
+    "options": [
+     "7",
+     "10",
+     "27",
+     "9"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q078",
+    "kind": "mcq",
+    "topic": "More Formula Evaluation",
+    "difficulty": 1,
+    "stem": "=2*(5-3)^2 gives,",
+    "options": [
+     "16",
+     "8",
+     "12",
+     "4"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q079",
+    "kind": "mcq",
+    "topic": "More Formula Evaluation",
+    "difficulty": 1,
+    "stem": "=10+20/5 gives,",
+    "options": [
+     "14",
+     "4",
+     "6",
+     "30"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q080",
+    "kind": "mcq",
+    "topic": "More Formula Evaluation",
+    "difficulty": 1,
+    "stem": "=(10+20)/5 gives,",
+    "options": [
+     "14",
+     "6",
+     "30",
+     "4"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q081",
+    "kind": "mcq",
+    "topic": "More Formula Evaluation",
+    "difficulty": 1,
+    "stem": "=5*2+3*4 gives,",
+    "options": [
+     "22",
+     "44",
+     "60",
+     "26"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q082",
+    "kind": "mcq",
+    "topic": "More Formula Evaluation",
+    "difficulty": 1,
+    "stem": "=18-3*2+1 gives,",
+    "options": [
+     "31",
+     "13",
+     "12",
+     "15"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q083",
+    "kind": "mcq",
+    "topic": "More Functions",
+    "difficulty": 1,
+    "stem": "If A1=2, A2=4, A3=6, A4=8, then =SUM(A1:A4) =",
+    "options": [
+     "24",
+     "16",
+     "8",
+     "20"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q084",
+    "kind": "mcq",
+    "topic": "More Functions",
+    "difficulty": 1,
+    "stem": "If A1=2, A2=4, A3=6, A4=8, then =AVERAGE(A1:A4) =",
+    "options": [
+     "20",
+     "6",
+     "4",
+     "5"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q085",
+    "kind": "mcq",
+    "topic": "More Functions",
+    "difficulty": 1,
+    "stem": "If A1=2, A2=4, A3=6, A4=8, then =MAX(A1:A4) =",
+    "options": [
+     "20",
+     "2",
+     "6",
+     "8"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q086",
+    "kind": "mcq",
+    "topic": "More Functions",
+    "difficulty": 1,
+    "stem": "If A1=2, A2=4, A3=6, A4=8, then =COUNT(A1:A4) =",
+    "options": [
+     "2",
+     "8",
+     "20",
+     "4"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q087",
+    "kind": "mcq",
+    "topic": "More Functions",
+    "difficulty": 1,
+    "stem": "To add the numbers in cells C2 to C8, you write,",
+    "options": [
+     "=SUM(C2:C8)",
+     "=SUM(C2,C8)",
+     "=TOTAL(C2:C8)",
+     "=C2+C8"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q088",
+    "kind": "mcq",
+    "topic": "More Functions",
+    "difficulty": 1,
+    "stem": "Which function would find the highest mark in a class list in D2:D40?",
+    "options": [
+     "=MIN(D2:D40)",
+     "=MAX(D2:D40)",
+     "=SUM(D2:D40)",
+     "=COUNT(D2:D40)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q089",
+    "kind": "mcq",
+    "topic": "More References & Interface",
+    "difficulty": 1,
+    "stem": "When =A$1+B$1 is copied down a column, which part changes?",
+    "options": [
+     "nothing",
+     "everything",
+     "the column letters",
+     "the row numbers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q090",
+    "kind": "mcq",
+    "topic": "More References & Interface",
+    "difficulty": 1,
+    "stem": "When =$A1+$B1 is copied across a row, which part changes?",
+    "options": [
+     "everything",
+     "the column letters",
+     "the row numbers",
+     "nothing"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q091",
+    "kind": "mcq",
+    "topic": "More References & Interface",
+    "difficulty": 1,
+    "stem": "The feature that locks a cell so it is not changed when copied is a(n),",
+    "options": [
+     "chart",
+     "label",
+     "absolute reference",
+     "relative reference"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q092",
+    "kind": "mcq",
+    "topic": "More References & Interface",
+    "difficulty": 1,
+    "stem": "Copy a cell with Ctrl+C and paste with,",
+    "options": [
+     "Ctrl+V",
+     "Ctrl+P",
+     "Ctrl+X",
+     "Ctrl+S"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q093",
+    "kind": "mcq",
+    "topic": "More References & Interface",
+    "difficulty": 1,
+    "stem": "The tab that shows which worksheet is open is the,",
+    "options": [
+     "sheet tab",
+     "ribbon",
+     "title bar",
+     "name box"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q094",
+    "kind": "mcq",
+    "topic": "More Charts & Review",
+    "difficulty": 1,
+    "stem": "A pie chart is best when data represent,",
+    "options": [
+     "pairs of values",
+     "time only",
+     "a trend",
+     "parts of a whole (percentages)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q095",
+    "kind": "mcq",
+    "topic": "More Charts & Review",
+    "difficulty": 1,
+    "stem": "To draw a graph of y against x for a function, use a,",
+    "options": [
+     "pie chart",
+     "column chart",
+     "XY scatter chart",
+     "bar chart"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q096",
+    "kind": "mcq",
+    "topic": "More Charts & Review",
+    "difficulty": 1,
+    "stem": "Charts help because numbers alone are,",
+    "options": [
+     "hard to compare and analyse",
+     "easy to compare",
+     "colourful",
+     "always wrong"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q097",
+    "kind": "mcq",
+    "topic": "More Charts & Review",
+    "difficulty": 1,
+    "stem": "Which is a value (not a label)?",
+    "options": [
+     "=A1",
+     "Colombo",
+     "45.5",
+     "Total"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q098",
+    "kind": "mcq",
+    "topic": "More Charts & Review",
+    "difficulty": 1,
+    "stem": "A spreadsheet can sort data in ascending or ___ order.",
+    "options": [
+     "circular",
+     "random",
+     "descending",
+     "no"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q099",
+    "kind": "mcq",
+    "topic": "More Charts & Review",
+    "difficulty": 1,
+    "stem": "The number of rows in Excel 2010 is 2^20 =",
+    "options": [
+     "1048576",
+     "65536",
+     "16384",
+     "256"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.Q100",
+    "kind": "mcq",
+    "topic": "More Charts & Review",
+    "difficulty": 1,
+    "stem": "To protect a spreadsheet's data, you can use a,",
+    "options": [
+     "label",
+     "border",
+     "chart",
+     "password"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.W001",
+    "kind": "one_word",
+    "topic": "Basics",
+    "difficulty": 1,
+    "stem": "Application of rows & columns for calculations.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.W002",
+    "kind": "one_word",
+    "topic": "Basics",
+    "difficulty": 1,
+    "stem": "Two example spreadsheet programs.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.W003",
+    "kind": "one_word",
+    "topic": "Basics",
+    "difficulty": 1,
+    "stem": "The grid where you work.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.W004",
+    "kind": "one_word",
+    "topic": "Basics",
+    "difficulty": 1,
+    "stem": "Box where a column and row meet.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.W005",
+    "kind": "one_word",
+    "topic": "Basics",
+    "difficulty": 1,
+    "stem": "Currently selected cell (thick border).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.W006",
+    "kind": "one_word",
+    "topic": "Basics",
+    "difficulty": 1,
+    "stem": "Box showing the active cell's address.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.W007",
+    "kind": "one_word",
+    "topic": "Basics",
+    "difficulty": 1,
+    "stem": "Bar showing a cell's contents/formula.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.W008",
+    "kind": "one_word",
+    "topic": "Data & Formulae",
+    "difficulty": 1,
+    "stem": "Text entries (names) in a cell.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.W009",
+    "kind": "one_word",
+    "topic": "Data & Formulae",
+    "difficulty": 1,
+    "stem": "Number entries in a cell.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.W010",
+    "kind": "one_word",
+    "topic": "Data & Formulae",
+    "difficulty": 1,
+    "stem": "Every formula begins with this sign.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.W011",
+    "kind": "one_word",
+    "topic": "Data & Formulae",
+    "difficulty": 1,
+    "stem": "Operator for 'to the power of'.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.W012",
+    "kind": "one_word",
+    "topic": "Data & Formulae",
+    "difficulty": 1,
+    "stem": "Operators done first in order.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.W013",
+    "kind": "one_word",
+    "topic": "Functions",
+    "difficulty": 1,
+    "stem": "Function that adds a range.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.W014",
+    "kind": "one_word",
+    "topic": "Functions",
+    "difficulty": 1,
+    "stem": "Function for the average.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.W015",
+    "kind": "one_word",
+    "topic": "Functions",
+    "difficulty": 1,
+    "stem": "Function for the largest value.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.W016",
+    "kind": "one_word",
+    "topic": "Functions",
+    "difficulty": 1,
+    "stem": "Function for the smallest value.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.W017",
+    "kind": "one_word",
+    "topic": "Functions",
+    "difficulty": 1,
+    "stem": "Function that counts number cells.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.W018",
+    "kind": "one_word",
+    "topic": "References & Charts",
+    "difficulty": 1,
+    "stem": "A reference (A1) that changes when copied.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.W019",
+    "kind": "one_word",
+    "topic": "References & Charts",
+    "difficulty": 1,
+    "stem": "Symbol that makes a reference absolute.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.W020",
+    "kind": "one_word",
+    "topic": "References & Charts",
+    "difficulty": 1,
+    "stem": "A fully fixed reference.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.W021",
+    "kind": "one_word",
+    "topic": "References & Charts",
+    "difficulty": 1,
+    "stem": "Black square used to copy formulae.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.W022",
+    "kind": "one_word",
+    "topic": "References & Charts",
+    "difficulty": 1,
+    "stem": "Chart showing parts of a whole.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.W023",
+    "kind": "one_word",
+    "topic": "References & Charts",
+    "difficulty": 1,
+    "stem": "Chart best for a trend over time.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.W024",
+    "kind": "one_word",
+    "topic": "References & Charts",
+    "difficulty": 1,
+    "stem": "Range from B2 down to B5.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.S001",
+    "kind": "structured",
+    "topic": "Evaluate the Formula",
+    "difficulty": 2,
+    "section_title": "Formulas & Structured",
+    "stem": "Evaluate: =2+4*3",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.S002",
+    "kind": "structured",
+    "topic": "Evaluate the Formula",
+    "difficulty": 2,
+    "section_title": "Formulas & Structured",
+    "stem": "Evaluate: =(2+4)*3",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.S003",
+    "kind": "structured",
+    "topic": "Evaluate the Formula",
+    "difficulty": 2,
+    "section_title": "Formulas & Structured",
+    "stem": "Evaluate: =4*3^2",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.S004",
+    "kind": "structured",
+    "topic": "Evaluate the Formula",
+    "difficulty": 2,
+    "section_title": "Formulas & Structured",
+    "stem": "Evaluate: =20/(2+3)",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.S005",
+    "kind": "structured",
+    "topic": "Evaluate the Formula",
+    "difficulty": 2,
+    "section_title": "Formulas & Structured",
+    "stem": "Evaluate: =5+2*3^2 (give the steps)",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.S006",
+    "kind": "structured",
+    "topic": "Functions",
+    "difficulty": 2,
+    "section_title": "Formulas & Structured",
+    "stem": "If B1=10, B2=20, B3=30, write a function for their total and give the answer.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.S007",
+    "kind": "structured",
+    "topic": "Functions",
+    "difficulty": 2,
+    "section_title": "Formulas & Structured",
+    "stem": "For the same cells, write functions for the average, maximum and minimum.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.S008",
+    "kind": "structured",
+    "topic": "References & Charts",
+    "difficulty": 2,
+    "section_title": "Formulas & Structured",
+    "stem": "State the difference between a relative and an absolute cell reference.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.S009",
+    "kind": "structured",
+    "topic": "References & Charts",
+    "difficulty": 2,
+    "section_title": "Formulas & Structured",
+    "stem": "Write the formula for cell C2 = price per pencil (in B$2) × number in A2, so it can be copied down.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C07.S010",
+    "kind": "structured",
+    "topic": "References & Charts",
+    "difficulty": 2,
+    "section_title": "Formulas & Structured",
+    "stem": "Name the chart type best suited to show (a) percentages and (b) a trend over time.",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "An **electronic spreadsheet** (Excel, LibreOffice Calc) is a grid of rows and columns used for calculations, functions and charts.",
+   "sections": [
+    {
+     "heading": "1. Worksheet & Cells",
+     "points": [
+      "A **worksheet** is a grid of **cells**; **columns** are **letters**, **rows** are **numbers**.",
+      "A **cell address** = column letter + row number (e.g. **D3**); the **active cell** has a thick border.",
+      "**Name box** shows the active cell's address; the **formula bar** shows its contents."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/ICT/G10/ch07/ic7_worksheet.png",
+       "caption": "Parts of a worksheet"
+      }
+     ]
+    },
+    {
+     "heading": "2. Data & Ranges",
+     "points": [
+      "**Labels** = text (left-aligned); **values** = numbers (right-aligned); **formulae** start with **=**.",
+      "A **range** is written first:last cell, e.g. **B2:B5** (a column) or **A3:C3** (a row)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "3. Operators & Precedence",
+     "points": [
+      "Operators: **+ - * /** and **^** (power).",
+      "Order: **brackets → ^ → * and / → + and -** (left to right at the same level).",
+      "e.g. =2+4*3 = **14**;  =(2+4)*3 = **18**;  =4*3^2 = **36**."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/ICT/G10/ch07/ic7_operators.png",
+       "caption": "Operator order"
+      }
+     ]
+    },
+    {
+     "heading": "4. Functions",
+     "points": [
+      "**=SUM()** adds, **=AVERAGE()** averages, **=MAX()** largest, **=MIN()** smallest, **=COUNT()** counts number cells.",
+      "**=SUM(A1:A10)** is far simpler than =A1+A2+…+A10 — give only the first & last cell."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "5. Relative & Absolute References",
+     "points": [
+      "**Relative (A1):** changes when a formula is copied.",
+      "Use **$** to fix a part: **A$1** (row fixed), **$A1** (column fixed), **$A$1** (both fixed).",
+      "Copy formulae with the **fill handle** (black corner square) or **Ctrl+C/Ctrl+V**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "6. Charts",
+     "points": [
+      "Charts make data easy to compare. **Insert → Chart**.",
+      "**Pie** = parts of a whole (%); **line** = trend over time; **column/bar** = compare groups; **XY scatter** = pairs of values."
+     ],
+     "equations": [],
+     "images": []
+    }
+   ]
+  },
+  "activities": [],
+  "practical": {
+   "intro": "Practise evaluating formulae, writing functions and using cell references. Operator order: brackets first, then ^ (power), then * and /, then + and -.",
+   "sections": [
+    {
+     "heading": "1. Evaluating Formulae (precedence)",
+     "method": [
+      "Do brackets first, then powers (^), then * and /, then + and - (left to right at the same level)."
+     ],
+     "worked": [
+      {
+       "problem": "Evaluate =5+2*3^2/6-3",
+       "steps": [
+        "= 5 + 2*9/6 - 3   (power first)",
+        "= 5 + 18/6 - 3     (then *)",
+        "= 5 + 3 - 3         (then /)",
+        "= 8 - 3 = 5"
+       ],
+       "answer": "5"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Evaluate =2+4*3",
+       "answer": "14"
+      },
+      {
+       "problem": "Evaluate =(2+4)*3",
+       "answer": "18"
+      },
+      {
+       "problem": "Evaluate =4*3^2",
+       "answer": "36"
+      },
+      {
+       "problem": "Evaluate =(4*3)^2",
+       "answer": "144"
+      },
+      {
+       "problem": "Evaluate =20/(2+3)",
+       "answer": "4"
+      },
+      {
+       "problem": "Evaluate =3+4*2-1",
+       "answer": "10"
+      },
+      {
+       "problem": "Evaluate =12/4/3",
+       "answer": "1"
+      },
+      {
+       "problem": "Evaluate =2*(5-3)^2",
+       "answer": "8"
+      }
+     ]
+    },
+    {
+     "heading": "2. Writing Functions",
+     "method": [
+      "=SUM(range) adds; =AVERAGE(range) averages; =MAX / =MIN find largest/smallest; =COUNT counts cells.",
+      "Give only the first and last cell of the range, separated by a colon (:)."
+     ],
+     "worked": [
+      {
+       "problem": "Cells B2:B6 hold marks 40, 55, 70, 65, 80. Write and evaluate functions for the total and average.",
+       "steps": [
+        "Total: =SUM(B2:B6) = 40+55+70+65+80 = 310",
+        "Average: =AVERAGE(B2:B6) = 310/5 = 62"
+       ],
+       "answer": "Total 310, Average 62"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Write a function to add the values in C2 to C10.",
+       "answer": "=SUM(C2:C10)"
+      },
+      {
+       "problem": "If A1=10, A2=20, A3=30, give =SUM(A1:A3).",
+       "answer": "60"
+      },
+      {
+       "problem": "For the same cells, give =AVERAGE(A1:A3).",
+       "answer": "20"
+      },
+      {
+       "problem": "For the same cells, give =MAX(A1:A3) and =MIN(A1:A3).",
+       "answer": "30 and 10"
+      },
+      {
+       "problem": "Write a function to count the number cells in D1:D20.",
+       "answer": "=COUNT(D1:D20)"
+      }
+     ]
+    },
+    {
+     "heading": "3. Relative & Absolute References",
+     "method": [
+      "Relative (A1): both parts change when copied. $ fixes a part.",
+      "A$1 = row fixed; $A1 = column fixed; $A$1 = both fixed."
+     ],
+     "worked": [
+      {
+       "problem": "A pencil's unit price is in B$2. In C2 write a formula for (number in A2) × (unit price) that copies down correctly.",
+       "steps": [
+        "Number A2 must change (A3, A4 …) but the price stays in B2.",
+        "So fix the row of B2: =A2*B$2"
+       ],
+       "answer": "=A2*B$2"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "What does the $ sign do to a cell reference?",
+       "answer": "Makes that part absolute (fixed when copied)"
+      },
+      {
+       "problem": "Write a fully absolute reference to cell C1.",
+       "answer": "$C$1"
+      },
+      {
+       "problem": "In =A$1, which part is fixed?",
+       "answer": "The row (1)"
+      },
+      {
+       "problem": "When =A1+B1 is copied down to row 2, what does it become?",
+       "answer": "=A2+B2"
+      }
+     ]
+    },
+    {
+     "heading": "4. Choosing a Chart",
+     "method": [
+      "Pie = parts of a whole (%). Line = trend over time. Column/Bar = compare groups. XY Scatter = pairs of values."
+     ],
+     "worked": [],
+     "practice": [
+      {
+       "problem": "Best chart to show each student's share of the total marks (%)?",
+       "answer": "Pie chart"
+      },
+      {
+       "problem": "Best chart to show monthly rainfall over a year (a trend)?",
+       "answer": "Line chart"
+      },
+      {
+       "problem": "Best chart to compare the marks of 5 students?",
+       "answer": "Column (or bar) chart"
+      },
+      {
+       "problem": "Best chart to plot y = x^2 for several x values?",
+       "answer": "XY scatter chart"
+      },
+      {
+       "problem": "Which menu is used to insert a chart?",
+       "answer": "Insert → Chart"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "answer_keys": {
+  "SL_OL.ICT.G10.C07.Q001": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q002": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q003": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q004": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q005": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q006": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q007": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q008": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q009": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q010": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q011": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q012": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q013": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q014": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q015": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q016": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q017": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q018": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q019": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q020": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q021": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q022": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q023": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q024": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q025": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q026": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q027": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q028": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q029": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q030": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q031": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q032": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q033": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q034": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q035": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q036": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q037": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q038": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q039": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q040": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q041": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q042": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q043": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q044": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q045": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q046": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q047": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q048": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q049": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q050": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q051": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q052": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q053": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q054": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q055": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q056": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q057": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q058": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q059": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q060": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q061": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q062": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q063": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q064": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q065": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q066": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q067": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q068": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q069": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q070": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q071": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q072": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q073": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q074": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q075": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q076": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q077": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q078": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q079": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q080": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q081": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q082": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q083": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q084": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q085": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q086": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q087": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q088": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q089": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q090": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q091": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q092": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q093": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q094": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q095": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q096": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q097": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q098": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q099": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.Q100": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C07.W001": {
+   "correct_text": "Electronic spreadsheet"
+  },
+  "SL_OL.ICT.G10.C07.W002": {
+   "correct_text": "MS Excel, LibreOffice Calc"
+  },
+  "SL_OL.ICT.G10.C07.W003": {
+   "correct_text": "Worksheet"
+  },
+  "SL_OL.ICT.G10.C07.W004": {
+   "correct_text": "Cell"
+  },
+  "SL_OL.ICT.G10.C07.W005": {
+   "correct_text": "Active cell"
+  },
+  "SL_OL.ICT.G10.C07.W006": {
+   "correct_text": "Name box"
+  },
+  "SL_OL.ICT.G10.C07.W007": {
+   "correct_text": "Formula bar"
+  },
+  "SL_OL.ICT.G10.C07.W008": {
+   "correct_text": "Labels"
+  },
+  "SL_OL.ICT.G10.C07.W009": {
+   "correct_text": "Values"
+  },
+  "SL_OL.ICT.G10.C07.W010": {
+   "correct_text": "= (equals)"
+  },
+  "SL_OL.ICT.G10.C07.W011": {
+   "correct_text": "^ (caret)"
+  },
+  "SL_OL.ICT.G10.C07.W012": {
+   "correct_text": "Powers (^), then * and /, then + and -"
+  },
+  "SL_OL.ICT.G10.C07.W013": {
+   "correct_text": "=SUM()"
+  },
+  "SL_OL.ICT.G10.C07.W014": {
+   "correct_text": "=AVERAGE()"
+  },
+  "SL_OL.ICT.G10.C07.W015": {
+   "correct_text": "=MAX()"
+  },
+  "SL_OL.ICT.G10.C07.W016": {
+   "correct_text": "=MIN()"
+  },
+  "SL_OL.ICT.G10.C07.W017": {
+   "correct_text": "=COUNT()"
+  },
+  "SL_OL.ICT.G10.C07.W018": {
+   "correct_text": "Relative reference"
+  },
+  "SL_OL.ICT.G10.C07.W019": {
+   "correct_text": "$"
+  },
+  "SL_OL.ICT.G10.C07.W020": {
+   "correct_text": "$A$1"
+  },
+  "SL_OL.ICT.G10.C07.W021": {
+   "correct_text": "Fill handle"
+  },
+  "SL_OL.ICT.G10.C07.W022": {
+   "correct_text": "Pie chart"
+  },
+  "SL_OL.ICT.G10.C07.W023": {
+   "correct_text": "Line chart"
+  },
+  "SL_OL.ICT.G10.C07.W024": {
+   "correct_text": "B2:B5"
+  },
+  "SL_OL.ICT.G10.C07.S001": {
+   "correct_text": "= 2 + 12 = 14 (multiply before add)"
+  },
+  "SL_OL.ICT.G10.C07.S002": {
+   "correct_text": "= 6 * 3 = 18 (brackets first)"
+  },
+  "SL_OL.ICT.G10.C07.S003": {
+   "correct_text": "= 4 * 9 = 36 (power first)"
+  },
+  "SL_OL.ICT.G10.C07.S004": {
+   "correct_text": "= 20 / 5 = 4"
+  },
+  "SL_OL.ICT.G10.C07.S005": {
+   "correct_text": "= 5 + 2*9 = 5 + 18 = 23"
+  },
+  "SL_OL.ICT.G10.C07.S006": {
+   "correct_text": "=SUM(B1:B3) = 60"
+  },
+  "SL_OL.ICT.G10.C07.S007": {
+   "correct_text": "=AVERAGE(B1:B3)=20; =MAX(B1:B3)=30; =MIN(B1:B3)=10"
+  },
+  "SL_OL.ICT.G10.C07.S008": {
+   "correct_text": "A relative reference (A1) changes when the formula is copied; an absolute reference ($A$1) stays fixed."
+  },
+  "SL_OL.ICT.G10.C07.S009": {
+   "correct_text": "=A2*B$2 (A2 changes; B2 stays fixed)."
+  },
+  "SL_OL.ICT.G10.C07.S010": {
+   "correct_text": "(a) Pie chart; (b) line chart."
+  }
+ }
+}
