@@ -1,0 +1,2505 @@
+{
+ "chapter": {
+  "id": "SL_OL.ICT.G10.C06",
+  "curriculum": "SL_OL",
+  "subject": "ICT",
+  "grade": "G10",
+  "part": null,
+  "number": 6,
+  "title": "Word Processing",
+  "strands": "ICT",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 6.1–6.7: word processing & its benefits; word-processing software; the interface; page setup & selection; text & paragraph formatting; lists, images, symbols, headers/footers & tables; proof-reading (spell-check, find & replace); printing; and mail merge.",
+  "questions": [
+   {
+    "id": "SL_OL.ICT.G10.C06.Q001",
+    "kind": "mcq",
+    "topic": "Word Processing — Basics",
+    "difficulty": 1,
+    "stem": "Preparing documents such as letters and reports in different styles is called,",
+    "options": [
+     "programming",
+     "database work",
+     "word processing",
+     "spreadsheet work"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q002",
+    "kind": "mcq",
+    "topic": "Word Processing — Basics",
+    "difficulty": 1,
+    "stem": "Which is an advantage of a word processor over a typewriter?",
+    "options": [
+     "allows formatting, saving and reprinting",
+     "no printing",
+     "cannot save work",
+     "no editing"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q003",
+    "kind": "mcq",
+    "topic": "Word Processing — Basics",
+    "difficulty": 1,
+    "stem": "Which is NOT a feature of word-processing software?",
+    "options": [
+     "burning a CD",
+     "spell checking",
+     "mail merge",
+     "find and replace"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q004",
+    "kind": "mcq",
+    "topic": "Word Processing — Basics",
+    "difficulty": 1,
+    "stem": "Checking a document for spelling mistakes uses the ___ feature.",
+    "options": [
+     "zoom",
+     "mail merge",
+     "spell checker",
+     "print preview"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q005",
+    "kind": "mcq",
+    "topic": "Word-Processing Software",
+    "difficulty": 1,
+    "stem": "Which is a word-processing software?",
+    "options": [
+     "Microsoft Excel",
+     "Google Chrome",
+     "Microsoft Word",
+     "Windows"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q006",
+    "kind": "mcq",
+    "topic": "Word-Processing Software",
+    "difficulty": 1,
+    "stem": "Software that is free and whose source code is open is called,",
+    "options": [
+     "proprietary",
+     "malware",
+     "FOSS (Free and Open Source Software)",
+     "firmware"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q007",
+    "kind": "mcq",
+    "topic": "Word-Processing Software",
+    "difficulty": 1,
+    "stem": "LibreOffice Writer and OpenOffice Writer are examples of,",
+    "options": [
+     "proprietary software",
+     "spreadsheets",
+     "operating systems",
+     "free & open-source software"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q008",
+    "kind": "mcq",
+    "topic": "Word-Processing Software",
+    "difficulty": 1,
+    "stem": "Creating documents online with no software installed (e.g. Google Docs) uses,",
+    "options": [
+     "cloud computing",
+     "a printer",
+     "the clipboard",
+     "a typewriter"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q009",
+    "kind": "mcq",
+    "topic": "Word-Processing Software",
+    "difficulty": 1,
+    "stem": "Which is an advantage of cloud-based word processing?",
+    "options": [
+     "can open/edit a document from any computer with internet",
+     "needs a lot of disk space",
+     "works offline only",
+     "needs installation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q010",
+    "kind": "mcq",
+    "topic": "The Interface",
+    "difficulty": 1,
+    "stem": "The bar that shows the name of the open document is the,",
+    "options": [
+     "ribbon",
+     "scroll bar",
+     "title bar",
+     "status bar"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q011",
+    "kind": "mcq",
+    "topic": "The Interface",
+    "difficulty": 1,
+    "stem": "In MS Word, the band of tabs (Home, Insert …) with icon commands is the,",
+    "options": [
+     "ribbon",
+     "title bar",
+     "status bar",
+     "ruler"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q012",
+    "kind": "mcq",
+    "topic": "The Interface",
+    "difficulty": 1,
+    "stem": "In MS Word, File, Home and Insert are examples of,",
+    "options": [
+     "dialogs",
+     "tabs",
+     "icons",
+     "groups"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q013",
+    "kind": "mcq",
+    "topic": "The Interface",
+    "difficulty": 1,
+    "stem": "A small toolbar with quick commands (save, undo, redo) is the,",
+    "options": [
+     "Quick Access Toolbar",
+     "title bar",
+     "ruler",
+     "status bar"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q014",
+    "kind": "mcq",
+    "topic": "The Interface",
+    "difficulty": 1,
+    "stem": "The bar showing the number of pages and words is the,",
+    "options": [
+     "ribbon",
+     "status bar",
+     "scroll bar",
+     "title bar"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q015",
+    "kind": "mcq",
+    "topic": "The Interface",
+    "difficulty": 1,
+    "stem": "Moving up and down a long document uses the,",
+    "options": [
+     "scroll bar",
+     "status bar",
+     "title bar",
+     "ribbon"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q016",
+    "kind": "mcq",
+    "topic": "The Interface",
+    "difficulty": 1,
+    "stem": "Changing only the on-screen size of the document (not the real size) is done by,",
+    "options": [
+     "saving",
+     "formatting",
+     "printing",
+     "zoom"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q017",
+    "kind": "mcq",
+    "topic": "The Interface",
+    "difficulty": 1,
+    "stem": "In LibreOffice Writer, File, Edit, View, Insert, Format … are found on the,",
+    "options": [
+     "scroll bar",
+     "status bar",
+     "menu bar",
+     "title bar"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q018",
+    "kind": "mcq",
+    "topic": "Page Setup",
+    "difficulty": 1,
+    "stem": "The first step in preparing a document is usually,",
+    "options": [
+     "page setup",
+     "printing",
+     "mail merge",
+     "spell check"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q019",
+    "kind": "mcq",
+    "topic": "Page Setup",
+    "difficulty": 1,
+    "stem": "A4, A5 and Letter are examples of,",
+    "options": [
+     "paper sizes",
+     "colours",
+     "fonts",
+     "margins"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q020",
+    "kind": "mcq",
+    "topic": "Page Setup",
+    "difficulty": 1,
+    "stem": "The two page orientations are portrait and,",
+    "options": [
+     "centred",
+     "vertical",
+     "landscape",
+     "justified"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q021",
+    "kind": "mcq",
+    "topic": "Page Setup",
+    "difficulty": 1,
+    "stem": "The blank space around the edges of a page is the,",
+    "options": [
+     "gutter only",
+     "border",
+     "margin",
+     "indent"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q022",
+    "kind": "mcq",
+    "topic": "Page Setup",
+    "difficulty": 1,
+    "stem": "A wide page (wider than tall) uses which orientation?",
+    "options": [
+     "A4",
+     "landscape",
+     "justified",
+     "portrait"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q023",
+    "kind": "mcq",
+    "topic": "Selection",
+    "difficulty": 1,
+    "stem": "To select the WHOLE document quickly, press,",
+    "options": [
+     "Ctrl + A",
+     "Ctrl + C",
+     "Ctrl + S",
+     "Ctrl + P"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q024",
+    "kind": "mcq",
+    "topic": "Selection",
+    "difficulty": 1,
+    "stem": "To select a single word, you can,",
+    "options": [
+     "press Enter",
+     "triple-click it",
+     "double-click it",
+     "single-click it"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q025",
+    "kind": "mcq",
+    "topic": "Selection",
+    "difficulty": 1,
+    "stem": "To select a whole paragraph, you can,",
+    "options": [
+     "press Tab",
+     "double-click it",
+     "triple-click it",
+     "press Esc"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q026",
+    "kind": "mcq",
+    "topic": "Selection",
+    "difficulty": 1,
+    "stem": "You must ___ text before you can format it.",
+    "options": [
+     "select",
+     "print",
+     "save",
+     "delete"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q027",
+    "kind": "mcq",
+    "topic": "Text Formatting",
+    "difficulty": 1,
+    "stem": "Making letters darker/thicker is,",
+    "options": [
+     "subscript",
+     "underline",
+     "italic",
+     "bold"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q028",
+    "kind": "mcq",
+    "topic": "Text Formatting",
+    "difficulty": 1,
+    "stem": "Making letters slant is,",
+    "options": [
+     "underline",
+     "bold",
+     "italic",
+     "shading"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q029",
+    "kind": "mcq",
+    "topic": "Text Formatting",
+    "difficulty": 1,
+    "stem": "Which of these is text (character) formatting?",
+    "options": [
+     "changing font colour",
+     "paper size",
+     "margins",
+     "page orientation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q030",
+    "kind": "mcq",
+    "topic": "Text Formatting",
+    "difficulty": 1,
+    "stem": "In MS Word, text-formatting tools (bold, font, colour) are in the ___ group.",
+    "options": [
+     "Clipboard",
+     "Font",
+     "Editing",
+     "Paragraph"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q031",
+    "kind": "mcq",
+    "topic": "Text Formatting",
+    "difficulty": 1,
+    "stem": "Writing 'H2O' with a small lowered 2 uses,",
+    "options": [
+     "superscript",
+     "bold",
+     "subscript",
+     "underline"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q032",
+    "kind": "mcq",
+    "topic": "Paragraph Formatting",
+    "difficulty": 1,
+    "stem": "The four text alignments are left, centre, right and,",
+    "options": [
+     "justify",
+     "indent",
+     "bold",
+     "shade"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q033",
+    "kind": "mcq",
+    "topic": "Paragraph Formatting",
+    "difficulty": 1,
+    "stem": "Alignment that makes both the left and right edges straight is,",
+    "options": [
+     "centre align",
+     "right align",
+     "justify",
+     "left align"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q034",
+    "kind": "mcq",
+    "topic": "Paragraph Formatting",
+    "difficulty": 1,
+    "stem": "Moving a paragraph in from the margin is,",
+    "options": [
+     "bordering",
+     "indentation",
+     "shading",
+     "alignment"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q035",
+    "kind": "mcq",
+    "topic": "Paragraph Formatting",
+    "difficulty": 1,
+    "stem": "The space between lines of text is,",
+    "options": [
+     "indent",
+     "border",
+     "margin",
+     "line spacing"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q036",
+    "kind": "mcq",
+    "topic": "Paragraph Formatting",
+    "difficulty": 1,
+    "stem": "An indent where only the first line is moved in is a,",
+    "options": [
+     "left indent",
+     "right indent",
+     "hanging indent",
+     "first-line indent"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q037",
+    "kind": "mcq",
+    "topic": "Lists & Objects",
+    "difficulty": 1,
+    "stem": "A list that uses symbols (dots) in front of items is a,",
+    "options": [
+     "bullet list",
+     "numbered list",
+     "multilevel list",
+     "table"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q038",
+    "kind": "mcq",
+    "topic": "Lists & Objects",
+    "difficulty": 1,
+    "stem": "A list with 1, 2, 3 … in front of items is a,",
+    "options": [
+     "numbered list",
+     "bullet list",
+     "table",
+     "hanging list"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q039",
+    "kind": "mcq",
+    "topic": "Lists & Objects",
+    "difficulty": 1,
+    "stem": "To make a sub-level in a multilevel list, press,",
+    "options": [
+     "Ctrl",
+     "Esc",
+     "Enter",
+     "Tab"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q040",
+    "kind": "mcq",
+    "topic": "Lists & Objects",
+    "difficulty": 1,
+    "stem": "Pictures, shapes and clip art are added using the ___ tab.",
+    "options": [
+     "View",
+     "File",
+     "Insert",
+     "Home"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q041",
+    "kind": "mcq",
+    "topic": "Lists & Objects",
+    "difficulty": 1,
+    "stem": "Special characters not on the keyboard are added using,",
+    "options": [
+     "File → Print",
+     "Home → Bold",
+     "Insert → Symbol",
+     "View → Zoom"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q042",
+    "kind": "mcq",
+    "topic": "Lists & Objects",
+    "difficulty": 1,
+    "stem": "Text that appears at the TOP of every page is the,",
+    "options": [
+     "margin",
+     "header",
+     "footnote",
+     "footer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q043",
+    "kind": "mcq",
+    "topic": "Lists & Objects",
+    "difficulty": 1,
+    "stem": "Text that appears at the BOTTOM of every page is the,",
+    "options": [
+     "footer",
+     "title",
+     "caption",
+     "header"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q044",
+    "kind": "mcq",
+    "topic": "Lists & Objects",
+    "difficulty": 1,
+    "stem": "A grid of rows and columns inserted into a document is a,",
+    "options": [
+     "table",
+     "list",
+     "chart",
+     "border"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q045",
+    "kind": "mcq",
+    "topic": "Lists & Objects",
+    "difficulty": 1,
+    "stem": "Joining two or more table cells into one is called,",
+    "options": [
+     "shade",
+     "sort",
+     "split",
+     "merge"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q046",
+    "kind": "mcq",
+    "topic": "Proof-reading",
+    "difficulty": 1,
+    "stem": "The tool that suggests synonyms (words of similar meaning) is the,",
+    "options": [
+     "clipboard",
+     "ruler",
+     "thesaurus",
+     "dictionary only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q047",
+    "kind": "mcq",
+    "topic": "Proof-reading",
+    "difficulty": 1,
+    "stem": "To locate a word in a long document, use the ___ feature.",
+    "options": [
+     "Zoom",
+     "Save",
+     "Find",
+     "Print"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q048",
+    "kind": "mcq",
+    "topic": "Proof-reading",
+    "difficulty": 1,
+    "stem": "To change every 'business' to 'trade' automatically, use,",
+    "options": [
+     "Find",
+     "Replace",
+     "Sort",
+     "Bold"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q049",
+    "kind": "mcq",
+    "topic": "Proof-reading",
+    "difficulty": 1,
+    "stem": "A red/green wavy underline usually shows a ___ error.",
+    "options": [
+     "margin",
+     "font",
+     "printing",
+     "spelling or grammar"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q050",
+    "kind": "mcq",
+    "topic": "Printing",
+    "difficulty": 1,
+    "stem": "Checking how a document will look before printing uses,",
+    "options": [
+     "print preview",
+     "save",
+     "zoom only",
+     "mail merge"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q051",
+    "kind": "mcq",
+    "topic": "Printing",
+    "difficulty": 1,
+    "stem": "The print dialogue box lets you choose the printer, the pages and the,",
+    "options": [
+     "font",
+     "language",
+     "number of copies",
+     "margin"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q052",
+    "kind": "mcq",
+    "topic": "Printing",
+    "difficulty": 1,
+    "stem": "To share a document that looks the same everywhere, save it as a,",
+    "options": [
+     "PDF",
+     "label",
+     "macro",
+     "font"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q053",
+    "kind": "mcq",
+    "topic": "Printing",
+    "difficulty": 1,
+    "stem": "Which menu opens the Print dialogue box?",
+    "options": [
+     "Home → Bold",
+     "View → Zoom",
+     "File → Print",
+     "Insert → Table"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q054",
+    "kind": "mcq",
+    "topic": "Mail Merge",
+    "difficulty": 1,
+    "stem": "Sending the same letter to many people with their own details filled in uses,",
+    "options": [
+     "mail merge",
+     "print preview",
+     "spell check",
+     "zoom"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q055",
+    "kind": "mcq",
+    "topic": "Mail Merge",
+    "difficulty": 1,
+    "stem": "In mail merge, the list of names and addresses is the,",
+    "options": [
+     "footer",
+     "data source / address list",
+     "master document",
+     "clipboard"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q056",
+    "kind": "mcq",
+    "topic": "Mail Merge",
+    "difficulty": 1,
+    "stem": "In mail merge, the letter that stays the same is the,",
+    "options": [
+     "label",
+     "master document",
+     "data source",
+     "field"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q057",
+    "kind": "mcq",
+    "topic": "Mail Merge",
+    "difficulty": 1,
+    "stem": "Placeholders like ‹First Name› in a mail-merge letter are called,",
+    "options": [
+     "icons",
+     "bullets",
+     "footers",
+     "merge fields"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q058",
+    "kind": "mcq",
+    "topic": "Mail Merge",
+    "difficulty": 1,
+    "stem": "Mail merge is useful for printing,",
+    "options": [
+     "spreadsheets",
+     "many personalised letters/certificates",
+     "one letter only",
+     "songs"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q059",
+    "kind": "mcq",
+    "topic": "Shortcut Keys",
+    "difficulty": 1,
+    "stem": "Ctrl + C is the shortcut for,",
+    "options": [
+     "paste",
+     "cut",
+     "copy",
+     "save"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q060",
+    "kind": "mcq",
+    "topic": "Shortcut Keys",
+    "difficulty": 1,
+    "stem": "Ctrl + V is the shortcut for,",
+    "options": [
+     "undo",
+     "cut",
+     "copy",
+     "paste"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q061",
+    "kind": "mcq",
+    "topic": "Shortcut Keys",
+    "difficulty": 1,
+    "stem": "Ctrl + X is the shortcut for,",
+    "options": [
+     "cut",
+     "save",
+     "paste",
+     "copy"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q062",
+    "kind": "mcq",
+    "topic": "Shortcut Keys",
+    "difficulty": 1,
+    "stem": "Ctrl + S is the shortcut for,",
+    "options": [
+     "save",
+     "bold",
+     "select all",
+     "print"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q063",
+    "kind": "mcq",
+    "topic": "Shortcut Keys",
+    "difficulty": 1,
+    "stem": "Ctrl + B is the shortcut for,",
+    "options": [
+     "italic",
+     "bold",
+     "paste",
+     "underline"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q064",
+    "kind": "mcq",
+    "topic": "Shortcut Keys",
+    "difficulty": 1,
+    "stem": "Ctrl + Z is the shortcut for,",
+    "options": [
+     "undo",
+     "save",
+     "redo",
+     "zoom"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q065",
+    "kind": "mcq",
+    "topic": "Shortcut Keys",
+    "difficulty": 1,
+    "stem": "Ctrl + P is the shortcut for,",
+    "options": [
+     "copy",
+     "save",
+     "print",
+     "paste"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q066",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which pair are both word-processing software?",
+    "options": [
+     "MS Word and LibreOffice Writer",
+     "Chrome and Firefox",
+     "Excel and Access",
+     "Windows and Ubuntu"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q067",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Formatting a document makes it,",
+    "options": [
+     "smaller only",
+     "slower",
+     "unreadable",
+     "clearer and more attractive"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q068",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which tab contains Bold, Italic and Font colour in MS Word?",
+    "options": [
+     "View",
+     "Insert",
+     "File",
+     "Home"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q069",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "A numbered list is best for items that must be in a,",
+    "options": [
+     "random order",
+     "no order",
+     "particular order (steps)",
+     "colour order"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q070",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Saving a document means,",
+    "options": [
+     "printing it",
+     "storing it so it can be opened later",
+     "deleting it",
+     "emailing it"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q071",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Ctrl + U is the shortcut for,",
+    "options": [
+     "copy",
+     "underline",
+     "cut",
+     "undo"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q072",
+    "kind": "mcq",
+    "topic": "More Software & Interface",
+    "difficulty": 1,
+    "stem": "Which is NOT word-processing software?",
+    "options": [
+     "Kingsoft Writer",
+     "Mozilla Firefox",
+     "AbiWord",
+     "WordPerfect"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q073",
+    "kind": "mcq",
+    "topic": "More Software & Interface",
+    "difficulty": 1,
+    "stem": "A new unsaved document in MS Word is shown as,",
+    "options": [
+     "File1",
+     "New.doc",
+     "Document1",
+     "Untitled"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q074",
+    "kind": "mcq",
+    "topic": "More Software & Interface",
+    "difficulty": 1,
+    "stem": "To see what a tool does, rest the mouse pointer on it to show a,",
+    "options": [
+     "menu",
+     "dialog box",
+     "tool tip",
+     "ribbon"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q075",
+    "kind": "mcq",
+    "topic": "More Software & Interface",
+    "difficulty": 1,
+    "stem": "The arrow at the corner of a ribbon group opens a,",
+    "options": [
+     "dialogue box",
+     "new file",
+     "tool tip",
+     "print menu"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q076",
+    "kind": "mcq",
+    "topic": "More Software & Interface",
+    "difficulty": 1,
+    "stem": "In MS Word the ribbon is divided into groups such as Clipboard, Font and,",
+    "options": [
+     "Monitor",
+     "Battery",
+     "Printer",
+     "Paragraph"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q077",
+    "kind": "mcq",
+    "topic": "More Formatting",
+    "difficulty": 1,
+    "stem": "Which is paragraph formatting (not character formatting)?",
+    "options": [
+     "bold",
+     "alignment",
+     "italic",
+     "font colour"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q078",
+    "kind": "mcq",
+    "topic": "More Formatting",
+    "difficulty": 1,
+    "stem": "Changing 'abc' to 'ABC' automatically uses,",
+    "options": [
+     "change case",
+     "sort",
+     "bold",
+     "shading"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q079",
+    "kind": "mcq",
+    "topic": "More Formatting",
+    "difficulty": 1,
+    "stem": "A coloured background behind text is,",
+    "options": [
+     "shading",
+     "indent",
+     "margin",
+     "footer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q080",
+    "kind": "mcq",
+    "topic": "More Formatting",
+    "difficulty": 1,
+    "stem": "A line drawn around a paragraph or page is a,",
+    "options": [
+     "ruler",
+     "bullet",
+     "tab",
+     "border"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q081",
+    "kind": "mcq",
+    "topic": "More Formatting",
+    "difficulty": 1,
+    "stem": "To arrange a list alphabetically you can use the ___ tool.",
+    "options": [
+     "sort",
+     "split",
+     "merge",
+     "zoom"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q082",
+    "kind": "mcq",
+    "topic": "More Formatting",
+    "difficulty": 1,
+    "stem": "The space BETWEEN two paragraphs is,",
+    "options": [
+     "line spacing",
+     "paragraph spacing",
+     "indent",
+     "margin"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q083",
+    "kind": "mcq",
+    "topic": "More Objects & Tables",
+    "difficulty": 1,
+    "stem": "To split one table cell into several cells, use,",
+    "options": [
+     "split",
+     "shade",
+     "merge",
+     "sort"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q084",
+    "kind": "mcq",
+    "topic": "More Objects & Tables",
+    "difficulty": 1,
+    "stem": "Dividing text into two or more vertical blocks (like a newspaper) uses,",
+    "options": [
+     "columns",
+     "tables",
+     "bullets",
+     "headers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q085",
+    "kind": "mcq",
+    "topic": "More Objects & Tables",
+    "difficulty": 1,
+    "stem": "Page numbers are added using the ___ tab/menu.",
+    "options": [
+     "Insert",
+     "Home",
+     "File",
+     "View"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q086",
+    "kind": "mcq",
+    "topic": "More Objects & Tables",
+    "difficulty": 1,
+    "stem": "Clip art and shapes make a document,",
+    "options": [
+     "smaller in file size",
+     "impossible to print",
+     "more attractive",
+     "harder to read"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q087",
+    "kind": "mcq",
+    "topic": "More Proofing & Print",
+    "difficulty": 1,
+    "stem": "The spell checker helps correct,",
+    "options": [
+     "printer settings",
+     "page size",
+     "spelling mistakes",
+     "margins"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q088",
+    "kind": "mcq",
+    "topic": "More Proofing & Print",
+    "difficulty": 1,
+    "stem": "To print only page 3 of a 10-page document, use the ___ option in Print.",
+    "options": [
+     "Pages",
+     "copies",
+     "orientation",
+     "All"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q089",
+    "kind": "mcq",
+    "topic": "More Proofing & Print",
+    "difficulty": 1,
+    "stem": "Saving a document as PDF is useful because the layout,",
+    "options": [
+     "changes on every computer",
+     "stays the same everywhere",
+     "cannot be shared",
+     "is deleted"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q090",
+    "kind": "mcq",
+    "topic": "More Proofing & Print",
+    "difficulty": 1,
+    "stem": "To make 3 copies of a document, set the ___ in the Print box.",
+    "options": [
+     "margin",
+     "zoom",
+     "font",
+     "number of copies"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q091",
+    "kind": "mcq",
+    "topic": "More Mail Merge",
+    "difficulty": 1,
+    "stem": "Fields such as Title, First Name and Address belong to the,",
+    "options": [
+     "header",
+     "footer",
+     "data source",
+     "master letter"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q092",
+    "kind": "mcq",
+    "topic": "More Mail Merge",
+    "difficulty": 1,
+    "stem": "After setting up a mail merge, 'Finish & Merge' lets you,",
+    "options": [
+     "delete the file",
+     "produce the individual letters",
+     "change the font only",
+     "close Word"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q093",
+    "kind": "mcq",
+    "topic": "More Mail Merge",
+    "difficulty": 1,
+    "stem": "Mail merge saves time when you must send the same letter to,",
+    "options": [
+     "no one",
+     "yourself only",
+     "many people",
+     "one person"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q094",
+    "kind": "mcq",
+    "topic": "More Shortcuts & Review",
+    "difficulty": 1,
+    "stem": "Ctrl + I is the shortcut for,",
+    "options": [
+     "italic",
+     "underline",
+     "insert",
+     "indent"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q095",
+    "kind": "mcq",
+    "topic": "More Shortcuts & Review",
+    "difficulty": 1,
+    "stem": "Ctrl + Y (or redo) reverses a(n),",
+    "options": [
+     "copy",
+     "print",
+     "save",
+     "undo"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q096",
+    "kind": "mcq",
+    "topic": "More Shortcuts & Review",
+    "difficulty": 1,
+    "stem": "The feature that automatically underlines misspelt words in red is the,",
+    "options": [
+     "ruler",
+     "clipboard",
+     "spell checker",
+     "thesaurus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q097",
+    "kind": "mcq",
+    "topic": "More Shortcuts & Review",
+    "difficulty": 1,
+    "stem": "Which is the correct order of steps?",
+    "options": [
+     "save → print → type",
+     "type → format → save → print",
+     "format → print → type",
+     "print → type → save"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q098",
+    "kind": "mcq",
+    "topic": "More Shortcuts & Review",
+    "difficulty": 1,
+    "stem": "A word processor stores a document as a,",
+    "options": [
+     "folder",
+     "drive",
+     "printout",
+     "file"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q099",
+    "kind": "mcq",
+    "topic": "More Shortcuts & Review",
+    "difficulty": 1,
+    "stem": "Which tool copies the formatting of one piece of text to another?",
+    "options": [
+     "ruler",
+     "zoom",
+     "format painter",
+     "scroll bar"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.Q100",
+    "kind": "mcq",
+    "topic": "More Shortcuts & Review",
+    "difficulty": 1,
+    "stem": "Bullets and numbering are found in the ___ group/section.",
+    "options": [
+     "Window",
+     "Clipboard",
+     "Paragraph",
+     "Printer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.W001",
+    "kind": "one_word",
+    "topic": "Basics",
+    "difficulty": 1,
+    "stem": "Preparing documents in different styles.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.W002",
+    "kind": "one_word",
+    "topic": "Basics",
+    "difficulty": 1,
+    "stem": "Free software with open source code.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.W003",
+    "kind": "one_word",
+    "topic": "Basics",
+    "difficulty": 1,
+    "stem": "Online word processing with no install (e.g. Google Docs).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.W004",
+    "kind": "one_word",
+    "topic": "Basics",
+    "difficulty": 1,
+    "stem": "Two example word processors.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.W005",
+    "kind": "one_word",
+    "topic": "Interface",
+    "difficulty": 1,
+    "stem": "Bar showing the open document's name.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.W006",
+    "kind": "one_word",
+    "topic": "Interface",
+    "difficulty": 1,
+    "stem": "Band of tabs with icon commands in MS Word.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.W007",
+    "kind": "one_word",
+    "topic": "Interface",
+    "difficulty": 1,
+    "stem": "Bar showing page and word counts.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.W008",
+    "kind": "one_word",
+    "topic": "Interface",
+    "difficulty": 1,
+    "stem": "Changing on-screen size only.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.W009",
+    "kind": "one_word",
+    "topic": "Formatting",
+    "difficulty": 1,
+    "stem": "Setting paper size, orientation & margins.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.W010",
+    "kind": "one_word",
+    "topic": "Formatting",
+    "difficulty": 1,
+    "stem": "Two page orientations.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.W011",
+    "kind": "one_word",
+    "topic": "Formatting",
+    "difficulty": 1,
+    "stem": "Alignment making both edges straight.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.W012",
+    "kind": "one_word",
+    "topic": "Formatting",
+    "difficulty": 1,
+    "stem": "Moving a paragraph in from the margin.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.W013",
+    "kind": "one_word",
+    "topic": "Formatting",
+    "difficulty": 1,
+    "stem": "List using dots/symbols.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.W014",
+    "kind": "one_word",
+    "topic": "Formatting",
+    "difficulty": 1,
+    "stem": "Shortcut to select the whole document.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.W015",
+    "kind": "one_word",
+    "topic": "Objects & Proofing",
+    "difficulty": 1,
+    "stem": "Tab used to add pictures and tables.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.W016",
+    "kind": "one_word",
+    "topic": "Objects & Proofing",
+    "difficulty": 1,
+    "stem": "Text at the top of every page.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.W017",
+    "kind": "one_word",
+    "topic": "Objects & Proofing",
+    "difficulty": 1,
+    "stem": "Text at the bottom of every page.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.W018",
+    "kind": "one_word",
+    "topic": "Objects & Proofing",
+    "difficulty": 1,
+    "stem": "Tool giving synonyms.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.W019",
+    "kind": "one_word",
+    "topic": "Objects & Proofing",
+    "difficulty": 1,
+    "stem": "Feature to change every occurrence of a word.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.W020",
+    "kind": "one_word",
+    "topic": "Print & Merge",
+    "difficulty": 1,
+    "stem": "Checking a document's look before printing.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.W021",
+    "kind": "one_word",
+    "topic": "Print & Merge",
+    "difficulty": 1,
+    "stem": "Format to share a document unchanged.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.W022",
+    "kind": "one_word",
+    "topic": "Print & Merge",
+    "difficulty": 1,
+    "stem": "Sending one letter to many people with their own details.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.W023",
+    "kind": "one_word",
+    "topic": "Print & Merge",
+    "difficulty": 1,
+    "stem": "The name/address list in mail merge.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.W024",
+    "kind": "one_word",
+    "topic": "Print & Merge",
+    "difficulty": 1,
+    "stem": "Placeholders filled in during mail merge.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.S001",
+    "kind": "structured",
+    "topic": "Features",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "List four features that a word processor has but a typewriter does not.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.S002",
+    "kind": "structured",
+    "topic": "Features",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "Give two advantages of cloud-based word processing (e.g. Google Docs).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.S003",
+    "kind": "structured",
+    "topic": "Interface & Formatting",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "Name the four text alignments.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.S004",
+    "kind": "structured",
+    "topic": "Interface & Formatting",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "State the difference between text (character) formatting and paragraph formatting.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.S005",
+    "kind": "structured",
+    "topic": "Interface & Formatting",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "How do you select (a) a word and (b) a whole paragraph with the mouse?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.S006",
+    "kind": "structured",
+    "topic": "Objects",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "Which tab/menu is used to insert a picture, a symbol and a table?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.S007",
+    "kind": "structured",
+    "topic": "Objects",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "What is the difference between a header and a footer?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.S008",
+    "kind": "structured",
+    "topic": "Proof-reading & Merge",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "When would you use Find and Replace?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.S009",
+    "kind": "structured",
+    "topic": "Proof-reading & Merge",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "Name the two main parts of a mail merge.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C06.S010",
+    "kind": "structured",
+    "topic": "Shortcuts",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "Give the shortcut keys for copy, paste, save and print.",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "**Word processing** software (MS Word, LibreOffice Writer) prepares documents that can be formatted, saved, edited and printed — far beyond a typewriter.",
+   "sections": [
+    {
+     "heading": "1. Word Processing",
+     "points": [
+      "**[[Word processing]]** = preparing documents in different styles.",
+      "Benefits over a typewriter: **formatting, saving/retrieving, reprinting, images, spell-check, find & replace, mail merge**.",
+      "Software: **MS Word, WordPerfect** (proprietary); **LibreOffice/OpenOffice Writer** (**FOSS**). Online: **Google Docs** (cloud — no install, access anywhere)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "2. The Interface",
+     "points": [
+      "**Title bar** (document name), **ribbon**/**menu bar** (tabs & groups), **Quick Access Toolbar** (save, undo).",
+      "**Status bar** (page/word count), **scroll bar**, **zoom** (on-screen size only).",
+      "In MS Word, tools are grouped: **Clipboard, Font, Paragraph, Styles, Editing**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "3. Page Setup & Selection",
+     "points": [
+      "**Page setup:** paper **size** (A4, A5, Letter), **orientation** (portrait/landscape), **margins**.",
+      "Select before formatting: **double-click** a word, **triple-click** a paragraph, **Ctrl+A** the whole document."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "4. Formatting",
+     "points": [
+      "**Character:** bold, italic, underline, font, size, colour, sub/superscript.",
+      "**Paragraph:** alignment (**left, centre, right, justify**), **indentation** (first-line, hanging), line & paragraph spacing.",
+      "**Lists:** bullets, numbering, multilevel (**Tab** for a sub-level); plus shading & borders."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "5. Objects & Proof-reading",
+     "points": [
+      "**Insert** tab: pictures/clip art, **symbols**, **header/footer**, **page numbers**, **columns**, **tables** (merge/split cells).",
+      "**Spell & grammar check**, **thesaurus** (synonyms), **Find & Replace** (change every occurrence)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "6. Printing & Mail Merge",
+     "points": [
+      "**Print preview** checks the look; **File → Print** sets printer, pages and copies; save as **PDF** to keep the layout.",
+      "**[[Mail merge]]** sends one letter to many people: a **master document** + a **data source** (address list) joined by **merge fields**.",
+      "Shortcuts: **Ctrl+C/V/X** copy/paste/cut, **Ctrl+S** save, **Ctrl+B/I/U** bold/italic/underline, **Ctrl+Z** undo, **Ctrl+P** print."
+     ],
+     "equations": [],
+     "images": []
+    }
+   ]
+  },
+  "activities": [],
+  "practical": {
+   "intro": "Open a word-processing program (MS Word or LibreOffice Writer) and complete these hands-on tasks. The 'Answer' gives the menu/tool you should use.",
+   "sections": [
+    {
+     "heading": "1. Create & Save a Document",
+     "method": [
+      "Open the program and start a new blank document.",
+      "Set the page: Page Layout → Page Setup (Word) / Format → Page (Writer)."
+     ],
+     "worked": [
+      {
+       "problem": "Set up an A4 page in landscape with 2 cm left/right margins, type a paragraph and save it.",
+       "steps": [
+        "1. Open a new document.",
+        "2. Page Setup → choose A4, Landscape, set the margins.",
+        "3. Type your paragraph.",
+        "4. Save (Ctrl+S) in your folder with a suitable name."
+       ],
+       "answer": "Use Page Setup for size/orientation/margins; save with Ctrl+S"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Create a new document, set it to A4 Portrait, and save it as 'Task1'.",
+       "answer": "Page Setup → A4 / Portrait; Ctrl+S"
+      },
+      {
+       "problem": "Change the margins to 2.5 cm on all sides.",
+       "answer": "Page Setup → Margins"
+      },
+      {
+       "problem": "Save the same document again as a PDF.",
+       "answer": "File → Save As / Print → PDF"
+      }
+     ]
+    },
+    {
+     "heading": "2. Text & Paragraph Formatting",
+     "method": [
+      "Select the text first, then apply the tool.",
+      "Character tools: Font group (Word) / Formatting toolbar (Writer). Paragraph tools: Paragraph group/dialog."
+     ],
+     "worked": [
+      {
+       "problem": "Make a title bold, size 16, centred; justify the body paragraph.",
+       "steps": [
+        "1. Select the title → Bold (Ctrl+B), set size 16, click Center.",
+        "2. Select the paragraph → click Justify."
+       ],
+       "answer": "Font group for bold/size; Paragraph group for alignment"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Make a selected word italic and underlined.",
+       "answer": "Ctrl+I and Ctrl+U"
+      },
+      {
+       "problem": "Change a paragraph's line spacing to 1.5.",
+       "answer": "Paragraph → Line spacing"
+      },
+      {
+       "problem": "Give the first line of a paragraph a first-line indent.",
+       "answer": "Paragraph → Indentation"
+      },
+      {
+       "problem": "Change a heading's font colour to blue.",
+       "answer": "Font group → Font colour"
+      }
+     ]
+    },
+    {
+     "heading": "3. Lists, Tables & Objects",
+     "method": [
+      "Lists: Paragraph group → Bullets / Numbering (press Tab for a sub-level).",
+      "Tables & pictures: the Insert tab/menu."
+     ],
+     "worked": [
+      {
+       "problem": "Insert a 3-column, 4-row table and type headings in the first row.",
+       "steps": [
+        "1. Insert → Table → choose 3 columns, 4 rows.",
+        "2. Type the column headings in row 1."
+       ],
+       "answer": "Insert → Table"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Make a numbered list of 5 steps.",
+       "answer": "Paragraph → Numbering"
+      },
+      {
+       "problem": "Make a bulleted list with one sub-level (use Tab).",
+       "answer": "Bullets + Tab"
+      },
+      {
+       "problem": "Insert a picture/clip art into the document.",
+       "answer": "Insert → Picture / Clip Art"
+      },
+      {
+       "problem": "Add a header with your name and a footer with the page number.",
+       "answer": "Insert → Header & Footer / Page Number"
+      }
+     ]
+    },
+    {
+     "heading": "4. Proof-reading",
+     "method": [
+      "Spelling & grammar: the Review/Tools menu. Find & Replace: Home → Editing (Word) / Edit menu."
+     ],
+     "worked": [
+      {
+       "problem": "Correct the mis-spelt word 'camputing' and replace every 'business' with 'trade'.",
+       "steps": [
+        "1. Right-click the red-underlined word → choose the correct spelling.",
+        "2. Open Replace → Find 'business', Replace with 'trade' → Replace All."
+       ],
+       "answer": "Spell check + Find & Replace"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Find the word 'storage' in your document.",
+       "answer": "Find (Ctrl+F)"
+      },
+      {
+       "problem": "Replace all 'expensive' with 'luxurious'.",
+       "answer": "Replace (Ctrl+H) → Replace All"
+      },
+      {
+       "problem": "Use the thesaurus to find a synonym for a word.",
+       "answer": "Review/Tools → Thesaurus"
+      }
+     ]
+    },
+    {
+     "heading": "5. Mail Merge",
+     "method": [
+      "Word: Mailings → Start Mail Merge → Letter; choose/type recipients; Insert Merge Field; Finish & Merge.",
+      "Writer: Tools → Mail Merge Wizard and follow the steps."
+     ],
+     "worked": [
+      {
+       "problem": "Create a letter inviting 10 parents, each addressed by name using mail merge.",
+       "steps": [
+        "1. Type the letter, leaving spaces for ‹First Name›, ‹Address›, ‹Date›.",
+        "2. Start Mail Merge → create the address list (Title, First Name, Last Name, Address, Date, Time).",
+        "3. Insert the merge fields where needed.",
+        "4. Finish & Merge to produce the individual letters, then print/save."
+       ],
+       "answer": "Mailings → Start Mail Merge / Tools → Mail Merge Wizard"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Name the two main parts of a mail merge.",
+       "answer": "Master document + data source (address list)"
+      },
+      {
+       "problem": "What is inserted where each person's name should appear?",
+       "answer": "A merge field (e.g. ‹First Name›)"
+      },
+      {
+       "problem": "How do you produce the final set of personalised letters?",
+       "answer": "Finish & Merge (edit individual documents)"
+      }
+     ]
+    },
+    {
+     "heading": "6. Shortcut Keys to Learn",
+     "method": [
+      "Practise these common shortcuts while editing."
+     ],
+     "worked": [],
+     "practice": [
+      {
+       "problem": "Shortcut to save.",
+       "answer": "Ctrl + S"
+      },
+      {
+       "problem": "Shortcut to copy / paste.",
+       "answer": "Ctrl + C / Ctrl + V"
+      },
+      {
+       "problem": "Shortcut to cut.",
+       "answer": "Ctrl + X"
+      },
+      {
+       "problem": "Shortcut to undo / redo.",
+       "answer": "Ctrl + Z / Ctrl + Y"
+      },
+      {
+       "problem": "Shortcut to make text bold / italic / underline.",
+       "answer": "Ctrl + B / Ctrl + I / Ctrl + U"
+      },
+      {
+       "problem": "Shortcut to select all and to print.",
+       "answer": "Ctrl + A and Ctrl + P"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "answer_keys": {
+  "SL_OL.ICT.G10.C06.Q001": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q002": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q003": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q004": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q005": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q006": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q007": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q008": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q009": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q010": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q011": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q012": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q013": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q014": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q015": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q016": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q017": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q018": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q019": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q020": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q021": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q022": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q023": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q024": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q025": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q026": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q027": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q028": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q029": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q030": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q031": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q032": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q033": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q034": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q035": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q036": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q037": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q038": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q039": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q040": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q041": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q042": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q043": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q044": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q045": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q046": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q047": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q048": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q049": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q050": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q051": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q052": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q053": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q054": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q055": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q056": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q057": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q058": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q059": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q060": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q061": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q062": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q063": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q064": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q065": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q066": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q067": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q068": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q069": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q070": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q071": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q072": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q073": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q074": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q075": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q076": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q077": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q078": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q079": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q080": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q081": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q082": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q083": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q084": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q085": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q086": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q087": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q088": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q089": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q090": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q091": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q092": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q093": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q094": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q095": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q096": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q097": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q098": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q099": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.Q100": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C06.W001": {
+   "correct_text": "Word processing"
+  },
+  "SL_OL.ICT.G10.C06.W002": {
+   "correct_text": "FOSS"
+  },
+  "SL_OL.ICT.G10.C06.W003": {
+   "correct_text": "Cloud computing"
+  },
+  "SL_OL.ICT.G10.C06.W004": {
+   "correct_text": "MS Word, LibreOffice Writer"
+  },
+  "SL_OL.ICT.G10.C06.W005": {
+   "correct_text": "Title bar"
+  },
+  "SL_OL.ICT.G10.C06.W006": {
+   "correct_text": "Ribbon"
+  },
+  "SL_OL.ICT.G10.C06.W007": {
+   "correct_text": "Status bar"
+  },
+  "SL_OL.ICT.G10.C06.W008": {
+   "correct_text": "Zoom"
+  },
+  "SL_OL.ICT.G10.C06.W009": {
+   "correct_text": "Page setup"
+  },
+  "SL_OL.ICT.G10.C06.W010": {
+   "correct_text": "Portrait and landscape"
+  },
+  "SL_OL.ICT.G10.C06.W011": {
+   "correct_text": "Justify"
+  },
+  "SL_OL.ICT.G10.C06.W012": {
+   "correct_text": "Indentation"
+  },
+  "SL_OL.ICT.G10.C06.W013": {
+   "correct_text": "Bullet list"
+  },
+  "SL_OL.ICT.G10.C06.W014": {
+   "correct_text": "Ctrl + A"
+  },
+  "SL_OL.ICT.G10.C06.W015": {
+   "correct_text": "Insert"
+  },
+  "SL_OL.ICT.G10.C06.W016": {
+   "correct_text": "Header"
+  },
+  "SL_OL.ICT.G10.C06.W017": {
+   "correct_text": "Footer"
+  },
+  "SL_OL.ICT.G10.C06.W018": {
+   "correct_text": "Thesaurus"
+  },
+  "SL_OL.ICT.G10.C06.W019": {
+   "correct_text": "Replace"
+  },
+  "SL_OL.ICT.G10.C06.W020": {
+   "correct_text": "Print preview"
+  },
+  "SL_OL.ICT.G10.C06.W021": {
+   "correct_text": "PDF"
+  },
+  "SL_OL.ICT.G10.C06.W022": {
+   "correct_text": "Mail merge"
+  },
+  "SL_OL.ICT.G10.C06.W023": {
+   "correct_text": "Data source (address list)"
+  },
+  "SL_OL.ICT.G10.C06.W024": {
+   "correct_text": "Merge fields"
+  },
+  "SL_OL.ICT.G10.C06.S001": {
+   "correct_text": "Any four: formatting, saving/retrieving, reprinting, spell/grammar check, inserting images, find & replace, mail merge."
+  },
+  "SL_OL.ICT.G10.C06.S002": {
+   "correct_text": "No software to install / no disk space needed; the document can be opened and edited from any computer with internet."
+  },
+  "SL_OL.ICT.G10.C06.S003": {
+   "correct_text": "Left, centre, right and justify."
+  },
+  "SL_OL.ICT.G10.C06.S004": {
+   "correct_text": "Character formatting changes letters (bold, font, colour); paragraph formatting changes alignment, indentation and spacing."
+  },
+  "SL_OL.ICT.G10.C06.S005": {
+   "correct_text": "(a) Double-click the word; (b) triple-click the paragraph."
+  },
+  "SL_OL.ICT.G10.C06.S006": {
+   "correct_text": "The Insert tab (MS Word) or Insert menu (LibreOffice)."
+  },
+  "SL_OL.ICT.G10.C06.S007": {
+   "correct_text": "A header is text at the top of every page; a footer is text at the bottom of every page."
+  },
+  "SL_OL.ICT.G10.C06.S008": {
+   "correct_text": "To locate a word and automatically change every occurrence of it to another word throughout the document."
+  },
+  "SL_OL.ICT.G10.C06.S009": {
+   "correct_text": "The master document (the letter) and the data source / address list (names & addresses)."
+  },
+  "SL_OL.ICT.G10.C06.S010": {
+   "correct_text": "Copy = Ctrl+C, paste = Ctrl+V, save = Ctrl+S, print = Ctrl+P."
+  }
+ }
+}

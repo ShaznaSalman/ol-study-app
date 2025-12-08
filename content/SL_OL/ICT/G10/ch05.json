@@ -1,0 +1,2312 @@
+{
+ "chapter": {
+  "id": "SL_OL.ICT.G10.C05",
+  "curriculum": "SL_OL",
+  "subject": "ICT",
+  "grade": "G10",
+  "part": null,
+  "number": 5,
+  "title": "Operating Systems",
+  "strands": "ICT",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 5.1–5.2: hardware/firmware/software; booting; system vs application software; the operating system, its types, services (process, memory, device, file, security & network management); user interfaces (CLI/GUI/WIMP); utility programs; and file systems, drives & extensions.",
+  "questions": [
+   {
+    "id": "SL_OL.ICT.G10.C05.Q001",
+    "kind": "mcq",
+    "topic": "Hardware, Firmware & Software",
+    "difficulty": 1,
+    "stem": "The physical components of a computer are called,",
+    "options": [
+     "firmware",
+     "software",
+     "hardware",
+     "malware"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q002",
+    "kind": "mcq",
+    "topic": "Hardware, Firmware & Software",
+    "difficulty": 1,
+    "stem": "The booting instructions stored permanently in ROM are called,",
+    "options": [
+     "firmware",
+     "malware",
+     "hardware",
+     "software"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q003",
+    "kind": "mcq",
+    "topic": "Hardware, Firmware & Software",
+    "difficulty": 1,
+    "stem": "A set of instructions that tells a computer what to do is,",
+    "options": [
+     "software",
+     "firmware",
+     "a port",
+     "hardware"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q004",
+    "kind": "mcq",
+    "topic": "Hardware, Firmware & Software",
+    "difficulty": 1,
+    "stem": "Software is broadly divided into system software and,",
+    "options": [
+     "application software",
+     "malware",
+     "hardware",
+     "firmware"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q005",
+    "kind": "mcq",
+    "topic": "Booting",
+    "difficulty": 1,
+    "stem": "The process of loading the operating system into RAM is called,",
+    "options": [
+     "defragmentation",
+     "formatting",
+     "booting",
+     "partitioning"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q006",
+    "kind": "mcq",
+    "topic": "Booting",
+    "difficulty": 1,
+    "stem": "When the computer is switched on, the CPU first activates the,",
+    "options": [
+     "BIOS",
+     "OS",
+     "mouse",
+     "printer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q007",
+    "kind": "mcq",
+    "topic": "Booting",
+    "difficulty": 1,
+    "stem": "The program that checks that all hardware is working during start-up is the,",
+    "options": [
+     "clipboard",
+     "BIOS editor",
+     "POST (Power On Self-Test)",
+     "defragmenter"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q008",
+    "kind": "mcq",
+    "topic": "Booting",
+    "difficulty": 1,
+    "stem": "After the self-test, the computer reads the ___ on the boot drive.",
+    "options": [
+     "MBR (Master Boot Record)",
+     "RAM",
+     "icon",
+     "clipboard"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q009",
+    "kind": "mcq",
+    "topic": "Booting",
+    "difficulty": 1,
+    "stem": "During booting, the operating system is loaded into,",
+    "options": [
+     "ROM",
+     "the CPU cache only",
+     "RAM (main memory)",
+     "the hard disk"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q010",
+    "kind": "mcq",
+    "topic": "System & Application Software",
+    "difficulty": 1,
+    "stem": "The three types of system software are the OS, utility software and,",
+    "options": [
+     "spreadsheets",
+     "games",
+     "language translators",
+     "browsers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q011",
+    "kind": "mcq",
+    "topic": "System & Application Software",
+    "difficulty": 1,
+    "stem": "Which is an example of application software?",
+    "options": [
+     "device driver",
+     "word processing",
+     "language translator",
+     "operating system"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q012",
+    "kind": "mcq",
+    "topic": "System & Application Software",
+    "difficulty": 1,
+    "stem": "Software used to manage and protect the computer (e.g. anti-virus) is,",
+    "options": [
+     "firmware",
+     "utility software",
+     "a game",
+     "application software"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q013",
+    "kind": "mcq",
+    "topic": "System & Application Software",
+    "difficulty": 1,
+    "stem": "Programs that translate high-level code into machine language (0s and 1s) are,",
+    "options": [
+     "language translators",
+     "games",
+     "browsers",
+     "drivers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q014",
+    "kind": "mcq",
+    "topic": "System & Application Software",
+    "difficulty": 1,
+    "stem": "Which is a language translator?",
+    "options": [
+     "browser",
+     "compiler",
+     "spreadsheet",
+     "screensaver"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q015",
+    "kind": "mcq",
+    "topic": "System & Application Software",
+    "difficulty": 1,
+    "stem": "The three language translators are assembler, compiler and,",
+    "options": [
+     "browser",
+     "interpreter",
+     "driver",
+     "editor"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q016",
+    "kind": "mcq",
+    "topic": "System & Application Software",
+    "difficulty": 1,
+    "stem": "Anti-virus software and disk formatting tools are examples of,",
+    "options": [
+     "application software",
+     "utility software",
+     "the OS kernel",
+     "firmware"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q017",
+    "kind": "mcq",
+    "topic": "The Operating System",
+    "difficulty": 1,
+    "stem": "The software that lets the user interact with the hardware is the,",
+    "options": [
+     "operating system",
+     "spreadsheet",
+     "browser",
+     "compiler"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q018",
+    "kind": "mcq",
+    "topic": "The Operating System",
+    "difficulty": 1,
+    "stem": "The operating system manages a computer's,",
+    "options": [
+     "only the internet",
+     "only games",
+     "input, output and memory (the whole system)",
+     "only the mouse"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q019",
+    "kind": "mcq",
+    "topic": "The Operating System",
+    "difficulty": 1,
+    "stem": "Which operating system is proprietary (you must pay for a licence)?",
+    "options": [
+     "Android",
+     "Ubuntu",
+     "Microsoft Windows",
+     "Hanthana Linux"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q020",
+    "kind": "mcq",
+    "topic": "The Operating System",
+    "difficulty": 1,
+    "stem": "Which operating system is free and open-source?",
+    "options": [
+     "Ubuntu",
+     "Microsoft Windows",
+     "Apple Mac OS",
+     "Windows Server"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q021",
+    "kind": "mcq",
+    "topic": "The Operating System",
+    "difficulty": 1,
+    "stem": "The operating system developed by Google, mainly for mobile devices, is,",
+    "options": [
+     "Android",
+     "Ubuntu",
+     "Mac OS",
+     "Windows"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q022",
+    "kind": "mcq",
+    "topic": "The Operating System",
+    "difficulty": 1,
+    "stem": "Apple's Mac OS can be installed only on,",
+    "options": [
+     "servers",
+     "Apple computers",
+     "any computer",
+     "Android phones"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q023",
+    "kind": "mcq",
+    "topic": "Types of Operating System",
+    "difficulty": 1,
+    "stem": "An OS that serves only one person at a time is a,",
+    "options": [
+     "multi-user OS",
+     "real-time OS",
+     "single-user OS",
+     "network OS"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q024",
+    "kind": "mcq",
+    "topic": "Types of Operating System",
+    "difficulty": 1,
+    "stem": "An OS that lets many users use the system at once (e.g. on a server) is a,",
+    "options": [
+     "mobile OS",
+     "real-time OS",
+     "multi-user OS",
+     "single-user OS"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q025",
+    "kind": "mcq",
+    "topic": "Types of Operating System",
+    "difficulty": 1,
+    "stem": "An OS that lets one user run many tasks at the same time is a,",
+    "options": [
+     "single-user OS",
+     "real-time OS",
+     "multi-tasking OS",
+     "single-tasking OS"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q026",
+    "kind": "mcq",
+    "topic": "Types of Operating System",
+    "difficulty": 1,
+    "stem": "An OS that gives output instantly with no noticeable delay (e.g. in ATMs) is a,",
+    "options": [
+     "batch OS",
+     "real-time OS",
+     "multi-user OS",
+     "single-user OS"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q027",
+    "kind": "mcq",
+    "topic": "Types of Operating System",
+    "difficulty": 1,
+    "stem": "MS-DOS is an example of a ___ operating system.",
+    "options": [
+     "multi-tasking",
+     "real-time",
+     "single-user",
+     "multi-user"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q028",
+    "kind": "mcq",
+    "topic": "Types of Operating System",
+    "difficulty": 1,
+    "stem": "Windows 7, Ubuntu and Mac OS are examples of ___ operating systems.",
+    "options": [
+     "multi-tasking",
+     "single-user",
+     "real-time",
+     "batch"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q029",
+    "kind": "mcq",
+    "topic": "OS Services — Hardware Management",
+    "difficulty": 1,
+    "stem": "The two main services of an operating system are managing the hardware and providing a,",
+    "options": [
+     "network cable",
+     "user interface",
+     "browser",
+     "printer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q030",
+    "kind": "mcq",
+    "topic": "OS Services — Hardware Management",
+    "difficulty": 1,
+    "stem": "A running program (or part of it) is called a,",
+    "options": [
+     "folder",
+     "process",
+     "driver",
+     "file"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q031",
+    "kind": "mcq",
+    "topic": "OS Services — Hardware Management",
+    "difficulty": 1,
+    "stem": "Allocating CPU time and ordering tasks is part of,",
+    "options": [
+     "security management",
+     "process management",
+     "network management",
+     "file management"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q032",
+    "kind": "mcq",
+    "topic": "OS Services — Hardware Management",
+    "difficulty": 1,
+    "stem": "Making sure enough RAM is given to each process and freed afterwards is,",
+    "options": [
+     "device management",
+     "security",
+     "memory management",
+     "file management"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q033",
+    "kind": "mcq",
+    "topic": "OS Services — Hardware Management",
+    "difficulty": 1,
+    "stem": "Software that lets a device (e.g. a printer) work with the OS is a,",
+    "options": [
+     "clipboard",
+     "compiler",
+     "browser",
+     "device driver"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q034",
+    "kind": "mcq",
+    "topic": "OS Services — Hardware Management",
+    "difficulty": 1,
+    "stem": "A device that works as soon as it is connected, installing its driver automatically, is,",
+    "options": [
+     "plug and play",
+     "formatted",
+     "fragmented",
+     "read only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q035",
+    "kind": "mcq",
+    "topic": "OS Services — Hardware Management",
+    "difficulty": 1,
+    "stem": "Creating, deleting, renaming and moving files and folders is,",
+    "options": [
+     "memory management",
+     "process management",
+     "security",
+     "file management"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q036",
+    "kind": "mcq",
+    "topic": "OS Services — Hardware Management",
+    "difficulty": 1,
+    "stem": "Protecting the computer from viruses and unauthorized access is,",
+    "options": [
+     "file management",
+     "device management",
+     "network management",
+     "security management"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q037",
+    "kind": "mcq",
+    "topic": "OS Services — Hardware Management",
+    "difficulty": 1,
+    "stem": "Supporting wired/wireless connections and remote access is,",
+    "options": [
+     "memory management",
+     "process management",
+     "file management",
+     "network management"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q038",
+    "kind": "mcq",
+    "topic": "User Interfaces",
+    "difficulty": 1,
+    "stem": "The two types of user interface are the GUI and the,",
+    "options": [
+     "CPU",
+     "RAM",
+     "MBR",
+     "CLI (Command Line Interface)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q039",
+    "kind": "mcq",
+    "topic": "User Interfaces",
+    "difficulty": 1,
+    "stem": "An interface where commands are typed at a prompt is a,",
+    "options": [
+     "WIMP",
+     "GUI",
+     "icon",
+     "CLI"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q040",
+    "kind": "mcq",
+    "topic": "User Interfaces",
+    "difficulty": 1,
+    "stem": "An interface using windows, icons and a mouse is a,",
+    "options": [
+     "BIOS",
+     "CLI",
+     "prompt",
+     "GUI (Graphical User Interface)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q041",
+    "kind": "mcq",
+    "topic": "User Interfaces",
+    "difficulty": 1,
+    "stem": "In a CLI, commands must be typed with the correct,",
+    "options": [
+     "icon",
+     "font",
+     "colour",
+     "syntax"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q042",
+    "kind": "mcq",
+    "topic": "User Interfaces",
+    "difficulty": 1,
+    "stem": "The four GUI components (WIMP) are Windows, Icons, Menus and,",
+    "options": [
+     "Prompt",
+     "Pointer",
+     "Program",
+     "Printer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q043",
+    "kind": "mcq",
+    "topic": "User Interfaces",
+    "difficulty": 1,
+    "stem": "Which interface is easier for beginners to use?",
+    "options": [
+     "CLI",
+     "MBR",
+     "GUI",
+     "BIOS"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q044",
+    "kind": "mcq",
+    "topic": "Utility Programs",
+    "difficulty": 1,
+    "stem": "A utility that copies files to protect against loss is,",
+    "options": [
+     "backup software",
+     "a compiler",
+     "a game",
+     "a browser"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q045",
+    "kind": "mcq",
+    "topic": "Utility Programs",
+    "difficulty": 1,
+    "stem": "A utility that checks a hard drive for errors is a,",
+    "options": [
+     "browser",
+     "disk scanner",
+     "clipboard",
+     "screensaver"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q046",
+    "kind": "mcq",
+    "topic": "Utility Programs",
+    "difficulty": 1,
+    "stem": "Temporary storage used for cut, copy and paste is the,",
+    "options": [
+     "prompt",
+     "RAM only",
+     "MBR",
+     "clipboard"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q047",
+    "kind": "mcq",
+    "topic": "Utility Programs",
+    "difficulty": 1,
+    "stem": "A utility that shows the running processes and status of the computer is the,",
+    "options": [
+     "compiler",
+     "clipboard",
+     "task manager",
+     "screensaver"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q048",
+    "kind": "mcq",
+    "topic": "Utility Programs",
+    "difficulty": 1,
+    "stem": "Blanking the screen or showing moving patterns when idle is done by a,",
+    "options": [
+     "compiler",
+     "screensaver",
+     "driver",
+     "defragmenter"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q049",
+    "kind": "mcq",
+    "topic": "Utility Programs",
+    "difficulty": 1,
+    "stem": "Making large files smaller is done by,",
+    "options": [
+     "formatting",
+     "booting",
+     "partitioning",
+     "file/data compression"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q050",
+    "kind": "mcq",
+    "topic": "Partitioning, Formatting, Defragmentation",
+    "difficulty": 1,
+    "stem": "Dividing one physical drive into several logical drives is,",
+    "options": [
+     "compression",
+     "formatting",
+     "defragmentation",
+     "disk partitioning"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q051",
+    "kind": "mcq",
+    "topic": "Partitioning, Formatting, Defragmentation",
+    "difficulty": 1,
+    "stem": "In Windows, the first drive after partitioning is usually named,",
+    "options": [
+     "Z: drive",
+     "C: drive",
+     "B: drive",
+     "A: drive"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q052",
+    "kind": "mcq",
+    "topic": "Partitioning, Formatting, Defragmentation",
+    "difficulty": 1,
+    "stem": "Preparing a storage device so data can be saved on it is,",
+    "options": [
+     "partitioning",
+     "booting",
+     "formatting",
+     "defragmentation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q053",
+    "kind": "mcq",
+    "topic": "Partitioning, Formatting, Defragmentation",
+    "difficulty": 1,
+    "stem": "Formatting or re-partitioning a drive will,",
+    "options": [
+     "speed up the CPU",
+     "add RAM",
+     "delete the data on it",
+     "install the OS"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q054",
+    "kind": "mcq",
+    "topic": "Partitioning, Formatting, Defragmentation",
+    "difficulty": 1,
+    "stem": "Storing a file in scattered pieces across the disk is called,",
+    "options": [
+     "formatting",
+     "compression",
+     "fragmentation",
+     "partitioning"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q055",
+    "kind": "mcq",
+    "topic": "Partitioning, Formatting, Defragmentation",
+    "difficulty": 1,
+    "stem": "Rearranging scattered file pieces so the disk works faster is,",
+    "options": [
+     "partitioning",
+     "formatting",
+     "defragmentation",
+     "booting"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q056",
+    "kind": "mcq",
+    "topic": "Partitioning, Formatting, Defragmentation",
+    "difficulty": 1,
+    "stem": "Which operating system usually does NOT need defragmentation?",
+    "options": [
+     "Linux-based",
+     "Windows XP",
+     "Windows 8",
+     "Windows 7"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q057",
+    "kind": "mcq",
+    "topic": "File Systems",
+    "difficulty": 1,
+    "stem": "A file name usually has two parts: the name and the,",
+    "options": [
+     "drive",
+     "size",
+     "date",
+     "extension"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q058",
+    "kind": "mcq",
+    "topic": "File Systems",
+    "difficulty": 1,
+    "stem": "The symbol that separates a file name from its extension is a,",
+    "options": [
+     "comma",
+     "slash",
+     "full stop (.)",
+     "dash"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q059",
+    "kind": "mcq",
+    "topic": "File Systems",
+    "difficulty": 1,
+    "stem": "The file extension '.docx' is used for a ___ file.",
+    "options": [
+     "Excel",
+     "executable",
+     "Word",
+     "PowerPoint"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q060",
+    "kind": "mcq",
+    "topic": "File Systems",
+    "difficulty": 1,
+    "stem": "The file extension '.xlsx' is used for a(n) ___ file.",
+    "options": [
+     "Word",
+     "Excel",
+     "PowerPoint",
+     "Access"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q061",
+    "kind": "mcq",
+    "topic": "File Systems",
+    "difficulty": 1,
+    "stem": "The file extension '.exe' means the file is,",
+    "options": [
+     "a Word file",
+     "an image",
+     "executable (a program)",
+     "a video"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q062",
+    "kind": "mcq",
+    "topic": "File Systems",
+    "difficulty": 1,
+    "stem": "The OS identifies the TYPE of a file using its,",
+    "options": [
+     "extension",
+     "size",
+     "colour",
+     "date"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q063",
+    "kind": "mcq",
+    "topic": "File Systems",
+    "difficulty": 1,
+    "stem": "In Linux, drives and storage are seen as ___ rather than C:, D:.",
+    "options": [
+     "directories (folders)",
+     "ports",
+     "prompts",
+     "icons"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q064",
+    "kind": "mcq",
+    "topic": "File Systems",
+    "difficulty": 1,
+    "stem": "Which is NOT a file property kept by the OS?",
+    "options": [
+     "saved date and time",
+     "file type",
+     "the user's password",
+     "file size"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q065",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The operating system is which kind of software?",
+    "options": [
+     "firmware",
+     "application software",
+     "a game",
+     "system software"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q066",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which is NOT managed by the operating system?",
+    "options": [
+     "memory",
+     "files",
+     "processes",
+     "the electricity bill"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q067",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "FAT32, NTFS and ext4 are examples of,",
+    "options": [
+     "browsers",
+     "icons",
+     "CPUs",
+     "file systems"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q068",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "A compiler and an interpreter both,",
+    "options": [
+     "format disks",
+     "translate programs into machine code",
+     "draw graphics",
+     "play music"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q069",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which pair are both operating systems?",
+    "options": [
+     "Windows and Ubuntu",
+     "Word and Excel",
+     "Chrome and Firefox",
+     "CPU and RAM"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q070",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The main job of an operating system is to,",
+    "options": [
+     "browse the web",
+     "play games",
+     "manage the computer and provide a user interface",
+     "print only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q071",
+    "kind": "mcq",
+    "topic": "More on Software & Booting",
+    "difficulty": 1,
+    "stem": "The BIOS is activated by the CPU and is stored in,",
+    "options": [
+     "RAM",
+     "the hard disk",
+     "ROM",
+     "the clipboard"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q072",
+    "kind": "mcq",
+    "topic": "More on Software & Booting",
+    "difficulty": 1,
+    "stem": "POST stands for,",
+    "options": [
+     "Program Output Start Test",
+     "Print Out System Text",
+     "Primary Output Storage Test",
+     "Power On Self-Test"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q073",
+    "kind": "mcq",
+    "topic": "More on Software & Booting",
+    "difficulty": 1,
+    "stem": "After booting, the operating system,",
+    "options": [
+     "switches off",
+     "formats the disk",
+     "deletes files",
+     "takes control and shows a user interface"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q074",
+    "kind": "mcq",
+    "topic": "More on Software & Booting",
+    "difficulty": 1,
+    "stem": "Word processing, spreadsheets and web browsers are all,",
+    "options": [
+     "system software",
+     "firmware",
+     "application software",
+     "device drivers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q075",
+    "kind": "mcq",
+    "topic": "More on Software & Booting",
+    "difficulty": 1,
+    "stem": "A compiler translates a whole program at once, while an interpreter translates,",
+    "options": [
+     "only images",
+     "line by line",
+     "nothing",
+     "only numbers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q076",
+    "kind": "mcq",
+    "topic": "More OS Examples & Types",
+    "difficulty": 1,
+    "stem": "Hanthana Linux is an operating system that is,",
+    "options": [
+     "free and open-source",
+     "Apple only",
+     "mobile only",
+     "proprietary"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q077",
+    "kind": "mcq",
+    "topic": "More OS Examples & Types",
+    "difficulty": 1,
+    "stem": "A multi-user operating system is commonly used on,",
+    "options": [
+     "a calculator",
+     "a server/mainframe",
+     "a digital watch",
+     "a single home PC"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q078",
+    "kind": "mcq",
+    "topic": "More OS Examples & Types",
+    "difficulty": 1,
+    "stem": "Real-time operating systems are designed for,",
+    "options": [
+     "particular devices needing instant response",
+     "general home use",
+     "gaming only",
+     "browsing only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q079",
+    "kind": "mcq",
+    "topic": "More OS Examples & Types",
+    "difficulty": 1,
+    "stem": "Windows Server is an example used for a ___ environment.",
+    "options": [
+     "gaming",
+     "single-user",
+     "real-time",
+     "multi-user"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q080",
+    "kind": "mcq",
+    "topic": "More OS Examples & Types",
+    "difficulty": 1,
+    "stem": "A smart phone most likely runs which operating system?",
+    "options": [
+     "Android",
+     "Hanthana",
+     "Windows Server",
+     "MS-DOS"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q081",
+    "kind": "mcq",
+    "topic": "More OS Services",
+    "difficulty": 1,
+    "stem": "Deciding the ORDER in which tasks run is part of,",
+    "options": [
+     "network management",
+     "file management",
+     "process management",
+     "security management"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q082",
+    "kind": "mcq",
+    "topic": "More OS Services",
+    "difficulty": 1,
+    "stem": "Changes made to a document AFTER the print command are,",
+    "options": [
+     "deleted",
+     "always printed",
+     "not printed (only RAM data is printed)",
+     "printed twice"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q083",
+    "kind": "mcq",
+    "topic": "More OS Services",
+    "difficulty": 1,
+    "stem": "Hardware devices are controlled by ___, and software components by device drivers.",
+    "options": [
+     "browsers",
+     "compilers",
+     "clipboards",
+     "device controllers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q084",
+    "kind": "mcq",
+    "topic": "More OS Services",
+    "difficulty": 1,
+    "stem": "Two methods of accessing files are sequential access and,",
+    "options": [
+     "circular access",
+     "reverse access",
+     "random access",
+     "no access"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q085",
+    "kind": "mcq",
+    "topic": "More OS Services",
+    "difficulty": 1,
+    "stem": "Cloud computing is an example of OS ___ at a large scale.",
+    "options": [
+     "network management",
+     "memory management",
+     "file management",
+     "process management"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q086",
+    "kind": "mcq",
+    "topic": "More Utilities",
+    "difficulty": 1,
+    "stem": "A utility that divides a drive into logical drives is,",
+    "options": [
+     "a browser",
+     "a screensaver",
+     "disk partitioning software",
+     "a compiler"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q087",
+    "kind": "mcq",
+    "topic": "More Utilities",
+    "difficulty": 1,
+    "stem": "System diagnosis tools are used to,",
+    "options": [
+     "play videos",
+     "type documents",
+     "browse the web",
+     "monitor and find hardware/software errors"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q088",
+    "kind": "mcq",
+    "topic": "More Utilities",
+    "difficulty": 1,
+    "stem": "Disk defragmentation improves the ___ of the hard disk.",
+    "options": [
+     "price",
+     "size",
+     "colour",
+     "efficiency / speed"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q089",
+    "kind": "mcq",
+    "topic": "More Utilities",
+    "difficulty": 1,
+    "stem": "Data synchronization software keeps data ___ between a source and a target.",
+    "options": [
+     "hidden",
+     "deleted",
+     "consistent",
+     "different"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q090",
+    "kind": "mcq",
+    "topic": "More Utilities",
+    "difficulty": 1,
+    "stem": "Nowadays most utility programs,",
+    "options": [
+     "are hardware",
+     "come with the operating system",
+     "must be bought separately",
+     "are illegal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q091",
+    "kind": "mcq",
+    "topic": "More Files & Drives",
+    "difficulty": 1,
+    "stem": "Before re-partitioning or formatting a drive, you should,",
+    "options": [
+     "turn off the monitor",
+     "make a backup of the data",
+     "delete the OS",
+     "buy a new CPU"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q092",
+    "kind": "mcq",
+    "topic": "More Files & Drives",
+    "difficulty": 1,
+    "stem": "A USB flash drive usually comes,",
+    "options": [
+     "unformatted",
+     "without storage",
+     "partitioned into 4",
+     "pre-formatted (ready to use)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q093",
+    "kind": "mcq",
+    "topic": "More Files & Drives",
+    "difficulty": 1,
+    "stem": "In Windows, a CD/DVD drive is given,",
+    "options": [
+     "a letter after C (e.g. D:, E:)",
+     "the name ROM",
+     "the name BIOS",
+     "no name"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q094",
+    "kind": "mcq",
+    "topic": "More Files & Drives",
+    "difficulty": 1,
+    "stem": "The extension '.pptx' is used for a ___ file.",
+    "options": [
+     "Excel",
+     "Access",
+     "PowerPoint",
+     "Word"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q095",
+    "kind": "mcq",
+    "topic": "More Files & Drives",
+    "difficulty": 1,
+    "stem": "The extension '.accdb' is used for a(n) ___ file.",
+    "options": [
+     "Word",
+     "image",
+     "Excel",
+     "Access database"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q096",
+    "kind": "mcq",
+    "topic": "More Files & Drives",
+    "difficulty": 1,
+    "stem": "File properties kept by the OS include type, size and,",
+    "options": [
+     "the printer model",
+     "saved date/time & location",
+     "the user's age",
+     "colour"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q097",
+    "kind": "mcq",
+    "topic": "More Files & Drives",
+    "difficulty": 1,
+    "stem": "By default the OS ___ the file extension of known file types.",
+    "options": [
+     "shows",
+     "deletes",
+     "hides",
+     "renames"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q098",
+    "kind": "mcq",
+    "topic": "More Files & Drives",
+    "difficulty": 1,
+    "stem": "A single physical hard drive, once partitioned, can appear as,",
+    "options": [
+     "several drives (C:, D:, E:)",
+     "no drives",
+     "only one drive",
+     "a printer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q099",
+    "kind": "mcq",
+    "topic": "More Files & Drives",
+    "difficulty": 1,
+    "stem": "Which utility protects the computer by removing malware?",
+    "options": [
+     "anti-virus software",
+     "compiler",
+     "clipboard",
+     "screensaver"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.Q100",
+    "kind": "mcq",
+    "topic": "More Files & Drives",
+    "difficulty": 1,
+    "stem": "Firmware differs from software because firmware is,",
+    "options": [
+     "a game",
+     "an application",
+     "stored in ROM for booting",
+     "easily changed by the user"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.W001",
+    "kind": "one_word",
+    "topic": "Basics",
+    "difficulty": 1,
+    "stem": "Physical components of a computer.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.W002",
+    "kind": "one_word",
+    "topic": "Basics",
+    "difficulty": 1,
+    "stem": "Boot instructions stored in ROM.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.W003",
+    "kind": "one_word",
+    "topic": "Basics",
+    "difficulty": 1,
+    "stem": "Loading the OS into RAM at start-up.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.W004",
+    "kind": "one_word",
+    "topic": "Basics",
+    "difficulty": 1,
+    "stem": "Start-up program that tests the hardware.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.W005",
+    "kind": "one_word",
+    "topic": "Basics",
+    "difficulty": 1,
+    "stem": "Two broad types of software.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.W006",
+    "kind": "one_word",
+    "topic": "Software",
+    "difficulty": 1,
+    "stem": "Software that manages the whole computer.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.W007",
+    "kind": "one_word",
+    "topic": "Software",
+    "difficulty": 1,
+    "stem": "Software for maintenance (e.g. anti-virus).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.W008",
+    "kind": "one_word",
+    "topic": "Software",
+    "difficulty": 1,
+    "stem": "Programs that convert code to machine language.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.W009",
+    "kind": "one_word",
+    "topic": "Software",
+    "difficulty": 1,
+    "stem": "Three language translators.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.W010",
+    "kind": "one_word",
+    "topic": "OS Types & Services",
+    "difficulty": 1,
+    "stem": "OS serving one user at a time (e.g. MS-DOS).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.W011",
+    "kind": "one_word",
+    "topic": "OS Types & Services",
+    "difficulty": 1,
+    "stem": "OS running many tasks at once.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.W012",
+    "kind": "one_word",
+    "topic": "OS Types & Services",
+    "difficulty": 1,
+    "stem": "OS giving instant output (e.g. ATM).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.W013",
+    "kind": "one_word",
+    "topic": "OS Types & Services",
+    "difficulty": 1,
+    "stem": "A running program or part of one.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.W014",
+    "kind": "one_word",
+    "topic": "OS Types & Services",
+    "difficulty": 1,
+    "stem": "Software that lets a device work with the OS.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.W015",
+    "kind": "one_word",
+    "topic": "Interfaces & Utilities",
+    "difficulty": 1,
+    "stem": "Interface where commands are typed.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.W016",
+    "kind": "one_word",
+    "topic": "Interfaces & Utilities",
+    "difficulty": 1,
+    "stem": "Interface using windows, icons & a mouse.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.W017",
+    "kind": "one_word",
+    "topic": "Interfaces & Utilities",
+    "difficulty": 1,
+    "stem": "The four GUI components (WIMP).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.W018",
+    "kind": "one_word",
+    "topic": "Interfaces & Utilities",
+    "difficulty": 1,
+    "stem": "Temporary store for cut/copy/paste.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.W019",
+    "kind": "one_word",
+    "topic": "Interfaces & Utilities",
+    "difficulty": 1,
+    "stem": "Rearranging scattered file pieces for speed.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.W020",
+    "kind": "one_word",
+    "topic": "Files",
+    "difficulty": 1,
+    "stem": "Dividing a physical drive into logical drives.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.W021",
+    "kind": "one_word",
+    "topic": "Files",
+    "difficulty": 1,
+    "stem": "Preparing a storage device to hold data.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.W022",
+    "kind": "one_word",
+    "topic": "Files",
+    "difficulty": 1,
+    "stem": "The two parts of a file name.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.W023",
+    "kind": "one_word",
+    "topic": "Files",
+    "difficulty": 1,
+    "stem": "Extension for a Word file.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.W024",
+    "kind": "one_word",
+    "topic": "Files",
+    "difficulty": 1,
+    "stem": "What the OS uses to identify a file's type.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.S001",
+    "kind": "structured",
+    "topic": "Booting & Software",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "List, in order, the main steps of booting a computer.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.S002",
+    "kind": "structured",
+    "topic": "Booting & Software",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "Give the three types of system software.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.S003",
+    "kind": "structured",
+    "topic": "The OS",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "State the two main services of an operating system.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.S004",
+    "kind": "structured",
+    "topic": "The OS",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "List the six hardware-management tasks of an OS.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.S005",
+    "kind": "structured",
+    "topic": "The OS",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "Give two examples each of proprietary and open-source operating systems.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.S006",
+    "kind": "structured",
+    "topic": "Interfaces",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "State one difference between a CLI and a GUI.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.S007",
+    "kind": "structured",
+    "topic": "Interfaces",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "What does WIMP stand for?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.S008",
+    "kind": "structured",
+    "topic": "Utilities & Files",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "What is the difference between partitioning and formatting?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.S009",
+    "kind": "structured",
+    "topic": "Utilities & Files",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "Why does a Linux-based OS rarely need defragmentation?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C05.S010",
+    "kind": "structured",
+    "topic": "Utilities & Files",
+    "difficulty": 2,
+    "section_title": "Short-Answer Questions",
+    "stem": "Give the file type for the extensions .exe, .docx, .xlsx and .pptx.",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "The **operating system (OS)** is the system software that manages the whole computer and gives the user an interface. This chapter covers software types, the OS, its services, interfaces and files.",
+   "sections": [
+    {
+     "heading": "1. Hardware, Firmware & Software",
+     "points": [
+      "**Hardware** = physical parts; **firmware** = boot instructions in **ROM**; **software** = instructions.",
+      "**Booting** loads the OS into **RAM**: CPU → **BIOS** → **POST** (tests hardware) → **MBR** → OS → interface."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "2. Types of Software",
+     "points": [
+      "**System software:** **operating system**, **utility software** (anti-virus, formatting), **language translators** (assembler, compiler, interpreter).",
+      "**Application software:** word processing, spreadsheets, database, browsers, games."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/ICT/G10/ch05/ic5_software.png",
+       "caption": "Classification of software"
+      }
+     ]
+    },
+    {
+     "heading": "3. The Operating System",
+     "points": [
+      "The **[[operating system]]** lets the user work with the hardware and manages the whole system.",
+      "Examples: **Windows, Mac OS** (proprietary); **Ubuntu, Android, Hanthana** (free & open-source).",
+      "Types: **single-user** (MS-DOS), **multi-user** (server), **multi-tasking** (Windows 7, Ubuntu), **real-time** (ATM)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "4. Services of the OS",
+     "points": [
+      "**Manage hardware:** **process, memory, device, file, security, network** management.",
+      "A **[[process]]** is a running program. **Device drivers** let devices work; **plug-and-play** installs them automatically.",
+      "**Provide a user interface:** a **CLI** (type commands) or a **GUI** (**WIMP** = Windows, Icons, Menus, Pointer)."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/ICT/G10/ch05/ic5_services.png",
+       "caption": "Services of an OS"
+      }
+     ]
+    },
+    {
+     "heading": "5. Utility Programs",
+     "points": [
+      "Backup, disk scanner, **defragmentation**, file compression, **task manager**, anti-virus, clipboard, screensaver.",
+      "**Partitioning** = split one drive into logical drives (C:, D:). **Formatting** = prepare a drive to store data.",
+      "**Defragmentation** reorders scattered file pieces for speed (Linux rarely needs it). Both partitioning & formatting **delete data**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "6. Files & Drives",
+     "points": [
+      "A file name = **name + extension** (separated by a **full stop**): e.g. **.docx** (Word), **.xlsx** (Excel), **.pptx** (PowerPoint), **.exe** (program).",
+      "The OS uses the **extension** to know the file type; file **properties** include type, size, date and location.",
+      "**Drives** are named C:, D:, E: in Windows; Linux uses **directories** (no C:/D:)."
+     ],
+     "equations": [],
+     "images": []
+    }
+   ]
+  },
+  "activities": [],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.ICT.G10.C05.Q001": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q002": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q003": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q004": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q005": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q006": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q007": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q008": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q009": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q010": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q011": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q012": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q013": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q014": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q015": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q016": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q017": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q018": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q019": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q020": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q021": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q022": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q023": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q024": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q025": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q026": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q027": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q028": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q029": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q030": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q031": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q032": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q033": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q034": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q035": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q036": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q037": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q038": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q039": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q040": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q041": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q042": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q043": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q044": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q045": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q046": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q047": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q048": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q049": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q050": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q051": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q052": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q053": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q054": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q055": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q056": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q057": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q058": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q059": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q060": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q061": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q062": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q063": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q064": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q065": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q066": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q067": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q068": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q069": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q070": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q071": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q072": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q073": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q074": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q075": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q076": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q077": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q078": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q079": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q080": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q081": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q082": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q083": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q084": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q085": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q086": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q087": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q088": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q089": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q090": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q091": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q092": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q093": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q094": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q095": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q096": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q097": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q098": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q099": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.Q100": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C05.W001": {
+   "correct_text": "Hardware"
+  },
+  "SL_OL.ICT.G10.C05.W002": {
+   "correct_text": "Firmware"
+  },
+  "SL_OL.ICT.G10.C05.W003": {
+   "correct_text": "Booting"
+  },
+  "SL_OL.ICT.G10.C05.W004": {
+   "correct_text": "POST (Power On Self-Test)"
+  },
+  "SL_OL.ICT.G10.C05.W005": {
+   "correct_text": "System software and application software"
+  },
+  "SL_OL.ICT.G10.C05.W006": {
+   "correct_text": "Operating System"
+  },
+  "SL_OL.ICT.G10.C05.W007": {
+   "correct_text": "Utility software"
+  },
+  "SL_OL.ICT.G10.C05.W008": {
+   "correct_text": "Language translators"
+  },
+  "SL_OL.ICT.G10.C05.W009": {
+   "correct_text": "Assembler, compiler, interpreter"
+  },
+  "SL_OL.ICT.G10.C05.W010": {
+   "correct_text": "Single-user OS"
+  },
+  "SL_OL.ICT.G10.C05.W011": {
+   "correct_text": "Multi-tasking OS"
+  },
+  "SL_OL.ICT.G10.C05.W012": {
+   "correct_text": "Real-time OS"
+  },
+  "SL_OL.ICT.G10.C05.W013": {
+   "correct_text": "Process"
+  },
+  "SL_OL.ICT.G10.C05.W014": {
+   "correct_text": "Device driver"
+  },
+  "SL_OL.ICT.G10.C05.W015": {
+   "correct_text": "CLI (Command Line Interface)"
+  },
+  "SL_OL.ICT.G10.C05.W016": {
+   "correct_text": "GUI (Graphical User Interface)"
+  },
+  "SL_OL.ICT.G10.C05.W017": {
+   "correct_text": "Windows, Icons, Menus, Pointer"
+  },
+  "SL_OL.ICT.G10.C05.W018": {
+   "correct_text": "Clipboard"
+  },
+  "SL_OL.ICT.G10.C05.W019": {
+   "correct_text": "Defragmentation"
+  },
+  "SL_OL.ICT.G10.C05.W020": {
+   "correct_text": "Disk partitioning"
+  },
+  "SL_OL.ICT.G10.C05.W021": {
+   "correct_text": "Formatting"
+  },
+  "SL_OL.ICT.G10.C05.W022": {
+   "correct_text": "Name and extension"
+  },
+  "SL_OL.ICT.G10.C05.W023": {
+   "correct_text": ".docx"
+  },
+  "SL_OL.ICT.G10.C05.W024": {
+   "correct_text": "The file extension"
+  },
+  "SL_OL.ICT.G10.C05.S001": {
+   "correct_text": "CPU activates BIOS → POST tests hardware → reads MBR (bootstrap loader) → OS loaded into RAM → OS takes control and shows the interface."
+  },
+  "SL_OL.ICT.G10.C05.S002": {
+   "correct_text": "Operating system, utility software and language translators."
+  },
+  "SL_OL.ICT.G10.C05.S003": {
+   "correct_text": "Managing the hardware and providing a user interface."
+  },
+  "SL_OL.ICT.G10.C05.S004": {
+   "correct_text": "Process, memory, device, file, security and network management."
+  },
+  "SL_OL.ICT.G10.C05.S005": {
+   "correct_text": "Proprietary: Windows, Mac OS. Open-source: Ubuntu, Android (or Hanthana Linux)."
+  },
+  "SL_OL.ICT.G10.C05.S006": {
+   "correct_text": "In a CLI you type commands (needs correct syntax); a GUI uses windows, icons and a mouse and is easier to use."
+  },
+  "SL_OL.ICT.G10.C05.S007": {
+   "correct_text": "Windows, Icons, Menus and Pointer."
+  },
+  "SL_OL.ICT.G10.C05.S008": {
+   "correct_text": "Partitioning divides one physical drive into logical drives; formatting prepares a drive so data can be saved. Both delete existing data."
+  },
+  "SL_OL.ICT.G10.C05.S009": {
+   "correct_text": "Linux leaves space between files (and can relocate them), so files stay in one piece — fragmentation seldom occurs."
+  },
+  "SL_OL.ICT.G10.C05.S010": {
+   "correct_text": ".exe = executable; .docx = Word; .xlsx = Excel; .pptx = PowerPoint."
+  }
+ }
+}
