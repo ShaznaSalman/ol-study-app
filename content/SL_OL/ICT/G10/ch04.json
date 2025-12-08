@@ -1,0 +1,2399 @@
+{
+ "chapter": {
+  "id": "SL_OL.ICT.G10.C04",
+  "curriculum": "SL_OL",
+  "subject": "ICT",
+  "grade": "G10",
+  "part": null,
+  "number": 4,
+  "title": "Logic Gates with Boolean Functions",
+  "strands": "ICT",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 4.1–4.7: logic circuits & gates; the basic gates AND, OR, NOT; combinational gates NAND & NOR; Boolean expressions and truth tables; designing circuits from expressions; integrated circuits; and practical uses. (A' means NOT A / complement.)",
+  "questions": [
+   {
+    "id": "SL_OL.ICT.G10.C04.Q001",
+    "kind": "mcq",
+    "topic": "Logic Gates — Basics",
+    "difficulty": 1,
+    "stem": "Circuits that make logical decisions using binary values are,",
+    "options": [
+     "logic circuits",
+     "analog circuits",
+     "power circuits",
+     "storage circuits"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q002",
+    "kind": "mcq",
+    "topic": "Logic Gates — Basics",
+    "difficulty": 1,
+    "stem": "The basic building blocks of a computer's digital circuits are,",
+    "options": [
+     "logic gates",
+     "resistors",
+     "wires",
+     "batteries"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q003",
+    "kind": "mcq",
+    "topic": "Logic Gates — Basics",
+    "difficulty": 1,
+    "stem": "The CPU is made up of a large number of,",
+    "options": [
+     "cables",
+     "monitors",
+     "speakers",
+     "logic gates"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q004",
+    "kind": "mcq",
+    "topic": "Logic Gates — Basics",
+    "difficulty": 1,
+    "stem": "A logic gate gives an output based on one or more,",
+    "options": [
+     "inputs",
+     "sounds",
+     "prints",
+     "colours"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q005",
+    "kind": "mcq",
+    "topic": "Logic Gates — Basics",
+    "difficulty": 1,
+    "stem": "The three BASIC logic gates are,",
+    "options": [
+     "OR, XOR, NOT",
+     "AND, NAND, NOR",
+     "AND, OR, NOT",
+     "NAND, NOR, XOR"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q006",
+    "kind": "mcq",
+    "topic": "Logic Gates — Basics",
+    "difficulty": 1,
+    "stem": "Logic gates are built internally using devices such as,",
+    "options": [
+     "magnets",
+     "speakers",
+     "transistors, diodes and resistors",
+     "motors"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q007",
+    "kind": "mcq",
+    "topic": "AND Gate",
+    "difficulty": 1,
+    "stem": "An AND gate gives output 1 only when,",
+    "options": [
+     "any input is 0",
+     "all inputs are 0",
+     "all inputs are 1",
+     "any input is 1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q008",
+    "kind": "mcq",
+    "topic": "AND Gate",
+    "difficulty": 1,
+    "stem": "The Boolean expression for an AND gate is,",
+    "options": [
+     "A ⊕ B",
+     "A . B",
+     "A'",
+     "A + B"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q009",
+    "kind": "mcq",
+    "topic": "AND Gate",
+    "difficulty": 1,
+    "stem": "For an AND gate, if A=1 and B=0, the output Q is,",
+    "options": [
+     "1",
+     "2",
+     "A",
+     "0"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q010",
+    "kind": "mcq",
+    "topic": "AND Gate",
+    "difficulty": 1,
+    "stem": "For an AND gate, if A=1 and B=1, the output Q is,",
+    "options": [
+     "0",
+     "1",
+     "2",
+     "undefined"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q011",
+    "kind": "mcq",
+    "topic": "AND Gate",
+    "difficulty": 1,
+    "stem": "If at least one input of an AND gate is 0, the output is,",
+    "options": [
+     "both",
+     "unknown",
+     "1",
+     "0"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q012",
+    "kind": "mcq",
+    "topic": "AND Gate",
+    "difficulty": 1,
+    "stem": "In an AND circuit, the switches are connected in,",
+    "options": [
+     "parallel",
+     "series",
+     "a ring",
+     "a star"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q013",
+    "kind": "mcq",
+    "topic": "OR Gate",
+    "difficulty": 1,
+    "stem": "An OR gate gives output 1 when,",
+    "options": [
+     "no input is 1",
+     "all inputs are 1 only",
+     "at least one input is 1",
+     "all inputs are 0"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q014",
+    "kind": "mcq",
+    "topic": "OR Gate",
+    "difficulty": 1,
+    "stem": "The Boolean expression for an OR gate is,",
+    "options": [
+     "A ⊕ B",
+     "A . B",
+     "A'",
+     "A + B"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q015",
+    "kind": "mcq",
+    "topic": "OR Gate",
+    "difficulty": 1,
+    "stem": "For an OR gate, if A=0 and B=0, the output Q is,",
+    "options": [
+     "1",
+     "A",
+     "2",
+     "0"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q016",
+    "kind": "mcq",
+    "topic": "OR Gate",
+    "difficulty": 1,
+    "stem": "For an OR gate, if A=1 and B=0, the output Q is,",
+    "options": [
+     "undefined",
+     "1",
+     "2",
+     "0"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q017",
+    "kind": "mcq",
+    "topic": "OR Gate",
+    "difficulty": 1,
+    "stem": "In an OR gate, the output is 0 only when,",
+    "options": [
+     "one input is 1",
+     "all inputs are 1",
+     "all inputs are 0",
+     "one input is 0"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q018",
+    "kind": "mcq",
+    "topic": "OR Gate",
+    "difficulty": 1,
+    "stem": "In an OR circuit, the switches are connected in,",
+    "options": [
+     "a ring",
+     "a star",
+     "series",
+     "parallel"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q019",
+    "kind": "mcq",
+    "topic": "OR Gate",
+    "difficulty": 1,
+    "stem": "In Boolean algebra, the '+' in A + B means,",
+    "options": [
+     "a positive sign",
+     "subtraction",
+     "the OR operation",
+     "addition of numbers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q020",
+    "kind": "mcq",
+    "topic": "NOT Gate",
+    "difficulty": 1,
+    "stem": "A NOT gate gives the ___ of its input.",
+    "options": [
+     "square",
+     "sum",
+     "complement (opposite)",
+     "product"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q021",
+    "kind": "mcq",
+    "topic": "NOT Gate",
+    "difficulty": 1,
+    "stem": "For a NOT gate, if the input A is 0, the output is,",
+    "options": [
+     "0",
+     "1",
+     "2",
+     "A"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q022",
+    "kind": "mcq",
+    "topic": "NOT Gate",
+    "difficulty": 1,
+    "stem": "For a NOT gate, if the input A is 1, the output is,",
+    "options": [
+     "A",
+     "0",
+     "2",
+     "1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q023",
+    "kind": "mcq",
+    "topic": "NOT Gate",
+    "difficulty": 1,
+    "stem": "How many inputs does a NOT gate have?",
+    "options": [
+     "one",
+     "two",
+     "three",
+     "four"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q024",
+    "kind": "mcq",
+    "topic": "NOT Gate",
+    "difficulty": 1,
+    "stem": "The Boolean expression for a NOT gate (A) is written,",
+    "options": [
+     "A + B",
+     "A ⊕ B",
+     "A' (NOT A)",
+     "A . B"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q025",
+    "kind": "mcq",
+    "topic": "NAND Gate",
+    "difficulty": 1,
+    "stem": "A NAND gate is the complement of which gate?",
+    "options": [
+     "AND",
+     "XOR",
+     "NOT",
+     "OR"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q026",
+    "kind": "mcq",
+    "topic": "NAND Gate",
+    "difficulty": 1,
+    "stem": "The Boolean expression for a NAND gate is,",
+    "options": [
+     "(A . B)'",
+     "A . B",
+     "A + B",
+     "(A + B)'"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q027",
+    "kind": "mcq",
+    "topic": "NAND Gate",
+    "difficulty": 1,
+    "stem": "A NAND gate gives output 0 only when,",
+    "options": [
+     "one input is 0",
+     "all inputs are 1",
+     "one input is 1",
+     "all inputs are 0"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q028",
+    "kind": "mcq",
+    "topic": "NAND Gate",
+    "difficulty": 1,
+    "stem": "For a NAND gate, if A=0 and B=0, the output is,",
+    "options": [
+     "1",
+     "0",
+     "A",
+     "2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q029",
+    "kind": "mcq",
+    "topic": "NAND Gate",
+    "difficulty": 1,
+    "stem": "A NAND gate is equivalent to an AND gate followed by a,",
+    "options": [
+     "NOT gate",
+     "OR gate",
+     "buffer",
+     "NOR gate"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q030",
+    "kind": "mcq",
+    "topic": "NOR Gate",
+    "difficulty": 1,
+    "stem": "A NOR gate is the complement of which gate?",
+    "options": [
+     "NAND",
+     "OR",
+     "AND",
+     "NOT"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q031",
+    "kind": "mcq",
+    "topic": "NOR Gate",
+    "difficulty": 1,
+    "stem": "The Boolean expression for a NOR gate is,",
+    "options": [
+     "A . B",
+     "A + B",
+     "(A . B)'",
+     "(A + B)'"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q032",
+    "kind": "mcq",
+    "topic": "NOR Gate",
+    "difficulty": 1,
+    "stem": "A NOR gate gives output 1 only when,",
+    "options": [
+     "one input is 1",
+     "all inputs are 0",
+     "all inputs are 1",
+     "one input is 0"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q033",
+    "kind": "mcq",
+    "topic": "NOR Gate",
+    "difficulty": 1,
+    "stem": "For a NOR gate, if A=1 and B=0, the output is,",
+    "options": [
+     "2",
+     "A",
+     "1",
+     "0"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q034",
+    "kind": "mcq",
+    "topic": "NOR Gate",
+    "difficulty": 1,
+    "stem": "A NOR gate is equivalent to an OR gate followed by a,",
+    "options": [
+     "NAND gate",
+     "AND gate",
+     "NOT gate",
+     "buffer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q035",
+    "kind": "mcq",
+    "topic": "Truth Tables",
+    "difficulty": 1,
+    "stem": "A logic gate with 2 inputs has how many rows in its truth table?",
+    "options": [
+     "4",
+     "2",
+     "6",
+     "8"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q036",
+    "kind": "mcq",
+    "topic": "Truth Tables",
+    "difficulty": 1,
+    "stem": "A logic gate with 3 inputs has how many rows in its truth table?",
+    "options": [
+     "8",
+     "9",
+     "6",
+     "4"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q037",
+    "kind": "mcq",
+    "topic": "Truth Tables",
+    "difficulty": 1,
+    "stem": "The number of rows in a truth table for n inputs is,",
+    "options": [
+     "n",
+     "n^2",
+     "2n",
+     "2^n"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q038",
+    "kind": "mcq",
+    "topic": "Truth Tables",
+    "difficulty": 1,
+    "stem": "A table listing all input combinations and their outputs is a,",
+    "options": [
+     "data table",
+     "time table",
+     "truth table",
+     "mark sheet"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q039",
+    "kind": "mcq",
+    "topic": "Gate Comparison",
+    "difficulty": 1,
+    "stem": "Which gate gives output 1 ONLY when both inputs are 1?",
+    "options": [
+     "NOR",
+     "NAND",
+     "AND",
+     "OR"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q040",
+    "kind": "mcq",
+    "topic": "Gate Comparison",
+    "difficulty": 1,
+    "stem": "Which gate gives output 1 when at least one input is 1?",
+    "options": [
+     "OR",
+     "NOR",
+     "NAND",
+     "AND"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q041",
+    "kind": "mcq",
+    "topic": "Gate Comparison",
+    "difficulty": 1,
+    "stem": "Which gate gives output 1 ONLY when both inputs are 0?",
+    "options": [
+     "NAND",
+     "AND",
+     "OR",
+     "NOR"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q042",
+    "kind": "mcq",
+    "topic": "Gate Comparison",
+    "difficulty": 1,
+    "stem": "Which gate gives output 0 ONLY when both inputs are 1?",
+    "options": [
+     "NOR",
+     "NAND",
+     "AND",
+     "OR"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q043",
+    "kind": "mcq",
+    "topic": "Gate Comparison",
+    "difficulty": 1,
+    "stem": "Which gate simply reverses its single input?",
+    "options": [
+     "OR",
+     "NOT",
+     "AND",
+     "NAND"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q044",
+    "kind": "mcq",
+    "topic": "Boolean Expressions",
+    "difficulty": 1,
+    "stem": "In Boolean algebra, AND is shown by the symbol,",
+    "options": [
+     " ' ",
+     ".",
+     "⊕",
+     "+"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q045",
+    "kind": "mcq",
+    "topic": "Boolean Expressions",
+    "difficulty": 1,
+    "stem": "In Boolean algebra, OR is shown by the symbol,",
+    "options": [
+     "⊕",
+     "+",
+     ".",
+     "'"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q046",
+    "kind": "mcq",
+    "topic": "Boolean Expressions",
+    "difficulty": 1,
+    "stem": "In Boolean algebra, NOT (complement) is shown by a,",
+    "options": [
+     "dot",
+     "plus",
+     "comma",
+     "bar / prime (')"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q047",
+    "kind": "mcq",
+    "topic": "Boolean Expressions",
+    "difficulty": 1,
+    "stem": "The Boolean expression Q = A.B.C represents a 3-input ___ gate.",
+    "options": [
+     "NOT",
+     "OR",
+     "NOR",
+     "AND"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q048",
+    "kind": "mcq",
+    "topic": "Boolean Expressions",
+    "difficulty": 1,
+    "stem": "The Boolean expression Q = A+B+C represents a 3-input ___ gate.",
+    "options": [
+     "OR",
+     "AND",
+     "NOT",
+     "NAND"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q049",
+    "kind": "mcq",
+    "topic": "ICs & Applications",
+    "difficulty": 1,
+    "stem": "A circuit designed for a function with transistors, resistors and diodes packed small is a(n),",
+    "options": [
+     "CPU socket",
+     "integrated circuit (IC)",
+     "logic gate",
+     "motherboard"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q050",
+    "kind": "mcq",
+    "topic": "ICs & Applications",
+    "difficulty": 1,
+    "stem": "A microprocessor is made of a large number of,",
+    "options": [
+     "monitors",
+     "integrated circuits with logic gates",
+     "speakers",
+     "batteries"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q051",
+    "kind": "mcq",
+    "topic": "ICs & Applications",
+    "difficulty": 1,
+    "stem": "A home burglar alarm that triggers when ANY door/window opens uses mainly ___ gates.",
+    "options": [
+     "OR",
+     "NAND",
+     "NOT",
+     "AND"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q052",
+    "kind": "mcq",
+    "topic": "ICs & Applications",
+    "difficulty": 1,
+    "stem": "Devices such as washing machines, microwaves and digital clocks work using,",
+    "options": [
+     "magnets",
+     "logic gates",
+     "no electronics",
+     "analog dials only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q053",
+    "kind": "mcq",
+    "topic": "Truth-Table Reasoning",
+    "difficulty": 1,
+    "stem": "AND gate: A=0, B=1 → Q = ?",
+    "options": [
+     "2",
+     "1",
+     "0",
+     "A"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q054",
+    "kind": "mcq",
+    "topic": "Truth-Table Reasoning",
+    "difficulty": 1,
+    "stem": "OR gate: A=1, B=1 → Q = ?",
+    "options": [
+     "1",
+     "0",
+     "2",
+     "A"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q055",
+    "kind": "mcq",
+    "topic": "Truth-Table Reasoning",
+    "difficulty": 1,
+    "stem": "NAND gate: A=1, B=1 → Q = ?",
+    "options": [
+     "0",
+     "2",
+     "A",
+     "1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q056",
+    "kind": "mcq",
+    "topic": "Truth-Table Reasoning",
+    "difficulty": 1,
+    "stem": "NAND gate: A=1, B=0 → Q = ?",
+    "options": [
+     "2",
+     "1",
+     "0",
+     "A"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q057",
+    "kind": "mcq",
+    "topic": "Truth-Table Reasoning",
+    "difficulty": 1,
+    "stem": "NOR gate: A=0, B=0 → Q = ?",
+    "options": [
+     "1",
+     "A",
+     "2",
+     "0"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q058",
+    "kind": "mcq",
+    "topic": "Truth-Table Reasoning",
+    "difficulty": 1,
+    "stem": "NOR gate: A=1, B=1 → Q = ?",
+    "options": [
+     "0",
+     "2",
+     "A",
+     "1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q059",
+    "kind": "mcq",
+    "topic": "Truth-Table Reasoning",
+    "difficulty": 1,
+    "stem": "NOT gate: A=1 → Q = ?",
+    "options": [
+     "2",
+     "A",
+     "0",
+     "1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q060",
+    "kind": "mcq",
+    "topic": "Truth-Table Reasoning",
+    "difficulty": 1,
+    "stem": "For a 3-input AND gate, A=1, B=1, C=0 → Q = ?",
+    "options": [
+     "2",
+     "0",
+     "1",
+     "3"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q061",
+    "kind": "mcq",
+    "topic": "Truth-Table Reasoning",
+    "difficulty": 1,
+    "stem": "For a 3-input OR gate, A=0, B=0, C=1 → Q = ?",
+    "options": [
+     "2",
+     "3",
+     "0",
+     "1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q062",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "An AND gate followed by a NOT gate behaves like a,",
+    "options": [
+     "NOR gate",
+     "NOT gate",
+     "OR gate",
+     "NAND gate"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q063",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "An OR gate followed by a NOT gate behaves like a,",
+    "options": [
+     "AND gate",
+     "NOT gate",
+     "NOR gate",
+     "NAND gate"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q064",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "How many basic logic gates are there?",
+    "options": [
+     "three",
+     "two",
+     "four",
+     "five"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q065",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Logic gate inputs and outputs can only be,",
+    "options": [
+     "any number",
+     "0 to 9",
+     "0 or 1",
+     "A to F"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q066",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which gate's output is the exact OPPOSITE of the AND gate's output?",
+    "options": [
+     "NAND",
+     "NOR",
+     "NOT",
+     "OR"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q067",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which gate's output is the exact OPPOSITE of the OR gate's output?",
+    "options": [
+     "AND",
+     "NOT",
+     "NAND",
+     "NOR"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q068",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "A 2-input truth table has 4 rows because,",
+    "options": [
+     "there are 2 gates",
+     "it is a rule",
+     "2^2 = 4 input combinations",
+     "of 2 outputs"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q069",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "If Q = A.(A+B)+B has inputs A and B, its truth table has,",
+    "options": [
+     "6 rows",
+     "4 rows",
+     "2 rows",
+     "8 rows"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q070",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The output of a logic gate depends only on its,",
+    "options": [
+     "colour",
+     "present inputs",
+     "age",
+     "temperature"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q071",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The complement of 1 is,",
+    "options": [
+     "0",
+     "A",
+     "2",
+     "1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q072",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The complement of 0 is,",
+    "options": [
+     "2",
+     "1",
+     "0",
+     "A"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q073",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which gates are called COMBINATIONAL (built from basic gates)?",
+    "options": [
+     "AND and NOT",
+     "AND and OR",
+     "NAND and NOR",
+     "OR and NOT"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q074",
+    "kind": "mcq",
+    "topic": "More Gate Outputs",
+    "difficulty": 1,
+    "stem": "AND gate: A=0, B=0 → Q = ?",
+    "options": [
+     "2",
+     "1",
+     "0",
+     "A"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q075",
+    "kind": "mcq",
+    "topic": "More Gate Outputs",
+    "difficulty": 1,
+    "stem": "OR gate: A=0, B=1 → Q = ?",
+    "options": [
+     "0",
+     "1",
+     "2",
+     "A"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q076",
+    "kind": "mcq",
+    "topic": "More Gate Outputs",
+    "difficulty": 1,
+    "stem": "NAND gate: A=0, B=1 → Q = ?",
+    "options": [
+     "0",
+     "A",
+     "2",
+     "1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q077",
+    "kind": "mcq",
+    "topic": "More Gate Outputs",
+    "difficulty": 1,
+    "stem": "NOR gate: A=0, B=1 → Q = ?",
+    "options": [
+     "1",
+     "2",
+     "A",
+     "0"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q078",
+    "kind": "mcq",
+    "topic": "More Gate Outputs",
+    "difficulty": 1,
+    "stem": "NOT gate: A=0 → Q = ?",
+    "options": [
+     "A",
+     "0",
+     "2",
+     "1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q079",
+    "kind": "mcq",
+    "topic": "More Gate Outputs",
+    "difficulty": 1,
+    "stem": "3-input AND gate: A=1, B=1, C=1 → Q = ?",
+    "options": [
+     "2",
+     "1",
+     "0",
+     "3"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q080",
+    "kind": "mcq",
+    "topic": "More Gate Outputs",
+    "difficulty": 1,
+    "stem": "3-input OR gate: A=0, B=0, C=0 → Q = ?",
+    "options": [
+     "3",
+     "2",
+     "1",
+     "0"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q081",
+    "kind": "mcq",
+    "topic": "More Gate Outputs",
+    "difficulty": 1,
+    "stem": "3-input NOR gate: A=0, B=0, C=0 → Q = ?",
+    "options": [
+     "2",
+     "1",
+     "3",
+     "0"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q082",
+    "kind": "mcq",
+    "topic": "More Gate Identification",
+    "difficulty": 1,
+    "stem": "A gate whose output is 1 for inputs 00 but 0 for 11 could be a,",
+    "options": [
+     "AND",
+     "NAND",
+     "NOT",
+     "OR"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q083",
+    "kind": "mcq",
+    "topic": "More Gate Identification",
+    "difficulty": 1,
+    "stem": "A gate whose output is 1 only for input 00 is a,",
+    "options": [
+     "NAND",
+     "AND",
+     "OR",
+     "NOR"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q084",
+    "kind": "mcq",
+    "topic": "More Gate Identification",
+    "difficulty": 1,
+    "stem": "A gate whose output is 0 only for input 00 is a(n),",
+    "options": [
+     "OR",
+     "NOR",
+     "NAND",
+     "AND"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q085",
+    "kind": "mcq",
+    "topic": "More Gate Identification",
+    "difficulty": 1,
+    "stem": "A gate whose output is 1 only for input 11 is a(n),",
+    "options": [
+     "NAND",
+     "NOR",
+     "OR",
+     "AND"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q086",
+    "kind": "mcq",
+    "topic": "More Gate Identification",
+    "difficulty": 1,
+    "stem": "Which gate always gives the opposite output to a NAND gate?",
+    "options": [
+     "NOR",
+     "OR",
+     "NOT",
+     "AND"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q087",
+    "kind": "mcq",
+    "topic": "More Gate Identification",
+    "difficulty": 1,
+    "stem": "Which gate always gives the opposite output to a NOR gate?",
+    "options": [
+     "AND",
+     "OR",
+     "NAND",
+     "NOT"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q088",
+    "kind": "mcq",
+    "topic": "More Boolean & Circuits",
+    "difficulty": 1,
+    "stem": "The expression Q = (A.B)' is read as,",
+    "options": [
+     "A AND B",
+     "NOT A",
+     "NOT (A AND B)",
+     "A OR B"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q089",
+    "kind": "mcq",
+    "topic": "More Boolean & Circuits",
+    "difficulty": 1,
+    "stem": "The expression Q = (A+B)' is read as,",
+    "options": [
+     "A OR B",
+     "NOT (A OR B)",
+     "NOT A",
+     "A AND B"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q090",
+    "kind": "mcq",
+    "topic": "More Boolean & Circuits",
+    "difficulty": 1,
+    "stem": "To build a circuit from a Boolean expression, you connect the required,",
+    "options": [
+     "resistors only",
+     "switches only",
+     "logic gates",
+     "batteries"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q091",
+    "kind": "mcq",
+    "topic": "More Boolean & Circuits",
+    "difficulty": 1,
+    "stem": "In Q = A.(A+B), the part (A+B) is produced by a(n) ___ gate.",
+    "options": [
+     "OR",
+     "AND",
+     "NOT",
+     "NAND"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q092",
+    "kind": "mcq",
+    "topic": "More Boolean & Circuits",
+    "difficulty": 1,
+    "stem": "In Q = A.(A+B), the final dot (.) is produced by a(n) ___ gate.",
+    "options": [
+     "NOT",
+     "OR",
+     "NOR",
+     "AND"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q093",
+    "kind": "mcq",
+    "topic": "More Boolean & Circuits",
+    "difficulty": 1,
+    "stem": "A 4-input logic gate has how many truth-table rows?",
+    "options": [
+     "4",
+     "32",
+     "8",
+     "16"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q094",
+    "kind": "mcq",
+    "topic": "More Boolean & Circuits",
+    "difficulty": 1,
+    "stem": "Software such as MM Logic (Multimedia Logic) is used to,",
+    "options": [
+     "draw and test logic circuits",
+     "type documents",
+     "play music",
+     "edit photos"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q095",
+    "kind": "mcq",
+    "topic": "More Applications & Review",
+    "difficulty": 1,
+    "stem": "Logic gate inputs come from devices such as ___ in an alarm system.",
+    "options": [
+     "speakers",
+     "printers",
+     "monitors",
+     "sensors"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q096",
+    "kind": "mcq",
+    "topic": "More Applications & Review",
+    "difficulty": 1,
+    "stem": "In an alarm, an open door is represented by input ___ and a closed door by ___.",
+    "options": [
+     "1 and 0",
+     "0 and 1",
+     "1 and 1",
+     "0 and 0"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q097",
+    "kind": "mcq",
+    "topic": "More Applications & Review",
+    "difficulty": 1,
+    "stem": "A 14-pin IC can contain several,",
+    "options": [
+     "batteries",
+     "logic gates",
+     "hard disks",
+     "monitors"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q098",
+    "kind": "mcq",
+    "topic": "More Applications & Review",
+    "difficulty": 1,
+    "stem": "The output of every logic gate is either,",
+    "options": [
+     "yes or maybe",
+     "A or B",
+     "high or low number",
+     "0 or 1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q099",
+    "kind": "mcq",
+    "topic": "More Applications & Review",
+    "difficulty": 1,
+    "stem": "Which statement about a NOT gate is TRUE?",
+    "options": [
+     "it needs three inputs",
+     "it has two inputs",
+     "it adds inputs",
+     "it inverts a single input"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.Q100",
+    "kind": "mcq",
+    "topic": "More Applications & Review",
+    "difficulty": 1,
+    "stem": "A combinational gate is made by connecting,",
+    "options": [
+     "only resistors",
+     "only switches",
+     "basic gates together",
+     "only batteries"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.W001",
+    "kind": "one_word",
+    "topic": "Gates",
+    "difficulty": 1,
+    "stem": "Circuit that makes logical decisions using binary.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.W002",
+    "kind": "one_word",
+    "topic": "Gates",
+    "difficulty": 1,
+    "stem": "The three basic logic gates.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.W003",
+    "kind": "one_word",
+    "topic": "Gates",
+    "difficulty": 1,
+    "stem": "Gate giving 1 only when all inputs are 1.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.W004",
+    "kind": "one_word",
+    "topic": "Gates",
+    "difficulty": 1,
+    "stem": "Gate giving 1 when at least one input is 1.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.W005",
+    "kind": "one_word",
+    "topic": "Gates",
+    "difficulty": 1,
+    "stem": "Gate that outputs the complement of its input.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.W006",
+    "kind": "one_word",
+    "topic": "Gates",
+    "difficulty": 1,
+    "stem": "Gate = NOT of AND.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.W007",
+    "kind": "one_word",
+    "topic": "Gates",
+    "difficulty": 1,
+    "stem": "Gate = NOT of OR.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.W008",
+    "kind": "one_word",
+    "topic": "Boolean",
+    "difficulty": 1,
+    "stem": "Boolean symbol for AND.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.W009",
+    "kind": "one_word",
+    "topic": "Boolean",
+    "difficulty": 1,
+    "stem": "Boolean symbol for OR.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.W010",
+    "kind": "one_word",
+    "topic": "Boolean",
+    "difficulty": 1,
+    "stem": "Boolean notation for NOT A.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.W011",
+    "kind": "one_word",
+    "topic": "Boolean",
+    "difficulty": 1,
+    "stem": "Boolean expression for a NAND gate.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.W012",
+    "kind": "one_word",
+    "topic": "Boolean",
+    "difficulty": 1,
+    "stem": "Boolean expression for a NOR gate.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.W013",
+    "kind": "one_word",
+    "topic": "Truth Tables & ICs",
+    "difficulty": 1,
+    "stem": "Table of all input combinations and outputs.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.W014",
+    "kind": "one_word",
+    "topic": "Truth Tables & ICs",
+    "difficulty": 1,
+    "stem": "Number of rows for a 2-input gate.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.W015",
+    "kind": "one_word",
+    "topic": "Truth Tables & ICs",
+    "difficulty": 1,
+    "stem": "Number of rows for a 3-input gate.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.W016",
+    "kind": "one_word",
+    "topic": "Truth Tables & ICs",
+    "difficulty": 1,
+    "stem": "Small packaged circuit of transistors, resistors & diodes.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.W017",
+    "kind": "one_word",
+    "topic": "Truth Tables & ICs",
+    "difficulty": 1,
+    "stem": "Gate type used in a simple burglar alarm.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.S001",
+    "kind": "structured",
+    "topic": "Complete the Truth Table",
+    "difficulty": 2,
+    "section_title": "Truth Tables & Structured",
+    "stem": "Give the output Q for an AND gate for AB = 00, 01, 10, 11.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.S002",
+    "kind": "structured",
+    "topic": "Complete the Truth Table",
+    "difficulty": 2,
+    "section_title": "Truth Tables & Structured",
+    "stem": "Give the output Q for an OR gate for AB = 00, 01, 10, 11.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.S003",
+    "kind": "structured",
+    "topic": "Complete the Truth Table",
+    "difficulty": 2,
+    "section_title": "Truth Tables & Structured",
+    "stem": "Give the output Q for a NAND gate for AB = 00, 01, 10, 11.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.S004",
+    "kind": "structured",
+    "topic": "Complete the Truth Table",
+    "difficulty": 2,
+    "section_title": "Truth Tables & Structured",
+    "stem": "Give the output Q for a NOR gate for AB = 00, 01, 10, 11.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.S005",
+    "kind": "structured",
+    "topic": "Complete the Truth Table",
+    "difficulty": 2,
+    "section_title": "Truth Tables & Structured",
+    "stem": "Give the output Q for a NOT gate for A = 0 and A = 1.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.S006",
+    "kind": "structured",
+    "topic": "Boolean Expressions",
+    "difficulty": 2,
+    "section_title": "Truth Tables & Structured",
+    "stem": "Write the Boolean expression for a 3-input AND gate and a 3-input OR gate.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.S007",
+    "kind": "structured",
+    "topic": "Boolean Expressions",
+    "difficulty": 2,
+    "section_title": "Truth Tables & Structured",
+    "stem": "How many rows will the truth table of Q = A.(A+B)+B have, and why?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.S008",
+    "kind": "structured",
+    "topic": "Reasoning",
+    "difficulty": 2,
+    "section_title": "Truth Tables & Structured",
+    "stem": "Explain why a NAND gate equals an AND gate plus a NOT gate.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.S009",
+    "kind": "structured",
+    "topic": "Reasoning",
+    "difficulty": 2,
+    "section_title": "Truth Tables & Structured",
+    "stem": "In a burglar alarm using OR gates, when is there NO alarm?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C04.S010",
+    "kind": "structured",
+    "topic": "Reasoning",
+    "difficulty": 2,
+    "section_title": "Truth Tables & Structured",
+    "stem": "State the number of input combinations (rows) for 2 and 3 inputs.",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "**Logic gates** make decisions using binary (0/1). The CPU is built from millions of them. Each gate has a symbol, a Boolean expression and a truth table. (A' = NOT A.)",
+   "sections": [
+    {
+     "heading": "1. Logic Gates",
+     "points": [
+      "A **logic gate** gives a 0/1 **output** from one or more 0/1 **inputs**.",
+      "Built from **transistors, diodes & resistors**; the **CPU** is a huge collection of gates.",
+      "Two kinds: **basic** (AND, OR, NOT) and **combinational** (NAND, NOR …)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "2. Basic Gates",
+     "points": [
+      "**AND** (Q = A.B): output **1 only when ALL inputs are 1** (series switches).",
+      "**OR** (Q = A+B): output **1 when AT LEAST ONE input is 1** (parallel switches).",
+      "**NOT** (Q = A'): gives the **complement** — 0→1, 1→0 (one input)."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/ICT/G10/ch04/ic4_gates.png",
+       "caption": "Logic gate symbols & truth tables"
+      }
+     ]
+    },
+    {
+     "heading": "3. Combinational Gates",
+     "points": [
+      "**NAND** (Q = (A.B)') = NOT of AND: output **0 only when all inputs are 1**.",
+      "**NOR** (Q = (A+B)') = NOT of OR: output **1 only when all inputs are 0**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "4. Truth Tables",
+     "points": [
+      "A **truth table** lists every input combination and its output.",
+      "Number of rows = **2^n** (n = number of inputs): 2 inputs → **4 rows**, 3 inputs → **8 rows**.",
+      "Boolean symbols: **. = AND**, **+ = OR**, **' (bar) = NOT**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "5. Circuits & Applications",
+     "points": [
+      "A **Boolean expression** (e.g. Q = A.(A+B)+B) can be built as a **circuit** of connected gates.",
+      "**Integrated Circuits (ICs)** pack many gates (transistors, resistors, diodes) into a small chip; a **microprocessor** is made of ICs.",
+      "Everyday uses: washing machines, microwaves, digital clocks; a **burglar alarm** using **OR gates** triggers when any door/window opens."
+     ],
+     "equations": [],
+     "images": []
+    }
+   ]
+  },
+  "activities": [],
+  "practical": {
+   "intro": "Practise completing truth tables, writing Boolean expressions and working out circuit outputs. Remember: A' means NOT A (complement).",
+   "sections": [
+    {
+     "heading": "1. Truth Tables of the Basic Gates",
+     "method": [
+      "AND (Q=A.B): output 1 only when BOTH inputs are 1.",
+      "OR (Q=A+B): output 1 when AT LEAST ONE input is 1.",
+      "NOT (Q=A'): output is the opposite of the input."
+     ],
+     "worked": [
+      {
+       "problem": "Complete the AND truth table.",
+       "steps": [
+        "A B | Q",
+        "0 0 | ?   → 0",
+        "0 1 | ?   → 0",
+        "1 0 | ?   → 0",
+        "1 1 | ?   → 1"
+       ],
+       "answer": "Q = 0, 0, 0, 1"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Complete the OR truth table for AB = 00, 01, 10, 11.",
+       "answer": "0, 1, 1, 1"
+      },
+      {
+       "problem": "Complete the NOT truth table for A = 0, 1.",
+       "answer": "1, 0"
+      },
+      {
+       "problem": "For an AND gate, what is Q when A=1, B=0?",
+       "answer": "0"
+      },
+      {
+       "problem": "For an OR gate, what is Q when A=0, B=0?",
+       "answer": "0"
+      }
+     ]
+    },
+    {
+     "heading": "2. Truth Tables of NAND and NOR",
+     "method": [
+      "NAND = NOT(AND): invert the AND output → output 0 only when all inputs are 1.",
+      "NOR = NOT(OR): invert the OR output → output 1 only when all inputs are 0."
+     ],
+     "worked": [
+      {
+       "problem": "Complete the NAND truth table.",
+       "steps": [
+        "A B | A.B | Q=(A.B)'",
+        "0 0 |  0  |  1",
+        "0 1 |  0  |  1",
+        "1 0 |  0  |  1",
+        "1 1 |  1  |  0"
+       ],
+       "answer": "Q = 1, 1, 1, 0"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Complete the NOR truth table for AB = 00, 01, 10, 11.",
+       "answer": "1, 0, 0, 0"
+      },
+      {
+       "problem": "For a NAND gate, what is Q when A=1, B=1?",
+       "answer": "0"
+      },
+      {
+       "problem": "For a NOR gate, what is Q when A=0, B=0?",
+       "answer": "1"
+      },
+      {
+       "problem": "Which gate gives 1 only for input 00?",
+       "answer": "NOR"
+      }
+     ]
+    },
+    {
+     "heading": "3. Three-Input Gates",
+     "method": [
+      "A gate with 3 inputs (A, B, C) has 2^3 = 8 rows in its truth table.",
+      "For a 3-input AND: Q=A.B.C (1 only when all are 1). For a 3-input OR: Q=A+B+C (1 if any is 1)."
+     ],
+     "worked": [
+      {
+       "problem": "3-input AND: find Q for A=1, B=1, C=0.",
+       "steps": [
+        "Q = A.B.C = 1.1.0",
+        "any 0 makes the AND output 0"
+       ],
+       "answer": "0"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "3-input AND: Q for A=1, B=1, C=1?",
+       "answer": "1"
+      },
+      {
+       "problem": "3-input OR: Q for A=0, B=0, C=0?",
+       "answer": "0"
+      },
+      {
+       "problem": "3-input OR: Q for A=0, B=1, C=0?",
+       "answer": "1"
+      },
+      {
+       "problem": "How many rows are in a 3-input truth table?",
+       "answer": "8 (2^3)"
+      }
+     ]
+    },
+    {
+     "heading": "4. Writing Boolean Expressions",
+     "method": [
+      "AND → dot (.)   OR → plus (+)   NOT → prime (') or overbar.",
+      "Build up the expression following the circuit from inputs to output."
+     ],
+     "worked": [
+      {
+       "problem": "Write the expression for: A and B go to an OR gate, then that result and A go to an AND gate.",
+       "steps": [
+        "OR gives (A+B)",
+        "AND of A and (A+B) gives A.(A+B)"
+       ],
+       "answer": "Q = A.(A+B)"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Write the expression for a 3-input AND gate.",
+       "answer": "Q = A.B.C"
+      },
+      {
+       "problem": "Write the expression for a NAND gate.",
+       "answer": "Q = (A.B)'"
+      },
+      {
+       "problem": "Write the expression for a NOR gate.",
+       "answer": "Q = (A+B)'"
+      },
+      {
+       "problem": "Write the expression for a NOT gate with input A.",
+       "answer": "Q = A'"
+      }
+     ]
+    },
+    {
+     "heading": "5. Working Out Circuit Outputs",
+     "method": [
+      "Substitute the input values and evaluate each gate in order."
+     ],
+     "worked": [
+      {
+       "problem": "Find Q = A.(A+B) when A=1, B=0.",
+       "steps": [
+        "A+B = 1+0 = 1",
+        "Q = A.(A+B) = 1.1"
+       ],
+       "answer": "1"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Find Q = A.(A+B) when A=0, B=1.",
+       "answer": "0"
+      },
+      {
+       "problem": "Find Q = A+(A.B) when A=1, B=0.",
+       "answer": "1"
+      },
+      {
+       "problem": "Find Q = (A+B)' when A=0, B=0.",
+       "answer": "1"
+      },
+      {
+       "problem": "Find Q = (A.B)' when A=1, B=1.",
+       "answer": "0"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "answer_keys": {
+  "SL_OL.ICT.G10.C04.Q001": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q002": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q003": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q004": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q005": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q006": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q007": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q008": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q009": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q010": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q011": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q012": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q013": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q014": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q015": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q016": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q017": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q018": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q019": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q020": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q021": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q022": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q023": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q024": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q025": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q026": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q027": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q028": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q029": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q030": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q031": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q032": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q033": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q034": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q035": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q036": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q037": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q038": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q039": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q040": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q041": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q042": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q043": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q044": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q045": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q046": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q047": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q048": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q049": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q050": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q051": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q052": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q053": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q054": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q055": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q056": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q057": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q058": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q059": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q060": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q061": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q062": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q063": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q064": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q065": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q066": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q067": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q068": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q069": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q070": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q071": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q072": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q073": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q074": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q075": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q076": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q077": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q078": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q079": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q080": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q081": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q082": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q083": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q084": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q085": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q086": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q087": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q088": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q089": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q090": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q091": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q092": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q093": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q094": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q095": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q096": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q097": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q098": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q099": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.Q100": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C04.W001": {
+   "correct_text": "Logic gate (logic circuit)"
+  },
+  "SL_OL.ICT.G10.C04.W002": {
+   "correct_text": "AND, OR, NOT"
+  },
+  "SL_OL.ICT.G10.C04.W003": {
+   "correct_text": "AND gate"
+  },
+  "SL_OL.ICT.G10.C04.W004": {
+   "correct_text": "OR gate"
+  },
+  "SL_OL.ICT.G10.C04.W005": {
+   "correct_text": "NOT gate"
+  },
+  "SL_OL.ICT.G10.C04.W006": {
+   "correct_text": "NAND gate"
+  },
+  "SL_OL.ICT.G10.C04.W007": {
+   "correct_text": "NOR gate"
+  },
+  "SL_OL.ICT.G10.C04.W008": {
+   "correct_text": "A . B (dot)"
+  },
+  "SL_OL.ICT.G10.C04.W009": {
+   "correct_text": "A + B (plus)"
+  },
+  "SL_OL.ICT.G10.C04.W010": {
+   "correct_text": "A' (A-bar / complement)"
+  },
+  "SL_OL.ICT.G10.C04.W011": {
+   "correct_text": "(A . B)'"
+  },
+  "SL_OL.ICT.G10.C04.W012": {
+   "correct_text": "(A + B)'"
+  },
+  "SL_OL.ICT.G10.C04.W013": {
+   "correct_text": "Truth table"
+  },
+  "SL_OL.ICT.G10.C04.W014": {
+   "correct_text": "4 (2^2)"
+  },
+  "SL_OL.ICT.G10.C04.W015": {
+   "correct_text": "8 (2^3)"
+  },
+  "SL_OL.ICT.G10.C04.W016": {
+   "correct_text": "Integrated Circuit (IC)"
+  },
+  "SL_OL.ICT.G10.C04.W017": {
+   "correct_text": "OR gate"
+  },
+  "SL_OL.ICT.G10.C04.S001": {
+   "correct_text": "0, 0, 0, 1"
+  },
+  "SL_OL.ICT.G10.C04.S002": {
+   "correct_text": "0, 1, 1, 1"
+  },
+  "SL_OL.ICT.G10.C04.S003": {
+   "correct_text": "1, 1, 1, 0"
+  },
+  "SL_OL.ICT.G10.C04.S004": {
+   "correct_text": "1, 0, 0, 0"
+  },
+  "SL_OL.ICT.G10.C04.S005": {
+   "correct_text": "1 and 0"
+  },
+  "SL_OL.ICT.G10.C04.S006": {
+   "correct_text": "AND: Q = A.B.C ; OR: Q = A+B+C"
+  },
+  "SL_OL.ICT.G10.C04.S007": {
+   "correct_text": "4 rows — there are 2 inputs (A, B), so 2^2 = 4 combinations."
+  },
+  "SL_OL.ICT.G10.C04.S008": {
+   "correct_text": "NAND = NOT(AND): you take the AND output and invert it, so its outputs are the complement of the AND gate's."
+  },
+  "SL_OL.ICT.G10.C04.S009": {
+   "correct_text": "Only when ALL inputs are 0 (all doors and windows closed)."
+  },
+  "SL_OL.ICT.G10.C04.S010": {
+   "correct_text": "2 inputs → 4 rows (2^2); 3 inputs → 8 rows (2^3)."
+  }
+ }
+}

@@ -1,0 +1,2589 @@
+{
+ "chapter": {
+  "id": "SL_OL.ICT.G10.C03",
+  "curriculum": "SL_OL",
+  "subject": "ICT",
+  "grade": "G10",
+  "part": null,
+  "number": 3,
+  "title": "Data Representation Methods",
+  "strands": "ICT",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 3.1–3.7: number systems (binary, octal, decimal, hexadecimal); positional / weighting factors; MSD/LSD & MSB/LSB; number-base conversions; data storage units; and coding systems (BCD, ASCII, EBCDIC, Unicode).",
+  "questions": [
+   {
+    "id": "SL_OL.ICT.G10.C03.Q001",
+    "kind": "mcq",
+    "topic": "Number Systems",
+    "difficulty": 1,
+    "stem": "The number system the computer uses internally is the,",
+    "options": [
+     "decimal system",
+     "hexadecimal system",
+     "octal system",
+     "binary system"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q002",
+    "kind": "mcq",
+    "topic": "Number Systems",
+    "difficulty": 1,
+    "stem": "The base (radix) of the binary number system is,",
+    "options": [
+     "10",
+     "8",
+     "16",
+     "2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q003",
+    "kind": "mcq",
+    "topic": "Number Systems",
+    "difficulty": 1,
+    "stem": "The base of the octal number system is,",
+    "options": [
+     "8",
+     "2",
+     "10",
+     "16"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q004",
+    "kind": "mcq",
+    "topic": "Number Systems",
+    "difficulty": 1,
+    "stem": "The base of the decimal number system is,",
+    "options": [
+     "10",
+     "8",
+     "16",
+     "2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q005",
+    "kind": "mcq",
+    "topic": "Number Systems",
+    "difficulty": 1,
+    "stem": "The base of the hexadecimal number system is,",
+    "options": [
+     "16",
+     "8",
+     "10",
+     "2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q006",
+    "kind": "mcq",
+    "topic": "Number Systems",
+    "difficulty": 1,
+    "stem": "The digits used in the binary system are,",
+    "options": [
+     "0–7",
+     "0 and 1",
+     "0–9",
+     "0–F"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q007",
+    "kind": "mcq",
+    "topic": "Number Systems",
+    "difficulty": 1,
+    "stem": "The digits used in the octal system are,",
+    "options": [
+     "0–7",
+     "0 and 1",
+     "0–9",
+     "0–F"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q008",
+    "kind": "mcq",
+    "topic": "Number Systems",
+    "difficulty": 1,
+    "stem": "In hexadecimal, the digits used are 0–9 and,",
+    "options": [
+     "10–15",
+     "X–Z",
+     "a–f",
+     "A–F"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q009",
+    "kind": "mcq",
+    "topic": "Number Systems",
+    "difficulty": 1,
+    "stem": "In hexadecimal, the letter A represents the decimal value,",
+    "options": [
+     "1",
+     "11",
+     "10",
+     "15"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q010",
+    "kind": "mcq",
+    "topic": "Number Systems",
+    "difficulty": 1,
+    "stem": "In hexadecimal, the letter F represents the decimal value,",
+    "options": [
+     "15",
+     "6",
+     "14",
+     "16"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q011",
+    "kind": "mcq",
+    "topic": "Binary in Computers",
+    "difficulty": 1,
+    "stem": "In a computer circuit, the digit 1 represents,",
+    "options": [
+     "no signal",
+     "an error",
+     "the ON / high voltage state",
+     "the OFF / low voltage state"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q012",
+    "kind": "mcq",
+    "topic": "Binary in Computers",
+    "difficulty": 1,
+    "stem": "The digit 0 in a circuit represents,",
+    "options": [
+     "the OFF / low voltage state",
+     "both states",
+     "the ON / high voltage state",
+     "a letter"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q013",
+    "kind": "mcq",
+    "topic": "Binary in Computers",
+    "difficulty": 1,
+    "stem": "Computer colours use RGB values that range from,",
+    "options": [
+     "0 to 255",
+     "0 to 1",
+     "0 to 9",
+     "0 to 16"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q014",
+    "kind": "mcq",
+    "topic": "Positional Value",
+    "difficulty": 1,
+    "stem": "The value of a digit depends on its ___ within the number.",
+    "options": [
+     "position",
+     "size",
+     "base only",
+     "colour"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q015",
+    "kind": "mcq",
+    "topic": "Positional Value",
+    "difficulty": 1,
+    "stem": "The positional values (1, 10, 100 …) are called the ___ of a number system.",
+    "options": [
+     "weighting factors",
+     "bases",
+     "bits",
+     "digits"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q016",
+    "kind": "mcq",
+    "topic": "Positional Value",
+    "difficulty": 1,
+    "stem": "In the binary number, the weighting factor of the 4th position from the right is,",
+    "options": [
+     "2^2",
+     "2^1",
+     "2^3",
+     "2^4"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q017",
+    "kind": "mcq",
+    "topic": "MSD / LSD / MSB / LSB",
+    "difficulty": 1,
+    "stem": "In the number 329, the Most Significant Digit (MSD) is,",
+    "options": [
+     "0",
+     "2",
+     "3",
+     "9"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q018",
+    "kind": "mcq",
+    "topic": "MSD / LSD / MSB / LSB",
+    "difficulty": 1,
+    "stem": "In the number 329, the Least Significant Digit (LSD) is,",
+    "options": [
+     "0",
+     "3",
+     "9",
+     "2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q019",
+    "kind": "mcq",
+    "topic": "MSD / LSD / MSB / LSB",
+    "difficulty": 1,
+    "stem": "In the binary number 1001, the Most Significant Bit (MSB) has the value,",
+    "options": [
+     "2^1",
+     "2^0",
+     "2^3",
+     "2^2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q020",
+    "kind": "mcq",
+    "topic": "MSD / LSD / MSB / LSB",
+    "difficulty": 1,
+    "stem": "The Least Significant Bit of a whole binary number is the,",
+    "options": [
+     "right-most bit",
+     "largest bit",
+     "left-most bit",
+     "middle bit"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q021",
+    "kind": "mcq",
+    "topic": "Binary → Decimal",
+    "difficulty": 1,
+    "stem": "The binary number 101 equals the decimal,",
+    "options": [
+     "6",
+     "7",
+     "3",
+     "5"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q022",
+    "kind": "mcq",
+    "topic": "Binary → Decimal",
+    "difficulty": 1,
+    "stem": "The binary number 1011 equals the decimal,",
+    "options": [
+     "9",
+     "15",
+     "13",
+     "11"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q023",
+    "kind": "mcq",
+    "topic": "Binary → Decimal",
+    "difficulty": 1,
+    "stem": "The binary number 1101 equals the decimal,",
+    "options": [
+     "14",
+     "11",
+     "12",
+     "13"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q024",
+    "kind": "mcq",
+    "topic": "Binary → Decimal",
+    "difficulty": 1,
+    "stem": "The binary number 1111 equals the decimal,",
+    "options": [
+     "16",
+     "15",
+     "13",
+     "14"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q025",
+    "kind": "mcq",
+    "topic": "Binary → Decimal",
+    "difficulty": 1,
+    "stem": "The binary number 10000 equals the decimal,",
+    "options": [
+     "32",
+     "8",
+     "10",
+     "16"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q026",
+    "kind": "mcq",
+    "topic": "Binary → Decimal",
+    "difficulty": 1,
+    "stem": "The binary number 110 equals the decimal,",
+    "options": [
+     "7",
+     "5",
+     "6",
+     "4"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q027",
+    "kind": "mcq",
+    "topic": "Binary → Decimal",
+    "difficulty": 1,
+    "stem": "The binary number 1001 equals the decimal,",
+    "options": [
+     "9",
+     "12",
+     "6",
+     "11"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q028",
+    "kind": "mcq",
+    "topic": "Binary → Decimal",
+    "difficulty": 1,
+    "stem": "The binary number 11111111 equals the decimal,",
+    "options": [
+     "128",
+     "255",
+     "127",
+     "256"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q029",
+    "kind": "mcq",
+    "topic": "Decimal → Binary",
+    "difficulty": 1,
+    "stem": "To convert a decimal number to binary, repeatedly divide by,",
+    "options": [
+     "2",
+     "10",
+     "16",
+     "8"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q030",
+    "kind": "mcq",
+    "topic": "Decimal → Binary",
+    "difficulty": 1,
+    "stem": "The decimal number 10 in binary is,",
+    "options": [
+     "1100",
+     "1010",
+     "1000",
+     "1001"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q031",
+    "kind": "mcq",
+    "topic": "Decimal → Binary",
+    "difficulty": 1,
+    "stem": "The decimal number 7 in binary is,",
+    "options": [
+     "110",
+     "111",
+     "100",
+     "101"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q032",
+    "kind": "mcq",
+    "topic": "Decimal → Binary",
+    "difficulty": 1,
+    "stem": "The decimal number 12 in binary is,",
+    "options": [
+     "1010",
+     "1011",
+     "1100",
+     "1110"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q033",
+    "kind": "mcq",
+    "topic": "Decimal → Binary",
+    "difficulty": 1,
+    "stem": "The decimal number 5 in binary is,",
+    "options": [
+     "110",
+     "100",
+     "101",
+     "011"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q034",
+    "kind": "mcq",
+    "topic": "Decimal → Binary",
+    "difficulty": 1,
+    "stem": "The decimal number 8 in binary is,",
+    "options": [
+     "1000",
+     "111",
+     "100",
+     "1010"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q035",
+    "kind": "mcq",
+    "topic": "Decimal → Binary",
+    "difficulty": 1,
+    "stem": "The decimal number 25 in binary is,",
+    "options": [
+     "10101",
+     "11001",
+     "11011",
+     "10011"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q036",
+    "kind": "mcq",
+    "topic": "Decimal → Binary",
+    "difficulty": 1,
+    "stem": "The decimal number 16 in binary is,",
+    "options": [
+     "11000",
+     "1100",
+     "1000",
+     "10000"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q037",
+    "kind": "mcq",
+    "topic": "Octal & Hex → Decimal",
+    "difficulty": 1,
+    "stem": "The octal number 10 equals the decimal,",
+    "options": [
+     "16",
+     "2",
+     "8",
+     "10"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q038",
+    "kind": "mcq",
+    "topic": "Octal & Hex → Decimal",
+    "difficulty": 1,
+    "stem": "The octal number 17 equals the decimal,",
+    "options": [
+     "17",
+     "7",
+     "23",
+     "15"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q039",
+    "kind": "mcq",
+    "topic": "Octal & Hex → Decimal",
+    "difficulty": 1,
+    "stem": "The octal number 236 equals the decimal,",
+    "options": [
+     "236",
+     "158",
+     "200",
+     "142"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q040",
+    "kind": "mcq",
+    "topic": "Octal & Hex → Decimal",
+    "difficulty": 1,
+    "stem": "The hexadecimal number A equals the decimal,",
+    "options": [
+     "11",
+     "1",
+     "15",
+     "10"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q041",
+    "kind": "mcq",
+    "topic": "Octal & Hex → Decimal",
+    "difficulty": 1,
+    "stem": "The hexadecimal number 1F equals the decimal,",
+    "options": [
+     "15",
+     "31",
+     "16",
+     "25"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q042",
+    "kind": "mcq",
+    "topic": "Octal & Hex → Decimal",
+    "difficulty": 1,
+    "stem": "The hexadecimal number FF equals the decimal,",
+    "options": [
+     "255",
+     "512",
+     "200",
+     "256"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q043",
+    "kind": "mcq",
+    "topic": "Octal & Hex → Decimal",
+    "difficulty": 1,
+    "stem": "The hexadecimal number 10 equals the decimal,",
+    "options": [
+     "16",
+     "10",
+     "8",
+     "2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q044",
+    "kind": "mcq",
+    "topic": "Binary ↔ Octal ↔ Hex",
+    "difficulty": 1,
+    "stem": "To convert binary to octal, the bits are grouped in,",
+    "options": [
+     "twos",
+     "threes",
+     "fives",
+     "fours"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q045",
+    "kind": "mcq",
+    "topic": "Binary ↔ Octal ↔ Hex",
+    "difficulty": 1,
+    "stem": "To convert binary to hexadecimal, the bits are grouped in,",
+    "options": [
+     "twos",
+     "threes",
+     "fours",
+     "fives"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q046",
+    "kind": "mcq",
+    "topic": "Binary ↔ Octal ↔ Hex",
+    "difficulty": 1,
+    "stem": "The binary number 111011 in octal is,",
+    "options": [
+     "73",
+     "71",
+     "53",
+     "63"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q047",
+    "kind": "mcq",
+    "topic": "Binary ↔ Octal ↔ Hex",
+    "difficulty": 1,
+    "stem": "The binary number 11101101 in hexadecimal is,",
+    "options": [
+     "FD",
+     "DE",
+     "ED",
+     "EC"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q048",
+    "kind": "mcq",
+    "topic": "Binary ↔ Octal ↔ Hex",
+    "difficulty": 1,
+    "stem": "Each octal digit can be written with how many binary bits?",
+    "options": [
+     "4",
+     "2",
+     "3",
+     "8"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q049",
+    "kind": "mcq",
+    "topic": "Binary ↔ Octal ↔ Hex",
+    "difficulty": 1,
+    "stem": "Each hexadecimal digit can be written with how many binary bits?",
+    "options": [
+     "2",
+     "8",
+     "3",
+     "4"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q050",
+    "kind": "mcq",
+    "topic": "Binary ↔ Octal ↔ Hex",
+    "difficulty": 1,
+    "stem": "The octal digit 7 in binary (3 bits) is,",
+    "options": [
+     "110",
+     "111",
+     "101",
+     "011"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q051",
+    "kind": "mcq",
+    "topic": "Binary ↔ Octal ↔ Hex",
+    "difficulty": 1,
+    "stem": "The hex digit F in binary (4 bits) is,",
+    "options": [
+     "1101",
+     "1110",
+     "1111",
+     "1011"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q052",
+    "kind": "mcq",
+    "topic": "Binary ↔ Octal ↔ Hex",
+    "difficulty": 1,
+    "stem": "Hexadecimal is used instead of long binary numbers because it is,",
+    "options": [
+     "longer",
+     "slower",
+     "easier for humans to read",
+     "random"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q053",
+    "kind": "mcq",
+    "topic": "Data Storage Units",
+    "difficulty": 1,
+    "stem": "The smallest unit of data storage is the,",
+    "options": [
+     "nibble",
+     "bit",
+     "kilobyte",
+     "byte"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q054",
+    "kind": "mcq",
+    "topic": "Data Storage Units",
+    "difficulty": 1,
+    "stem": "One byte is equal to,",
+    "options": [
+     "16 bits",
+     "8 bits",
+     "4 bits",
+     "2 bits"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q055",
+    "kind": "mcq",
+    "topic": "Data Storage Units",
+    "difficulty": 1,
+    "stem": "A nibble is equal to,",
+    "options": [
+     "4 bits",
+     "2 bits",
+     "8 bits",
+     "16 bits"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q056",
+    "kind": "mcq",
+    "topic": "Data Storage Units",
+    "difficulty": 1,
+    "stem": "One kilobyte (KB) is equal to,",
+    "options": [
+     "8 bytes",
+     "1024 bits",
+     "1000 bytes",
+     "1024 bytes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q057",
+    "kind": "mcq",
+    "topic": "Data Storage Units",
+    "difficulty": 1,
+    "stem": "One megabyte (MB) is equal to,",
+    "options": [
+     "1024 kilobytes",
+     "1024 gigabytes",
+     "1024 bytes",
+     "1000 bytes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q058",
+    "kind": "mcq",
+    "topic": "Data Storage Units",
+    "difficulty": 1,
+    "stem": "One gigabyte (GB) is equal to,",
+    "options": [
+     "1024 MB",
+     "1024 KB",
+     "1024 TB",
+     "1024 bits"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q059",
+    "kind": "mcq",
+    "topic": "Data Storage Units",
+    "difficulty": 1,
+    "stem": "One terabyte (TB) is equal to,",
+    "options": [
+     "1024 MB",
+     "1024 KB",
+     "1024 GB",
+     "1024 PB"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q060",
+    "kind": "mcq",
+    "topic": "Data Storage Units",
+    "difficulty": 1,
+    "stem": "Arrange smallest to largest: bit, byte, nibble.",
+    "options": [
+     "bit, nibble, byte",
+     "bit, byte, nibble",
+     "byte, nibble, bit",
+     "nibble, bit, byte"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q061",
+    "kind": "mcq",
+    "topic": "Data Storage Units",
+    "difficulty": 1,
+    "stem": "1024 is written as which power of 2?",
+    "options": [
+     "2^16",
+     "2^10",
+     "2^8",
+     "2^5"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q062",
+    "kind": "mcq",
+    "topic": "Coding Systems",
+    "difficulty": 1,
+    "stem": "A code system that represents one decimal digit with 4 bits is,",
+    "options": [
+     "BCD (Binary Coded Decimal)",
+     "ASCII",
+     "Unicode",
+     "EBCDIC"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q063",
+    "kind": "mcq",
+    "topic": "Coding Systems",
+    "difficulty": 1,
+    "stem": "The 7-bit code used to represent text (128 characters) is,",
+    "options": [
+     "Unicode",
+     "EBCDIC",
+     "ASCII",
+     "BCD"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q064",
+    "kind": "mcq",
+    "topic": "Coding Systems",
+    "difficulty": 1,
+    "stem": "ASCII stands for American Standard Code for,",
+    "options": [
+     "Information Interchange",
+     "Image Compression",
+     "Internet Communication",
+     "Internal Coding"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q065",
+    "kind": "mcq",
+    "topic": "Coding Systems",
+    "difficulty": 1,
+    "stem": "How many characters can the 7-bit ASCII code represent?",
+    "options": [
+     "64",
+     "65536",
+     "128",
+     "256"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q066",
+    "kind": "mcq",
+    "topic": "Coding Systems",
+    "difficulty": 1,
+    "stem": "The 8-bit code used in IBM mainframes (256 characters) is,",
+    "options": [
+     "Unicode",
+     "BCD",
+     "ASCII",
+     "EBCDIC"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q067",
+    "kind": "mcq",
+    "topic": "Coding Systems",
+    "difficulty": 1,
+    "stem": "The coding system that uses 16 bits to represent 65,536 characters is,",
+    "options": [
+     "ASCII",
+     "Unicode",
+     "EBCDIC",
+     "BCD"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q068",
+    "kind": "mcq",
+    "topic": "Coding Systems",
+    "difficulty": 1,
+    "stem": "Which coding system can represent Sinhala, Tamil and Chinese characters?",
+    "options": [
+     "BCD",
+     "Unicode",
+     "ASCII",
+     "EBCDIC"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q069",
+    "kind": "mcq",
+    "topic": "Coding Systems",
+    "difficulty": 1,
+    "stem": "ASCII was designed and approved by,",
+    "options": [
+     "IBM",
+     "Unicode only",
+     "ANSI (American National Standards Institute)",
+     "Microsoft"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q070",
+    "kind": "mcq",
+    "topic": "Coding Systems",
+    "difficulty": 1,
+    "stem": "In BCD, how many symbols can 4 bits represent?",
+    "options": [
+     "16",
+     "10",
+     "32",
+     "8"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q071",
+    "kind": "mcq",
+    "topic": "Coding Systems",
+    "difficulty": 1,
+    "stem": "If ASCII 'A' is 1000001, then 'C' (two letters later) is,",
+    "options": [
+     "1000010",
+     "1000011",
+     "1000001",
+     "1000100"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q072",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The two voltage states used in a computer are represented by,",
+    "options": [
+     "0 and 1",
+     "+ and −",
+     "A and B",
+     "high and higher"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q073",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "A hexadecimal colour code usually starts with the symbol,",
+    "options": [
+     "@",
+     "%",
+     "$",
+     "#"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q074",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which is the correct order from smallest to largest unit?",
+    "options": [
+     "TB, GB, MB, KB",
+     "MB, KB, GB, TB",
+     "GB, MB, KB, TB",
+     "KB, MB, GB, TB"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q075",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "How many bits are needed to store two characters in ASCII (7-bit)?",
+    "options": [
+     "7",
+     "16",
+     "8",
+     "14"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q076",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The binary equivalent of the decimal 3 is,",
+    "options": [
+     "01",
+     "100",
+     "10",
+     "11"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q077",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The decimal value of binary 100 is,",
+    "options": [
+     "8",
+     "4",
+     "2",
+     "6"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q078",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which number system is easiest for the computer's circuits to use?",
+    "options": [
+     "hexadecimal",
+     "decimal",
+     "binary",
+     "octal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q079",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Writing 'GB' means gigabyte, but 'Gb' means,",
+    "options": [
+     "gigabel",
+     "gigabyte",
+     "gigabase",
+     "gigabit"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q080",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "How many bits are in a nibble?",
+    "options": [
+     "4",
+     "8",
+     "16",
+     "2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q081",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The hexadecimal digit C equals the decimal value,",
+    "options": [
+     "12",
+     "10",
+     "11",
+     "13"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q082",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The octal number 20 equals the decimal,",
+    "options": [
+     "16",
+     "20",
+     "8",
+     "12"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q083",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The binary 10 equals the decimal,",
+    "options": [
+     "0",
+     "1",
+     "10",
+     "2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q084",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "How many characters can EBCDIC represent?",
+    "options": [
+     "64",
+     "65536",
+     "128",
+     "256"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q085",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The number of bits used per character in Unicode is,",
+    "options": [
+     "4",
+     "8",
+     "7",
+     "16"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q086",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "In which coding system is each character stored in exactly 4 bits?",
+    "options": [
+     "Unicode",
+     "ASCII",
+     "BCD",
+     "EBCDIC"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q087",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The decimal number 2 in binary is,",
+    "options": [
+     "10",
+     "01",
+     "11",
+     "20"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q088",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "A 'bit' is short for,",
+    "options": [
+     "binary term",
+     "basic integer",
+     "byte item",
+     "binary digit"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q089",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The decimal number 15 in binary is,",
+    "options": [
+     "1101",
+     "1110",
+     "1111",
+     "1011"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q090",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which is larger: 1 MB or 1 GB?",
+    "options": [
+     "1 GB",
+     "1 MB",
+     "they are equal",
+     "cannot tell"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q091",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The hexadecimal number 10 in binary (4 bits) is,",
+    "options": [
+     "1010",
+     "0001 0000",
+     "10000",
+     "0010"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q092",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Sound (analog) must be converted to ___ data to store it in a computer.",
+    "options": [
+     "decimal",
+     "digital (0s and 1s)",
+     "hexadecimal",
+     "octal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q093",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The decimal value of binary 1000 is,",
+    "options": [
+     "8",
+     "2",
+     "16",
+     "4"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q094",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The decimal value of binary 1110 is,",
+    "options": [
+     "15",
+     "12",
+     "13",
+     "14"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q095",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The decimal 6 in binary is,",
+    "options": [
+     "110",
+     "100",
+     "111",
+     "101"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q096",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The decimal 9 in binary is,",
+    "options": [
+     "1100",
+     "1010",
+     "1001",
+     "1011"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q097",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The hexadecimal digit for decimal 13 is,",
+    "options": [
+     "C",
+     "B",
+     "E",
+     "D"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q098",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The octal number 7 in binary (3 bits) is,",
+    "options": [
+     "111",
+     "011",
+     "101",
+     "110"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q099",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "How many values can 2 bits represent?",
+    "options": [
+     "4",
+     "16",
+     "2",
+     "8"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q100",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "How many values can 4 bits represent?",
+    "options": [
+     "16",
+     "4",
+     "8",
+     "32"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q101",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The largest decimal value stored in 8 bits is,",
+    "options": [
+     "512",
+     "256",
+     "127",
+     "255"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.Q102",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "In the number 58.32, the Least Significant Digit is,",
+    "options": [
+     "3",
+     "5",
+     "2",
+     "8"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.W001",
+    "kind": "one_word",
+    "topic": "Number Systems",
+    "difficulty": 1,
+    "stem": "Number system with base 2.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.W002",
+    "kind": "one_word",
+    "topic": "Number Systems",
+    "difficulty": 1,
+    "stem": "Number system with base 8.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.W003",
+    "kind": "one_word",
+    "topic": "Number Systems",
+    "difficulty": 1,
+    "stem": "Number system with base 16.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.W004",
+    "kind": "one_word",
+    "topic": "Number Systems",
+    "difficulty": 1,
+    "stem": "Digits used in the binary system.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.W005",
+    "kind": "one_word",
+    "topic": "Number Systems",
+    "difficulty": 1,
+    "stem": "Decimal value of the hex digit A.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.W006",
+    "kind": "one_word",
+    "topic": "Number Systems",
+    "difficulty": 1,
+    "stem": "Decimal value of the hex digit F.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.W007",
+    "kind": "one_word",
+    "topic": "Number Systems",
+    "difficulty": 1,
+    "stem": "Positional values of a number system.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.W008",
+    "kind": "one_word",
+    "topic": "Significance",
+    "difficulty": 1,
+    "stem": "Right-most digit of a whole number.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.W009",
+    "kind": "one_word",
+    "topic": "Significance",
+    "difficulty": 1,
+    "stem": "Left-most non-zero digit of a number.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.W010",
+    "kind": "one_word",
+    "topic": "Storage Units",
+    "difficulty": 1,
+    "stem": "The smallest unit of data.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.W011",
+    "kind": "one_word",
+    "topic": "Storage Units",
+    "difficulty": 1,
+    "stem": "Number of bits in a byte.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.W012",
+    "kind": "one_word",
+    "topic": "Storage Units",
+    "difficulty": 1,
+    "stem": "Number of bits in a nibble.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.W013",
+    "kind": "one_word",
+    "topic": "Storage Units",
+    "difficulty": 1,
+    "stem": "Number of bytes in 1 kilobyte.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.W014",
+    "kind": "one_word",
+    "topic": "Storage Units",
+    "difficulty": 1,
+    "stem": "1024 megabytes make one ____.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.W015",
+    "kind": "one_word",
+    "topic": "Coding Systems",
+    "difficulty": 1,
+    "stem": "Code using 4 bits per decimal digit.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.W016",
+    "kind": "one_word",
+    "topic": "Coding Systems",
+    "difficulty": 1,
+    "stem": "7-bit code for text (128 characters).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.W017",
+    "kind": "one_word",
+    "topic": "Coding Systems",
+    "difficulty": 1,
+    "stem": "8-bit code (256 characters) used in IBM mainframes.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.W018",
+    "kind": "one_word",
+    "topic": "Coding Systems",
+    "difficulty": 1,
+    "stem": "16-bit code for 65,536 characters of all languages.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.W019",
+    "kind": "one_word",
+    "topic": "Coding Systems",
+    "difficulty": 1,
+    "stem": "Body that approved ASCII.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.W020",
+    "kind": "one_word",
+    "topic": "Coding Systems",
+    "difficulty": 1,
+    "stem": "Grouping of bits to convert binary to hexadecimal.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.S001",
+    "kind": "structured",
+    "topic": "Binary → Decimal",
+    "difficulty": 2,
+    "section_title": "Conversions & Structured",
+    "stem": "Convert 1011 (binary) to decimal.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.S002",
+    "kind": "structured",
+    "topic": "Binary → Decimal",
+    "difficulty": 2,
+    "section_title": "Conversions & Structured",
+    "stem": "Convert 11010 (binary) to decimal.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.S003",
+    "kind": "structured",
+    "topic": "Decimal → Binary",
+    "difficulty": 2,
+    "section_title": "Conversions & Structured",
+    "stem": "Convert 13 (decimal) to binary (divide by 2).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.S004",
+    "kind": "structured",
+    "topic": "Decimal → Binary",
+    "difficulty": 2,
+    "section_title": "Conversions & Structured",
+    "stem": "Convert 20 (decimal) to binary.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.S005",
+    "kind": "structured",
+    "topic": "Octal / Hex → Decimal",
+    "difficulty": 2,
+    "section_title": "Conversions & Structured",
+    "stem": "Convert 236 (octal) to decimal.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.S006",
+    "kind": "structured",
+    "topic": "Octal / Hex → Decimal",
+    "difficulty": 2,
+    "section_title": "Conversions & Structured",
+    "stem": "Convert 1F (hex) to decimal.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.S007",
+    "kind": "structured",
+    "topic": "Binary ↔ Octal ↔ Hex",
+    "difficulty": 2,
+    "section_title": "Conversions & Structured",
+    "stem": "Convert 111011 (binary) to octal (group in 3s).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.S008",
+    "kind": "structured",
+    "topic": "Binary ↔ Octal ↔ Hex",
+    "difficulty": 2,
+    "section_title": "Conversions & Structured",
+    "stem": "Convert 11101101 (binary) to hexadecimal (group in 4s).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.S009",
+    "kind": "structured",
+    "topic": "Storage & Coding",
+    "difficulty": 2,
+    "section_title": "Conversions & Structured",
+    "stem": "How many bits are needed to store the word 'ICT' in 7-bit ASCII?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C03.S010",
+    "kind": "structured",
+    "topic": "Storage & Coding",
+    "difficulty": 2,
+    "section_title": "Conversions & Structured",
+    "stem": "Why is Unicode used instead of ASCII for Sinhala or Tamil?",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "Computers store everything as **binary** (0s and 1s). This chapter covers the four **number systems**, how to **convert** between them, **storage units** and **coding systems**.",
+   "sections": [
+    {
+     "heading": "1. Number Systems",
+     "points": [
+      "**Binary** (base 2: 0,1), **Octal** (base 8: 0–7), **Decimal** (base 10: 0–9), **Hexadecimal** (base 16: 0–9, A–F).",
+      "In a circuit, **1 = ON** (high voltage), **0 = OFF** (low voltage).",
+      "In hex, **A=10, B=11, C=12, D=13, E=14, F=15**."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/ICT/G10/ch03/ic3_bases.png",
+       "caption": "The four number systems"
+      }
+     ]
+    },
+    {
+     "heading": "2. Positional Value & Significance",
+     "points": [
+      "A digit's value depends on its **position**; the positional values (2^0, 2^1 …) are **weighting factors**.",
+      "**MSD / MSB** = left-most (most significant); **LSD / LSB** = right-most (least significant)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "3. Converting to Decimal",
+     "points": [
+      "Multiply each digit by its **weighting factor** and add.",
+      "e.g. 1011 (binary) = (1×8)+(0×4)+(1×2)+(1×1) = **11**.",
+      "Octal 236 = (2×64)+(3×8)+(6×1) = **158**; Hex 1F = 16+15 = **31**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "4. Converting from Decimal",
+     "points": [
+      "**Decimal → binary:** divide by 2 repeatedly, read remainders **bottom-up**.",
+      "e.g. 13 → 1101."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "5. Binary ↔ Octal ↔ Hex",
+     "points": [
+      "**Binary → octal:** group bits in **3s** (111011 = 73).",
+      "**Binary → hex:** group bits in **4s** (11101101 = ED).",
+      "**Hex → binary:** each digit = 4 bits; **octal → binary:** each digit = 3 bits."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "6. Data Storage Units",
+     "points": [
+      "**Bit** (smallest, 0/1) → **nibble** (4 bits) → **byte** (8 bits).",
+      "**1 KB = 1024 bytes**, 1 MB = 1024 KB, 1 GB = 1024 MB, 1 TB = 1024 GB (1024 = 2^10)."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/ICT/G10/ch03/ic3_storage.png",
+       "caption": "Storage units"
+      }
+     ]
+    },
+    {
+     "heading": "7. Coding Systems",
+     "points": [
+      "**BCD** — 4 bits per decimal digit (16 symbols).",
+      "**ASCII** — 7-bit, **128** characters (text; by ANSI).",
+      "**EBCDIC** — 8-bit, **256** characters (IBM mainframes).",
+      "**Unicode** — 16-bit, **65,536** characters (all languages: Sinhala, Tamil, etc.)."
+     ],
+     "equations": [],
+     "images": []
+    }
+   ]
+  },
+  "activities": [],
+  "practical": {
+   "intro": "Number-base conversions are a key skill in ICT. Study each worked example, then try the practice problems and check your answers against the key at the end.",
+   "sections": [
+    {
+     "heading": "1. Binary → Decimal (positional method)",
+     "method": [
+      "Write the weighting factor (2^0, 2^1, 2^2 …) under each bit from the right.",
+      "Multiply each bit by its weighting factor and add the results."
+     ],
+     "worked": [
+      {
+       "problem": "Convert 1011 (binary) to decimal.",
+       "steps": [
+        "Bits:   1   0   1   1",
+        "Weight: 8   4   2   1",
+        "= (1×8) + (0×4) + (1×2) + (1×1)",
+        "= 8 + 0 + 2 + 1"
+       ],
+       "answer": "11"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Convert 110 to decimal.",
+       "answer": "6"
+      },
+      {
+       "problem": "Convert 1001 to decimal.",
+       "answer": "9"
+      },
+      {
+       "problem": "Convert 1101 to decimal.",
+       "answer": "13"
+      },
+      {
+       "problem": "Convert 10101 to decimal.",
+       "answer": "21"
+      },
+      {
+       "problem": "Convert 11110 to decimal.",
+       "answer": "30"
+      }
+     ]
+    },
+    {
+     "heading": "2. Decimal → Binary (repeated division by 2)",
+     "method": [
+      "Divide the number by 2 repeatedly, writing the remainder each time.",
+      "Read the remainders from the LAST up to the FIRST — that is the binary number."
+     ],
+     "worked": [
+      {
+       "problem": "Convert 13 (decimal) to binary.",
+       "steps": [
+        "13 ÷ 2 = 6 remainder 1",
+        "6 ÷ 2 = 3 remainder 0",
+        "3 ÷ 2 = 1 remainder 1",
+        "1 ÷ 2 = 0 remainder 1",
+        "Read bottom-up: 1 1 0 1"
+       ],
+       "answer": "1101"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Convert 10 to binary.",
+       "answer": "1010"
+      },
+      {
+       "problem": "Convert 7 to binary.",
+       "answer": "111"
+      },
+      {
+       "problem": "Convert 20 to binary.",
+       "answer": "10100"
+      },
+      {
+       "problem": "Convert 25 to binary.",
+       "answer": "11001"
+      },
+      {
+       "problem": "Convert 32 to binary.",
+       "answer": "100000"
+      }
+     ]
+    },
+    {
+     "heading": "3. Octal / Hex → Decimal (positional method)",
+     "method": [
+      "Octal weighting factors: 8^0, 8^1, 8^2 …    Hex weighting factors: 16^0, 16^1, 16^2 …",
+      "In hex, A=10, B=11, C=12, D=13, E=14, F=15."
+     ],
+     "worked": [
+      {
+       "problem": "Convert 236 (octal) to decimal.",
+       "steps": [
+        "Digits: 2   3   6",
+        "Weight: 64  8   1",
+        "= (2×64) + (3×8) + (6×1) = 128 + 24 + 6"
+       ],
+       "answer": "158"
+      },
+      {
+       "problem": "Convert 1F (hex) to decimal.",
+       "steps": [
+        "Digits: 1   F(=15)",
+        "Weight: 16  1",
+        "= (1×16) + (15×1) = 16 + 15"
+       ],
+       "answer": "31"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Convert 17 (octal) to decimal.",
+       "answer": "15"
+      },
+      {
+       "problem": "Convert 25 (octal) to decimal.",
+       "answer": "21"
+      },
+      {
+       "problem": "Convert 2A (hex) to decimal.",
+       "answer": "42"
+      },
+      {
+       "problem": "Convert FF (hex) to decimal.",
+       "answer": "255"
+      },
+      {
+       "problem": "Convert 100 (hex) to decimal.",
+       "answer": "256"
+      }
+     ]
+    },
+    {
+     "heading": "4. Binary → Octal (group the bits in 3s)",
+     "method": [
+      "Starting from the RIGHT, split the binary number into groups of 3 bits.",
+      "Write the octal digit for each group (000=0 … 111=7)."
+     ],
+     "worked": [
+      {
+       "problem": "Convert 111011 (binary) to octal.",
+       "steps": [
+        "Group in 3s:  111 | 011",
+        "111 = 7,   011 = 3"
+       ],
+       "answer": "73 (octal)"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Convert 101010 to octal.",
+       "answer": "52"
+      },
+      {
+       "problem": "Convert 110111 to octal.",
+       "answer": "67"
+      },
+      {
+       "problem": "Convert 11001 to octal.",
+       "answer": "31"
+      },
+      {
+       "problem": "Convert 111111 to octal.",
+       "answer": "77"
+      }
+     ]
+    },
+    {
+     "heading": "5. Binary → Hexadecimal (group the bits in 4s)",
+     "method": [
+      "Starting from the RIGHT, split the binary number into groups of 4 bits.",
+      "Write the hex digit for each group (1010=A … 1111=F)."
+     ],
+     "worked": [
+      {
+       "problem": "Convert 11101101 (binary) to hexadecimal.",
+       "steps": [
+        "Group in 4s:  1110 | 1101",
+        "1110 = E,   1101 = D"
+       ],
+       "answer": "ED (hex)"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Convert 10101111 to hex.",
+       "answer": "AF"
+      },
+      {
+       "problem": "Convert 11110000 to hex.",
+       "answer": "F0"
+      },
+      {
+       "problem": "Convert 10011010 to hex.",
+       "answer": "9A"
+      },
+      {
+       "problem": "Convert 11111111 to hex.",
+       "answer": "FF"
+      }
+     ]
+    },
+    {
+     "heading": "6. Hex / Octal → Binary (expand each digit)",
+     "method": [
+      "Write each hex digit as 4 bits, or each octal digit as 3 bits.",
+      "Join the groups together."
+     ],
+     "worked": [
+      {
+       "problem": "Convert 2F (hex) to binary.",
+       "steps": [
+        "2 = 0010,   F = 1111",
+        "Join: 0010 1111"
+       ],
+       "answer": "00101111"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Convert A3 (hex) to binary.",
+       "answer": "10100011"
+      },
+      {
+       "problem": "Convert 7 (octal) to binary (3 bits).",
+       "answer": "111"
+      },
+      {
+       "problem": "Convert 52 (octal) to binary.",
+       "answer": "101010"
+      },
+      {
+       "problem": "Convert 1C (hex) to binary.",
+       "answer": "00011100"
+      }
+     ]
+    },
+    {
+     "heading": "7. Storage & Coding",
+     "method": [
+      "1 byte = 8 bits; 1 nibble = 4 bits; 1 KB = 1024 bytes; 1 MB = 1024 KB; 1 GB = 1024 MB.",
+      "ASCII = 7 bits/char (128); EBCDIC = 8 bits (256); Unicode = 16 bits (65,536); BCD = 4 bits/decimal digit."
+     ],
+     "worked": [
+      {
+       "problem": "How many bits are needed to store the word 'ICT' in 7-bit ASCII?",
+       "steps": [
+        "3 characters × 7 bits each"
+       ],
+       "answer": "21 bits"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "How many bits are in 2 bytes?",
+       "answer": "16 bits"
+      },
+      {
+       "problem": "How many bytes are in 1 KB?",
+       "answer": "1024 bytes"
+      },
+      {
+       "problem": "How many characters can 7-bit ASCII represent?",
+       "answer": "128"
+      },
+      {
+       "problem": "Write the BCD code for decimal 37.",
+       "answer": "0011 0111"
+      },
+      {
+       "problem": "How many characters can Unicode (16-bit) represent?",
+       "answer": "65,536"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "answer_keys": {
+  "SL_OL.ICT.G10.C03.Q001": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q002": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q003": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q004": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q005": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q006": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q007": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q008": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q009": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q010": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q011": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q012": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q013": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q014": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q015": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q016": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q017": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q018": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q019": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q020": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q021": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q022": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q023": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q024": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q025": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q026": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q027": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q028": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q029": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q030": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q031": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q032": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q033": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q034": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q035": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q036": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q037": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q038": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q039": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q040": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q041": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q042": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q043": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q044": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q045": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q046": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q047": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q048": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q049": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q050": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q051": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q052": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q053": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q054": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q055": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q056": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q057": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q058": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q059": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q060": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q061": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q062": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q063": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q064": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q065": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q066": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q067": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q068": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q069": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q070": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q071": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q072": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q073": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q074": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q075": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q076": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q077": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q078": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q079": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q080": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q081": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q082": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q083": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q084": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q085": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q086": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q087": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q088": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q089": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q090": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q091": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q092": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q093": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q094": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q095": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q096": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q097": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q098": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q099": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q100": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q101": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.Q102": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C03.W001": {
+   "correct_text": "Binary"
+  },
+  "SL_OL.ICT.G10.C03.W002": {
+   "correct_text": "Octal"
+  },
+  "SL_OL.ICT.G10.C03.W003": {
+   "correct_text": "Hexadecimal"
+  },
+  "SL_OL.ICT.G10.C03.W004": {
+   "correct_text": "0 and 1"
+  },
+  "SL_OL.ICT.G10.C03.W005": {
+   "correct_text": "10"
+  },
+  "SL_OL.ICT.G10.C03.W006": {
+   "correct_text": "15"
+  },
+  "SL_OL.ICT.G10.C03.W007": {
+   "correct_text": "Weighting factors"
+  },
+  "SL_OL.ICT.G10.C03.W008": {
+   "correct_text": "Least Significant Digit (LSD)"
+  },
+  "SL_OL.ICT.G10.C03.W009": {
+   "correct_text": "Most Significant Digit (MSD)"
+  },
+  "SL_OL.ICT.G10.C03.W010": {
+   "correct_text": "Bit"
+  },
+  "SL_OL.ICT.G10.C03.W011": {
+   "correct_text": "8 bits"
+  },
+  "SL_OL.ICT.G10.C03.W012": {
+   "correct_text": "4 bits"
+  },
+  "SL_OL.ICT.G10.C03.W013": {
+   "correct_text": "1024 bytes"
+  },
+  "SL_OL.ICT.G10.C03.W014": {
+   "correct_text": "Gigabyte (GB)"
+  },
+  "SL_OL.ICT.G10.C03.W015": {
+   "correct_text": "BCD"
+  },
+  "SL_OL.ICT.G10.C03.W016": {
+   "correct_text": "ASCII"
+  },
+  "SL_OL.ICT.G10.C03.W017": {
+   "correct_text": "EBCDIC"
+  },
+  "SL_OL.ICT.G10.C03.W018": {
+   "correct_text": "Unicode"
+  },
+  "SL_OL.ICT.G10.C03.W019": {
+   "correct_text": "ANSI"
+  },
+  "SL_OL.ICT.G10.C03.W020": {
+   "correct_text": "Groups of four bits"
+  },
+  "SL_OL.ICT.G10.C03.S001": {
+   "correct_text": "(1×8)+(0×4)+(1×2)+(1×1) = 8+0+2+1 = 11"
+  },
+  "SL_OL.ICT.G10.C03.S002": {
+   "correct_text": "16+8+0+2+0 = 26"
+  },
+  "SL_OL.ICT.G10.C03.S003": {
+   "correct_text": "13 → 1101 (8+4+0+1)"
+  },
+  "SL_OL.ICT.G10.C03.S004": {
+   "correct_text": "20 → 10100 (16+0+4+0+0)"
+  },
+  "SL_OL.ICT.G10.C03.S005": {
+   "correct_text": "(2×64)+(3×8)+(6×1) = 128+24+6 = 158"
+  },
+  "SL_OL.ICT.G10.C03.S006": {
+   "correct_text": "(1×16)+(15×1) = 16+15 = 31"
+  },
+  "SL_OL.ICT.G10.C03.S007": {
+   "correct_text": "111|011 = 7 3 = 73 (octal)"
+  },
+  "SL_OL.ICT.G10.C03.S008": {
+   "correct_text": "1110|1101 = E D = ED (hex)"
+  },
+  "SL_OL.ICT.G10.C03.S009": {
+   "correct_text": "3 characters × 7 bits = 21 bits."
+  },
+  "SL_OL.ICT.G10.C03.S010": {
+   "correct_text": "ASCII has only 128 characters; Unicode uses 16 bits for 65,536 characters, enough for all languages."
+  }
+ }
+}
