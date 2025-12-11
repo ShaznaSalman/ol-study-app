@@ -1,0 +1,2467 @@
+{
+ "chapter": {
+  "id": "SL_OL.ICT.G10.C09",
+  "curriculum": "SL_OL",
+  "subject": "ICT",
+  "grade": "G10",
+  "part": null,
+  "number": 9,
+  "title": "Database",
+  "strands": "ICT",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 9.1–9.8: the database concept & its advantages; features (redundancy, consistency, security); the relational structure (field, record, table); primary, composite & foreign keys; data types; DBMS objects (tables, queries, forms, reports); and table relationships (one-to-one, one-to-many, many-to-many).",
+  "questions": [
+   {
+    "id": "SL_OL.ICT.G10.C09.Q001",
+    "kind": "mcq",
+    "topic": "Database Concept",
+    "difficulty": 1,
+    "stem": "A collection of organized data is a,",
+    "options": [
+     "slide",
+     "chart",
+     "database",
+     "formula"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q002",
+    "kind": "mcq",
+    "topic": "Database Concept",
+    "difficulty": 1,
+    "stem": "Data written in a book (e.g. a phone book) is a,",
+    "options": [
+     "query",
+     "electronic database",
+     "report",
+     "manual database"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q003",
+    "kind": "mcq",
+    "topic": "Database Concept",
+    "difficulty": 1,
+    "stem": "Data stored on a computer is an,",
+    "options": [
+     "handout",
+     "electronic database",
+     "OHP",
+     "manual database"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q004",
+    "kind": "mcq",
+    "topic": "Database Concept",
+    "difficulty": 1,
+    "stem": "Which is an advantage of a database?",
+    "options": [
+     "more physical space",
+     "efficient retrieval of information",
+     "data is lost",
+     "slower retrieval"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q005",
+    "kind": "mcq",
+    "topic": "Database Concept",
+    "difficulty": 1,
+    "stem": "Compared with a manual database, an electronic database is,",
+    "options": [
+     "needs more space",
+     "less accurate",
+     "harder to copy",
+     "more efficient and accurate"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q006",
+    "kind": "mcq",
+    "topic": "Database Concept",
+    "difficulty": 1,
+    "stem": "Which is NOT an advantage of an electronic database?",
+    "options": [
+     "needs a lot of physical space",
+     "easy to update",
+     "easy to copy",
+     "easy to analyse"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q007",
+    "kind": "mcq",
+    "topic": "Features",
+    "difficulty": 1,
+    "stem": "Storing the same data in several tables is called,",
+    "options": [
+     "data redundancy",
+     "encryption",
+     "data consistency",
+     "validation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q008",
+    "kind": "mcq",
+    "topic": "Features",
+    "difficulty": 1,
+    "stem": "Reducing data redundancy helps maintain data,",
+    "options": [
+     "consistency",
+     "redundancy",
+     "loss",
+     "deletion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q009",
+    "kind": "mcq",
+    "topic": "Features",
+    "difficulty": 1,
+    "stem": "Checking data as it is entered (e.g. fees must be ≥ 1000) increases,",
+    "options": [
+     "redundancy",
+     "validity",
+     "loss",
+     "noise"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q010",
+    "kind": "mcq",
+    "topic": "Features",
+    "difficulty": 1,
+    "stem": "Controlling who can see a database with a password and encryption increases,",
+    "options": [
+     "noise",
+     "redundancy",
+     "loss",
+     "security"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q011",
+    "kind": "mcq",
+    "topic": "Features",
+    "difficulty": 1,
+    "stem": "Translating data so unauthorized people cannot read it is,",
+    "options": [
+     "indexing",
+     "encryption",
+     "validation",
+     "sorting"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q012",
+    "kind": "mcq",
+    "topic": "Features",
+    "difficulty": 1,
+    "stem": "If a name is stored in one table only, changing it is,",
+    "options": [
+     "impossible",
+     "done once (consistent)",
+     "unsafe",
+     "done in many places"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q013",
+    "kind": "mcq",
+    "topic": "Relational Structure",
+    "difficulty": 1,
+    "stem": "A single column of a table (one attribute) is a,",
+    "options": [
+     "table",
+     "query",
+     "field",
+     "record"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q014",
+    "kind": "mcq",
+    "topic": "Relational Structure",
+    "difficulty": 1,
+    "stem": "A collection of fields about one person or object (a row) is a,",
+    "options": [
+     "report",
+     "field",
+     "record",
+     "table"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q015",
+    "kind": "mcq",
+    "topic": "Relational Structure",
+    "difficulty": 1,
+    "stem": "A collection of records is a,",
+    "options": [
+     "field",
+     "record",
+     "query",
+     "data table"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q016",
+    "kind": "mcq",
+    "topic": "Relational Structure",
+    "difficulty": 1,
+    "stem": "A collection of related tables is a,",
+    "options": [
+     "record",
+     "form",
+     "field",
+     "relational database"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q017",
+    "kind": "mcq",
+    "topic": "Relational Structure",
+    "difficulty": 1,
+    "stem": "In a table, a row usually represents a,",
+    "options": [
+     "field",
+     "record",
+     "key",
+     "column"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q018",
+    "kind": "mcq",
+    "topic": "Relational Structure",
+    "difficulty": 1,
+    "stem": "In a table, a column usually represents a,",
+    "options": [
+     "row",
+     "record",
+     "report",
+     "field"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q019",
+    "kind": "mcq",
+    "topic": "Relational Structure",
+    "difficulty": 1,
+    "stem": "The correct order from smallest to largest is,",
+    "options": [
+     "record → field → table",
+     "table → record → field",
+     "field → record → table",
+     "table → field → record"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q020",
+    "kind": "mcq",
+    "topic": "Keys",
+    "difficulty": 1,
+    "stem": "A field that uniquely identifies each record is the,",
+    "options": [
+     "primary key",
+     "field name",
+     "foreign key",
+     "data type"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q021",
+    "kind": "mcq",
+    "topic": "Keys",
+    "difficulty": 1,
+    "stem": "Which is a good primary key for a student table?",
+    "options": [
+     "Admission Number",
+     "Date of Birth",
+     "Name",
+     "Gender"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q022",
+    "kind": "mcq",
+    "topic": "Keys",
+    "difficulty": 1,
+    "stem": "The values in a primary-key column must be,",
+    "options": [
+     "text only",
+     "unique (no duplicates)",
+     "empty",
+     "repeated"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q023",
+    "kind": "mcq",
+    "topic": "Keys",
+    "difficulty": 1,
+    "stem": "A primary key made of a combination of two or more columns is a,",
+    "options": [
+     "report key",
+     "field name",
+     "foreign key",
+     "composite primary key"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q024",
+    "kind": "mcq",
+    "topic": "Keys",
+    "difficulty": 1,
+    "stem": "A field in one table that is the primary key of another table is a,",
+    "options": [
+     "foreign key",
+     "record",
+     "primary key",
+     "field name"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q025",
+    "kind": "mcq",
+    "topic": "Keys",
+    "difficulty": 1,
+    "stem": "A foreign key is used to ___ two tables.",
+    "options": [
+     "encrypt",
+     "link (relate)",
+     "hide",
+     "delete"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q026",
+    "kind": "mcq",
+    "topic": "Keys",
+    "difficulty": 1,
+    "stem": "In a diagram, an arrow is drawn from the foreign key to the,",
+    "options": [
+     "primary key",
+     "form",
+     "report",
+     "field name"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q027",
+    "kind": "mcq",
+    "topic": "Keys",
+    "difficulty": 1,
+    "stem": "Values in a foreign-key column,",
+    "options": [
+     "must be unique",
+     "can be duplicated",
+     "must be empty",
+     "must be text"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q028",
+    "kind": "mcq",
+    "topic": "Keys",
+    "difficulty": 1,
+    "stem": "A National Identity Card number can be used as a ___ because it is unique.",
+    "options": [
+     "primary key",
+     "report",
+     "foreign key",
+     "field name"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q029",
+    "kind": "mcq",
+    "topic": "Data Types",
+    "difficulty": 1,
+    "stem": "The data type used for whole numbers used in calculations is,",
+    "options": [
+     "boolean",
+     "date",
+     "text",
+     "integer (numeric)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q030",
+    "kind": "mcq",
+    "topic": "Data Types",
+    "difficulty": 1,
+    "stem": "The data type for numbers with decimal places is,",
+    "options": [
+     "real (numeric)",
+     "text",
+     "boolean",
+     "date"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q031",
+    "kind": "mcq",
+    "topic": "Data Types",
+    "difficulty": 1,
+    "stem": "A telephone number or NIC is best stored as ___ (not used for calculation).",
+    "options": [
+     "text",
+     "number",
+     "currency",
+     "boolean"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q032",
+    "kind": "mcq",
+    "topic": "Data Types",
+    "difficulty": 1,
+    "stem": "The data type for monetary values (Rs. 35.00) is,",
+    "options": [
+     "text",
+     "date",
+     "currency",
+     "boolean"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q033",
+    "kind": "mcq",
+    "topic": "Data Types",
+    "difficulty": 1,
+    "stem": "The data type with only the values True and False is,",
+    "options": [
+     "text",
+     "boolean",
+     "number",
+     "currency"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q034",
+    "kind": "mcq",
+    "topic": "Data Types",
+    "difficulty": 1,
+    "stem": "The data type for a date of birth is,",
+    "options": [
+     "text",
+     "currency",
+     "date/time",
+     "boolean"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q035",
+    "kind": "mcq",
+    "topic": "Data Types",
+    "difficulty": 1,
+    "stem": "'Is Registered?' (yes/no) is best stored as a ___ field.",
+    "options": [
+     "currency",
+     "boolean",
+     "date",
+     "text"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q036",
+    "kind": "mcq",
+    "topic": "Data Types",
+    "difficulty": 1,
+    "stem": "'Doctor's Fee' is best stored as a ___ field.",
+    "options": [
+     "currency",
+     "text",
+     "boolean",
+     "date"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q037",
+    "kind": "mcq",
+    "topic": "Data Types",
+    "difficulty": 1,
+    "stem": "'Number of Passengers' is best stored as a ___ field.",
+    "options": [
+     "text",
+     "date",
+     "number",
+     "boolean"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q038",
+    "kind": "mcq",
+    "topic": "Data Types",
+    "difficulty": 1,
+    "stem": "Choosing the correct data type helps,",
+    "options": [
+     "store and validate data correctly",
+     "hide data",
+     "waste space",
+     "slow the database"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q039",
+    "kind": "mcq",
+    "topic": "DBMS & Objects",
+    "difficulty": 1,
+    "stem": "Software used to create and manage databases is a,",
+    "options": [
+     "word processor",
+     "Database Management System (DBMS)",
+     "web browser",
+     "spreadsheet"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q040",
+    "kind": "mcq",
+    "topic": "DBMS & Objects",
+    "difficulty": 1,
+    "stem": "Which is DBMS software?",
+    "options": [
+     "Microsoft Access",
+     "PowerPoint",
+     "Google Chrome",
+     "Microsoft Word"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q041",
+    "kind": "mcq",
+    "topic": "DBMS & Objects",
+    "difficulty": 1,
+    "stem": "Which is a free/open-source DBMS?",
+    "options": [
+     "LibreOffice Base",
+     "Oracle",
+     "Apple Numbers",
+     "Microsoft Access"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q042",
+    "kind": "mcq",
+    "topic": "DBMS & Objects",
+    "difficulty": 1,
+    "stem": "The four main objects of a DBMS are tables, queries, forms and,",
+    "options": [
+     "reports",
+     "charts",
+     "macros",
+     "slides"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q043",
+    "kind": "mcq",
+    "topic": "DBMS & Objects",
+    "difficulty": 1,
+    "stem": "The object used to STORE the data is the,",
+    "options": [
+     "query",
+     "table",
+     "report",
+     "form"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q044",
+    "kind": "mcq",
+    "topic": "DBMS & Objects",
+    "difficulty": 1,
+    "stem": "The object used to RETRIEVE selected information is the,",
+    "options": [
+     "query",
+     "table",
+     "macro",
+     "form"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q045",
+    "kind": "mcq",
+    "topic": "DBMS & Objects",
+    "difficulty": 1,
+    "stem": "The object used to ENTER and view data one record at a time is the,",
+    "options": [
+     "report",
+     "form",
+     "table",
+     "query"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q046",
+    "kind": "mcq",
+    "topic": "DBMS & Objects",
+    "difficulty": 1,
+    "stem": "The object used to produce PRINTED, formatted information is the,",
+    "options": [
+     "report",
+     "query",
+     "form",
+     "table"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q047",
+    "kind": "mcq",
+    "topic": "DBMS & Objects",
+    "difficulty": 1,
+    "stem": "A tool/wizard used to design printed output in Access is the,",
+    "options": [
+     "Report Wizard",
+     "Table Wizard",
+     "Query Wizard",
+     "Form Wizard"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q048",
+    "kind": "mcq",
+    "topic": "Relationships",
+    "difficulty": 1,
+    "stem": "When one record of a table relates to exactly one record of another, it is a,",
+    "options": [
+     "one-to-one relationship",
+     "many-to-many relationship",
+     "no relationship",
+     "one-to-many relationship"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q049",
+    "kind": "mcq",
+    "topic": "Relationships",
+    "difficulty": 1,
+    "stem": "When one record relates to several records of another table, it is a,",
+    "options": [
+     "one-to-one",
+     "one-to-many",
+     "self",
+     "many-to-many"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q050",
+    "kind": "mcq",
+    "topic": "Relationships",
+    "difficulty": 1,
+    "stem": "When many records relate to many records of another table, it is a,",
+    "options": [
+     "one-to-many",
+     "none",
+     "many-to-many",
+     "one-to-one"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q051",
+    "kind": "mcq",
+    "topic": "Relationships",
+    "difficulty": 1,
+    "stem": "Relationships between tables are built using the,",
+    "options": [
+     "foreign key",
+     "report",
+     "primary key only",
+     "form"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q052",
+    "kind": "mcq",
+    "topic": "Relationships",
+    "difficulty": 1,
+    "stem": "A 'one student → many library books' link is an example of a,",
+    "options": [
+     "one-to-one",
+     "one-to-many",
+     "self",
+     "many-to-many"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q053",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which object would you use to find 'all students with marks over 75'?",
+    "options": [
+     "a query",
+     "a report",
+     "a table only",
+     "a form"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q054",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which would you use to give a printed, tidy list to a teacher?",
+    "options": [
+     "a form",
+     "a macro",
+     "a query",
+     "a report"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q055",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The main purpose of a database is to store data so it can be,",
+    "options": [
+     "hidden forever",
+     "retrieved efficiently",
+     "printed only",
+     "lost"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q056",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Reducing data redundancy in a relational database improves accuracy and,",
+    "options": [
+     "noise",
+     "loss",
+     "confusion",
+     "consistency"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q057",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "A primary key is usually shown in a table by being,",
+    "options": [
+     "underlined",
+     "deleted",
+     "coloured red",
+     "hidden"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q058",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which field would NOT make a good primary key (not unique)?",
+    "options": [
+     "NIC Number",
+     "Accession Number",
+     "Gender",
+     "Admission Number"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q059",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "In the table hierarchy, which contains the others?",
+    "options": [
+     "relational database",
+     "field",
+     "record",
+     "data type"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q060",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Student marks for many subjects linked to one student is a ___ relationship.",
+    "options": [
+     "one-to-one",
+     "one-to-many",
+     "many-to-many",
+     "none"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q061",
+    "kind": "mcq",
+    "topic": "More Concept & Advantages",
+    "difficulty": 1,
+    "stem": "A phone book is an everyday example of a simple,",
+    "options": [
+     "report",
+     "database",
+     "form",
+     "query"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q062",
+    "kind": "mcq",
+    "topic": "More Concept & Advantages",
+    "difficulty": 1,
+    "stem": "Because data and software are independent, a database table can be updated,",
+    "options": [
+     "never",
+     "only by rewriting the software",
+     "only on paper",
+     "without changing the application software"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q063",
+    "kind": "mcq",
+    "topic": "More Concept & Advantages",
+    "difficulty": 1,
+    "stem": "Electronic databases need ___ physical space than manual ones.",
+    "options": [
+     "the same",
+     "less",
+     "no",
+     "more"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q064",
+    "kind": "mcq",
+    "topic": "More Concept & Advantages",
+    "difficulty": 1,
+    "stem": "In an electronic database, the order of records,",
+    "options": [
+     "is random only",
+     "cannot be changed",
+     "can be changed easily",
+     "must match input order"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q065",
+    "kind": "mcq",
+    "topic": "More Concept & Advantages",
+    "difficulty": 1,
+    "stem": "Which needs MORE manpower?",
+    "options": [
+     "manual database",
+     "both equally",
+     "neither",
+     "electronic database"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q066",
+    "kind": "mcq",
+    "topic": "More Concept & Advantages",
+    "difficulty": 1,
+    "stem": "Selecting only the data you need for processing is called data,",
+    "options": [
+     "redundancy",
+     "encryption",
+     "analysis",
+     "loss"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q067",
+    "kind": "mcq",
+    "topic": "More Structure & Keys",
+    "difficulty": 1,
+    "stem": "The name given to a column of a table is the,",
+    "options": [
+     "record",
+     "report",
+     "key",
+     "field name"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q068",
+    "kind": "mcq",
+    "topic": "More Structure & Keys",
+    "difficulty": 1,
+    "stem": "How many records does a table with 3 rows of data have?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "6"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q069",
+    "kind": "mcq",
+    "topic": "More Structure & Keys",
+    "difficulty": 1,
+    "stem": "How many fields does a table with 5 columns have?",
+    "options": [
+     "10",
+     "3",
+     "1",
+     "5"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q070",
+    "kind": "mcq",
+    "topic": "More Structure & Keys",
+    "difficulty": 1,
+    "stem": "The Accession Number of a library book is a good ___ because it is unique.",
+    "options": [
+     "form",
+     "report",
+     "foreign key",
+     "primary key"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q071",
+    "kind": "mcq",
+    "topic": "More Structure & Keys",
+    "difficulty": 1,
+    "stem": "Two columns together (e.g. Date + Over) used to identify a record form a,",
+    "options": [
+     "report",
+     "foreign key",
+     "composite primary key",
+     "field name"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q072",
+    "kind": "mcq",
+    "topic": "More Structure & Keys",
+    "difficulty": 1,
+    "stem": "A foreign key value matches a ___ value in another table.",
+    "options": [
+     "record",
+     "primary key",
+     "field name",
+     "report"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q073",
+    "kind": "mcq",
+    "topic": "More Structure & Keys",
+    "difficulty": 1,
+    "stem": "Which statement about a primary key is TRUE?",
+    "options": [
+     "it can repeat",
+     "it is always text",
+     "it must be unique for each record",
+     "it can be empty"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q074",
+    "kind": "mcq",
+    "topic": "More Data Types",
+    "difficulty": 1,
+    "stem": "8.125 and -2.64 are examples of the ___ data type.",
+    "options": [
+     "text",
+     "boolean",
+     "real",
+     "integer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q075",
+    "kind": "mcq",
+    "topic": "More Data Types",
+    "difficulty": 1,
+    "stem": "12 and -23 are examples of the ___ data type.",
+    "options": [
+     "real",
+     "currency",
+     "integer",
+     "boolean"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q076",
+    "kind": "mcq",
+    "topic": "More Data Types",
+    "difficulty": 1,
+    "stem": "A field storing only 'yes' or 'no' answers uses the ___ type.",
+    "options": [
+     "number",
+     "text",
+     "boolean",
+     "date"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q077",
+    "kind": "mcq",
+    "topic": "More Data Types",
+    "difficulty": 1,
+    "stem": "Rs. 1500.00 is best stored with the ___ data type.",
+    "options": [
+     "date",
+     "boolean",
+     "currency",
+     "text"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q078",
+    "kind": "mcq",
+    "topic": "More Data Types",
+    "difficulty": 1,
+    "stem": "A student's name is best stored as a ___ field.",
+    "options": [
+     "number",
+     "text",
+     "boolean",
+     "currency"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q079",
+    "kind": "mcq",
+    "topic": "More Data Types",
+    "difficulty": 1,
+    "stem": "Numbers stored as TEXT,",
+    "options": [
+     "become dates",
+     "become currency",
+     "cannot be used in calculations",
+     "can be used in calculations"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q080",
+    "kind": "mcq",
+    "topic": "More Data Types",
+    "difficulty": 1,
+    "stem": "The number of characters a field can hold is its,",
+    "options": [
+     "key",
+     "data type",
+     "field size",
+     "record"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q081",
+    "kind": "mcq",
+    "topic": "More DBMS & Objects",
+    "difficulty": 1,
+    "stem": "Oracle, MS Access and LibreOffice Base are all,",
+    "options": [
+     "DBMS software",
+     "browsers",
+     "operating systems",
+     "spreadsheets"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q082",
+    "kind": "mcq",
+    "topic": "More DBMS & Objects",
+    "difficulty": 1,
+    "stem": "Data is actually stored in the ___ object.",
+    "options": [
+     "query",
+     "report",
+     "table",
+     "form"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q083",
+    "kind": "mcq",
+    "topic": "More DBMS & Objects",
+    "difficulty": 1,
+    "stem": "A nicely designed data-entry screen for one record at a time is a,",
+    "options": [
+     "table",
+     "report",
+     "form",
+     "query"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q084",
+    "kind": "mcq",
+    "topic": "More DBMS & Objects",
+    "difficulty": 1,
+    "stem": "To show only records that meet a condition (criteria), use a,",
+    "options": [
+     "table",
+     "form",
+     "report",
+     "query"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q085",
+    "kind": "mcq",
+    "topic": "More DBMS & Objects",
+    "difficulty": 1,
+    "stem": "Converting a manual database to the computer uses a,",
+    "options": [
+     "DBMS",
+     "word processor",
+     "browser",
+     "spreadsheet"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q086",
+    "kind": "mcq",
+    "topic": "More DBMS & Objects",
+    "difficulty": 1,
+    "stem": "A query can show data from ___ table(s).",
+    "options": [
+     "only four",
+     "only one",
+     "one or more related",
+     "no"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q087",
+    "kind": "mcq",
+    "topic": "More DBMS & Objects",
+    "difficulty": 1,
+    "stem": "Reports are mainly used to obtain ___ copies of information.",
+    "options": [
+     "printed (formatted)",
+     "deleted",
+     "encrypted",
+     "hidden"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q088",
+    "kind": "mcq",
+    "topic": "More Relationships & Review",
+    "difficulty": 1,
+    "stem": "In a one-to-many relationship, the 'many' side's foreign key values,",
+    "options": [
+     "must be empty",
+     "can be duplicated",
+     "must be unique",
+     "must be text"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q089",
+    "kind": "mcq",
+    "topic": "More Relationships & Review",
+    "difficulty": 1,
+    "stem": "A many-to-many relationship is usually broken down into ___ relationships.",
+    "options": [
+     "one-to-one",
+     "no",
+     "self",
+     "two one-to-many"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q090",
+    "kind": "mcq",
+    "topic": "More Relationships & Review",
+    "difficulty": 1,
+    "stem": "One husband linked to one wife in two tables is an example of a,",
+    "options": [
+     "none",
+     "one-to-many",
+     "one-to-one",
+     "many-to-many"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q091",
+    "kind": "mcq",
+    "topic": "More Relationships & Review",
+    "difficulty": 1,
+    "stem": "Many students taking many sports is an example of a,",
+    "options": [
+     "one-to-one",
+     "one-to-many",
+     "many-to-many",
+     "self"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q092",
+    "kind": "mcq",
+    "topic": "More Relationships & Review",
+    "difficulty": 1,
+    "stem": "Relationships prevent the same data being stored repeatedly, reducing,",
+    "options": [
+     "data redundancy",
+     "accuracy",
+     "consistency",
+     "security"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q093",
+    "kind": "mcq",
+    "topic": "More Relationships & Review",
+    "difficulty": 1,
+    "stem": "Which object would you create FIRST when building a database?",
+    "options": [
+     "query",
+     "report",
+     "table",
+     "form"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q094",
+    "kind": "mcq",
+    "topic": "More Relationships & Review",
+    "difficulty": 1,
+    "stem": "Which pair are correctly matched?",
+    "options": [
+     "query – stores data",
+     "table – stores data",
+     "report – enters data",
+     "form – prints output"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q095",
+    "kind": "mcq",
+    "topic": "More Relationships & Review",
+    "difficulty": 1,
+    "stem": "A library database linking students, books and borrowings is a,",
+    "options": [
+     "relational database",
+     "spreadsheet",
+     "slide show",
+     "single table"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q096",
+    "kind": "mcq",
+    "topic": "More Relationships & Review",
+    "difficulty": 1,
+    "stem": "A database improves ___ because only necessary data is selected and processed.",
+    "options": [
+     "redundancy",
+     "data analysis",
+     "noise",
+     "data loss"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q097",
+    "kind": "mcq",
+    "topic": "More Relationships & Review",
+    "difficulty": 1,
+    "stem": "Which increases if data redundancy is reduced?",
+    "options": [
+     "file size",
+     "confusion",
+     "errors",
+     "data accuracy"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q098",
+    "kind": "mcq",
+    "topic": "More Relationships & Review",
+    "difficulty": 1,
+    "stem": "Unauthorized access to a database can be controlled using a,",
+    "options": [
+     "font",
+     "chart",
+     "margin",
+     "password and encryption"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q099",
+    "kind": "mcq",
+    "topic": "More Relationships & Review",
+    "difficulty": 1,
+    "stem": "A record is also called a ___ of a table.",
+    "options": [
+     "key",
+     "row",
+     "column",
+     "report"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.Q100",
+    "kind": "mcq",
+    "topic": "More Relationships & Review",
+    "difficulty": 1,
+    "stem": "A field is also called a ___ of a table.",
+    "options": [
+     "record",
+     "column",
+     "report",
+     "row"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.W001",
+    "kind": "one_word",
+    "topic": "Concept",
+    "difficulty": 1,
+    "stem": "A collection of organized data.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.W002",
+    "kind": "one_word",
+    "topic": "Concept",
+    "difficulty": 1,
+    "stem": "A database kept on paper.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.W003",
+    "kind": "one_word",
+    "topic": "Concept",
+    "difficulty": 1,
+    "stem": "A database kept on a computer.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.W004",
+    "kind": "one_word",
+    "topic": "Concept",
+    "difficulty": 1,
+    "stem": "Storing the same data in several tables.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.W005",
+    "kind": "one_word",
+    "topic": "Concept",
+    "difficulty": 1,
+    "stem": "Translating data so unauthorized people cannot read it.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.W006",
+    "kind": "one_word",
+    "topic": "Structure",
+    "difficulty": 1,
+    "stem": "A single column / attribute.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.W007",
+    "kind": "one_word",
+    "topic": "Structure",
+    "difficulty": 1,
+    "stem": "A row — all the fields about one person/object.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.W008",
+    "kind": "one_word",
+    "topic": "Structure",
+    "difficulty": 1,
+    "stem": "A collection of records.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.W009",
+    "kind": "one_word",
+    "topic": "Structure",
+    "difficulty": 1,
+    "stem": "A collection of related tables.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.W010",
+    "kind": "one_word",
+    "topic": "Keys",
+    "difficulty": 1,
+    "stem": "Field that uniquely identifies each record.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.W011",
+    "kind": "one_word",
+    "topic": "Keys",
+    "difficulty": 1,
+    "stem": "Primary key made of two or more columns.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.W012",
+    "kind": "one_word",
+    "topic": "Keys",
+    "difficulty": 1,
+    "stem": "A field that is the primary key of another table.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.W013",
+    "kind": "one_word",
+    "topic": "Keys",
+    "difficulty": 1,
+    "stem": "How a primary key is shown in a table.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.W014",
+    "kind": "one_word",
+    "topic": "Data Types",
+    "difficulty": 1,
+    "stem": "Data type for whole numbers used in calculations.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.W015",
+    "kind": "one_word",
+    "topic": "Data Types",
+    "difficulty": 1,
+    "stem": "Data type for a telephone number or NIC.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.W016",
+    "kind": "one_word",
+    "topic": "Data Types",
+    "difficulty": 1,
+    "stem": "Data type for money.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.W017",
+    "kind": "one_word",
+    "topic": "Data Types",
+    "difficulty": 1,
+    "stem": "Data type with only True/False.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.W018",
+    "kind": "one_word",
+    "topic": "Data Types",
+    "difficulty": 1,
+    "stem": "Data type for a date of birth.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.W019",
+    "kind": "one_word",
+    "topic": "DBMS & Relationships",
+    "difficulty": 1,
+    "stem": "Software to create and manage a database.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.W020",
+    "kind": "one_word",
+    "topic": "DBMS & Relationships",
+    "difficulty": 1,
+    "stem": "The four DBMS objects.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.W021",
+    "kind": "one_word",
+    "topic": "DBMS & Relationships",
+    "difficulty": 1,
+    "stem": "Object used to retrieve selected information.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.W022",
+    "kind": "one_word",
+    "topic": "DBMS & Relationships",
+    "difficulty": 1,
+    "stem": "Object used to print tidy information.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.W023",
+    "kind": "one_word",
+    "topic": "DBMS & Relationships",
+    "difficulty": 1,
+    "stem": "Object to enter/view one record at a time.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.W024",
+    "kind": "one_word",
+    "topic": "DBMS & Relationships",
+    "difficulty": 1,
+    "stem": "Relationship where one record links to many.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.S001",
+    "kind": "structured",
+    "topic": "Data Types",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Give the best data type for: Admission Number, Date of Admission, Doctor's Fee, 'Is Registered?'.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.S002",
+    "kind": "structured",
+    "topic": "Data Types",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Why is a telephone number stored as text, not number?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.S003",
+    "kind": "structured",
+    "topic": "Structure & Keys",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Define field, record and table.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.S004",
+    "kind": "structured",
+    "topic": "Structure & Keys",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "What is a primary key and why must its values be unique?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.S005",
+    "kind": "structured",
+    "topic": "Structure & Keys",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "What is a foreign key used for?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.S006",
+    "kind": "structured",
+    "topic": "Features",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "How does a relational database reduce data redundancy?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.S007",
+    "kind": "structured",
+    "topic": "Features",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "State two features gained by reducing redundancy.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.S008",
+    "kind": "structured",
+    "topic": "DBMS Objects",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Match each DBMS object to its use: table, query, form, report.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.S009",
+    "kind": "structured",
+    "topic": "DBMS Objects",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Which object would you use to find all students scoring over 75, and which to print the class list?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G10.C09.S010",
+    "kind": "structured",
+    "topic": "Relationships",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Name the three types of table relationship with an example of a one-to-many link.",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "A **database** is a collection of organized data. A **relational database** stores data in related **tables** and retrieves it efficiently using a **DBMS** (e.g. MS Access).",
+   "sections": [
+    {
+     "heading": "1. Database Concept",
+     "points": [
+      "A **[[database]]** = a collection of organized data (e.g. a phone book).",
+      "**Manual** (on paper) vs **electronic** (on computer — more efficient, accurate, less space, easy to update).",
+      "Advantages: fast **retrieval**, easy **copies**, **data sharing**, **data independence**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "2. Features",
+     "points": [
+      "**Data redundancy** = the same data stored in several tables — a relational database **reduces** it.",
+      "Less redundancy → better **consistency, accuracy & efficiency**.",
+      "**Validity** (field rules at entry) and **security** (password & **encryption**) protect the data."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "3. Relational Structure",
+     "points": [
+      "**[[Field]]** = one column (attribute); **[[record]]** = one row (all fields of one item); **table** = many records.",
+      "A **relational database** = a collection of related **tables**."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/ICT/G10/ch09/ic9_hierarchy.png",
+       "caption": "Field → record → table → database"
+      }
+     ]
+    },
+    {
+     "heading": "4. Keys",
+     "points": [
+      "**[[Primary key]]** = a field with **unique** values that identifies each record (shown **underlined**).",
+      "**Composite primary key** = two or more columns together.",
+      "**[[Foreign key]]** = a field that is the primary key of another table — used to **link** tables."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/ICT/G10/ch09/ic9_keys.png",
+       "caption": "Primary & foreign keys"
+      }
+     ]
+    },
+    {
+     "heading": "5. Data Types",
+     "points": [
+      "**Number** (integer/real) — for calculations; **Text** — names, NIC, phone (not calculated).",
+      "**Currency** — money; **Date/Time** — dates; **Boolean** — True/False (yes/no).",
+      "Choosing the right data type keeps data **correct and valid**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "6. DBMS Objects & Relationships",
+     "points": [
+      "A **DBMS** (MS Access, LibreOffice Base, Oracle) has four objects: **table** (store), **query** (retrieve), **form** (enter/view one record), **report** (print formatted output).",
+      "Relationships: **one-to-one**, **one-to-many** (one student → many books), **many-to-many**."
+     ],
+     "equations": [],
+     "images": []
+    }
+   ]
+  },
+  "activities": [],
+  "practical": {
+   "intro": "Practise choosing data types, identifying keys, telling relationships apart and picking the right database object. Build these in a DBMS such as MS Access or LibreOffice Base.",
+   "sections": [
+    {
+     "heading": "1. Choosing Data Types",
+     "method": [
+      "Number/Integer & Real = for calculations; Text = letters/codes not calculated (NIC, phone);",
+      "Currency = money; Date/Time = dates; Boolean = yes/no (True/False)."
+     ],
+     "worked": [
+      {
+       "problem": "Choose the data type for each library field: Accession No, Title, Price, Is Available?",
+       "steps": [
+        "Accession No – number (or text code)",
+        "Title – text",
+        "Price – currency",
+        "Is Available? – boolean"
+       ],
+       "answer": "number, text, currency, boolean"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Data type for a Date of Admission?",
+       "answer": "Date/Time"
+      },
+      {
+       "problem": "Data type for a Telephone Number?",
+       "answer": "Text"
+      },
+      {
+       "problem": "Data type for a Doctor's Fee?",
+       "answer": "Currency"
+      },
+      {
+       "problem": "Data type for 'Number of Passengers'?",
+       "answer": "Number"
+      },
+      {
+       "problem": "Data type for 'Is Registered?' (yes/no)?",
+       "answer": "Boolean"
+      },
+      {
+       "problem": "Data type for a student's Name?",
+       "answer": "Text"
+      }
+     ]
+    },
+    {
+     "heading": "2. Fields, Records & Tables",
+     "method": [
+      "Field = one column. Record = one row (all fields of one item). Table = many records."
+     ],
+     "worked": [
+      {
+       "problem": "A table has columns: AdmNo, Name, DOB, Gender and 3 rows of students. How many fields and records?",
+       "steps": [
+        "Columns = fields → 4 fields.",
+        "Rows of data = records → 3 records."
+       ],
+       "answer": "4 fields, 3 records"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "A table with 5 columns and 10 rows of data has how many fields and records?",
+       "answer": "5 fields, 10 records"
+      },
+      {
+       "problem": "What is a single column of a table called?",
+       "answer": "A field"
+      },
+      {
+       "problem": "What is a single row of data called?",
+       "answer": "A record"
+      },
+      {
+       "problem": "What is a collection of related tables called?",
+       "answer": "A relational database"
+      }
+     ]
+    },
+    {
+     "heading": "3. Primary & Foreign Keys",
+     "method": [
+      "Primary key = a field with UNIQUE values that identifies each record (underlined).",
+      "Foreign key = a field that is the primary key of another table, used to link tables."
+     ],
+     "worked": [
+      {
+       "problem": "From a Student table (AdmNo, Name, Gender), choose the primary key.",
+       "steps": [
+        "Name and Gender can repeat → not unique.",
+        "AdmNo is unique for each student."
+       ],
+       "answer": "Admission Number (AdmNo)"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Is 'Gender' a good primary key? Why/why not?",
+       "answer": "No — its values repeat (not unique)"
+      },
+      {
+       "problem": "Give an example of a real-life primary key.",
+       "answer": "NIC number / Admission number / Accession number"
+      },
+      {
+       "problem": "What links a Borrow table to a Student table?",
+       "answer": "A foreign key (AdmNo)"
+      },
+      {
+       "problem": "A key made of two columns together is called a ___.",
+       "answer": "Composite primary key"
+      }
+     ]
+    },
+    {
+     "heading": "4. Relationships & Objects",
+     "method": [
+      "One-to-one, one-to-many, many-to-many. DBMS objects: table (store), query (retrieve), form (enter/view), report (print)."
+     ],
+     "worked": [],
+     "practice": [
+      {
+       "problem": "Type of relationship: one student borrows many books.",
+       "answer": "One-to-many"
+      },
+      {
+       "problem": "Type of relationship: one person has one NIC in two tables.",
+       "answer": "One-to-one"
+      },
+      {
+       "problem": "Type of relationship: many students take many sports.",
+       "answer": "Many-to-many"
+      },
+      {
+       "problem": "Object used to STORE the data.",
+       "answer": "Table"
+      },
+      {
+       "problem": "Object used to find records that meet a condition.",
+       "answer": "Query"
+      },
+      {
+       "problem": "Object used to enter/view one record at a time.",
+       "answer": "Form"
+      },
+      {
+       "problem": "Object used to print tidy, formatted information.",
+       "answer": "Report"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "answer_keys": {
+  "SL_OL.ICT.G10.C09.Q001": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q002": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q003": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q004": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q005": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q006": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q007": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q008": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q009": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q010": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q011": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q012": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q013": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q014": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q015": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q016": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q017": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q018": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q019": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q020": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q021": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q022": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q023": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q024": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q025": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q026": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q027": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q028": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q029": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q030": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q031": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q032": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q033": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q034": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q035": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q036": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q037": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q038": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q039": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q040": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q041": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q042": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q043": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q044": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q045": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q046": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q047": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q048": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q049": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q050": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q051": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q052": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q053": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q054": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q055": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q056": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q057": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q058": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q059": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q060": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q061": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q062": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q063": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q064": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q065": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q066": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q067": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q068": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q069": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q070": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q071": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q072": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q073": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q074": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q075": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q076": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q077": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q078": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q079": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q080": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q081": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q082": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q083": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q084": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q085": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q086": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q087": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q088": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q089": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q090": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q091": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q092": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q093": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q094": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q095": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q096": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q097": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q098": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q099": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.Q100": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G10.C09.W001": {
+   "correct_text": "Database"
+  },
+  "SL_OL.ICT.G10.C09.W002": {
+   "correct_text": "Manual database"
+  },
+  "SL_OL.ICT.G10.C09.W003": {
+   "correct_text": "Electronic database"
+  },
+  "SL_OL.ICT.G10.C09.W004": {
+   "correct_text": "Data redundancy"
+  },
+  "SL_OL.ICT.G10.C09.W005": {
+   "correct_text": "Encryption"
+  },
+  "SL_OL.ICT.G10.C09.W006": {
+   "correct_text": "Field"
+  },
+  "SL_OL.ICT.G10.C09.W007": {
+   "correct_text": "Record"
+  },
+  "SL_OL.ICT.G10.C09.W008": {
+   "correct_text": "(Data) table"
+  },
+  "SL_OL.ICT.G10.C09.W009": {
+   "correct_text": "Relational database"
+  },
+  "SL_OL.ICT.G10.C09.W010": {
+   "correct_text": "Primary key"
+  },
+  "SL_OL.ICT.G10.C09.W011": {
+   "correct_text": "Composite primary key"
+  },
+  "SL_OL.ICT.G10.C09.W012": {
+   "correct_text": "Foreign key"
+  },
+  "SL_OL.ICT.G10.C09.W013": {
+   "correct_text": "Underlined"
+  },
+  "SL_OL.ICT.G10.C09.W014": {
+   "correct_text": "Integer (numeric)"
+  },
+  "SL_OL.ICT.G10.C09.W015": {
+   "correct_text": "Text"
+  },
+  "SL_OL.ICT.G10.C09.W016": {
+   "correct_text": "Currency"
+  },
+  "SL_OL.ICT.G10.C09.W017": {
+   "correct_text": "Boolean"
+  },
+  "SL_OL.ICT.G10.C09.W018": {
+   "correct_text": "Date/Time"
+  },
+  "SL_OL.ICT.G10.C09.W019": {
+   "correct_text": "DBMS (e.g. MS Access)"
+  },
+  "SL_OL.ICT.G10.C09.W020": {
+   "correct_text": "Tables, queries, forms, reports"
+  },
+  "SL_OL.ICT.G10.C09.W021": {
+   "correct_text": "Query"
+  },
+  "SL_OL.ICT.G10.C09.W022": {
+   "correct_text": "Report"
+  },
+  "SL_OL.ICT.G10.C09.W023": {
+   "correct_text": "Form"
+  },
+  "SL_OL.ICT.G10.C09.W024": {
+   "correct_text": "One-to-many"
+  },
+  "SL_OL.ICT.G10.C09.S001": {
+   "correct_text": "Admission Number – number/text; Date of Admission – date/time; Doctor's Fee – currency; Is Registered? – boolean."
+  },
+  "SL_OL.ICT.G10.C09.S002": {
+   "correct_text": "It is not used in calculations and may start with 0 or contain spaces/dashes, so text keeps it exactly."
+  },
+  "SL_OL.ICT.G10.C09.S003": {
+   "correct_text": "A field is one column (attribute); a record is a row (all fields about one item); a table is a collection of records."
+  },
+  "SL_OL.ICT.G10.C09.S004": {
+   "correct_text": "A primary key is a field that identifies each record; its values must be unique so every record can be told apart."
+  },
+  "SL_OL.ICT.G10.C09.S005": {
+   "correct_text": "It is a field that is the primary key of another table, used to link (relate) the two tables."
+  },
+  "SL_OL.ICT.G10.C09.S006": {
+   "correct_text": "Each piece of data (e.g. a student name) is stored in only one table and linked by keys, instead of repeated in many tables."
+  },
+  "SL_OL.ICT.G10.C09.S007": {
+   "correct_text": "Data consistency and accuracy (also efficiency), because data is changed in only one place."
+  },
+  "SL_OL.ICT.G10.C09.S008": {
+   "correct_text": "Table – stores data; query – retrieves selected data; form – enters/views one record; report – prints formatted output."
+  },
+  "SL_OL.ICT.G10.C09.S009": {
+   "correct_text": "A query to find the students; a report to print the tidy list."
+  },
+  "SL_OL.ICT.G10.C09.S010": {
+   "correct_text": "One-to-one, one-to-many, many-to-many. One-to-many: one student borrows many library books."
+  }
+ }
+}

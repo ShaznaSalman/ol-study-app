@@ -1,0 +1,3264 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G10.C01",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G10",
+  "part": "I",
+  "number": 1,
+  "title": "Chemical Basis of Life",
+  "strands": "Biology",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers every section (1.1–1.7), all tables, figures, activities, tests and chapter exercises.",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G10.C01.Q001",
+    "kind": "mcq",
+    "topic": "Elements in Living Matter",
+    "difficulty": 1,
+    "stem": "About how many elements are found in the living body out of the 92 elements present in nature?",
+    "options": [
+     "About 15",
+     "About 25",
+     "About 40",
+     "About 92"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q002",
+    "kind": "mcq",
+    "topic": "Elements in Living Matter",
+    "difficulty": 1,
+    "stem": "Which set gives the four most common elements in the living body?",
+    "options": [
+     "Hydrogen, Oxygen, Sodium, Chlorine",
+     "Carbon, Nitrogen, Calcium, Iron",
+     "Carbon, Hydrogen, Oxygen, Nitrogen",
+     "Carbon, Hydrogen, Oxygen, Sulphur"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q003",
+    "kind": "mcq",
+    "topic": "Elements in Living Matter",
+    "difficulty": 1,
+    "stem": "According to Figure 1.1, which element is present in the highest percentage (by mass) in the human body?",
+    "options": [
+     "Hydrogen",
+     "Carbon",
+     "Oxygen",
+     "Nitrogen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q004",
+    "kind": "mcq",
+    "topic": "Elements in Living Matter",
+    "difficulty": 1,
+    "stem": "The percentage of carbon in the human body on a mass basis is approximately,",
+    "options": [
+     "65%",
+     "10%",
+     "3%",
+     "18%"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q005",
+    "kind": "mcq",
+    "topic": "Elements in Living Matter",
+    "difficulty": 1,
+    "stem": "Which of the following elements is NOT listed among those essential for the survival of organisms in this chapter?",
+    "options": [
+     "Potassium",
+     "Magnesium",
+     "Silicon",
+     "Phosphorous"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q006",
+    "kind": "mcq",
+    "topic": "Elements in Living Matter",
+    "difficulty": 1,
+    "stem": "In which component of blood is Iron (Fe) mainly located in the human body?",
+    "options": [
+     "Haemoglobin",
+     "Plasma",
+     "Platelets",
+     "Serum"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q007",
+    "kind": "mcq",
+    "topic": "Elements in Living Matter",
+    "difficulty": 1,
+    "stem": "Iodine (I) is mainly present in the human body as a constituent of,",
+    "options": [
+     "Bones",
+     "Hormones in the thyroid gland",
+     "Enzymes",
+     "Skin cells"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q008",
+    "kind": "mcq",
+    "topic": "Organic & Inorganic Compounds",
+    "difficulty": 1,
+    "stem": "Compounds that contain carbon are generally known as,",
+    "options": [
+     "Inorganic compounds",
+     "Trace elements",
+     "Mineral salts",
+     "Organic compounds"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q009",
+    "kind": "mcq",
+    "topic": "Organic & Inorganic Compounds",
+    "difficulty": 1,
+    "stem": "Which of the following is an inorganic compound even though it contains carbon?",
+    "options": [
+     "Carbon dioxide",
+     "Glucose",
+     "Starch",
+     "Protein"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q010",
+    "kind": "mcq",
+    "topic": "Organic & Inorganic Compounds",
+    "difficulty": 1,
+    "stem": "The organic compounds that build up the living body are known as,",
+    "options": [
+     "Minerals",
+     "Catalysts",
+     "Bio molecules",
+     "Electrolytes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q011",
+    "kind": "mcq",
+    "topic": "Organic & Inorganic Compounds",
+    "difficulty": 1,
+    "stem": "Which of the following is NOT one of the four main types of bio molecules?",
+    "options": [
+     "Proteins",
+     "Vitamins",
+     "Nucleic acids",
+     "Carbohydrates"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q012",
+    "kind": "mcq",
+    "topic": "Organic & Inorganic Compounds",
+    "difficulty": 1,
+    "stem": "Which group lists only inorganic substances essential for life?",
+    "options": [
+     "Water, minerals and gases",
+     "Vitamins, minerals and lipids",
+     "Proteins, lipids and water",
+     "Carbohydrates, water and minerals"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q013",
+    "kind": "mcq",
+    "topic": "1.1 Carbohydrates",
+    "difficulty": 1,
+    "stem": "Which is described as the most abundant organic compound on earth?",
+    "options": [
+     "Carbohydrate",
+     "Nucleic acid",
+     "Lipid",
+     "Protein"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q014",
+    "kind": "mcq",
+    "topic": "1.1 Carbohydrates",
+    "difficulty": 1,
+    "stem": "Carbohydrates are produced during which process in green plants?",
+    "options": [
+     "Respiration",
+     "Photosynthesis",
+     "Fermentation",
+     "Transpiration"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q015",
+    "kind": "mcq",
+    "topic": "1.1 Carbohydrates",
+    "difficulty": 1,
+    "stem": "In carbohydrates, hydrogen and oxygen combine in the ratio,",
+    "options": [
+     "3:1",
+     "2:1",
+     "1:2",
+     "1:1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q016",
+    "kind": "mcq",
+    "topic": "1.1 Carbohydrates",
+    "difficulty": 1,
+    "stem": "The common molecular formula of a carbohydrate is,",
+    "options": [
+     "(CH2)_{n}",
+     "C_{x}N_{y}",
+     "C_{n}H_{2n+2}",
+     "C_{x}(H2O)_{y}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q017",
+    "kind": "mcq",
+    "topic": "1.1 Carbohydrates",
+    "difficulty": 1,
+    "stem": "Which is the simplest type / smallest unit of carbohydrates?",
+    "options": [
+     "Disaccharides",
+     "Oligosaccharides",
+     "Polysaccharides",
+     "Monosaccharides"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q018",
+    "kind": "mcq",
+    "topic": "1.1 Carbohydrates",
+    "difficulty": 1,
+    "stem": "When two monosaccharides join to form a disaccharide, what is released?",
+    "options": [
+     "A water molecule",
+     "Carbon dioxide",
+     "Oxygen",
+     "An amino acid"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q019",
+    "kind": "mcq",
+    "topic": "1.1 Carbohydrates",
+    "difficulty": 1,
+    "stem": "Maltose is formed by the union of,",
+    "options": [
+     "Glucose + Galactose",
+     "Glucose + Fructose",
+     "Glucose + Glucose",
+     "Fructose + Galactose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q020",
+    "kind": "mcq",
+    "topic": "1.1 Carbohydrates",
+    "difficulty": 1,
+    "stem": "Sucrose is formed by the union of,",
+    "options": [
+     "Fructose and Galactose",
+     "Glucose and Fructose",
+     "Glucose and Galactose",
+     "Glucose and Glucose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q021",
+    "kind": "mcq",
+    "topic": "1.1 Carbohydrates",
+    "difficulty": 1,
+    "stem": "Lactose is formed by the union of glucose and,",
+    "options": [
+     "Fructose",
+     "Glucose",
+     "Galactose",
+     "Maltose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q022",
+    "kind": "mcq",
+    "topic": "1.1 Carbohydrates",
+    "difficulty": 1,
+    "stem": "The molecular formula of a disaccharide such as sucrose is,",
+    "options": [
+     "C_{x}(H2O)_{y}",
+     "CH2O",
+     "C6H12O6",
+     "C12H22O11"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q023",
+    "kind": "mcq",
+    "topic": "1.1 Carbohydrates",
+    "difficulty": 1,
+    "stem": "Which disaccharide is the only sugar that is absent in plants?",
+    "options": [
+     "Sucrose",
+     "Maltose",
+     "Lactose",
+     "Glucose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q024",
+    "kind": "mcq",
+    "topic": "1.1 Carbohydrates",
+    "difficulty": 1,
+    "stem": "Lactose is found mainly in,",
+    "options": [
+     "Sugar cane",
+     "Phloem sap of trees",
+     "Germinating seeds",
+     "Dairy products"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q025",
+    "kind": "mcq",
+    "topic": "1.1 Carbohydrates",
+    "difficulty": 1,
+    "stem": "The percentage of lactose in human milk according to composition is about,",
+    "options": [
+     "4% – 6%",
+     "10% – 12%",
+     "2% – 3%",
+     "6% – 7%"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q026",
+    "kind": "mcq",
+    "topic": "1.1 Carbohydrates",
+    "difficulty": 1,
+    "stem": "Maltose is an intermediate product of the hydrolysis of,",
+    "options": [
+     "Protein",
+     "Cellulose",
+     "Lipid",
+     "Starch"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q027",
+    "kind": "mcq",
+    "topic": "1.1 Carbohydrates",
+    "difficulty": 1,
+    "stem": "Which of the following is a polysaccharide?",
+    "options": [
+     "Fructose",
+     "Maltose",
+     "Sucrose",
+     "Cellulose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q028",
+    "kind": "mcq",
+    "topic": "1.1 Carbohydrates",
+    "difficulty": 1,
+    "stem": "The common structural unit of cellulose, starch and glycogen is,",
+    "options": [
+     "Galactose",
+     "Glucose",
+     "Maltose",
+     "Fructose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q029",
+    "kind": "mcq",
+    "topic": "1.1 Carbohydrates",
+    "difficulty": 1,
+    "stem": "The carbohydrate that is stored in plants is,",
+    "options": [
+     "Lactose",
+     "Cellulose",
+     "Starch",
+     "Glycogen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q030",
+    "kind": "mcq",
+    "topic": "1.1 Carbohydrates",
+    "difficulty": 1,
+    "stem": "The carbohydrate that is stored in the animal body is,",
+    "options": [
+     "Starch",
+     "Cellulose",
+     "Glycogen",
+     "Sucrose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q031",
+    "kind": "mcq",
+    "topic": "1.1 Carbohydrates",
+    "difficulty": 1,
+    "stem": "Although cellulose is not digested in the human digestive system, it helps to,",
+    "options": [
+     "Avoid constipation",
+     "Store energy",
+     "Build muscle",
+     "Increase blood sugar"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q032",
+    "kind": "mcq",
+    "topic": "1.1 Carbohydrates",
+    "difficulty": 1,
+    "stem": "Disaccharides are best described as,",
+    "options": [
+     "Insoluble, non-crystalline substances",
+     "Sweet, water-soluble crystals",
+     "Fat-soluble molecules",
+     "Gaseous compounds"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q033",
+    "kind": "mcq",
+    "topic": "1.1 Carbohydrates",
+    "difficulty": 1,
+    "stem": "Which is NOT listed as a significance of carbohydrates?",
+    "options": [
+     "As a structural component of the plant cell wall",
+     "As the main component of cell membranes",
+     "As a storage compound",
+     "As an energy source"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q034",
+    "kind": "mcq",
+    "topic": "1.2 Proteins",
+    "difficulty": 1,
+    "stem": "Which element is always present in proteins but NOT in carbohydrates and lipids?",
+    "options": [
+     "Nitrogen",
+     "Oxygen",
+     "Hydrogen",
+     "Carbon"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q035",
+    "kind": "mcq",
+    "topic": "1.2 Proteins",
+    "difficulty": 1,
+    "stem": "Approximately what percentage of the mature human body is composed of proteins?",
+    "options": [
+     "7%",
+     "65%",
+     "17%",
+     "27%"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q036",
+    "kind": "mcq",
+    "topic": "1.2 Proteins",
+    "difficulty": 1,
+    "stem": "Proteins are complex molecules made up of polymerised,",
+    "options": [
+     "Fatty acids",
+     "Nucleotides",
+     "Monosaccharides",
+     "Amino acids"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q037",
+    "kind": "mcq",
+    "topic": "1.2 Proteins",
+    "difficulty": 1,
+    "stem": "How many different amino acids combine in different sequences to form all proteins?",
+    "options": [
+     "25",
+     "20",
+     "4",
+     "12"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q038",
+    "kind": "mcq",
+    "topic": "1.2 Proteins",
+    "difficulty": 1,
+    "stem": "Which is the simplest amino acid, having hydrogen as its R group?",
+    "options": [
+     "Glycerol",
+     "Glutamine",
+     "Glucose",
+     "Glycine"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q039",
+    "kind": "mcq",
+    "topic": "1.2 Proteins",
+    "difficulty": 1,
+    "stem": "The two functional groups present in every amino acid are the,",
+    "options": [
+     "Hydroxyl and amino groups",
+     "Carboxyl and hydroxyl groups",
+     "Carboxyl and amino groups",
+     "Phosphate and amino groups"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q040",
+    "kind": "mcq",
+    "topic": "1.2 Proteins",
+    "difficulty": 1,
+    "stem": "Amino acids that cannot be synthesised within the body and must be taken with food are called,",
+    "options": [
+     "Non-essential amino acids",
+     "Free amino acids",
+     "Simple amino acids",
+     "Essential amino acids"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q041",
+    "kind": "mcq",
+    "topic": "1.2 Proteins",
+    "difficulty": 1,
+    "stem": "The protein found in hair and feathers is,",
+    "options": [
+     "Collagen",
+     "Haemoglobin",
+     "Insulin",
+     "Keratin"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q042",
+    "kind": "mcq",
+    "topic": "1.2 Proteins",
+    "difficulty": 1,
+    "stem": "Besides C, H, O and N, which element is sometimes present in proteins?",
+    "options": [
+     "Iron",
+     "Sulphur",
+     "Phosphorous",
+     "Iodine"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q043",
+    "kind": "mcq",
+    "topic": "1.2 Proteins",
+    "difficulty": 1,
+    "stem": "The antibodies produced in the body to protect against invading microorganisms are,",
+    "options": [
+     "Lipids",
+     "Minerals",
+     "Carbohydrates",
+     "Proteins"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q044",
+    "kind": "mcq",
+    "topic": "1.2 Proteins",
+    "difficulty": 1,
+    "stem": "Which of the following is NOT a significance of proteins?",
+    "options": [
+     "As antibodies",
+     "As the storage carbohydrate",
+     "As enzymes",
+     "As hormones"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q045",
+    "kind": "mcq",
+    "topic": "1.2 Proteins",
+    "difficulty": 1,
+    "stem": "Enzymes are best described as,",
+    "options": [
+     "Lipid hormones",
+     "Storage carbohydrates",
+     "Inorganic salts that slow reactions",
+     "Organic catalysts that speed up biochemical reactions"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q046",
+    "kind": "mcq",
+    "topic": "1.3 Lipids",
+    "difficulty": 1,
+    "stem": "Lipids that are solid at room temperature are called fats, and those that are liquid are called,",
+    "options": [
+     "Waxes",
+     "Resins",
+     "Oils",
+     "Gums"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q047",
+    "kind": "mcq",
+    "topic": "1.3 Lipids",
+    "difficulty": 1,
+    "stem": "Compared with a carbohydrate, a lipid contains,",
+    "options": [
+     "Much more oxygen",
+     "No hydrogen",
+     "Much less oxygen",
+     "No carbon"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q048",
+    "kind": "mcq",
+    "topic": "1.3 Lipids",
+    "difficulty": 1,
+    "stem": "Lipids are,",
+    "options": [
+     "Insoluble in polar solvents such as water",
+     "Insoluble in organic solvents",
+     "Soluble in water",
+     "Soluble only in water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q049",
+    "kind": "mcq",
+    "topic": "1.3 Lipids",
+    "difficulty": 1,
+    "stem": "Lipids are formed by the reaction of fatty acids with,",
+    "options": [
+     "Glucose",
+     "Glycerol",
+     "Amino acids",
+     "Water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q050",
+    "kind": "mcq",
+    "topic": "1.3 Lipids",
+    "difficulty": 1,
+    "stem": "The hypodermal fat layer of birds and mammals mainly helps to,",
+    "options": [
+     "Transport oxygen",
+     "Digest food",
+     "Maintain body temperature as a thermal insulator",
+     "Produce antibodies"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q051",
+    "kind": "mcq",
+    "topic": "1.3 Lipids",
+    "difficulty": 1,
+    "stem": "Compared with carbohydrates and proteins, the burning of lipids releases,",
+    "options": [
+     "Less energy",
+     "No energy",
+     "The same energy",
+     "More energy"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q052",
+    "kind": "mcq",
+    "topic": "1.3 Lipids",
+    "difficulty": 1,
+    "stem": "Which lipids are specially important as components of the cell membrane?",
+    "options": [
+     "Phospholipids and cholesterol",
+     "Fatty acids and glycerol",
+     "Waxes and cutin",
+     "Oestrogen and cortisone"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q053",
+    "kind": "mcq",
+    "topic": "1.3 Lipids",
+    "difficulty": 1,
+    "stem": "Which group of hormones are lipid compounds?",
+    "options": [
+     "Amylase, Lipase, Pepsin",
+     "Keratin, Collagen, Albumin",
+     "Insulin, Glucagon, Thyroxin",
+     "Oestrogen, Testosterone, Cortisone"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q054",
+    "kind": "mcq",
+    "topic": "1.3 Lipids",
+    "difficulty": 1,
+    "stem": "Fatty acids that contain only single bonds between carbon atoms are,",
+    "options": [
+     "Unsaturated fatty acids",
+     "Essential fatty acids",
+     "Saturated fatty acids",
+     "Volatile fatty acids"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q055",
+    "kind": "mcq",
+    "topic": "1.3 Lipids",
+    "difficulty": 1,
+    "stem": "Unsaturated fatty acids usually exist at room temperature as,",
+    "options": [
+     "Solids",
+     "Liquids",
+     "Gases",
+     "Semi-solids"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q056",
+    "kind": "mcq",
+    "topic": "1.3 Lipids",
+    "difficulty": 1,
+    "stem": "The plant surface wax that conserves water is,",
+    "options": [
+     "Lignin",
+     "Keratin",
+     "Chitin",
+     "Cutin"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q057",
+    "kind": "mcq",
+    "topic": "1.4 Nucleic Acids",
+    "difficulty": 1,
+    "stem": "A nucleic acid is a linear polymer made up of a large number of,",
+    "options": [
+     "Amino acids",
+     "Fatty acids",
+     "Nucleotides",
+     "Monosaccharides"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q058",
+    "kind": "mcq",
+    "topic": "1.4 Nucleic Acids",
+    "difficulty": 1,
+    "stem": "Which element, present in nucleic acids, is NOT found in carbohydrates or lipids?",
+    "options": [
+     "Hydrogen",
+     "Oxygen",
+     "Carbon",
+     "Phosphorous"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q059",
+    "kind": "mcq",
+    "topic": "1.4 Nucleic Acids",
+    "difficulty": 1,
+    "stem": "Each nucleotide is made up of three components: a phosphate group, a pentose sugar and a,",
+    "options": [
+     "Carboxyl group",
+     "Glycerol molecule",
+     "Nitrogenous base",
+     "Fatty acid"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q060",
+    "kind": "mcq",
+    "topic": "1.4 Nucleic Acids",
+    "difficulty": 1,
+    "stem": "Which nucleic acid transfers genetic characteristics from generation to generation?",
+    "options": [
+     "DNA",
+     "ATP",
+     "RNA",
+     "mRNA only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q061",
+    "kind": "mcq",
+    "topic": "1.4 Nucleic Acids",
+    "difficulty": 1,
+    "stem": "The structural unit of DNA is,",
+    "options": [
+     "Deoxyribonucleotide",
+     "Ribonucleotide",
+     "Amino acid",
+     "Glucose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q062",
+    "kind": "mcq",
+    "topic": "1.4 Nucleic Acids",
+    "difficulty": 1,
+    "stem": "The main function of RNA is,",
+    "options": [
+     "Fat storage",
+     "Blood clotting",
+     "Energy storage",
+     "Protein synthesis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q063",
+    "kind": "mcq",
+    "topic": "1.4 Nucleic Acids",
+    "difficulty": 1,
+    "stem": "In some viruses, the genetic information is stored in,",
+    "options": [
+     "Protein",
+     "RNA",
+     "DNA",
+     "Lipid"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q064",
+    "kind": "mcq",
+    "topic": "1.4 Nucleic Acids",
+    "difficulty": 1,
+    "stem": "Variations that occur in DNA due to mutations are important in,",
+    "options": [
+     "Respiration",
+     "Digestion",
+     "Evolution",
+     "Excretion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q065",
+    "kind": "mcq",
+    "topic": "1.5 Water",
+    "difficulty": 1,
+    "stem": "Approximately what fraction of the body weight of most organisms is water?",
+    "options": [
+     "Two thirds",
+     "Half",
+     "Three quarters",
+     "One third"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q066",
+    "kind": "mcq",
+    "topic": "1.5 Water",
+    "difficulty": 1,
+    "stem": "Water does NOT fluctuate the body temperature quickly because it has a high,",
+    "options": [
+     "Viscosity",
+     "Surface charge",
+     "Density",
+     "Specific heat capacity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q067",
+    "kind": "mcq",
+    "topic": "1.5 Water",
+    "difficulty": 1,
+    "stem": "Water is transported to the upper parts of a plant mainly due to its high,",
+    "options": [
+     "Cohesive and adhesive forces",
+     "Density",
+     "Specific heat",
+     "Boiling point"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q068",
+    "kind": "mcq",
+    "topic": "1.5 Water",
+    "difficulty": 1,
+    "stem": "Ice floats on water and allows aquatic organisms to survive in cold because,",
+    "options": [
+     "The density of water is higher than that of ice",
+     "Ice dissolves in water",
+     "Water has no density",
+     "Ice is denser than water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q069",
+    "kind": "mcq",
+    "topic": "1.5 Water",
+    "difficulty": 1,
+    "stem": "Water is a good medium for respiration of aquatic organisms because,",
+    "options": [
+     "Oxygen is soluble in water",
+     "Water has high density",
+     "Water expands on freezing",
+     "Water is a coolant"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q070",
+    "kind": "mcq",
+    "topic": "1.5 Water",
+    "difficulty": 1,
+    "stem": "Water is the main constituent of which fluid of organisms?",
+    "options": [
+     "Extra-cellular fluids",
+     "Bone marrow",
+     "The air in the lungs",
+     "Bile only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q071",
+    "kind": "mcq",
+    "topic": "1.5 Water",
+    "difficulty": 1,
+    "stem": "Specific heat capacity is the amount of heat needed to raise the temperature of 1 kg of a substance by,",
+    "options": [
+     "10°C",
+     "1°C",
+     "0.1°C",
+     "100°C"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q072",
+    "kind": "mcq",
+    "topic": "1.6 Minerals",
+    "difficulty": 1,
+    "stem": "Minerals make up approximately what percentage of the body weight?",
+    "options": [
+     "7%",
+     "25%",
+     "2%",
+     "17%"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q073",
+    "kind": "mcq",
+    "topic": "1.6 Minerals",
+    "difficulty": 1,
+    "stem": "About three quarters of the body's minerals are made up of,",
+    "options": [
+     "Calcium and Phosphorous",
+     "Sodium and Potassium",
+     "Magnesium and Zinc",
+     "Iron and Iodine"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q074",
+    "kind": "mcq",
+    "topic": "1.6 Minerals",
+    "difficulty": 1,
+    "stem": "Mineral elements needed by the body in small amounts are called,",
+    "options": [
+     "Trace elements",
+     "Macro elements",
+     "Major elements",
+     "Bulk elements"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q075",
+    "kind": "mcq",
+    "topic": "1.6 Minerals",
+    "difficulty": 1,
+    "stem": "A deficiency of which mineral causes anaemia in humans?",
+    "options": [
+     "Calcium",
+     "Sodium",
+     "Iron",
+     "Iodine"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q076",
+    "kind": "mcq",
+    "topic": "1.6 Minerals",
+    "difficulty": 1,
+    "stem": "Iodine is required for the synthesis of which hormone?",
+    "options": [
+     "Adrenaline",
+     "Testosterone",
+     "Thyroxin",
+     "Insulin"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q077",
+    "kind": "mcq",
+    "topic": "1.6 Minerals",
+    "difficulty": 1,
+    "stem": "In the human body, potassium (K) is mainly associated with,",
+    "options": [
+     "Thyroid hormones",
+     "Haemoglobin",
+     "Skin cells",
+     "Enzymes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q078",
+    "kind": "mcq",
+    "topic": "1.6 Minerals",
+    "difficulty": 1,
+    "stem": "A deficiency of which mineral in humans causes cramps, nausea and diarrhoea?",
+    "options": [
+     "Calcium",
+     "Iron",
+     "Iodine",
+     "Sodium"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q079",
+    "kind": "mcq",
+    "topic": "1.6 Minerals",
+    "difficulty": 1,
+    "stem": "A deficiency of which mineral in humans causes a high heart beat and nerve irritability?",
+    "options": [
+     "Phosphorous",
+     "Potassium",
+     "Iron",
+     "Magnesium"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q080",
+    "kind": "mcq",
+    "topic": "1.6 Minerals",
+    "difficulty": 1,
+    "stem": "In plants, iron is required for the synthesis of chlorophyll and,",
+    "options": [
+     "Respiratory enzymes",
+     "Cellulose",
+     "Cutin",
+     "ATP"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q081",
+    "kind": "mcq",
+    "topic": "1.6 Minerals",
+    "difficulty": 1,
+    "stem": "Deficiency of which mineral in humans leads to osteoporosis and weak bones and teeth?",
+    "options": [
+     "Iron",
+     "Potassium",
+     "Sodium",
+     "Calcium"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q082",
+    "kind": "mcq",
+    "topic": "1.6 Minerals",
+    "difficulty": 1,
+    "stem": "In plants, nitrogen is a constituent of amino acids, proteins, nucleic acid and,",
+    "options": [
+     "Chlorophyll",
+     "Starch",
+     "Cutin",
+     "Cellulose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q083",
+    "kind": "mcq",
+    "topic": "1.6 Minerals",
+    "difficulty": 1,
+    "stem": "In plants, phosphorous is a constituent of nucleic acid and,",
+    "options": [
+     "Chlorophyll",
+     "ATP",
+     "Keratin",
+     "Cellulose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q084",
+    "kind": "mcq",
+    "topic": "1.6 Minerals",
+    "difficulty": 1,
+    "stem": "A deficiency of which element causes the opening and closing of stomata to be affected (chlorosis, yellow/brown patches)?",
+    "options": [
+     "Calcium",
+     "Nitrogen",
+     "Potassium",
+     "Iron"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q085",
+    "kind": "mcq",
+    "topic": "1.7 Vitamins",
+    "difficulty": 1,
+    "stem": "Which pair of vitamins is water soluble?",
+    "options": [
+     "B and C",
+     "A and K",
+     "A and D",
+     "D and E"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q086",
+    "kind": "mcq",
+    "topic": "1.7 Vitamins",
+    "difficulty": 1,
+    "stem": "Which group of vitamins is fat soluble (insoluble in water)?",
+    "options": [
+     "B complex only",
+     "C and D",
+     "A, D, E and K",
+     "B and C"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q087",
+    "kind": "mcq",
+    "topic": "1.7 Vitamins",
+    "difficulty": 1,
+    "stem": "Night blindness and Bitot's patches in the eye are caused by a deficiency of,",
+    "options": [
+     "Vitamin K",
+     "Vitamin C",
+     "Vitamin A",
+     "Vitamin B"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q088",
+    "kind": "mcq",
+    "topic": "1.7 Vitamins",
+    "difficulty": 1,
+    "stem": "Beriberi is caused by the deficiency of which vitamin?",
+    "options": [
+     "Vitamin B",
+     "Vitamin C",
+     "Vitamin D",
+     "Vitamin A"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q089",
+    "kind": "mcq",
+    "topic": "1.7 Vitamins",
+    "difficulty": 1,
+    "stem": "Scurvy and weakening of the gums are caused by a deficiency of,",
+    "options": [
+     "Vitamin B",
+     "Vitamin C",
+     "Vitamin A",
+     "Vitamin K"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q090",
+    "kind": "mcq",
+    "topic": "1.7 Vitamins",
+    "difficulty": 1,
+    "stem": "Vitamin D controls the absorption of calcium and,",
+    "options": [
+     "Phosphorous",
+     "Sodium",
+     "Iodine",
+     "Iron"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q091",
+    "kind": "mcq",
+    "topic": "1.7 Vitamins",
+    "difficulty": 1,
+    "stem": "Rickets (deforming of bones) is caused by the deficiency of,",
+    "options": [
+     "Vitamin E",
+     "Vitamin A",
+     "Vitamin C",
+     "Vitamin D"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q092",
+    "kind": "mcq",
+    "topic": "1.7 Vitamins",
+    "difficulty": 1,
+    "stem": "Which vitamins belong to the Vitamin B complex?",
+    "options": [
+     "B1, C, D, K",
+     "B1, B2, B6, B12",
+     "B3, D, E, K",
+     "A, B, C, D"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q093",
+    "kind": "mcq",
+    "topic": "1.7 Vitamins",
+    "difficulty": 1,
+    "stem": "Which vitamin is needed for the maturation of red blood cells and the formation of bone marrow?",
+    "options": [
+     "Vitamin A",
+     "Vitamin B",
+     "Vitamin C",
+     "Vitamin K"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q094",
+    "kind": "mcq",
+    "topic": "1.7 Vitamins",
+    "difficulty": 1,
+    "stem": "A deficiency of which vitamin can cause premature births and an increased rate of breakdown of red blood cells?",
+    "options": [
+     "Vitamin E",
+     "Vitamin D",
+     "Vitamin C",
+     "Vitamin K"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q095",
+    "kind": "mcq",
+    "topic": "Chapter Exercises (from the textbook)",
+    "difficulty": 1,
+    "stem": "The food that contains the highest amount of starch is,",
+    "options": [
+     "Gotukola",
+     "Potato",
+     "Peanut",
+     "Cucumber"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q096",
+    "kind": "mcq",
+    "topic": "Chapter Exercises (from the textbook)",
+    "difficulty": 1,
+    "stem": "Which belongs to monosaccharide?",
+    "options": [
+     "Sucrose",
+     "Maltose",
+     "Fructose",
+     "Lactose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q097",
+    "kind": "mcq",
+    "topic": "Chapter Exercises (from the textbook)",
+    "difficulty": 1,
+    "stem": "A carbohydrate specially found in plants is,",
+    "options": [
+     "Glycogen",
+     "Lactose",
+     "Cutin",
+     "Cellulose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q098",
+    "kind": "mcq",
+    "topic": "Chapter Exercises (from the textbook)",
+    "difficulty": 1,
+    "stem": "A vitamin that helps in blood clotting is,",
+    "options": [
+     "Vitamin D",
+     "Vitamin A",
+     "Vitamin C",
+     "Vitamin K"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q099",
+    "kind": "mcq",
+    "topic": "Chapter Exercises (from the textbook)",
+    "difficulty": 1,
+    "stem": "Not an organic compound present in the living body,",
+    "options": [
+     "Carbohydrates",
+     "Lipids",
+     "Water",
+     "Proteins"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.Q100",
+    "kind": "mcq",
+    "topic": "Chapter Exercises (from the textbook)",
+    "difficulty": 1,
+    "stem": "An advantage of containing fibres in food is,",
+    "options": [
+     "Helps control blood sugar level",
+     "Low risk of cancers in the large intestine",
+     "Prevent constipation",
+     "All of the above"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W001",
+    "kind": "one_word",
+    "topic": "Elements & Compounds",
+    "difficulty": 1,
+    "stem": "Total number of elements present in nature.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W002",
+    "kind": "one_word",
+    "topic": "Elements & Compounds",
+    "difficulty": 1,
+    "stem": "Approximate number of elements found in the living body.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W003",
+    "kind": "one_word",
+    "topic": "Elements & Compounds",
+    "difficulty": 1,
+    "stem": "Name the four most common elements in the living body.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W004",
+    "kind": "one_word",
+    "topic": "Elements & Compounds",
+    "difficulty": 1,
+    "stem": "Element present in the highest percentage (by mass) in the human body.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W005",
+    "kind": "one_word",
+    "topic": "Elements & Compounds",
+    "difficulty": 1,
+    "stem": "Percentage of oxygen in the human body (mass basis).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W006",
+    "kind": "one_word",
+    "topic": "Elements & Compounds",
+    "difficulty": 1,
+    "stem": "Percentage of hydrogen in the human body (mass basis).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W007",
+    "kind": "one_word",
+    "topic": "Elements & Compounds",
+    "difficulty": 1,
+    "stem": "General name for compounds that contain carbon.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W008",
+    "kind": "one_word",
+    "topic": "Elements & Compounds",
+    "difficulty": 1,
+    "stem": "Name one carbon-containing compound that is still classified as inorganic.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W009",
+    "kind": "one_word",
+    "topic": "Elements & Compounds",
+    "difficulty": 1,
+    "stem": "Collective name for organic compounds that build up living matter.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W010",
+    "kind": "one_word",
+    "topic": "Elements & Compounds",
+    "difficulty": 1,
+    "stem": "Name the four main types of bio molecules.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W011",
+    "kind": "one_word",
+    "topic": "Carbohydrates",
+    "difficulty": 1,
+    "stem": "The most abundant organic compound on earth.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W012",
+    "kind": "one_word",
+    "topic": "Carbohydrates",
+    "difficulty": 1,
+    "stem": "Process by which carbohydrates are produced in green plants.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W013",
+    "kind": "one_word",
+    "topic": "Carbohydrates",
+    "difficulty": 1,
+    "stem": "Ratio of hydrogen to oxygen in carbohydrates.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W014",
+    "kind": "one_word",
+    "topic": "Carbohydrates",
+    "difficulty": 1,
+    "stem": "General molecular formula of a carbohydrate.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W015",
+    "kind": "one_word",
+    "topic": "Carbohydrates",
+    "difficulty": 1,
+    "stem": "Smallest / simplest unit of carbohydrates.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W016",
+    "kind": "one_word",
+    "topic": "Carbohydrates",
+    "difficulty": 1,
+    "stem": "Disaccharide formed from glucose + glucose.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W017",
+    "kind": "one_word",
+    "topic": "Carbohydrates",
+    "difficulty": 1,
+    "stem": "Disaccharide formed from glucose + fructose.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W018",
+    "kind": "one_word",
+    "topic": "Carbohydrates",
+    "difficulty": 1,
+    "stem": "Disaccharide formed from glucose + galactose.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W019",
+    "kind": "one_word",
+    "topic": "Carbohydrates",
+    "difficulty": 1,
+    "stem": "The only sugar absent in plants.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W020",
+    "kind": "one_word",
+    "topic": "Carbohydrates",
+    "difficulty": 1,
+    "stem": "Molecule released when two monosaccharides join.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W021",
+    "kind": "one_word",
+    "topic": "Carbohydrates",
+    "difficulty": 1,
+    "stem": "Storage carbohydrate of plants.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W022",
+    "kind": "one_word",
+    "topic": "Carbohydrates",
+    "difficulty": 1,
+    "stem": "Storage carbohydrate of animals.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W023",
+    "kind": "one_word",
+    "topic": "Carbohydrates",
+    "difficulty": 1,
+    "stem": "Polysaccharide found in the plant cell wall / fibres.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W024",
+    "kind": "one_word",
+    "topic": "Carbohydrates",
+    "difficulty": 1,
+    "stem": "Common structural unit of cellulose, starch and glycogen.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W025",
+    "kind": "one_word",
+    "topic": "Proteins",
+    "difficulty": 1,
+    "stem": "Element always present in proteins but not in carbohydrates/lipids.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W026",
+    "kind": "one_word",
+    "topic": "Proteins",
+    "difficulty": 1,
+    "stem": "Percentage of the mature human body made of protein.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W027",
+    "kind": "one_word",
+    "topic": "Proteins",
+    "difficulty": 1,
+    "stem": "Building-block monomers of proteins.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W028",
+    "kind": "one_word",
+    "topic": "Proteins",
+    "difficulty": 1,
+    "stem": "Number of different amino acids forming all proteins.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W029",
+    "kind": "one_word",
+    "topic": "Proteins",
+    "difficulty": 1,
+    "stem": "The simplest amino acid (R group = hydrogen).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W030",
+    "kind": "one_word",
+    "topic": "Proteins",
+    "difficulty": 1,
+    "stem": "The two groups present in every amino acid.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W031",
+    "kind": "one_word",
+    "topic": "Proteins",
+    "difficulty": 1,
+    "stem": "Amino acids that must be obtained from food.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W032",
+    "kind": "one_word",
+    "topic": "Proteins",
+    "difficulty": 1,
+    "stem": "Protein present in hair and feathers.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W033",
+    "kind": "one_word",
+    "topic": "Proteins",
+    "difficulty": 1,
+    "stem": "General term for organic catalysts produced in organisms.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W034",
+    "kind": "one_word",
+    "topic": "Lipids",
+    "difficulty": 1,
+    "stem": "Lipids that are solid at room temperature.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W035",
+    "kind": "one_word",
+    "topic": "Lipids",
+    "difficulty": 1,
+    "stem": "Lipids that are liquid at room temperature.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W036",
+    "kind": "one_word",
+    "topic": "Lipids",
+    "difficulty": 1,
+    "stem": "Two substances that react to form a lipid.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W037",
+    "kind": "one_word",
+    "topic": "Lipids",
+    "difficulty": 1,
+    "stem": "Fatty acids with only single bonds between carbon atoms.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W038",
+    "kind": "one_word",
+    "topic": "Lipids",
+    "difficulty": 1,
+    "stem": "Fatty acids with one or more double bonds between carbon atoms.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W039",
+    "kind": "one_word",
+    "topic": "Lipids",
+    "difficulty": 1,
+    "stem": "Plant wax that helps conserve water on the plant surface.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W040",
+    "kind": "one_word",
+    "topic": "Nucleic Acids",
+    "difficulty": 1,
+    "stem": "Monomer unit of a nucleic acid.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W041",
+    "kind": "one_word",
+    "topic": "Nucleic Acids",
+    "difficulty": 1,
+    "stem": "Three components of a nucleotide.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W042",
+    "kind": "one_word",
+    "topic": "Nucleic Acids",
+    "difficulty": 1,
+    "stem": "Nucleic acid that transfers genetic characteristics to the next generation.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W043",
+    "kind": "one_word",
+    "topic": "Nucleic Acids",
+    "difficulty": 1,
+    "stem": "Full form of DNA.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W044",
+    "kind": "one_word",
+    "topic": "Nucleic Acids",
+    "difficulty": 1,
+    "stem": "Nucleic acid responsible for protein synthesis.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W045",
+    "kind": "one_word",
+    "topic": "Nucleic Acids",
+    "difficulty": 1,
+    "stem": "Extra element present in nucleic acids (besides C, H, O, N).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W046",
+    "kind": "one_word",
+    "topic": "Water, Minerals & Vitamins",
+    "difficulty": 1,
+    "stem": "Fraction of body weight made up of water.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W047",
+    "kind": "one_word",
+    "topic": "Water, Minerals & Vitamins",
+    "difficulty": 1,
+    "stem": "Property of water that keeps body temperature stable.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W048",
+    "kind": "one_word",
+    "topic": "Water, Minerals & Vitamins",
+    "difficulty": 1,
+    "stem": "Percentage of body weight made up of minerals.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W049",
+    "kind": "one_word",
+    "topic": "Water, Minerals & Vitamins",
+    "difficulty": 1,
+    "stem": "Two minerals that make up about three quarters of the body's minerals.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W050",
+    "kind": "one_word",
+    "topic": "Water, Minerals & Vitamins",
+    "difficulty": 1,
+    "stem": "Minerals needed in small amounts.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W051",
+    "kind": "one_word",
+    "topic": "Water, Minerals & Vitamins",
+    "difficulty": 1,
+    "stem": "Mineral whose deficiency causes anaemia.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W052",
+    "kind": "one_word",
+    "topic": "Water, Minerals & Vitamins",
+    "difficulty": 1,
+    "stem": "Hormone whose synthesis requires iodine.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W053",
+    "kind": "one_word",
+    "topic": "Water, Minerals & Vitamins",
+    "difficulty": 1,
+    "stem": "Water-soluble vitamins.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W054",
+    "kind": "one_word",
+    "topic": "Water, Minerals & Vitamins",
+    "difficulty": 1,
+    "stem": "Deficiency disease caused by lack of Vitamin C.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W055",
+    "kind": "one_word",
+    "topic": "Water, Minerals & Vitamins",
+    "difficulty": 1,
+    "stem": "Deficiency disease caused by lack of Vitamin D.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W056",
+    "kind": "one_word",
+    "topic": "Water, Minerals & Vitamins",
+    "difficulty": 1,
+    "stem": "Vitamin required for blood clotting.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.W057",
+    "kind": "one_word",
+    "topic": "Water, Minerals & Vitamins",
+    "difficulty": 1,
+    "stem": "Vitamins A, D, E and K are soluble in ____.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.S001",
+    "kind": "structured",
+    "topic": "Tests for Food Substances",
+    "difficulty": 2,
+    "section_title": null,
+    "stem": "Which reagent is used to test for the presence of starch in a food?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.S002",
+    "kind": "structured",
+    "topic": "Tests for Food Substances",
+    "difficulty": 2,
+    "section_title": null,
+    "stem": "What colour appears in a positive starch test?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.S003",
+    "kind": "structured",
+    "topic": "Tests for Food Substances",
+    "difficulty": 2,
+    "section_title": null,
+    "stem": "Which reagent (with heating) is used to test for glucose / a reducing sugar?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.S004",
+    "kind": "structured",
+    "topic": "Tests for Food Substances",
+    "difficulty": 2,
+    "section_title": null,
+    "stem": "State the sequence of colour changes seen in a positive Benedict's test.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.S005",
+    "kind": "structured",
+    "topic": "Tests for Food Substances",
+    "difficulty": 2,
+    "section_title": null,
+    "stem": "What is the final observation in a positive Benedict's (glucose) test?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.S006",
+    "kind": "structured",
+    "topic": "Tests for Food Substances",
+    "difficulty": 2,
+    "section_title": null,
+    "stem": "Does a fresh sucrose solution give a positive Benedict's test directly?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.S007",
+    "kind": "structured",
+    "topic": "Tests for Food Substances",
+    "difficulty": 2,
+    "section_title": null,
+    "stem": "What must be done to a sucrose solution before it gives a positive Benedict's test?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.S008",
+    "kind": "structured",
+    "topic": "Tests for Food Substances",
+    "difficulty": 2,
+    "section_title": null,
+    "stem": "Name the test used to identify proteins.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.S009",
+    "kind": "structured",
+    "topic": "Tests for Food Substances",
+    "difficulty": 2,
+    "section_title": null,
+    "stem": "Which two reagents are added to a food sample in the Biuret test?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.S010",
+    "kind": "structured",
+    "topic": "Tests for Food Substances",
+    "difficulty": 2,
+    "section_title": null,
+    "stem": "What colour confirms protein in the Biuret test?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.S011",
+    "kind": "structured",
+    "topic": "Tests for Food Substances",
+    "difficulty": 2,
+    "section_title": null,
+    "stem": "Name the test used to identify lipids.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.S012",
+    "kind": "structured",
+    "topic": "Tests for Food Substances",
+    "difficulty": 2,
+    "section_title": null,
+    "stem": "What is the positive result of the Sudan III test?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.S013",
+    "kind": "structured",
+    "topic": "Activity 01 — Action of Amylase on Starch",
+    "difficulty": 2,
+    "section_title": null,
+    "stem": "Which enzyme is used in Activity 01 to act on starch?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.S014",
+    "kind": "structured",
+    "topic": "Activity 01 — Action of Amylase on Starch",
+    "difficulty": 2,
+    "section_title": null,
+    "stem": "Which indicator is used to follow the reaction in Activity 01?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.S015",
+    "kind": "structured",
+    "topic": "Activity 01 — Action of Amylase on Starch",
+    "difficulty": 2,
+    "section_title": null,
+    "stem": "What happens to the blue colour with iodine as time passes in Activity 01?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.S016",
+    "kind": "structured",
+    "topic": "Activity 01 — Action of Amylase on Starch",
+    "difficulty": 2,
+    "section_title": null,
+    "stem": "Into what product is starch converted by amylase?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.S017",
+    "kind": "structured",
+    "topic": "Activity 01 — Action of Amylase on Starch",
+    "difficulty": 2,
+    "section_title": null,
+    "stem": "What conclusion is drawn from Activity 01?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.S018",
+    "kind": "structured",
+    "topic": "Activity 02 — Identifying Water in Food",
+    "difficulty": 2,
+    "section_title": null,
+    "stem": "Name three materials heated to test for water as a constituent of food.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.S019",
+    "kind": "structured",
+    "topic": "Activity 02 — Identifying Water in Food",
+    "difficulty": 2,
+    "section_title": null,
+    "stem": "Which chemical turns from blue to pink to confirm water?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.S020",
+    "kind": "structured",
+    "topic": "Activity 02 — Identifying Water in Food",
+    "difficulty": 2,
+    "section_title": null,
+    "stem": "Which white chemical turns blue to confirm water?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.S021",
+    "kind": "structured",
+    "topic": "Activity 03 — Identifying Carbon",
+    "difficulty": 2,
+    "section_title": null,
+    "stem": "How is the presence of carbon shown after heating a bio-molecule?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.S022",
+    "kind": "structured",
+    "topic": "Activity 03 — Identifying Carbon",
+    "difficulty": 2,
+    "section_title": null,
+    "stem": "What does the black line confirm in Activity 03?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.S023",
+    "kind": "structured",
+    "topic": "Activity 04 — Identifying Nitrogen",
+    "difficulty": 2,
+    "section_title": null,
+    "stem": "Which two reagents are used to test for nitrogen (protein) in Activity 04?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.S024",
+    "kind": "structured",
+    "topic": "Activity 04 — Identifying Nitrogen",
+    "difficulty": 2,
+    "section_title": null,
+    "stem": "What colour appears, confirming protein and hence nitrogen?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.S025",
+    "kind": "structured",
+    "topic": "Assignments",
+    "difficulty": 2,
+    "section_title": null,
+    "stem": "What information is collected in Assignment 1.1?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.S026",
+    "kind": "structured",
+    "topic": "Assignments",
+    "difficulty": 2,
+    "section_title": null,
+    "stem": "What does Assignment 1.2 ask students to collect and identify?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.D01.01",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Name the element shown with the largest percentage (65%).",
+    "options": null,
+    "image": "images/SCI/G10/ch01/fig1_1_elements_pie.png",
+    "image_caption": "Figure 1.1 — Percentages of the 4 common elements in the human body (mass basis)"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.D01.02",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "What percentage is shown for Carbon?",
+    "options": null,
+    "image": "images/SCI/G10/ch01/fig1_1_elements_pie.png",
+    "image_caption": "Figure 1.1 — Percentages of the 4 common elements in the human body (mass basis)"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.D01.03",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Which element is shown at 3%?",
+    "options": null,
+    "image": "images/SCI/G10/ch01/fig1_1_elements_pie.png",
+    "image_caption": "Figure 1.1 — Percentages of the 4 common elements in the human body (mass basis)"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.D01.04",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "What percentage is labelled as 'Others'?",
+    "options": null,
+    "image": "images/SCI/G10/ch01/fig1_1_elements_pie.png",
+    "image_caption": "Figure 1.1 — Percentages of the 4 common elements in the human body (mass basis)"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.D02.01",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Name the molecule shown in this structure.",
+    "options": null,
+    "image": "images/SCI/G10/ch01/fig1_2_glucose.png",
+    "image_caption": "Figure 1.2 — Structure of a glucose molecule"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.D02.02",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Give the molecular formula of glucose.",
+    "options": null,
+    "image": "images/SCI/G10/ch01/fig1_2_glucose.png",
+    "image_caption": "Figure 1.2 — Structure of a glucose molecule"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.D02.03",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "To which type of carbohydrate (mono-, di- or poly-saccharide) does glucose belong?",
+    "options": null,
+    "image": "images/SCI/G10/ch01/fig1_2_glucose.png",
+    "image_caption": "Figure 1.2 — Structure of a glucose molecule"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.D03.01",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Name the group shown as NH2.",
+    "options": null,
+    "image": "images/SCI/G10/ch01/aminoacid_structure.png",
+    "image_caption": "General structure of an amino acid"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.D03.02",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Name the group shown as COOH.",
+    "options": null,
+    "image": "images/SCI/G10/ch01/aminoacid_structure.png",
+    "image_caption": "General structure of an amino acid"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.D03.03",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "What does the letter R represent?",
+    "options": null,
+    "image": "images/SCI/G10/ch01/aminoacid_structure.png",
+    "image_caption": "General structure of an amino acid"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.D03.04",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Which amino acid results when R is a hydrogen atom?",
+    "options": null,
+    "image": "images/SCI/G10/ch01/aminoacid_structure.png",
+    "image_caption": "General structure of an amino acid"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.D04.01",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Name the three components of a nucleotide shown.",
+    "options": null,
+    "image": "images/SCI/G10/ch01/fig1_3_nucleotide.png",
+    "image_caption": "Figure 1.3 — A nucleotide"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.D04.02",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Many nucleotides join to form which type of molecule?",
+    "options": null,
+    "image": "images/SCI/G10/ch01/fig1_3_nucleotide.png",
+    "image_caption": "Figure 1.3 — A nucleotide"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.D05.01",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Name the molecule shown in this figure.",
+    "options": null,
+    "image": "images/SCI/G10/ch01/fig1_4_dna.png",
+    "image_caption": "Figure 1.4 — The structure of a DNA molecule"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.D05.02",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "According to the key, base A pairs with which base?",
+    "options": null,
+    "image": "images/SCI/G10/ch01/fig1_4_dna.png",
+    "image_caption": "Figure 1.4 — The structure of a DNA molecule"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.D05.03",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "According to the key, base C pairs with which base?",
+    "options": null,
+    "image": "images/SCI/G10/ch01/fig1_4_dna.png",
+    "image_caption": "Figure 1.4 — The structure of a DNA molecule"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.D06.01",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Deficiency of which element causes chlorosis in mature leaves?",
+    "options": null,
+    "image": "images/SCI/G10/ch01/fig1_5_plant_def.png",
+    "image_caption": "Figure 1.5 — Deficiency symptoms in plants"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.D06.02",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Red and purple patches on leaves indicate a deficiency of which element?",
+    "options": null,
+    "image": "images/SCI/G10/ch01/fig1_5_plant_def.png",
+    "image_caption": "Figure 1.5 — Deficiency symptoms in plants"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.D06.03",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Yellow or brown patches on leaves indicate a deficiency of which element?",
+    "options": null,
+    "image": "images/SCI/G10/ch01/fig1_5_plant_def.png",
+    "image_caption": "Figure 1.5 — Deficiency symptoms in plants"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.D06.04",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Dying of tissues at the tips of leaves indicates a deficiency of which element?",
+    "options": null,
+    "image": "images/SCI/G10/ch01/fig1_5_plant_def.png",
+    "image_caption": "Figure 1.5 — Deficiency symptoms in plants"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.D06.05",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Extra thickness in leaves indicates a deficiency of which element?",
+    "options": null,
+    "image": "images/SCI/G10/ch01/fig1_5_plant_def.png",
+    "image_caption": "Figure 1.5 — Deficiency symptoms in plants"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.D07.01",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Bitot's patches in the eye indicate a deficiency of which vitamin?",
+    "options": null,
+    "image": "images/SCI/G10/ch01/fig1_6_vitamin_def.png",
+    "image_caption": "Figure 1.6 — Deficiency symptoms of vitamins"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.D07.02",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "A change in complexion of the skin indicates a deficiency of which vitamin?",
+    "options": null,
+    "image": "images/SCI/G10/ch01/fig1_6_vitamin_def.png",
+    "image_caption": "Figure 1.6 — Deficiency symptoms of vitamins"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.D07.03",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Weakening and bleeding of the gums indicates a deficiency of which vitamin?",
+    "options": null,
+    "image": "images/SCI/G10/ch01/fig1_6_vitamin_def.png",
+    "image_caption": "Figure 1.6 — Deficiency symptoms of vitamins"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C01.D07.04",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Deforming of bones indicates a deficiency of which vitamin?",
+    "options": null,
+    "image": "images/SCI/G10/ch01/fig1_6_vitamin_def.png",
+    "image_caption": "Figure 1.6 — Deficiency symptoms of vitamins"
+   }
+  ],
+  "notes": {
+   "intro": "All living bodies are built from chemical compounds formed by about **25** of the **92** natural elements. The four commonest are [[Carbon, Hydrogen, Oxygen and Nitrogen]]. Compounds are **organic** (contain carbon) or **inorganic** (no carbon).",
+   "sections": [
+    {
+     "heading": "1. Elements of Life",
+     "points": [
+      "About **25** of the **92** natural elements are found in living bodies.",
+      "Four commonest elements: [[Carbon, Hydrogen, Oxygen, Nitrogen]].",
+      "By mass: [[Oxygen 65%]], Carbon 18%, Hydrogen 10%, Nitrogen 3%, others 4%.",
+      "Other essential elements: **S, P, Na, K, Ca, Mg, Fe, Cl** (and trace **I**)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "2. Organic & Inorganic Compounds",
+     "points": [
+      "**Organic** = contain carbon; **Inorganic** = do not contain carbon.",
+      "Carbon-containing but inorganic: [[CO2, CO, carbonates, bicarbonates]].",
+      "Four main bio-molecules: [[Carbohydrates, Proteins, Lipids, Nucleic acids]] (vitamins are organic too).",
+      "Essential inorganic substances: **water, minerals, gases**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "3. Carbohydrates",
+     "points": [
+      "**Most abundant** organic compound on earth; made in **photosynthesis**.",
+      "Contain C, H, O with [[H:O = 2:1]]; general formula **Cx(H2O)y**.",
+      "**Monosaccharides** (glucose, C6H12O6) → **Disaccharides** (maltose, sucrose, lactose; C12H22O11) → **Polysaccharides** (cellulose, starch, glycogen).",
+      "[[Starch = plant store]]; [[Glycogen = animal store]]; **Cellulose** = plant cell wall (not digested, prevents constipation).",
+      "**Lactose** is the only sugar absent in plants."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "4. Proteins",
+     "points": [
+      "Always contain [[C, H, O, N]] (sometimes **S**); **~17%** of the mature human body.",
+      "Made of [[20 different amino acids]]; simplest is **Glycine** (R = H).",
+      "Each amino acid has an **amino group (NH2)** and a **carboxyl group (COOH)**.",
+      "**Essential amino acids** must be taken in food.",
+      "Uses: energy, structure (**keratin**), **enzymes**, hormones, antibodies."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "5. Lipids",
+     "points": [
+      "**Fats** (solid) and **oils** (liquid); contain C, H, O but **less oxygen** than carbohydrates.",
+      "Insoluble in water; soluble in organic solvents. Formed from [[fatty acids + glycerol]].",
+      "**Saturated** = single bonds (solid); **unsaturated** = double bonds (liquid).",
+      "Uses: energy ([[most energy]]), cell membrane (phospholipids, cholesterol), insulation, protecting organs, some hormones."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "6. Nucleic Acids",
+     "points": [
+      "Polymers of **nucleotides**; contain [[C, H, O, N, P]].",
+      "Nucleotide = **nitrogenous base + pentose sugar + phosphate**.",
+      "[[DNA]] transfers genetic characters to the next generation; [[RNA]] carries out protein synthesis."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "7. Water, Minerals & Vitamins",
+     "points": [
+      "Water is [[~2/3 of body weight]]; properties: good solvent, coolant (high specific heat), cohesion/adhesion, ice floats.",
+      "Minerals **~7%** of body weight (¾ is **Ca and P**); **macro-** vs **trace** elements.",
+      "Deficiencies: **Fe → anaemia**, **Ca → osteoporosis**, **I → affects thyroxin/intelligence**.",
+      "[[B & C are water-soluble]]; [[A, D, E, K are fat-soluble]].",
+      "Deficiencies: **A → night blindness**, **B → beriberi**, **C → scurvy**, **D → rickets**, **K → poor blood clotting**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "Quick Test Table",
+     "points": [
+      "Starch + iodine → [[purplish blue]].",
+      "Glucose + Benedict's (heat) → [[brick-red precipitate]].",
+      "Protein + NaOH + CuSO4 (Biuret) → [[purple]].",
+      "Lipid + Sudan III → [[red fat globules]].",
+      "Water: cobalt chloride blue→pink; copper sulphate white→blue."
+     ],
+     "equations": [],
+     "images": []
+    }
+   ]
+  },
+  "activities": [],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G10.C01.Q001": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q002": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q003": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q004": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q005": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q006": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q007": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q008": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q009": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q010": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q011": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q012": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q013": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q014": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q015": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q016": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q017": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q018": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q019": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q020": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q021": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q022": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q023": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q024": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q025": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q026": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q027": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q028": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q029": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q030": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q031": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q032": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q033": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q034": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q035": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q036": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q037": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q038": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q039": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q040": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q041": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q042": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q043": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q044": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q045": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q046": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q047": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q048": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q049": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q050": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q051": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q052": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q053": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q054": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q055": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q056": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q057": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q058": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q059": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q060": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q061": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q062": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q063": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q064": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q065": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q066": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q067": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q068": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q069": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q070": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q071": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q072": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q073": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q074": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q075": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q076": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q077": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q078": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q079": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q080": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q081": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q082": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q083": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q084": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q085": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q086": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q087": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q088": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q089": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q090": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q091": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q092": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q093": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q094": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q095": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q096": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q097": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q098": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q099": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.Q100": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C01.W001": {
+   "correct_text": "92"
+  },
+  "SL_OL.SCI.G10.C01.W002": {
+   "correct_text": "About 25"
+  },
+  "SL_OL.SCI.G10.C01.W003": {
+   "correct_text": "Carbon, Hydrogen, Oxygen, Nitrogen"
+  },
+  "SL_OL.SCI.G10.C01.W004": {
+   "correct_text": "Oxygen"
+  },
+  "SL_OL.SCI.G10.C01.W005": {
+   "correct_text": "65%"
+  },
+  "SL_OL.SCI.G10.C01.W006": {
+   "correct_text": "10%"
+  },
+  "SL_OL.SCI.G10.C01.W007": {
+   "correct_text": "Organic compounds"
+  },
+  "SL_OL.SCI.G10.C01.W008": {
+   "correct_text": "Carbon dioxide (CO2) / CO / carbonates / bicarbonates"
+  },
+  "SL_OL.SCI.G10.C01.W009": {
+   "correct_text": "Bio molecules"
+  },
+  "SL_OL.SCI.G10.C01.W010": {
+   "correct_text": "Carbohydrates, Proteins, Lipids, Nucleic acids"
+  },
+  "SL_OL.SCI.G10.C01.W011": {
+   "correct_text": "Carbohydrate"
+  },
+  "SL_OL.SCI.G10.C01.W012": {
+   "correct_text": "Photosynthesis"
+  },
+  "SL_OL.SCI.G10.C01.W013": {
+   "correct_text": "2:1"
+  },
+  "SL_OL.SCI.G10.C01.W014": {
+   "correct_text": "C_{x}(H2O)_{y}"
+  },
+  "SL_OL.SCI.G10.C01.W015": {
+   "correct_text": "Monosaccharides"
+  },
+  "SL_OL.SCI.G10.C01.W016": {
+   "correct_text": "Maltose"
+  },
+  "SL_OL.SCI.G10.C01.W017": {
+   "correct_text": "Sucrose"
+  },
+  "SL_OL.SCI.G10.C01.W018": {
+   "correct_text": "Lactose"
+  },
+  "SL_OL.SCI.G10.C01.W019": {
+   "correct_text": "Lactose"
+  },
+  "SL_OL.SCI.G10.C01.W020": {
+   "correct_text": "Water"
+  },
+  "SL_OL.SCI.G10.C01.W021": {
+   "correct_text": "Starch"
+  },
+  "SL_OL.SCI.G10.C01.W022": {
+   "correct_text": "Glycogen"
+  },
+  "SL_OL.SCI.G10.C01.W023": {
+   "correct_text": "Cellulose"
+  },
+  "SL_OL.SCI.G10.C01.W024": {
+   "correct_text": "Glucose"
+  },
+  "SL_OL.SCI.G10.C01.W025": {
+   "correct_text": "Nitrogen"
+  },
+  "SL_OL.SCI.G10.C01.W026": {
+   "correct_text": "17%"
+  },
+  "SL_OL.SCI.G10.C01.W027": {
+   "correct_text": "Amino acids"
+  },
+  "SL_OL.SCI.G10.C01.W028": {
+   "correct_text": "20"
+  },
+  "SL_OL.SCI.G10.C01.W029": {
+   "correct_text": "Glycine"
+  },
+  "SL_OL.SCI.G10.C01.W030": {
+   "correct_text": "Carboxyl group (COOH) and Amino group (NH2)"
+  },
+  "SL_OL.SCI.G10.C01.W031": {
+   "correct_text": "Essential amino acids"
+  },
+  "SL_OL.SCI.G10.C01.W032": {
+   "correct_text": "Keratin"
+  },
+  "SL_OL.SCI.G10.C01.W033": {
+   "correct_text": "Enzymes"
+  },
+  "SL_OL.SCI.G10.C01.W034": {
+   "correct_text": "Fats"
+  },
+  "SL_OL.SCI.G10.C01.W035": {
+   "correct_text": "Oils"
+  },
+  "SL_OL.SCI.G10.C01.W036": {
+   "correct_text": "Fatty acids and Glycerol"
+  },
+  "SL_OL.SCI.G10.C01.W037": {
+   "correct_text": "Saturated fatty acids"
+  },
+  "SL_OL.SCI.G10.C01.W038": {
+   "correct_text": "Unsaturated fatty acids"
+  },
+  "SL_OL.SCI.G10.C01.W039": {
+   "correct_text": "Cutin"
+  },
+  "SL_OL.SCI.G10.C01.W040": {
+   "correct_text": "Nucleotide"
+  },
+  "SL_OL.SCI.G10.C01.W041": {
+   "correct_text": "Nitrogenous base, Pentose sugar, Phosphate group"
+  },
+  "SL_OL.SCI.G10.C01.W042": {
+   "correct_text": "DNA"
+  },
+  "SL_OL.SCI.G10.C01.W043": {
+   "correct_text": "Deoxyribonucleic Acid"
+  },
+  "SL_OL.SCI.G10.C01.W044": {
+   "correct_text": "RNA"
+  },
+  "SL_OL.SCI.G10.C01.W045": {
+   "correct_text": "Phosphorous"
+  },
+  "SL_OL.SCI.G10.C01.W046": {
+   "correct_text": "Two thirds (2/3)"
+  },
+  "SL_OL.SCI.G10.C01.W047": {
+   "correct_text": "High specific heat capacity"
+  },
+  "SL_OL.SCI.G10.C01.W048": {
+   "correct_text": "7%"
+  },
+  "SL_OL.SCI.G10.C01.W049": {
+   "correct_text": "Calcium and Phosphorous"
+  },
+  "SL_OL.SCI.G10.C01.W050": {
+   "correct_text": "Trace elements"
+  },
+  "SL_OL.SCI.G10.C01.W051": {
+   "correct_text": "Iron"
+  },
+  "SL_OL.SCI.G10.C01.W052": {
+   "correct_text": "Thyroxin"
+  },
+  "SL_OL.SCI.G10.C01.W053": {
+   "correct_text": "Vitamin B and Vitamin C"
+  },
+  "SL_OL.SCI.G10.C01.W054": {
+   "correct_text": "Scurvy"
+  },
+  "SL_OL.SCI.G10.C01.W055": {
+   "correct_text": "Rickets"
+  },
+  "SL_OL.SCI.G10.C01.W056": {
+   "correct_text": "Vitamin K"
+  },
+  "SL_OL.SCI.G10.C01.W057": {
+   "correct_text": "Fat (fat soluble)"
+  },
+  "SL_OL.SCI.G10.C01.S001": {
+   "correct_text": "Iodine solution"
+  },
+  "SL_OL.SCI.G10.C01.S002": {
+   "correct_text": "Purplish blue"
+  },
+  "SL_OL.SCI.G10.C01.S003": {
+   "correct_text": "Benedict's solution"
+  },
+  "SL_OL.SCI.G10.C01.S004": {
+   "correct_text": "Blue → Green → Yellow → Orange → Brick red precipitate"
+  },
+  "SL_OL.SCI.G10.C01.S005": {
+   "correct_text": "Brick red precipitate"
+  },
+  "SL_OL.SCI.G10.C01.S006": {
+   "correct_text": "No colour change"
+  },
+  "SL_OL.SCI.G10.C01.S007": {
+   "correct_text": "Hydrolyse it with dilute sulphuric acid (H2SO4) and heat"
+  },
+  "SL_OL.SCI.G10.C01.S008": {
+   "correct_text": "Biuret test"
+  },
+  "SL_OL.SCI.G10.C01.S009": {
+   "correct_text": "Sodium hydroxide (NaOH) and Copper sulphate (CuSO4)"
+  },
+  "SL_OL.SCI.G10.C01.S010": {
+   "correct_text": "Purple"
+  },
+  "SL_OL.SCI.G10.C01.S011": {
+   "correct_text": "Sudan III test"
+  },
+  "SL_OL.SCI.G10.C01.S012": {
+   "correct_text": "Appearance of red fat globules"
+  },
+  "SL_OL.SCI.G10.C01.S013": {
+   "correct_text": "Amylase (from germinating green gram / mung seedlings)"
+  },
+  "SL_OL.SCI.G10.C01.S014": {
+   "correct_text": "Iodine solution"
+  },
+  "SL_OL.SCI.G10.C01.S015": {
+   "correct_text": "It gradually fades to the colour of iodine (yellow/brown)"
+  },
+  "SL_OL.SCI.G10.C01.S016": {
+   "correct_text": "Maltose"
+  },
+  "SL_OL.SCI.G10.C01.S017": {
+   "correct_text": "Starch is converted to maltose by the enzyme amylase"
+  },
+  "SL_OL.SCI.G10.C01.S018": {
+   "correct_text": "Meat, egg shell and plant leaves"
+  },
+  "SL_OL.SCI.G10.C01.S019": {
+   "correct_text": "Anhydrous cobalt chloride"
+  },
+  "SL_OL.SCI.G10.C01.S020": {
+   "correct_text": "Anhydrous copper sulphate"
+  },
+  "SL_OL.SCI.G10.C01.S021": {
+   "correct_text": "The residue leaves black (coal) lines when rubbed on white paper"
+  },
+  "SL_OL.SCI.G10.C01.S022": {
+   "correct_text": "The presence of carbon (C) in the food"
+  },
+  "SL_OL.SCI.G10.C01.S023": {
+   "correct_text": "Sodium hydroxide and Copper sulphate (Biuret reagents)"
+  },
+  "SL_OL.SCI.G10.C01.S024": {
+   "correct_text": "Purple"
+  },
+  "SL_OL.SCI.G10.C01.S025": {
+   "correct_text": "Specific features/properties of water and their functions in maintaining life"
+  },
+  "SL_OL.SCI.G10.C01.S026": {
+   "correct_text": "Plant parts showing deficiency symptoms, and the deficient element for each"
+  },
+  "SL_OL.SCI.G10.C01.D01.01": {
+   "correct_text": "Oxygen"
+  },
+  "SL_OL.SCI.G10.C01.D01.02": {
+   "correct_text": "18%"
+  },
+  "SL_OL.SCI.G10.C01.D01.03": {
+   "correct_text": "Nitrogen"
+  },
+  "SL_OL.SCI.G10.C01.D01.04": {
+   "correct_text": "4%"
+  },
+  "SL_OL.SCI.G10.C01.D02.01": {
+   "correct_text": "Glucose"
+  },
+  "SL_OL.SCI.G10.C01.D02.02": {
+   "correct_text": "C6H12O6"
+  },
+  "SL_OL.SCI.G10.C01.D02.03": {
+   "correct_text": "Monosaccharide"
+  },
+  "SL_OL.SCI.G10.C01.D03.01": {
+   "correct_text": "Amino group"
+  },
+  "SL_OL.SCI.G10.C01.D03.02": {
+   "correct_text": "Carboxyl group"
+  },
+  "SL_OL.SCI.G10.C01.D03.03": {
+   "correct_text": "A variable side group (its change gives the 20 different amino acids)"
+  },
+  "SL_OL.SCI.G10.C01.D03.04": {
+   "correct_text": "Glycine"
+  },
+  "SL_OL.SCI.G10.C01.D04.01": {
+   "correct_text": "Phosphate, Pentose sugar group, Nitrogenous base"
+  },
+  "SL_OL.SCI.G10.C01.D04.02": {
+   "correct_text": "A nucleic acid (DNA or RNA)"
+  },
+  "SL_OL.SCI.G10.C01.D05.01": {
+   "correct_text": "DNA (double helix)"
+  },
+  "SL_OL.SCI.G10.C01.D05.02": {
+   "correct_text": "T (Thymine)"
+  },
+  "SL_OL.SCI.G10.C01.D05.03": {
+   "correct_text": "G (Guanine)"
+  },
+  "SL_OL.SCI.G10.C01.D06.01": {
+   "correct_text": "Nitrogen"
+  },
+  "SL_OL.SCI.G10.C01.D06.02": {
+   "correct_text": "Phosphorous"
+  },
+  "SL_OL.SCI.G10.C01.D06.03": {
+   "correct_text": "Potassium"
+  },
+  "SL_OL.SCI.G10.C01.D06.04": {
+   "correct_text": "Calcium"
+  },
+  "SL_OL.SCI.G10.C01.D06.05": {
+   "correct_text": "Zinc"
+  },
+  "SL_OL.SCI.G10.C01.D07.01": {
+   "correct_text": "Vitamin A"
+  },
+  "SL_OL.SCI.G10.C01.D07.02": {
+   "correct_text": "Vitamin B"
+  },
+  "SL_OL.SCI.G10.C01.D07.03": {
+   "correct_text": "Vitamin C"
+  },
+  "SL_OL.SCI.G10.C01.D07.04": {
+   "correct_text": "Vitamin D"
+  }
+ }
+}
