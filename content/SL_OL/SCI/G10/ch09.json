@@ -1,0 +1,2312 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G10.C09",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G10",
+  "part": "I",
+  "number": 9,
+  "title": "Resultant Force",
+  "strands": "Physics",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 9.1–9.4: the resultant of several forces; collinear forces (same and opposite directions); parallel forces; and inclined forces.",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G10.C09.Q001",
+    "kind": "mcq",
+    "topic": "The Resultant Force",
+    "difficulty": 1,
+    "stem": "The single force that produces the same result as several forces acting together is the,",
+    "options": [
+     "resultant force",
+     "frictional force",
+     "unbalanced force",
+     "normal reaction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q002",
+    "kind": "mcq",
+    "topic": "The Resultant Force",
+    "difficulty": 1,
+    "stem": "When many people push a car in the same direction, the individual forces,",
+    "options": [
+     "cancel out",
+     "add up to a larger single force",
+     "act in different directions",
+     "become zero"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q003",
+    "kind": "mcq",
+    "topic": "The Resultant Force",
+    "difficulty": 1,
+    "stem": "Forces that act along the same straight line (same line of action) are called,",
+    "options": [
+     "parallel forces",
+     "equal forces",
+     "collinear forces",
+     "inclined forces"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q004",
+    "kind": "mcq",
+    "topic": "The Resultant Force",
+    "difficulty": 1,
+    "stem": "Forces that are parallel but act along different lines of action are called,",
+    "options": [
+     "parallel forces",
+     "collinear forces",
+     "opposite forces",
+     "inclined forces"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q005",
+    "kind": "mcq",
+    "topic": "The Resultant Force",
+    "difficulty": 1,
+    "stem": "To get the largest possible resultant from several forces, they should all be applied,",
+    "options": [
+     "at right angles",
+     "in opposite directions",
+     "in the same direction",
+     "in different directions"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q006",
+    "kind": "mcq",
+    "topic": "Collinear — Same Direction",
+    "difficulty": 1,
+    "stem": "When two collinear forces act in the SAME direction, the resultant is their,",
+    "options": [
+     "sum",
+     "product",
+     "difference",
+     "average"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q007",
+    "kind": "mcq",
+    "topic": "Collinear — Same Direction",
+    "difficulty": 1,
+    "stem": "The resultant of forces in the same direction acts,",
+    "options": [
+     "at zero",
+     "in the same direction as the forces",
+     "at right angles",
+     "in the opposite direction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q008",
+    "kind": "mcq",
+    "topic": "Collinear — Same Direction",
+    "difficulty": 1,
+    "stem": "Two children pull a box in the same direction with 8 N and 6 N. The resultant is,",
+    "options": [
+     "2 N",
+     "7 N",
+     "48 N",
+     "14 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q009",
+    "kind": "mcq",
+    "topic": "Collinear — Same Direction",
+    "difficulty": 1,
+    "stem": "Forces of 5 N and 7 N act on an object in the same direction. The resultant is,",
+    "options": [
+     "35 N",
+     "2 N",
+     "12 N",
+     "6 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q010",
+    "kind": "mcq",
+    "topic": "Collinear — Same Direction",
+    "difficulty": 1,
+    "stem": "Forces of 100 N and 200 N act in the same direction. The resultant is,",
+    "options": [
+     "300 N",
+     "150 N",
+     "20000 N",
+     "100 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q011",
+    "kind": "mcq",
+    "topic": "Collinear — Same Direction",
+    "difficulty": 1,
+    "stem": "Forces of 40 N and 20 N act in the same direction. The resultant is,",
+    "options": [
+     "20 N",
+     "30 N",
+     "60 N",
+     "800 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q012",
+    "kind": "mcq",
+    "topic": "Collinear — Same Direction",
+    "difficulty": 1,
+    "stem": "In Activity 1, the reading of balance A was found to equal,",
+    "options": [
+     "the sum of the readings of B and C",
+     "half of B + C",
+     "the difference of B and C",
+     "twice B"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q013",
+    "kind": "mcq",
+    "topic": "Collinear — Opposite Directions",
+    "difficulty": 1,
+    "stem": "When two collinear forces act in OPPOSITE directions, the resultant is their,",
+    "options": [
+     "product",
+     "sum",
+     "average",
+     "difference"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q014",
+    "kind": "mcq",
+    "topic": "Collinear — Opposite Directions",
+    "difficulty": 1,
+    "stem": "The resultant of two opposite forces acts in the direction of the,",
+    "options": [
+     "either force",
+     "smaller force",
+     "neither",
+     "larger force"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q015",
+    "kind": "mcq",
+    "topic": "Collinear — Opposite Directions",
+    "difficulty": 1,
+    "stem": "A force of 5 N and an opposite force of 2 N act on an object. The resultant is,",
+    "options": [
+     "10 N",
+     "2.5 N",
+     "7 N",
+     "3 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q016",
+    "kind": "mcq",
+    "topic": "Collinear — Opposite Directions",
+    "difficulty": 1,
+    "stem": "Two equal and opposite forces of 4 N each act on a trolley. The resultant is,",
+    "options": [
+     "0 N",
+     "2 N",
+     "8 N",
+     "4 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q017",
+    "kind": "mcq",
+    "topic": "Collinear — Opposite Directions",
+    "difficulty": 1,
+    "stem": "When two equal and opposite forces act on a body, the body is said to be in,",
+    "options": [
+     "motion",
+     "equilibrium",
+     "free fall",
+     "acceleration"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q018",
+    "kind": "mcq",
+    "topic": "Collinear — Opposite Directions",
+    "difficulty": 1,
+    "stem": "Forces of 6 N and 4 N act in opposite directions. The resultant is,",
+    "options": [
+     "2 N in the direction of the 6 N force",
+     "2 N in the direction of the 4 N force",
+     "10 N",
+     "24 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q019",
+    "kind": "mcq",
+    "topic": "Collinear — Opposite Directions",
+    "difficulty": 1,
+    "stem": "In a tug-of-war, the rope moves in the direction of the,",
+    "options": [
+     "larger (resultant) force",
+     "heavier rope",
+     "first team to pull",
+     "smaller force"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q020",
+    "kind": "mcq",
+    "topic": "Collinear — Opposite Directions",
+    "difficulty": 1,
+    "stem": "To drag a heavy object along the floor more easily, you should,",
+    "options": [
+     "push from behind and pull from the front",
+     "only pull it",
+     "lift it",
+     "only push it"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q021",
+    "kind": "mcq",
+    "topic": "Parallel Forces",
+    "difficulty": 1,
+    "stem": "To find the resultant of two parallel forces acting in the same direction, you must,",
+    "options": [
+     "multiply them",
+     "subtract them",
+     "average them",
+     "add them"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q022",
+    "kind": "mcq",
+    "topic": "Parallel Forces",
+    "difficulty": 1,
+    "stem": "A car is pushed by parallel forces of 150 N and 200 N in the same direction. The resultant is,",
+    "options": [
+     "30000 N",
+     "175 N",
+     "50 N",
+     "350 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q023",
+    "kind": "mcq",
+    "topic": "Parallel Forces",
+    "difficulty": 1,
+    "stem": "A trolley is pulled by two parallel strings with 8 N and 16 N. The resultant is,",
+    "options": [
+     "12 N",
+     "24 N",
+     "128 N",
+     "8 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q024",
+    "kind": "mcq",
+    "topic": "Parallel Forces",
+    "difficulty": 1,
+    "stem": "In Activity 3 (parallel forces), the reading of balance C equalled,",
+    "options": [
+     "the sum of A and B",
+     "half of A + B",
+     "the difference of A and B",
+     "zero"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q025",
+    "kind": "mcq",
+    "topic": "Parallel Forces",
+    "difficulty": 1,
+    "stem": "Parallel forces of 150 N and 200 N act on two different points of a car but in the same direction. They are,",
+    "options": [
+     "parallel (not collinear)",
+     "collinear",
+     "equal",
+     "inclined"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q026",
+    "kind": "mcq",
+    "topic": "Inclined Forces",
+    "difficulty": 1,
+    "stem": "When two inclined (non-parallel) forces act on an object, it moves,",
+    "options": [
+     "not at all",
+     "in a direction that lies between the two forces",
+     "in the opposite direction",
+     "in the direction of the larger force only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q027",
+    "kind": "mcq",
+    "topic": "Inclined Forces",
+    "difficulty": 1,
+    "stem": "Two forces P and Q act with their lines of action inclined to each other. The object moves,",
+    "options": [
+     "along Q",
+     "in a direction between P and Q",
+     "along P",
+     "backwards"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q028",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "Forces of 10 N and 6 N act in the same direction. The resultant is,",
+    "options": [
+     "4 N",
+     "8 N",
+     "16 N",
+     "60 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q029",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "Forces of 10 N and 6 N act in opposite directions. The resultant is,",
+    "options": [
+     "4 N in the direction of the 6 N force",
+     "16 N",
+     "4 N in the direction of the 10 N force",
+     "60 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q030",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "Two parallel forces of 6 N and 4 N act in the same direction. The resultant is,",
+    "options": [
+     "2 N",
+     "10 N",
+     "24 N",
+     "5 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q031",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "To make the resultant of 6 N and 4 N (same direction) zero, apply an opposite force of,",
+    "options": [
+     "2 N",
+     "4 N",
+     "10 N",
+     "6 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q032",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "A trolley is pulled with 20 N East and 15 N West. The resultant is,",
+    "options": [
+     "5 N East",
+     "5 N West",
+     "35 N West",
+     "35 N East"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q033",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "Two bulls pull a plough with 100 N and 80 N in the same direction. The resultant is,",
+    "options": [
+     "20 N",
+     "90 N",
+     "8000 N",
+     "180 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q034",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "Two parallel forces give a resultant of 20 N. If one is 12 N, the other is,",
+    "options": [
+     "20 N",
+     "8 N",
+     "32 N",
+     "240 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q035",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "A 10 N force West and a force X (also West) on an object give a resultant of 15 N West. X is,",
+    "options": [
+     "150 N",
+     "1.5 N",
+     "5 N",
+     "25 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q036",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "A box is pushed with 5 N and pulled with 7 N, both in the same direction. The resultant is,",
+    "options": [
+     "12 N",
+     "2 N",
+     "6 N",
+     "35 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q037",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "An object weighing 80 N on a Newton balance has an extra 500 g (weight 5 N, g = 10) added. The new reading (resultant) is,",
+    "options": [
+     "85 N",
+     "80.5 N",
+     "580 N",
+     "75 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q038",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "Two collinear forces of 11 N and 15 N act in opposite directions. The resultant is,",
+    "options": [
+     "26 N",
+     "4 N",
+     "4 N in the direction of the 15 N force",
+     "165 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q039",
+    "kind": "mcq",
+    "topic": "Concepts & Applications",
+    "difficulty": 1,
+    "stem": "Applying forces in many different directions results in,",
+    "options": [
+     "equilibrium always",
+     "zero friction",
+     "the forces not being used productively",
+     "a larger resultant"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q040",
+    "kind": "mcq",
+    "topic": "Concepts & Applications",
+    "difficulty": 1,
+    "stem": "A go-cart is easiest to move when it is,",
+    "options": [
+     "only pushed",
+     "pushed from behind and pulled from the front",
+     "only pulled",
+     "lifted up"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q041",
+    "kind": "mcq",
+    "topic": "Concepts & Applications",
+    "difficulty": 1,
+    "stem": "Pulling a fishing net is easier with many people because their forces,",
+    "options": [
+     "act in opposite directions",
+     "are inclined",
+     "cancel",
+     "add up in the same direction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q042",
+    "kind": "mcq",
+    "topic": "Concepts & Applications",
+    "difficulty": 1,
+    "stem": "If the resultant force on a body is zero, the body is,",
+    "options": [
+     "speeding up",
+     "in equilibrium",
+     "falling",
+     "accelerating"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q043",
+    "kind": "mcq",
+    "topic": "Concepts & Applications",
+    "difficulty": 1,
+    "stem": "A useful idea from resultant force is that a single large force can be replaced by,",
+    "options": [
+     "many small forces acting in the same direction",
+     "no force",
+     "one small force",
+     "an opposite force"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q044",
+    "kind": "mcq",
+    "topic": "Concepts & Applications",
+    "difficulty": 1,
+    "stem": "Which apparatus is used to measure the forces in these activities?",
+    "options": [
+     "a stopwatch",
+     "a ruler",
+     "Newton balances",
+     "spring only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q045",
+    "kind": "mcq",
+    "topic": "Concepts & Applications",
+    "difficulty": 1,
+    "stem": "Two forces act in the same direction. Which statement is always true?",
+    "options": [
+     "Resultant = zero",
+     "Resultant = difference",
+     "Resultant = sum, same direction",
+     "Resultant is at right angles"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q046",
+    "kind": "mcq",
+    "topic": "Concepts & Applications",
+    "difficulty": 1,
+    "stem": "Two forces act in opposite directions and are equal in size. The body,",
+    "options": [
+     "rotates",
+     "stays in equilibrium (does not move)",
+     "accelerates",
+     "moves towards one force"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q047",
+    "kind": "mcq",
+    "topic": "Concepts & Applications",
+    "difficulty": 1,
+    "stem": "The direction of the resultant of two opposite unequal forces is the direction of the,",
+    "options": [
+     "larger force",
+     "first applied force",
+     "sum",
+     "smaller force"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q048",
+    "kind": "mcq",
+    "topic": "Concepts & Applications",
+    "difficulty": 1,
+    "stem": "Collinear forces differ from parallel forces because collinear forces share the same,",
+    "options": [
+     "line of action",
+     "direction only",
+     "magnitude",
+     "point only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q049",
+    "kind": "mcq",
+    "topic": "Concepts & Applications",
+    "difficulty": 1,
+    "stem": "If you push a stalled car alone and it does not move, adding more people pushing the same way,",
+    "options": [
+     "reduces the force",
+     "has no effect",
+     "moves it backwards",
+     "increases the resultant force so it may move"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q050",
+    "kind": "mcq",
+    "topic": "More Same-Direction Sums",
+    "difficulty": 1,
+    "stem": "Forces of 12 N and 7 N act in the same direction. The resultant is,",
+    "options": [
+     "19 N",
+     "9.5 N",
+     "84 N",
+     "5 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q051",
+    "kind": "mcq",
+    "topic": "More Same-Direction Sums",
+    "difficulty": 1,
+    "stem": "Forces of 9 N and 9 N act in the same direction. The resultant is,",
+    "options": [
+     "9 N",
+     "0 N",
+     "81 N",
+     "18 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q052",
+    "kind": "mcq",
+    "topic": "More Same-Direction Sums",
+    "difficulty": 1,
+    "stem": "Forces of 25 N and 30 N act in the same direction. The resultant is,",
+    "options": [
+     "750 N",
+     "55 N",
+     "27.5 N",
+     "5 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q053",
+    "kind": "mcq",
+    "topic": "More Same-Direction Sums",
+    "difficulty": 1,
+    "stem": "Forces of 50 N and 70 N act in the same direction. The resultant is,",
+    "options": [
+     "3500 N",
+     "120 N",
+     "20 N",
+     "60 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q054",
+    "kind": "mcq",
+    "topic": "More Same-Direction Sums",
+    "difficulty": 1,
+    "stem": "Forces of 14 N and 6 N act in the same direction. The resultant is,",
+    "options": [
+     "20 N",
+     "8 N",
+     "10 N",
+     "84 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q055",
+    "kind": "mcq",
+    "topic": "More Same-Direction Sums",
+    "difficulty": 1,
+    "stem": "Forces of 11 N and 13 N act in the same direction. The resultant is,",
+    "options": [
+     "12 N",
+     "143 N",
+     "2 N",
+     "24 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q056",
+    "kind": "mcq",
+    "topic": "More Same-Direction Sums",
+    "difficulty": 1,
+    "stem": "Three people push a cart in the same direction with 30 N, 20 N and 25 N. The resultant is,",
+    "options": [
+     "15000 N",
+     "75 N",
+     "25 N",
+     "5 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q057",
+    "kind": "mcq",
+    "topic": "More Same-Direction Sums",
+    "difficulty": 1,
+    "stem": "Two forces act in the same direction and give a resultant of 25 N. If one is 10 N, the other is,",
+    "options": [
+     "35 N",
+     "2.5 N",
+     "250 N",
+     "15 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q058",
+    "kind": "mcq",
+    "topic": "More Same-Direction Sums",
+    "difficulty": 1,
+    "stem": "Two same-direction forces give a resultant of 40 N; one is 24 N. The other is,",
+    "options": [
+     "16 N",
+     "20 N",
+     "64 N",
+     "960 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q059",
+    "kind": "mcq",
+    "topic": "More Opposite-Direction Problems",
+    "difficulty": 1,
+    "stem": "Forces of 9 N and 5 N act in opposite directions. The resultant is,",
+    "options": [
+     "14 N",
+     "4 N in the direction of the 9 N force",
+     "4 N in the direction of the 5 N force",
+     "45 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q060",
+    "kind": "mcq",
+    "topic": "More Opposite-Direction Problems",
+    "difficulty": 1,
+    "stem": "Forces of 12 N and 7 N act in opposite directions. The resultant is,",
+    "options": [
+     "5 N towards the 7 N force",
+     "19 N",
+     "5 N towards the 12 N force",
+     "84 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q061",
+    "kind": "mcq",
+    "topic": "More Opposite-Direction Problems",
+    "difficulty": 1,
+    "stem": "Forces of 20 N and 20 N act in opposite directions. The resultant is,",
+    "options": [
+     "40 N",
+     "0 N",
+     "10 N",
+     "20 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q062",
+    "kind": "mcq",
+    "topic": "More Opposite-Direction Problems",
+    "difficulty": 1,
+    "stem": "A 30 N force acts East and an 18 N force acts West. The resultant is,",
+    "options": [
+     "12 N East",
+     "48 N West",
+     "12 N West",
+     "48 N East"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q063",
+    "kind": "mcq",
+    "topic": "More Opposite-Direction Problems",
+    "difficulty": 1,
+    "stem": "A 7 N force acts upward and a 10 N force acts downward. The resultant is,",
+    "options": [
+     "17 N up",
+     "70 N",
+     "3 N downward",
+     "3 N upward"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q064",
+    "kind": "mcq",
+    "topic": "More Opposite-Direction Problems",
+    "difficulty": 1,
+    "stem": "Forces of 15 N and 9 N act in opposite directions. The resultant is,",
+    "options": [
+     "6 N towards the 15 N force",
+     "135 N",
+     "6 N towards the 9 N force",
+     "24 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q065",
+    "kind": "mcq",
+    "topic": "More Opposite-Direction Problems",
+    "difficulty": 1,
+    "stem": "A rope is pulled 25 N to the right and 10 N to the left. It moves,",
+    "options": [
+     "to the right (resultant 15 N)",
+     "to the left",
+     "upward",
+     "not at all"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q066",
+    "kind": "mcq",
+    "topic": "More Opposite-Direction Problems",
+    "difficulty": 1,
+    "stem": "To bring two opposite forces into equilibrium, they must be,",
+    "options": [
+     "unequal",
+     "equal in size",
+     "parallel",
+     "inclined"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q067",
+    "kind": "mcq",
+    "topic": "More Opposite-Direction Problems",
+    "difficulty": 1,
+    "stem": "A force of 8 N acts on a box. To make the resultant zero, apply an opposite force of,",
+    "options": [
+     "0 N",
+     "4 N",
+     "16 N",
+     "8 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q068",
+    "kind": "mcq",
+    "topic": "More Parallel-Force Problems",
+    "difficulty": 1,
+    "stem": "Parallel forces of 120 N and 80 N act in the same direction. The resultant is,",
+    "options": [
+     "200 N",
+     "100 N",
+     "40 N",
+     "9600 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q069",
+    "kind": "mcq",
+    "topic": "More Parallel-Force Problems",
+    "difficulty": 1,
+    "stem": "Parallel forces of 45 N and 55 N act in the same direction. The resultant is,",
+    "options": [
+     "50 N",
+     "10 N",
+     "100 N",
+     "2475 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q070",
+    "kind": "mcq",
+    "topic": "More Parallel-Force Problems",
+    "difficulty": 1,
+    "stem": "Parallel forces of 300 N and 250 N act in the same direction. The resultant is,",
+    "options": [
+     "75000 N",
+     "50 N",
+     "550 N",
+     "275 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q071",
+    "kind": "mcq",
+    "topic": "More Parallel-Force Problems",
+    "difficulty": 1,
+    "stem": "Two parallel forces give a resultant of 30 N. If one is 18 N, the other is,",
+    "options": [
+     "48 N",
+     "15 N",
+     "12 N",
+     "540 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q072",
+    "kind": "mcq",
+    "topic": "More Parallel-Force Problems",
+    "difficulty": 1,
+    "stem": "Two parallel forces give a resultant of 50 N. If one is 20 N, the other is,",
+    "options": [
+     "25 N",
+     "1000 N",
+     "70 N",
+     "30 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q073",
+    "kind": "mcq",
+    "topic": "More Parallel-Force Problems",
+    "difficulty": 1,
+    "stem": "Parallel forces of 7 N and 9 N act in the same direction. The resultant is,",
+    "options": [
+     "63 N",
+     "16 N",
+     "2 N",
+     "8 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q074",
+    "kind": "mcq",
+    "topic": "Weights on a Newton Balance",
+    "difficulty": 1,
+    "stem": "A Newton balance reads 90 N for an object. A 200 g mass (weight 2 N, g = 10) is added. The new reading is,",
+    "options": [
+     "92 N",
+     "88 N",
+     "290 N",
+     "90.2 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q075",
+    "kind": "mcq",
+    "topic": "Weights on a Newton Balance",
+    "difficulty": 1,
+    "stem": "An object gives a reading of 60 N. Adding a 1 kg mass (weight 10 N) gives a resultant of,",
+    "options": [
+     "50 N",
+     "600 N",
+     "61 N",
+     "70 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q076",
+    "kind": "mcq",
+    "topic": "Weights on a Newton Balance",
+    "difficulty": 1,
+    "stem": "Weights hung on the same Newton balance combine because the forces act,",
+    "options": [
+     "at right angles",
+     "inclined",
+     "in opposite directions",
+     "in the same (downward) direction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q077",
+    "kind": "mcq",
+    "topic": "More Applications & Concepts",
+    "difficulty": 1,
+    "stem": "In a tug-of-war, team A pulls 400 N and team B pulls 350 N. The rope moves towards,",
+    "options": [
+     "team A with 50 N",
+     "team B with 50 N",
+     "neither (equilibrium)",
+     "team A with 750 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q078",
+    "kind": "mcq",
+    "topic": "More Applications & Concepts",
+    "difficulty": 1,
+    "stem": "Two bulls pull a cart with 120 N and 90 N in the same direction. The resultant is,",
+    "options": [
+     "30 N",
+     "10800 N",
+     "105 N",
+     "210 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q079",
+    "kind": "mcq",
+    "topic": "More Applications & Concepts",
+    "difficulty": 1,
+    "stem": "Forces of 6 N, 4 N and 5 N all act in the same direction. The resultant is,",
+    "options": [
+     "120 N",
+     "15 N",
+     "3 N",
+     "5 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q080",
+    "kind": "mcq",
+    "topic": "More Applications & Concepts",
+    "difficulty": 1,
+    "stem": "A single large force can be conveniently replaced in practice by,",
+    "options": [
+     "one opposite force",
+     "a frictional force",
+     "several small forces in the same direction",
+     "zero force"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q081",
+    "kind": "mcq",
+    "topic": "More Applications & Concepts",
+    "difficulty": 1,
+    "stem": "The resultant of two inclined forces P and Q is directed,",
+    "options": [
+     "opposite to both",
+     "along Q",
+     "in a direction between P and Q",
+     "along P"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q082",
+    "kind": "mcq",
+    "topic": "More Applications & Concepts",
+    "difficulty": 1,
+    "stem": "A body stays at rest when the resultant force on it is,",
+    "options": [
+     "doubled",
+     "zero",
+     "maximum",
+     "equal to its weight"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q083",
+    "kind": "mcq",
+    "topic": "More Applications & Concepts",
+    "difficulty": 1,
+    "stem": "Collinear forces act along the same line, whereas parallel forces act along,",
+    "options": [
+     "perpendicular lines",
+     "the same line",
+     "curved lines",
+     "different (parallel) lines"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q084",
+    "kind": "mcq",
+    "topic": "More Applications & Concepts",
+    "difficulty": 1,
+    "stem": "Which situation gives the LARGEST resultant from 10 N and 6 N?",
+    "options": [
+     "at right angles",
+     "same direction",
+     "opposite directions",
+     "forces removed"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q085",
+    "kind": "mcq",
+    "topic": "More Applications & Concepts",
+    "difficulty": 1,
+    "stem": "Which situation gives the SMALLEST resultant from 10 N and 6 N?",
+    "options": [
+     "parallel same direction",
+     "same direction",
+     "opposite directions",
+     "both doubled"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q086",
+    "kind": "mcq",
+    "topic": "More Applications & Concepts",
+    "difficulty": 1,
+    "stem": "A trolley stays still under two opposite forces. This shows the forces are,",
+    "options": [
+     "unequal",
+     "inclined",
+     "equal (balanced)",
+     "parallel"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q087",
+    "kind": "mcq",
+    "topic": "More Applications & Concepts",
+    "difficulty": 1,
+    "stem": "When forces are applied in many different directions, the effort is,",
+    "options": [
+     "not used productively",
+     "doubled",
+     "turned into heat",
+     "fully used"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q088",
+    "kind": "mcq",
+    "topic": "More Applications & Concepts",
+    "difficulty": 1,
+    "stem": "Pushing a heavy box from behind AND pulling it from the front is easier because the two forces are,",
+    "options": [
+     "opposite, so they cancel",
+     "in the same direction, so they add",
+     "parallel and opposite",
+     "inclined"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q089",
+    "kind": "mcq",
+    "topic": "More Applications & Concepts",
+    "difficulty": 1,
+    "stem": "If two forces of 7 N each act in opposite directions, the resultant is,",
+    "options": [
+     "0 N",
+     "14 N",
+     "7 N",
+     "49 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q090",
+    "kind": "mcq",
+    "topic": "More Applications & Concepts",
+    "difficulty": 1,
+    "stem": "A box needs 12 N to move. One child gives 5 N. A second child in the same direction must give at least,",
+    "options": [
+     "12 N",
+     "17 N",
+     "5 N",
+     "7 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q091",
+    "kind": "mcq",
+    "topic": "More Applications & Concepts",
+    "difficulty": 1,
+    "stem": "Two parallel forces of 10 N each (same direction) give a resultant of,",
+    "options": [
+     "0 N",
+     "100 N",
+     "10 N",
+     "20 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q092",
+    "kind": "mcq",
+    "topic": "More Applications & Concepts",
+    "difficulty": 1,
+    "stem": "The resultant of 16 N East and 16 N West is,",
+    "options": [
+     "32 N West",
+     "32 N East",
+     "16 N",
+     "0 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q093",
+    "kind": "mcq",
+    "topic": "More Applications & Concepts",
+    "difficulty": 1,
+    "stem": "Forces of 35 N and 45 N act in the same direction. The resultant is,",
+    "options": [
+     "1575 N",
+     "10 N",
+     "80 N",
+     "40 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q094",
+    "kind": "mcq",
+    "topic": "More Applications & Concepts",
+    "difficulty": 1,
+    "stem": "Forces of 18 N and 11 N act in opposite directions. The resultant is,",
+    "options": [
+     "198 N",
+     "7 N towards the 11 N force",
+     "7 N towards the 18 N force",
+     "29 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q095",
+    "kind": "mcq",
+    "topic": "More Applications & Concepts",
+    "difficulty": 1,
+    "stem": "Parallel forces of 60 N and 90 N act in the same direction. The resultant is,",
+    "options": [
+     "150 N",
+     "75 N",
+     "5400 N",
+     "30 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q096",
+    "kind": "mcq",
+    "topic": "More Applications & Concepts",
+    "difficulty": 1,
+    "stem": "Two same-direction forces give 100 N; one is 65 N. The other is,",
+    "options": [
+     "50 N",
+     "35 N",
+     "6500 N",
+     "165 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q097",
+    "kind": "mcq",
+    "topic": "More Applications & Concepts",
+    "difficulty": 1,
+    "stem": "A trolley is pulled 45 N North and 30 N South. The resultant is,",
+    "options": [
+     "15 N North",
+     "15 N South",
+     "75 N South",
+     "75 N North"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q098",
+    "kind": "mcq",
+    "topic": "More Applications & Concepts",
+    "difficulty": 1,
+    "stem": "To balance a 25 N pull to the right, a force to the left must be,",
+    "options": [
+     "50 N",
+     "12.5 N",
+     "25 N",
+     "0 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q099",
+    "kind": "mcq",
+    "topic": "More Applications & Concepts",
+    "difficulty": 1,
+    "stem": "Forces of 2 N, 3 N and 4 N act in the same straight line and direction. The resultant is,",
+    "options": [
+     "1 N",
+     "24 N",
+     "9 N",
+     "5 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.Q100",
+    "kind": "mcq",
+    "topic": "More Applications & Concepts",
+    "difficulty": 1,
+    "stem": "The resultant of two forces is largest when the angle between them is,",
+    "options": [
+     "180° (opposite)",
+     "45°",
+     "0° (same direction)",
+     "90°"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.W001",
+    "kind": "one_word",
+    "topic": "Definitions",
+    "difficulty": 1,
+    "stem": "Single force that replaces several forces.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.W002",
+    "kind": "one_word",
+    "topic": "Definitions",
+    "difficulty": 1,
+    "stem": "Forces acting along the same straight line.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.W003",
+    "kind": "one_word",
+    "topic": "Definitions",
+    "difficulty": 1,
+    "stem": "Forces that are parallel but have different lines of action.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.W004",
+    "kind": "one_word",
+    "topic": "Definitions",
+    "difficulty": 1,
+    "stem": "Forces whose lines of action are inclined to each other.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.W005",
+    "kind": "one_word",
+    "topic": "Definitions",
+    "difficulty": 1,
+    "stem": "Instrument used to measure force in these activities.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.W006",
+    "kind": "one_word",
+    "topic": "Rules",
+    "difficulty": 1,
+    "stem": "Resultant of two forces in the SAME direction.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.W007",
+    "kind": "one_word",
+    "topic": "Rules",
+    "difficulty": 1,
+    "stem": "Resultant of two forces in OPPOSITE directions.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.W008",
+    "kind": "one_word",
+    "topic": "Rules",
+    "difficulty": 1,
+    "stem": "Resultant of two parallel forces in the same direction.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.W009",
+    "kind": "one_word",
+    "topic": "Rules",
+    "difficulty": 1,
+    "stem": "Direction of motion under two inclined forces.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.W010",
+    "kind": "one_word",
+    "topic": "Rules",
+    "difficulty": 1,
+    "stem": "State of a body when the resultant force is zero.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.W011",
+    "kind": "one_word",
+    "topic": "Quick Calculations",
+    "difficulty": 1,
+    "stem": "Resultant of 8 N and 6 N in the same direction.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.W012",
+    "kind": "one_word",
+    "topic": "Quick Calculations",
+    "difficulty": 1,
+    "stem": "Resultant of 5 N and 2 N in opposite directions.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.W013",
+    "kind": "one_word",
+    "topic": "Quick Calculations",
+    "difficulty": 1,
+    "stem": "Resultant of parallel 150 N and 200 N.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.W014",
+    "kind": "one_word",
+    "topic": "Quick Calculations",
+    "difficulty": 1,
+    "stem": "Resultant of 20 N East and 15 N West.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.W015",
+    "kind": "one_word",
+    "topic": "Quick Calculations",
+    "difficulty": 1,
+    "stem": "Two equal, opposite 4 N forces give a resultant of ____.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.W016",
+    "kind": "one_word",
+    "topic": "Quick Calculations",
+    "difficulty": 1,
+    "stem": "Parallel resultant 20 N, one force 12 N → other force.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.W017",
+    "kind": "one_word",
+    "topic": "Quick Calculations",
+    "difficulty": 1,
+    "stem": "Resultant of 100 N and 80 N (same direction).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.S001",
+    "kind": "structured",
+    "topic": "Collinear same direction",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "Two children pull a box in the same direction with 8 N and 6 N. Find the resultant.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.S002",
+    "kind": "structured",
+    "topic": "Collinear same direction",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "Forces of 5 N and 7 N act in the same direction. Find the resultant.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.S003",
+    "kind": "structured",
+    "topic": "Collinear opposite direction",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "A 5 N force pulls one way and a 2 N force pulls the opposite way. Find the resultant.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.S004",
+    "kind": "structured",
+    "topic": "Collinear opposite direction",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "Forces of 6 N and 4 N act in opposite directions. Find the resultant.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.S005",
+    "kind": "structured",
+    "topic": "Collinear opposite direction",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "A 10 N force acts West and force X acts West, giving a resultant of 15 N West. Find X.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.S006",
+    "kind": "structured",
+    "topic": "Parallel forces",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "Parallel forces of 8 N and 16 N act in the same direction. Find the resultant.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.S007",
+    "kind": "structured",
+    "topic": "Parallel forces",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "Two parallel strings give a resultant of 20 N; one exerts 12 N. Find the other.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.S008",
+    "kind": "structured",
+    "topic": "Miscellaneous",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "Two bulls pull a plough with 100 N and 80 N in the same direction. Find the resultant.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.S009",
+    "kind": "structured",
+    "topic": "Miscellaneous",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "A trolley is pulled 20 N East and 15 N West. State the resultant and direction.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C09.S010",
+    "kind": "structured",
+    "topic": "Miscellaneous",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "An 80 N object has a 500 g mass (weight 5 N, g=10) added. Find the resultant downward force.",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "The **resultant force** is the single force that gives the same result as several forces acting together. How you combine forces depends on their **directions** and whether they share the same **line of action**.",
+   "sections": [
+    {
+     "heading": "1. What is a Resultant Force?",
+     "points": [
+      "When many forces act on a body, the **[[resultant (net) force]]** is the single force that would give exactly the same effect.",
+      "Pushing a stalled car: one person may fail, but **more people pushing the same way** combine into a larger force that moves it.",
+      "To get the **biggest resultant**, apply all forces in the **same direction**. Forces in scattered directions are not used productively."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "2. Collinear Forces — Same Direction",
+     "points": [
+      "**[[Collinear forces]]** share the same **line of action** (act along one straight line).",
+      "Same direction → the resultant is their **sum**, in the **same direction**.",
+      "Example: pulling a fishing net — many people pulling the same way add up (Activity 1: reading of A = B + C)."
+     ],
+     "equations": [
+      {
+       "lhs": "Resultant (R)",
+       "rhs": "F1 + F2",
+       "trail": "(same direction)"
+      },
+      {
+       "lhs": "R",
+       "rhs": "8 N + 6 N = 14 N",
+       "trail": "(worked example)"
+      }
+     ],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch09/rf_same.png",
+       "caption": "Same direction: forces add"
+      }
+     ]
+    },
+    {
+     "heading": "3. Collinear Forces — Opposite Directions",
+     "points": [
+      "Opposite directions → the resultant is their **difference**, in the **direction of the larger force**.",
+      "**Equal and opposite** forces give a resultant of **zero** → the body is in **[[equilibrium]]** (does not move).",
+      "Tug-of-war: the rope moves toward the **larger** pull (Activity 2 with the trolley)."
+     ],
+     "equations": [
+      {
+       "lhs": "R",
+       "rhs": "F1 − F2",
+       "trail": "(larger − smaller)"
+      },
+      {
+       "lhs": "R",
+       "rhs": "5 N − 2 N = 3 N",
+       "trail": "(worked example)"
+      }
+     ],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch09/rf_opp.png",
+       "caption": "Opposite: forces subtract"
+      }
+     ]
+    },
+    {
+     "heading": "4. Parallel Forces",
+     "points": [
+      "**[[Parallel forces]]** are parallel but act along **different lines of action** (different points of the body).",
+      "Same direction → the resultant is still their **sum** (Activity 3: wood strip, reading of C = A + B).",
+      "Example: two people pushing a car at different points — 150 N + 200 N = **350 N**."
+     ],
+     "equations": [
+      {
+       "lhs": "R",
+       "rhs": "150 N + 200 N = 350 N",
+       "trail": "(parallel, same direction)"
+      }
+     ],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch09/rf_parallel.png",
+       "caption": "Parallel: forces add"
+      }
+     ]
+    },
+    {
+     "heading": "5. Inclined Forces & Summary",
+     "points": [
+      "**[[Inclined forces]]** have lines of action **inclined** to each other — the body moves in a direction **between** the two forces.",
+      "**Same direction** → add. **Opposite** → subtract (direction of larger). **Equal & opposite** → zero (equilibrium).",
+      "A handy idea: a single **large force** can be replaced by **many small forces** acting in the same direction.",
+      "Forces are measured with a **Newton balance**."
+     ],
+     "equations": [],
+     "images": []
+    }
+   ]
+  },
+  "activities": [
+   {
+    "title": "Activity 01 — Resultant of Two Forces in the Same Direction",
+    "aim": "To show that the resultant of two collinear forces acting in the same direction is the SUM of the two forces.",
+    "materials": [
+     "a trolley",
+     "three Newton balances (A, B, C)",
+     "two pulleys",
+     "a ring",
+     "strong string"
+    ],
+    "steps": [
+     "Fix a ring to one side of the trolley and tie two strings to it; fix the other end of the trolley to the wall through Newton balance A.",
+     "Pass the two strings over two pulleys and attach Newton balances B and C to their ends.",
+     "Apply forces with balances B and C (pulling in the same direction) and record the readings of B and C.",
+     "Record the reading of balance A as well.",
+     "Repeat with different forces on B and C and compare A with (B + C) each time."
+    ],
+    "observation": "The reading of balance A is always equal to the SUM of the readings of B and C.",
+    "conclusion": "When two collinear forces act in the same direction, the resultant equals the sum of the two forces, acting in the same direction. (e.g. 8 N + 6 N = 14 N)",
+    "setup_image": "images/SCI/G10/ch09/setup_trolley_band.png"
+   },
+   {
+    "title": "Activity 02 — Resultant of Two Forces in Opposite Directions",
+    "aim": "To show that the resultant of two collinear forces in opposite directions is their DIFFERENCE, in the direction of the larger force.",
+    "materials": [
+     "a trolley",
+     "two Newton balances (A, B)",
+     "two smooth pulleys",
+     "measuring weights",
+     "string"
+    ],
+    "steps": [
+     "Tie a string to each end of the trolley; pass each over a pulley and attach Newton balances A and B so they pull in opposite directions.",
+     "Apply a 4 N force on each balance and record the motion of the trolley.",
+     "Now apply 4 N on A and 6 N on B; record the motion.",
+     "Finally apply 6 N on A and 6 N on B; record the motion."
+    ],
+    "observation": "With equal forces (4 N & 4 N, or 6 N & 6 N) the trolley stays still (equilibrium). With 4 N & 6 N it moves towards B, pulled by a net 2 N.",
+    "conclusion": "Two equal, opposite forces give a resultant of zero (equilibrium). Unequal opposite forces give a resultant equal to their difference, in the direction of the larger force.",
+    "setup_image": "images/SCI/G10/ch09/setup_trolley_band.png"
+   },
+   {
+    "title": "Activity 03 — Resultant of Two Parallel Forces",
+    "aim": "To show that the resultant of two parallel forces acting in the same direction is their SUM.",
+    "materials": [
+     "a strip of wood with three holes (X, Y, Z)",
+     "three Newton balances (A, B, C)"
+    ],
+    "steps": [
+     "Drill three holes X, Y and Z along the strip of wood and attach Newton balances A, B and C.",
+     "Pull balances A and B on one side and balance C on the other, keeping the strip at rest and perpendicular to the balances.",
+     "Read the forces on A, B and C and compare the reading of C with (A + B)."
+    ],
+    "observation": "When the strip is at rest, the reading of C equals the sum of the readings of A and B.",
+    "conclusion": "The resultant of two parallel forces acting in the same direction equals their sum (e.g. 8 N + 16 N = 24 N). Here C balances the resultant of A and B.",
+    "setup_image": "images/SCI/G10/ch09/setup_newton_block.png"
+   }
+  ],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G10.C09.Q001": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q002": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q003": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q004": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q005": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q006": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q007": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q008": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q009": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q010": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q011": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q012": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q013": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q014": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q015": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q016": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q017": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q018": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q019": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q020": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q021": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q022": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q023": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q024": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q025": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q026": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q027": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q028": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q029": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q030": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q031": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q032": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q033": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q034": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q035": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q036": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q037": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q038": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q039": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q040": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q041": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q042": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q043": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q044": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q045": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q046": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q047": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q048": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q049": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q050": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q051": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q052": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q053": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q054": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q055": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q056": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q057": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q058": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q059": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q060": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q061": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q062": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q063": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q064": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q065": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q066": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q067": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q068": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q069": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q070": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q071": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q072": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q073": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q074": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q075": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q076": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q077": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q078": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q079": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q080": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q081": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q082": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q083": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q084": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q085": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q086": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q087": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q088": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q089": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q090": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q091": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q092": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q093": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q094": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q095": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q096": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q097": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q098": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q099": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.Q100": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C09.W001": {
+   "correct_text": "Resultant (net) force"
+  },
+  "SL_OL.SCI.G10.C09.W002": {
+   "correct_text": "Collinear forces"
+  },
+  "SL_OL.SCI.G10.C09.W003": {
+   "correct_text": "Parallel forces"
+  },
+  "SL_OL.SCI.G10.C09.W004": {
+   "correct_text": "Inclined forces"
+  },
+  "SL_OL.SCI.G10.C09.W005": {
+   "correct_text": "Newton balance"
+  },
+  "SL_OL.SCI.G10.C09.W006": {
+   "correct_text": "Their sum (same direction)"
+  },
+  "SL_OL.SCI.G10.C09.W007": {
+   "correct_text": "Their difference (direction of the larger)"
+  },
+  "SL_OL.SCI.G10.C09.W008": {
+   "correct_text": "Their sum"
+  },
+  "SL_OL.SCI.G10.C09.W009": {
+   "correct_text": "Between the two forces"
+  },
+  "SL_OL.SCI.G10.C09.W010": {
+   "correct_text": "Equilibrium"
+  },
+  "SL_OL.SCI.G10.C09.W011": {
+   "correct_text": "14 N"
+  },
+  "SL_OL.SCI.G10.C09.W012": {
+   "correct_text": "3 N (towards the 5 N)"
+  },
+  "SL_OL.SCI.G10.C09.W013": {
+   "correct_text": "350 N"
+  },
+  "SL_OL.SCI.G10.C09.W014": {
+   "correct_text": "5 N East"
+  },
+  "SL_OL.SCI.G10.C09.W015": {
+   "correct_text": "0 N (equilibrium)"
+  },
+  "SL_OL.SCI.G10.C09.W016": {
+   "correct_text": "8 N"
+  },
+  "SL_OL.SCI.G10.C09.W017": {
+   "correct_text": "180 N"
+  },
+  "SL_OL.SCI.G10.C09.S001": {
+   "correct_text": "8 + 6 = 14 N (in the same direction)"
+  },
+  "SL_OL.SCI.G10.C09.S002": {
+   "correct_text": "5 + 7 = 12 N"
+  },
+  "SL_OL.SCI.G10.C09.S003": {
+   "correct_text": "5 − 2 = 3 N (towards the 5 N force)"
+  },
+  "SL_OL.SCI.G10.C09.S004": {
+   "correct_text": "6 − 4 = 2 N (towards the 6 N force)"
+  },
+  "SL_OL.SCI.G10.C09.S005": {
+   "correct_text": "X = 15 − 10 = 5 N"
+  },
+  "SL_OL.SCI.G10.C09.S006": {
+   "correct_text": "8 + 16 = 24 N"
+  },
+  "SL_OL.SCI.G10.C09.S007": {
+   "correct_text": "20 − 12 = 8 N"
+  },
+  "SL_OL.SCI.G10.C09.S008": {
+   "correct_text": "100 + 80 = 180 N"
+  },
+  "SL_OL.SCI.G10.C09.S009": {
+   "correct_text": "5 N towards the East"
+  },
+  "SL_OL.SCI.G10.C09.S010": {
+   "correct_text": "80 + 5 = 85 N"
+  }
+ }
+}

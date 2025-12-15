@@ -1,0 +1,2616 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G10.C08",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G10",
+  "part": "I",
+  "number": 8,
+  "title": "Characteristics of Organisms",
+  "strands": "Biology",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 8.1–8.8: cellular organization, nutrition, respiration, irritability & co-ordination, excretion, movement, reproduction, growth & development (and the virus).",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G10.C08.Q001",
+    "kind": "mcq",
+    "topic": "Characteristics of Life",
+    "difficulty": 1,
+    "stem": "Which of the following is NOT one of the common characteristics of living organisms?",
+    "options": [
+     "Rusting",
+     "Respiration",
+     "Nutrition",
+     "Reproduction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q002",
+    "kind": "mcq",
+    "topic": "Characteristics of Life",
+    "difficulty": 1,
+    "stem": "The basic structural and functional unit of every organism is the,",
+    "options": [
+     "cell",
+     "organ",
+     "system",
+     "tissue"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q003",
+    "kind": "mcq",
+    "topic": "Characteristics of Life",
+    "difficulty": 1,
+    "stem": "Only by observing the external features of something, one,",
+    "options": [
+     "can always confirm it is living",
+     "can find its mass",
+     "cannot always confirm whether it is living",
+     "can confirm it is non-living"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q004",
+    "kind": "mcq",
+    "topic": "Cellular Organization",
+    "difficulty": 1,
+    "stem": "A group of cells modified to perform a specific function is a,",
+    "options": [
+     "organ",
+     "organism",
+     "system",
+     "tissue"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q005",
+    "kind": "mcq",
+    "topic": "Cellular Organization",
+    "difficulty": 1,
+    "stem": "The correct order of organisation (simple → complex) is,",
+    "options": [
+     "cell → tissue → organ → system → organism",
+     "tissue → cell → organ → system",
+     "cell → organ → tissue → system",
+     "organism → system → cell → tissue"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q006",
+    "kind": "mcq",
+    "topic": "Cellular Organization",
+    "difficulty": 1,
+    "stem": "A collection of tissues forms an,",
+    "options": [
+     "organism",
+     "organ",
+     "organelle",
+     "cell"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q007",
+    "kind": "mcq",
+    "topic": "Cellular Organization",
+    "difficulty": 1,
+    "stem": "A unicellular organism shows which level of organisation?",
+    "options": [
+     "system level",
+     "organelle level",
+     "organ level",
+     "tissue level"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q008",
+    "kind": "mcq",
+    "topic": "Cellular Organization",
+    "difficulty": 1,
+    "stem": "A multicellular organism originates from a single cell called the,",
+    "options": [
+     "tissue",
+     "gamete",
+     "embryo",
+     "zygote"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q009",
+    "kind": "mcq",
+    "topic": "Cellular Organization",
+    "difficulty": 1,
+    "stem": "Which of these is a unicellular organism?",
+    "options": [
+     "Mango tree",
+     "Frog",
+     "Human",
+     "Amoeba"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q010",
+    "kind": "mcq",
+    "topic": "Cellular Organization",
+    "difficulty": 1,
+    "stem": "Which organ is an example used for the system-level organisation of the body?",
+    "options": [
+     "Chromosome",
+     "Cell wall",
+     "Heart",
+     "Ribosome"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q011",
+    "kind": "mcq",
+    "topic": "Nutrition",
+    "difficulty": 1,
+    "stem": "The process of obtaining energy and materials to maintain life is,",
+    "options": [
+     "reproduction",
+     "excretion",
+     "nutrition",
+     "respiration"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q012",
+    "kind": "mcq",
+    "topic": "Nutrition",
+    "difficulty": 1,
+    "stem": "Organisms that produce their own food are called,",
+    "options": [
+     "autotrophic",
+     "heterotrophic",
+     "parasitic",
+     "saprophytic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q013",
+    "kind": "mcq",
+    "topic": "Nutrition",
+    "difficulty": 1,
+    "stem": "Autotrophs that use light energy to make food are called,",
+    "options": [
+     "saprophytes",
+     "photoautotrophs",
+     "chemoautotrophs",
+     "heterotrophs"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q014",
+    "kind": "mcq",
+    "topic": "Nutrition",
+    "difficulty": 1,
+    "stem": "Autotrophs that obtain energy from a chemical reaction are,",
+    "options": [
+     "photoautotrophs",
+     "heterotrophs",
+     "chemoautotrophs",
+     "parasites"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q015",
+    "kind": "mcq",
+    "topic": "Nutrition",
+    "difficulty": 1,
+    "stem": "Most plants are ____ while most bacteria are ____.",
+    "options": [
+     "parasitic ; saprophytic",
+     "chemoautotrophic ; photoautotrophic",
+     "photoautotrophic ; chemoautotrophic",
+     "heterotrophic ; autotrophic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q016",
+    "kind": "mcq",
+    "topic": "Nutrition",
+    "difficulty": 1,
+    "stem": "Photosynthesis takes place inside the ____ using chlorophyll.",
+    "options": [
+     "chloroplast",
+     "nucleus",
+     "vacuole",
+     "mitochondrion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q017",
+    "kind": "mcq",
+    "topic": "Nutrition",
+    "difficulty": 1,
+    "stem": "The products of photosynthesis (6CO2 + 6H2O → …) are,",
+    "options": [
+     "carbon dioxide and water",
+     "protein and water",
+     "glucose and oxygen",
+     "starch and nitrogen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q018",
+    "kind": "mcq",
+    "topic": "Nutrition",
+    "difficulty": 1,
+    "stem": "Animals are ____ because they use food made by plants or other living things.",
+    "options": [
+     "photoautotrophic",
+     "chemoautotrophic",
+     "heterotrophic",
+     "autotrophic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q019",
+    "kind": "mcq",
+    "topic": "Nutrition",
+    "difficulty": 1,
+    "stem": "Organisms that obtain nutrients by decaying dead matter are,",
+    "options": [
+     "saprophytes",
+     "autotrophs",
+     "photoautotrophs",
+     "chemoautotrophs"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q020",
+    "kind": "mcq",
+    "topic": "Respiration",
+    "difficulty": 1,
+    "stem": "The process by which stored food is transformed into energy inside cells is,",
+    "options": [
+     "excretion",
+     "cellular respiration",
+     "digestion",
+     "photosynthesis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q021",
+    "kind": "mcq",
+    "topic": "Respiration",
+    "difficulty": 1,
+    "stem": "During respiration, which gas is taken in and which is released?",
+    "options": [
+     "O2 in, CO2 out",
+     "CO2 in, O2 out",
+     "N2 in, O2 out",
+     "O2 in, O2 out"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q022",
+    "kind": "mcq",
+    "topic": "Respiration",
+    "difficulty": 1,
+    "stem": "The intake of oxygen in breathing is called ____ and the removal of carbon dioxide is ____.",
+    "options": [
+     "excretion ; secretion",
+     "inspiration ; expiration",
+     "expiration ; inspiration",
+     "nutrition ; respiration"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q023",
+    "kind": "mcq",
+    "topic": "Respiration",
+    "difficulty": 1,
+    "stem": "In the respiration experiment, the limewater turns milky because the organism releases,",
+    "options": [
+     "nitrogen",
+     "carbon dioxide",
+     "oxygen",
+     "water vapour"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q024",
+    "kind": "mcq",
+    "topic": "Respiration",
+    "difficulty": 1,
+    "stem": "In the experiment, KOH is used to,",
+    "options": [
+     "absorb the CO2 from the incoming air",
+     "absorb oxygen",
+     "colour the water",
+     "release CO2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q025",
+    "kind": "mcq",
+    "topic": "Respiration",
+    "difficulty": 1,
+    "stem": "In the oxygen-absorption experiment, the coloured water is drawn up the tube because,",
+    "options": [
+     "oxygen is absorbed, reducing the air volume in the flask",
+     "the flask is heated",
+     "the seeds give off water",
+     "CO2 is released"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q026",
+    "kind": "mcq",
+    "topic": "Irritability & Co-ordination",
+    "difficulty": 1,
+    "stem": "A change strong enough to bring about a response in an organism is a,",
+    "options": [
+     "reflex",
+     "stimulus",
+     "response",
+     "hormone"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q027",
+    "kind": "mcq",
+    "topic": "Irritability & Co-ordination",
+    "difficulty": 1,
+    "stem": "The reaction of an organism to a change in the environment is a,",
+    "options": [
+     "tissue",
+     "response",
+     "stimulus",
+     "coordination"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q028",
+    "kind": "mcq",
+    "topic": "Irritability & Co-ordination",
+    "difficulty": 1,
+    "stem": "The ability to respond to stimuli is called,",
+    "options": [
+     "irritability",
+     "excretion",
+     "coordination",
+     "nutrition"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q029",
+    "kind": "mcq",
+    "topic": "Irritability & Co-ordination",
+    "difficulty": 1,
+    "stem": "Communication between different organs while responding to a stimulus is,",
+    "options": [
+     "reproduction",
+     "respiration",
+     "irritability",
+     "co-ordination"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q030",
+    "kind": "mcq",
+    "topic": "Irritability & Co-ordination",
+    "difficulty": 1,
+    "stem": "Which three are important in co-ordination?",
+    "options": [
+     "Water, salts and urea",
+     "Bones, skin and blood",
+     "Nerves, muscles and hormones",
+     "Cilia, flagella and pseudopodia"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q031",
+    "kind": "mcq",
+    "topic": "Irritability & Co-ordination",
+    "difficulty": 1,
+    "stem": "Which sense organ does NOT normally detect stimuli?",
+    "options": [
+     "Liver",
+     "Eye",
+     "Ear",
+     "Tongue"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q032",
+    "kind": "mcq",
+    "topic": "Irritability & Co-ordination",
+    "difficulty": 1,
+    "stem": "The leaves of Mimosa (touch-me-not) fold when touched, showing sensitivity to,",
+    "options": [
+     "sound",
+     "heat",
+     "touch",
+     "light"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q033",
+    "kind": "mcq",
+    "topic": "Irritability & Co-ordination",
+    "difficulty": 1,
+    "stem": "The leaves of Thora, Tamarind and Sesbania fold at night, showing sensitivity to,",
+    "options": [
+     "touch",
+     "gravity",
+     "light",
+     "chemicals"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q034",
+    "kind": "mcq",
+    "topic": "Excretion",
+    "difficulty": 1,
+    "stem": "The removal of waste products of metabolism from the body is called,",
+    "options": [
+     "excretion",
+     "secretion",
+     "digestion",
+     "respiration"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q035",
+    "kind": "mcq",
+    "topic": "Excretion",
+    "difficulty": 1,
+    "stem": "Which is NOT a main excretory material of organisms?",
+    "options": [
+     "Glucose",
+     "Salts",
+     "Carbon dioxide",
+     "Urea"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q036",
+    "kind": "mcq",
+    "topic": "Excretion",
+    "difficulty": 1,
+    "stem": "In humans, nitrogenous excretion mainly takes place through the,",
+    "options": [
+     "lungs",
+     "kidney",
+     "liver",
+     "skin"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q037",
+    "kind": "mcq",
+    "topic": "Excretion",
+    "difficulty": 1,
+    "stem": "Plants release CO2 and O2 through their ____ and lenticels.",
+    "options": [
+     "fruits",
+     "flowers",
+     "roots",
+     "stomata"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q038",
+    "kind": "mcq",
+    "topic": "Excretion",
+    "difficulty": 1,
+    "stem": "The sum of all the building-up and breaking-down reactions in a cell is,",
+    "options": [
+     "metabolism",
+     "respiration",
+     "excretion",
+     "nutrition"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q039",
+    "kind": "mcq",
+    "topic": "Excretion",
+    "difficulty": 1,
+    "stem": "Building up complex compounds from simple ones (storing energy) is,",
+    "options": [
+     "respiration",
+     "excretion",
+     "catabolism",
+     "anabolism"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q040",
+    "kind": "mcq",
+    "topic": "Excretion",
+    "difficulty": 1,
+    "stem": "Breaking down complex compounds to simple ones (releasing energy) is,",
+    "options": [
+     "anabolism",
+     "catabolism",
+     "secretion",
+     "nutrition"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q041",
+    "kind": "mcq",
+    "topic": "Movement",
+    "difficulty": 1,
+    "stem": "Organisms move mainly to fulfil needs such as,",
+    "options": [
+     "growth only",
+     "excretion only",
+     "respiration only",
+     "food, protection and reproduction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q042",
+    "kind": "mcq",
+    "topic": "Movement",
+    "difficulty": 1,
+    "stem": "Unicellular organisms move using,",
+    "options": [
+     "legs",
+     "muscles",
+     "cilia, flagella or pseudopodia",
+     "wings"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q043",
+    "kind": "mcq",
+    "topic": "Movement",
+    "difficulty": 1,
+    "stem": "Multicellular organisms move the body with the help of,",
+    "options": [
+     "flagella",
+     "pseudopodia",
+     "cilia",
+     "muscles"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q044",
+    "kind": "mcq",
+    "topic": "Movement",
+    "difficulty": 1,
+    "stem": "Which is an organ of locomotion?",
+    "options": [
+     "Ribosome",
+     "Fin",
+     "Vacuole",
+     "Chloroplast"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q045",
+    "kind": "mcq",
+    "topic": "Movement",
+    "difficulty": 1,
+    "stem": "The shoot apex of a plant grows towards ____ while the root apex grows towards ____.",
+    "options": [
+     "water ; air",
+     "light ; gravity",
+     "dark ; light",
+     "gravity ; light"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q046",
+    "kind": "mcq",
+    "topic": "Reproduction",
+    "difficulty": 1,
+    "stem": "The production of a new generation to continue a species is,",
+    "options": [
+     "reproduction",
+     "respiration",
+     "growth",
+     "development"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q047",
+    "kind": "mcq",
+    "topic": "Reproduction",
+    "difficulty": 1,
+    "stem": "The two types of reproduction are,",
+    "options": [
+     "mitosis and meiosis",
+     "sexual and asexual",
+     "internal and external",
+     "aerobic and anaerobic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q048",
+    "kind": "mcq",
+    "topic": "Reproduction",
+    "difficulty": 1,
+    "stem": "In sexual reproduction, a sperm and an egg unite to form a,",
+    "options": [
+     "gamete",
+     "zygote",
+     "spore",
+     "tissue"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q049",
+    "kind": "mcq",
+    "topic": "Reproduction",
+    "difficulty": 1,
+    "stem": "Asexual reproduction produces offspring that are,",
+    "options": [
+     "always male",
+     "different from the parent",
+     "sterile",
+     "identical to the single parent"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q050",
+    "kind": "mcq",
+    "topic": "Reproduction",
+    "difficulty": 1,
+    "stem": "Propagation of new plants by vegetative structures is an example of,",
+    "options": [
+     "respiration",
+     "sexual reproduction",
+     "nutrition",
+     "asexual reproduction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q051",
+    "kind": "mcq",
+    "topic": "Growth & Development",
+    "difficulty": 1,
+    "stem": "The life of a multicellular organism starts from a,",
+    "options": [
+     "single cell (zygote)",
+     "group of organs",
+     "gamete only",
+     "tissue"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q052",
+    "kind": "mcq",
+    "topic": "Growth & Development",
+    "difficulty": 1,
+    "stem": "Cell growth is the irreversible increase of the cell's,",
+    "options": [
+     "temperature",
+     "water only",
+     "dry mass / size",
+     "number of chromosomes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q053",
+    "kind": "mcq",
+    "topic": "Growth & Development",
+    "difficulty": 1,
+    "stem": "Development means the increase in the ____ of the cell.",
+    "options": [
+     "water content",
+     "temperature",
+     "colour",
+     "complexity (differentiation)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q054",
+    "kind": "mcq",
+    "topic": "Growth & Development",
+    "difficulty": 1,
+    "stem": "In a multicellular organism, growth is mainly due to,",
+    "options": [
+     "an increase in the number of cells by cell division",
+     "loss of cells",
+     "increase in cell size only",
+     "water uptake"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q055",
+    "kind": "mcq",
+    "topic": "Growth & Development",
+    "difficulty": 1,
+    "stem": "Which instrument is used to show the growth of a plant?",
+    "options": [
+     "barometer",
+     "auxanometer",
+     "thermometer",
+     "microscope"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q056",
+    "kind": "mcq",
+    "topic": "Growth & Development",
+    "difficulty": 1,
+    "stem": "Growth and development can be expressed in three steps: increase in size, increase in cell number, and,",
+    "options": [
+     "respiration",
+     "reproduction",
+     "excretion",
+     "cell differentiation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q057",
+    "kind": "mcq",
+    "topic": "The Virus",
+    "difficulty": 1,
+    "stem": "A virus can be seen only through a(n),",
+    "options": [
+     "hand lens",
+     "telescope",
+     "electron microscope",
+     "light microscope"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q058",
+    "kind": "mcq",
+    "topic": "The Virus",
+    "difficulty": 1,
+    "stem": "A virus is about what fraction of the size of a bacterium?",
+    "options": [
+     "1/1000",
+     "1/10",
+     "1/100",
+     "the same size"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q059",
+    "kind": "mcq",
+    "topic": "The Virus",
+    "difficulty": 1,
+    "stem": "A virus is made up of a nucleic acid enclosed by a,",
+    "options": [
+     "cellulose coat",
+     "plasma membrane",
+     "cell wall",
+     "protein capsid"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q060",
+    "kind": "mcq",
+    "topic": "The Virus",
+    "difficulty": 1,
+    "stem": "The nucleic acid of a virus may be,",
+    "options": [
+     "neither",
+     "only DNA",
+     "DNA or RNA",
+     "only RNA"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q061",
+    "kind": "mcq",
+    "topic": "The Virus",
+    "difficulty": 1,
+    "stem": "A virus can become active (reproduce) only,",
+    "options": [
+     "in water",
+     "in sunlight",
+     "inside a host cell",
+     "in the air"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q062",
+    "kind": "mcq",
+    "topic": "The Virus",
+    "difficulty": 1,
+    "stem": "The only living feature shown by a virus is,",
+    "options": [
+     "respiration",
+     "movement",
+     "excretion",
+     "reproduction (inside a host)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q063",
+    "kind": "mcq",
+    "topic": "The Virus",
+    "difficulty": 1,
+    "stem": "Which is a viral disease of animals/humans?",
+    "options": [
+     "Dengue",
+     "Chili curly leaf",
+     "Rust",
+     "Banana bunchy top"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q064",
+    "kind": "mcq",
+    "topic": "The Virus",
+    "difficulty": 1,
+    "stem": "Why is a virus not considered a true cell?",
+    "options": [
+     "It is too big",
+     "It has a nucleus",
+     "It has a cell wall",
+     "It has no organelles for metabolic reactions"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q065",
+    "kind": "mcq",
+    "topic": "Exercise Questions",
+    "difficulty": 1,
+    "stem": "Cell → Tissue → ____ → System. The missing term is,",
+    "options": [
+     "Structure",
+     "Organelle",
+     "Organism",
+     "Organ"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q066",
+    "kind": "mcq",
+    "topic": "Exercise Questions",
+    "difficulty": 1,
+    "stem": "What is the process that produces energy for cells?",
+    "options": [
+     "Nutrition",
+     "Reproduction",
+     "Respiration",
+     "Excretion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q067",
+    "kind": "mcq",
+    "topic": "Exercise Questions",
+    "difficulty": 1,
+    "stem": "Which plant is NOT photoautotrophic (it is a parasite)?",
+    "options": [
+     "Asparagus",
+     "Acalypha (Kuppameniya)",
+     "Cuscuta",
+     "Spinach"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q068",
+    "kind": "mcq",
+    "topic": "Exercise Questions",
+    "difficulty": 1,
+    "stem": "Which organ does NOT act as an excretory organ?",
+    "options": [
+     "Stomach",
+     "Lungs",
+     "Kidney",
+     "Skin"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q069",
+    "kind": "mcq",
+    "topic": "Exercise Questions",
+    "difficulty": 1,
+    "stem": "About viruses: (A) a virus is a species of organism; (B) a virus has DNA or RNA; (C) a virus multiplies only within living cells. The correct statements are,",
+    "options": [
+     "B and C",
+     "A and B",
+     "C and A",
+     "All of them"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q070",
+    "kind": "mcq",
+    "topic": "Exercise Questions",
+    "difficulty": 1,
+    "stem": "The term for all the biochemical reactions in the living body is,",
+    "options": [
+     "co-ordination",
+     "respiration",
+     "metabolism",
+     "growth"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q071",
+    "kind": "mcq",
+    "topic": "Exercise Questions",
+    "difficulty": 1,
+    "stem": "To which group of organisms does yeast belong?",
+    "options": [
+     "Protozoa",
+     "Bacteria",
+     "Fungi",
+     "Algae"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q072",
+    "kind": "mcq",
+    "topic": "Exercise Questions",
+    "difficulty": 1,
+    "stem": "The most appropriate definition of a stimulus is,",
+    "options": [
+     "maintenance of a constant internal environment",
+     "a change (internal or external) strong enough to bring about a response",
+     "co-ordination between organs",
+     "any change in the environment"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q073",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "A collection of organs working together forms a,",
+    "options": [
+     "organelle",
+     "tissue",
+     "system",
+     "cell"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q074",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "In photosynthesis, the raw materials used are,",
+    "options": [
+     "carbon dioxide and water",
+     "protein and water",
+     "oxygen and nitrogen",
+     "glucose and oxygen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q075",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "The energy source for photosynthesis is,",
+    "options": [
+     "electrical energy",
+     "light energy",
+     "heat from the soil",
+     "chemical energy"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q076",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "The food made in the leaves is stored in,",
+    "options": [
+     "stems, roots and fruits",
+     "the air",
+     "the soil",
+     "only the leaves"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q077",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "Living things get the energy for metabolism by breaking down,",
+    "options": [
+     "oxygen",
+     "food (inside the cell)",
+     "water",
+     "salts"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q078",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "Not only animals but also ____ respond to stimuli.",
+    "options": [
+     "metals",
+     "rocks",
+     "crystals",
+     "plants"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q079",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "Which of these is a stimulus?",
+    "options": [
+     "Growth",
+     "Excretion",
+     "Light",
+     "Movement"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q080",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "Sweat (water and salt) is removed from the body through the,",
+    "options": [
+     "stomach",
+     "kidney",
+     "skin",
+     "lungs"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q081",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "Carbon dioxide and water vapour are excreted from the human body mainly through the,",
+    "options": [
+     "lungs",
+     "skin",
+     "kidney",
+     "liver"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q082",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "Urine contains urea, water and,",
+    "options": [
+     "oxygen",
+     "protein",
+     "salt",
+     "glucose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q083",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "Organisms move as a ____ to stimuli.",
+    "options": [
+     "tissue",
+     "gamete",
+     "response",
+     "stimulus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q084",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "Which is a growth movement of a plant towards light?",
+    "options": [
+     "the root growing down",
+     "the shoot tip bending towards a window",
+     "leaves folding at night",
+     "a flower closing"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q085",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "If all organisms died without producing offspring, their populations would,",
+    "options": [
+     "grow",
+     "turn into plants",
+     "stay the same",
+     "become extinct"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q086",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "Yeast (a fungus) used to make bread is sold as a,",
+    "options": [
+     "dried powder",
+     "crystal",
+     "liquid only",
+     "gas"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q087",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "Which pair are both viral diseases of plants?",
+    "options": [
+     "Common cold and AIDS",
+     "Dengue and influenza",
+     "Banana bunchy top and chili curly leaf",
+     "Rust and smut"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q088",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "A virus multiplies by releasing its ____ into the host cell.",
+    "options": [
+     "nucleic acid (DNA or RNA)",
+     "ribosomes",
+     "capsid",
+     "cytoplasm"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q089",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "Viruses have been identified in,",
+    "options": [
+     "only a round shape",
+     "different shapes and sizes",
+     "only one shape",
+     "only a rod shape"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q090",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "Which is a reason it is hard to call a virus 'living' or 'non-living'?",
+    "options": [
+     "It is very large",
+     "It is made of metal",
+     "It has many organelles",
+     "It shows living features only inside a host"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q091",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "The growth of a unicellular organism is mainly an increase in its,",
+    "options": [
+     "size and volume of the cell",
+     "number of cells",
+     "number of tissues",
+     "number of organs"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q092",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "Which is NOT a characteristic that confirms something is living?",
+    "options": [
+     "Being hard and solid",
+     "Growth by cell division",
+     "Metabolism",
+     "Reproduction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q093",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "The process of synthesising complex compounds and storing energy is,",
+    "options": [
+     "respiration",
+     "excretion",
+     "anabolism",
+     "catabolism"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q094",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "A hen's egg can be considered to have the potential for life because, if incubated, it,",
+    "options": [
+     "dissolves",
+     "turns to stone",
+     "decays",
+     "develops into a chick"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q095",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "The crystals growing or waves moving are NOT living because they have no,",
+    "options": [
+     "cells or metabolism",
+     "colour",
+     "shape",
+     "mass"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q096",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "Which organelle(s) within a cell also have the ability to move?",
+    "options": [
+     "some organelles",
+     "only the vacuole",
+     "only the nucleus",
+     "none of them"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q097",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "Cell differentiation (cells becoming specialised) is part of,",
+    "options": [
+     "excretion",
+     "growth and development",
+     "nutrition",
+     "respiration"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q098",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "Insects flying towards light and others towards the dark are examples of,",
+    "options": [
+     "responses to a stimulus",
+     "excretion",
+     "nutrition",
+     "reproduction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q099",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "Which statement about heterotrophs is correct?",
+    "options": [
+     "They make their own food",
+     "They depend on food made by other organisms",
+     "They use light to make food",
+     "They need no food"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.Q100",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "Which is the correct order of increasing complexity for the blood circulatory system example?",
+    "options": [
+     "heart muscle cell → heart muscle tissue → heart → circulatory system",
+     "organ → cell → system → tissue",
+     "system → organ → tissue → cell",
+     "tissue → system → cell → organ"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W001",
+    "kind": "one_word",
+    "topic": "Characteristics & Organization",
+    "difficulty": 1,
+    "stem": "The basic structural and functional unit of an organism.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W002",
+    "kind": "one_word",
+    "topic": "Characteristics & Organization",
+    "difficulty": 1,
+    "stem": "A group of cells performing a specific function.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W003",
+    "kind": "one_word",
+    "topic": "Characteristics & Organization",
+    "difficulty": 1,
+    "stem": "Order of organisation from cell to organism.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W004",
+    "kind": "one_word",
+    "topic": "Characteristics & Organization",
+    "difficulty": 1,
+    "stem": "The single cell a multicellular organism develops from.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W005",
+    "kind": "one_word",
+    "topic": "Characteristics & Organization",
+    "difficulty": 1,
+    "stem": "Name two unicellular organisms.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W006",
+    "kind": "one_word",
+    "topic": "Nutrition & Respiration",
+    "difficulty": 1,
+    "stem": "Process of obtaining energy and materials to maintain life.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W007",
+    "kind": "one_word",
+    "topic": "Nutrition & Respiration",
+    "difficulty": 1,
+    "stem": "Organisms that make their own food.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W008",
+    "kind": "one_word",
+    "topic": "Nutrition & Respiration",
+    "difficulty": 1,
+    "stem": "Autotrophs using light / using chemical reactions.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W009",
+    "kind": "one_word",
+    "topic": "Nutrition & Respiration",
+    "difficulty": 1,
+    "stem": "Word equation products of photosynthesis.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W010",
+    "kind": "one_word",
+    "topic": "Nutrition & Respiration",
+    "difficulty": 1,
+    "stem": "Organisms that depend on others for food.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W011",
+    "kind": "one_word",
+    "topic": "Nutrition & Respiration",
+    "difficulty": 1,
+    "stem": "Process that releases energy from food inside cells.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W012",
+    "kind": "one_word",
+    "topic": "Nutrition & Respiration",
+    "difficulty": 1,
+    "stem": "Gas taken in / given out during respiration.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W013",
+    "kind": "one_word",
+    "topic": "Nutrition & Respiration",
+    "difficulty": 1,
+    "stem": "Chemical used to absorb CO2 in the respiration experiment.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W014",
+    "kind": "one_word",
+    "topic": "Irritability & Excretion",
+    "difficulty": 1,
+    "stem": "A change strong enough to cause a response.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W015",
+    "kind": "one_word",
+    "topic": "Irritability & Excretion",
+    "difficulty": 1,
+    "stem": "The ability to respond to stimuli.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W016",
+    "kind": "one_word",
+    "topic": "Irritability & Excretion",
+    "difficulty": 1,
+    "stem": "Communication between organs when responding.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W017",
+    "kind": "one_word",
+    "topic": "Irritability & Excretion",
+    "difficulty": 1,
+    "stem": "Three things important in co-ordination.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W018",
+    "kind": "one_word",
+    "topic": "Irritability & Excretion",
+    "difficulty": 1,
+    "stem": "Removal of metabolic waste from the body.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W019",
+    "kind": "one_word",
+    "topic": "Irritability & Excretion",
+    "difficulty": 1,
+    "stem": "Main excretory materials of organisms.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W020",
+    "kind": "one_word",
+    "topic": "Irritability & Excretion",
+    "difficulty": 1,
+    "stem": "Main nitrogenous excretory organ of humans.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W021",
+    "kind": "one_word",
+    "topic": "Irritability & Excretion",
+    "difficulty": 1,
+    "stem": "Sum of anabolism and catabolism.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W022",
+    "kind": "one_word",
+    "topic": "Movement, Reproduction, Growth",
+    "difficulty": 1,
+    "stem": "Structures unicellular organisms use to move.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W023",
+    "kind": "one_word",
+    "topic": "Movement, Reproduction, Growth",
+    "difficulty": 1,
+    "stem": "Multicellular organisms move using ____.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W024",
+    "kind": "one_word",
+    "topic": "Movement, Reproduction, Growth",
+    "difficulty": 1,
+    "stem": "Shoot grows towards ____ ; root grows towards ____.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W025",
+    "kind": "one_word",
+    "topic": "Movement, Reproduction, Growth",
+    "difficulty": 1,
+    "stem": "Production of a new generation to continue a species.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W026",
+    "kind": "one_word",
+    "topic": "Movement, Reproduction, Growth",
+    "difficulty": 1,
+    "stem": "Two types of reproduction.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W027",
+    "kind": "one_word",
+    "topic": "Movement, Reproduction, Growth",
+    "difficulty": 1,
+    "stem": "First cell formed in sexual reproduction.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W028",
+    "kind": "one_word",
+    "topic": "Movement, Reproduction, Growth",
+    "difficulty": 1,
+    "stem": "Irreversible increase of the dry mass of a cell.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W029",
+    "kind": "one_word",
+    "topic": "Movement, Reproduction, Growth",
+    "difficulty": 1,
+    "stem": "Instrument used to measure plant growth.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W030",
+    "kind": "one_word",
+    "topic": "The Virus",
+    "difficulty": 1,
+    "stem": "Microscope needed to see a virus.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W031",
+    "kind": "one_word",
+    "topic": "The Virus",
+    "difficulty": 1,
+    "stem": "Two parts of a virus.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W032",
+    "kind": "one_word",
+    "topic": "The Virus",
+    "difficulty": 1,
+    "stem": "The only living feature of a virus.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.W033",
+    "kind": "one_word",
+    "topic": "The Virus",
+    "difficulty": 1,
+    "stem": "Group to which yeast belongs.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.S001",
+    "kind": "structured",
+    "topic": "Activity 01 — Micro-organisms",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "What is observed under the microscope in Activity 01?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.S002",
+    "kind": "structured",
+    "topic": "Activity 02 — CO2 in respiration",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "What does the frog (or germinating seeds) release that turns the limewater milky?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.S003",
+    "kind": "structured",
+    "topic": "Activity 02 — CO2 in respiration",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "Why is a vessel with no frog/seeds (vessel C) used?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.S004",
+    "kind": "structured",
+    "topic": "Activity 03 — O2 in respiration",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "In the oxygen experiment, why does the coloured water rise up the tube?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.S005",
+    "kind": "structured",
+    "topic": "Activity 03 — O2 in respiration",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "State one assumption made in this experiment.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.S006",
+    "kind": "structured",
+    "topic": "Activity 04 — Auxanometer",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "What does the auxanometer demonstrate, and how?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.S007",
+    "kind": "structured",
+    "topic": "Exercises",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "Name the eight characteristics of living organisms.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.S008",
+    "kind": "structured",
+    "topic": "Exercises",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "Write the balanced symbol equation for photosynthesis.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.S009",
+    "kind": "structured",
+    "topic": "Exercises",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "Give two differences between a living thing and a non-living thing that looks similar.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.D01.01",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Write the order of organisation from simple to complex.",
+    "options": null,
+    "image": "images/SCI/G10/ch08/org_levels.png",
+    "image_caption": "Levels of organisation in an organism"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.D01.02",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "What is formed by a group of cells with a specific function?",
+    "options": null,
+    "image": "images/SCI/G10/ch08/org_levels.png",
+    "image_caption": "Levels of organisation in an organism"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.D01.03",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "What is formed by a collection of organs?",
+    "options": null,
+    "image": "images/SCI/G10/ch08/org_levels.png",
+    "image_caption": "Levels of organisation in an organism"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.D02.01",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Name the two raw materials of photosynthesis.",
+    "options": null,
+    "image": "images/SCI/G10/ch08/photosynthesis.png",
+    "image_caption": "The photosynthesis equation"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.D02.02",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Name the two products.",
+    "options": null,
+    "image": "images/SCI/G10/ch08/photosynthesis.png",
+    "image_caption": "The photosynthesis equation"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.D02.03",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "What two things are needed above the arrow?",
+    "options": null,
+    "image": "images/SCI/G10/ch08/photosynthesis.png",
+    "image_caption": "The photosynthesis equation"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.D03.01",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Name the two main parts of a virus.",
+    "options": null,
+    "image": "images/SCI/G10/ch08/virus.png",
+    "image_caption": "Structure of a virus (schematic)"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.D03.02",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Can a virus be seen with a light microscope?",
+    "options": null,
+    "image": "images/SCI/G10/ch08/virus.png",
+    "image_caption": "Structure of a virus (schematic)"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C08.D03.03",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Where can a virus become active and reproduce?",
+    "options": null,
+    "image": "images/SCI/G10/ch08/virus.png",
+    "image_caption": "Structure of a virus (schematic)"
+   }
+  ],
+  "notes": {
+   "intro": "Living things share **eight characteristics**: cellular organization, nutrition, respiration, irritability & co-ordination, excretion, movement, reproduction, and growth & development.",
+   "sections": [
+    {
+     "heading": "1. Cellular Organization",
+     "points": [
+      "The **cell** is the basic unit of life.",
+      "Order: **[[cell → tissue → organ → system → organism]]**.",
+      "Unicellular organisms (Amoeba, Euglena) show **organelle-level** organisation."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch08/org_levels.png",
+       "caption": "Levels of organisation"
+      }
+     ]
+    },
+    {
+     "heading": "2. Nutrition",
+     "points": [
+      "**Nutrition** = obtaining energy and materials to maintain life.",
+      "**Autotrophs** make their own food: **photoautotrophs** (light, most plants), **chemoautotrophs** (chemicals, most bacteria).",
+      "**Heterotrophs** (animals) depend on food made by others.",
+      "**Photosynthesis** happens in the **chloroplast** using chlorophyll."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch08/photosynthesis.png",
+       "caption": "Photosynthesis"
+      }
+     ]
+    },
+    {
+     "heading": "3. Respiration",
+     "points": [
+      "**Cellular respiration** = releasing energy from food inside the cell.",
+      "Oxygen is **taken in** (inspiration); carbon dioxide is **given out** (expiration).",
+      "In the experiment, respired CO2 turns **lime water milky**; **KOH** absorbs CO2."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "4. Irritability & Co-ordination",
+     "points": [
+      "**Stimulus** = a change strong enough to cause a **response**.",
+      "**Irritability** = ability to respond; **co-ordination** = organs working together (**nerves, muscles, hormones**).",
+      "Mimosa folds on **touch**; Thora/Tamarind fold at **night (light)**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "5. Excretion",
+     "points": [
+      "**Excretion** = removal of **metabolic waste**.",
+      "Main wastes: **urea, salts, CO2, water**; human nitrogenous waste → **kidney**.",
+      "**Metabolism** = anabolism (build up, store energy) + catabolism (break down, release energy)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "6. Movement, Reproduction, Growth",
+     "points": [
+      "**Movement**: unicellular use **cilia / flagella / pseudopodia**; multicellular use **muscles**. Shoot → light, root → gravity.",
+      "**Reproduction**: **sexual** (gametes → zygote) or **asexual** (one parent, identical offspring).",
+      "**Growth** = irreversible increase in dry mass; **development** = cells become specialised (differentiation)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "7. The Virus",
+     "points": [
+      "A virus is **acellular** — seen only with an **electron microscope** (~1/1000 of a bacterium).",
+      "Made of a **nucleic acid (DNA or RNA)** inside a **protein capsid**; has **no organelles**.",
+      "Active only **inside a host cell**; its only living feature is **reproduction**."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch08/virus.png",
+       "caption": "A virus (schematic)"
+      }
+     ]
+    }
+   ]
+  },
+  "activities": [
+   {
+    "title": "Activity 01 — Observing Micro-organisms",
+    "aim": "To observe unicellular organisms and different cells.",
+    "materials": [
+     "a pond-water sample or hay extraction",
+     "a light microscope",
+     "prepared slides of different cells"
+    ],
+    "steps": [
+     "Place a drop of pond water / hay extraction on a slide and observe it under the microscope.",
+     "Identify the micro-organisms seen (e.g. Amoeba, Euglena, Paramecium) and sketch them.",
+     "Observe the prepared slides of different cells and identify them."
+    ],
+    "observation": "Tiny single-celled organisms and various specialised cells are seen.",
+    "conclusion": "Life is organised at the cellular level: unicellular organisms show organelle-level organisation, while multicellular bodies have many cell types.",
+    "setup_image": "images/SCI/G10/ch08/setup_microscope.png"
+   },
+   {
+    "title": "Activity 02 — Carbon Dioxide Released in Respiration",
+    "aim": "To show that carbon dioxide is given off during respiration.",
+    "materials": [
+     "lime water",
+     "KOH (potassium hydroxide)",
+     "water",
+     "five bottles with corks and L-shaped glass tubes",
+     "a small animal (frog) or germinating seeds",
+     "a suction"
+    ],
+    "steps": [
+     "Connect the bottles in series (A–E) with the frog (or germinating seeds) in one bottle.",
+     "Draw air through with the suction so it passes A → E.",
+     "KOH in the first bottle removes CO2 from the incoming air; observe the lime water bottles.",
+     "Use a bottle with no organism as a control."
+    ],
+    "observation": "The lime water before the organism stays clear, but the lime water after the organism turns milky.",
+    "conclusion": "The organism releases carbon dioxide during respiration (which turns lime water milky).",
+    "setup_image": null
+   },
+   {
+    "title": "Activity 03 — Oxygen Absorbed in Respiration",
+    "aim": "To show that oxygen is absorbed during respiration.",
+    "materials": [
+     "two conical flasks",
+     "glass and rubber tubes",
+     "a small test tube of KOH",
+     "two beakers of coloured water",
+     "germinating seeds"
+    ],
+    "steps": [
+     "Put germinating seeds in flask A (with KOH to absorb CO2) and close with a tube into coloured water.",
+     "Set up flask B the same way but without seeds as a control.",
+     "Let the pressure equalise, tighten the tubes, and watch the coloured-water level."
+    ],
+    "observation": "In flask A the coloured water is drawn up the tube; in the control B there is no change.",
+    "conclusion": "The seeds absorb oxygen for respiration (CO2 is removed by KOH), so the air volume falls and water rises.",
+    "setup_image": null
+   },
+   {
+    "title": "Activity 04 — Measuring Plant Growth (Auxanometer)",
+    "aim": "To show that a plant grows, using an auxanometer.",
+    "materials": [
+     "a potted plant",
+     "an auxanometer (stand, pulley, thread, weight, scale and indicator)"
+    ],
+    "steps": [
+     "Tie a thread to the shoot tip of the potted plant.",
+     "Pass the thread over the pulley and hang a small weight from its end.",
+     "Watch the indicator against the scale over time."
+    ],
+    "observation": "Although the plant grows very slowly, the indicator moves on the scale by a much larger amount.",
+    "conclusion": "The plant is growing (irreversible increase in size) — the auxanometer magnifies the small growth so it can be seen.",
+    "setup_image": "images/SCI/G10/ch08/setup_auxanometer.png"
+   }
+  ],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G10.C08.Q001": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q002": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q003": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q004": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q005": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q006": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q007": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q008": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q009": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q010": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q011": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q012": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q013": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q014": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q015": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q016": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q017": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q018": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q019": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q020": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q021": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q022": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q023": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q024": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q025": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q026": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q027": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q028": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q029": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q030": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q031": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q032": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q033": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q034": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q035": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q036": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q037": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q038": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q039": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q040": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q041": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q042": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q043": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q044": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q045": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q046": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q047": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q048": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q049": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q050": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q051": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q052": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q053": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q054": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q055": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q056": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q057": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q058": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q059": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q060": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q061": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q062": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q063": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q064": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q065": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q066": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q067": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q068": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q069": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q070": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q071": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q072": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q073": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q074": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q075": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q076": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q077": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q078": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q079": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q080": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q081": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q082": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q083": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q084": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q085": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q086": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q087": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q088": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q089": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q090": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q091": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q092": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q093": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q094": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q095": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q096": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q097": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q098": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q099": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.Q100": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C08.W001": {
+   "correct_text": "The cell"
+  },
+  "SL_OL.SCI.G10.C08.W002": {
+   "correct_text": "Tissue"
+  },
+  "SL_OL.SCI.G10.C08.W003": {
+   "correct_text": "Cell → tissue → organ → system → organism"
+  },
+  "SL_OL.SCI.G10.C08.W004": {
+   "correct_text": "Zygote"
+  },
+  "SL_OL.SCI.G10.C08.W005": {
+   "correct_text": "Amoeba, Euglena (or Paramecium, Chlamydomonas)"
+  },
+  "SL_OL.SCI.G10.C08.W006": {
+   "correct_text": "Nutrition"
+  },
+  "SL_OL.SCI.G10.C08.W007": {
+   "correct_text": "Autotrophs"
+  },
+  "SL_OL.SCI.G10.C08.W008": {
+   "correct_text": "Photoautotrophs / Chemoautotrophs"
+  },
+  "SL_OL.SCI.G10.C08.W009": {
+   "correct_text": "Glucose + Oxygen"
+  },
+  "SL_OL.SCI.G10.C08.W010": {
+   "correct_text": "Heterotrophs"
+  },
+  "SL_OL.SCI.G10.C08.W011": {
+   "correct_text": "Cellular respiration"
+  },
+  "SL_OL.SCI.G10.C08.W012": {
+   "correct_text": "Oxygen in / Carbon dioxide out"
+  },
+  "SL_OL.SCI.G10.C08.W013": {
+   "correct_text": "KOH (potassium hydroxide)"
+  },
+  "SL_OL.SCI.G10.C08.W014": {
+   "correct_text": "Stimulus"
+  },
+  "SL_OL.SCI.G10.C08.W015": {
+   "correct_text": "Irritability"
+  },
+  "SL_OL.SCI.G10.C08.W016": {
+   "correct_text": "Co-ordination"
+  },
+  "SL_OL.SCI.G10.C08.W017": {
+   "correct_text": "Nerves, muscles and hormones"
+  },
+  "SL_OL.SCI.G10.C08.W018": {
+   "correct_text": "Excretion"
+  },
+  "SL_OL.SCI.G10.C08.W019": {
+   "correct_text": "Urea, salts, CO2 and water"
+  },
+  "SL_OL.SCI.G10.C08.W020": {
+   "correct_text": "The kidney"
+  },
+  "SL_OL.SCI.G10.C08.W021": {
+   "correct_text": "Metabolism"
+  },
+  "SL_OL.SCI.G10.C08.W022": {
+   "correct_text": "Cilia, flagella or pseudopodia"
+  },
+  "SL_OL.SCI.G10.C08.W023": {
+   "correct_text": "Muscles"
+  },
+  "SL_OL.SCI.G10.C08.W024": {
+   "correct_text": "light ; gravity"
+  },
+  "SL_OL.SCI.G10.C08.W025": {
+   "correct_text": "Reproduction"
+  },
+  "SL_OL.SCI.G10.C08.W026": {
+   "correct_text": "Sexual and asexual"
+  },
+  "SL_OL.SCI.G10.C08.W027": {
+   "correct_text": "Zygote"
+  },
+  "SL_OL.SCI.G10.C08.W028": {
+   "correct_text": "Growth"
+  },
+  "SL_OL.SCI.G10.C08.W029": {
+   "correct_text": "Auxanometer"
+  },
+  "SL_OL.SCI.G10.C08.W030": {
+   "correct_text": "Electron microscope"
+  },
+  "SL_OL.SCI.G10.C08.W031": {
+   "correct_text": "Nucleic acid (DNA or RNA) + protein capsid"
+  },
+  "SL_OL.SCI.G10.C08.W032": {
+   "correct_text": "Reproduction (inside a host cell)"
+  },
+  "SL_OL.SCI.G10.C08.W033": {
+   "correct_text": "Fungi"
+  },
+  "SL_OL.SCI.G10.C08.S001": {
+   "correct_text": "Micro-organisms in pond water / hay extraction, and prepared slides of different cells."
+  },
+  "SL_OL.SCI.G10.C08.S002": {
+   "correct_text": "Carbon dioxide (CO2)."
+  },
+  "SL_OL.SCI.G10.C08.S003": {
+   "correct_text": "As a control, to confirm the CO2 comes from the organism's respiration."
+  },
+  "SL_OL.SCI.G10.C08.S004": {
+   "correct_text": "The seeds absorb O2 (and KOH absorbs the CO2), reducing the air volume, so water is drawn up."
+  },
+  "SL_OL.SCI.G10.C08.S005": {
+   "correct_text": "The absorbed volume of O2 equals the released volume of CO2 (and the CO2 already in the flask is negligible)."
+  },
+  "SL_OL.SCI.G10.C08.S006": {
+   "correct_text": "Plant growth — a thread from the shoot tip runs over a pulley to a weight; slow growth moves the indicator on a larger scale."
+  },
+  "SL_OL.SCI.G10.C08.S007": {
+   "correct_text": "Cellular organization, nutrition, respiration, irritability & co-ordination, excretion, movement, reproduction, growth & development."
+  },
+  "SL_OL.SCI.G10.C08.S008": {
+   "correct_text": "6CO2 + 6H2O → C6H12O6 + 6O2 (in light, with chlorophyll)."
+  },
+  "SL_OL.SCI.G10.C08.S009": {
+   "correct_text": "Living things carry out nutrition/respiration/reproduction and growth by cell division; non-living 'growth' (e.g. crystals) is just addition, with no cells or metabolism."
+  },
+  "SL_OL.SCI.G10.C08.D01.01": {
+   "correct_text": "Cell → tissue → organ → system → organism."
+  },
+  "SL_OL.SCI.G10.C08.D01.02": {
+   "correct_text": "A tissue."
+  },
+  "SL_OL.SCI.G10.C08.D01.03": {
+   "correct_text": "A system."
+  },
+  "SL_OL.SCI.G10.C08.D02.01": {
+   "correct_text": "Carbon dioxide and water."
+  },
+  "SL_OL.SCI.G10.C08.D02.02": {
+   "correct_text": "Glucose and oxygen."
+  },
+  "SL_OL.SCI.G10.C08.D02.03": {
+   "correct_text": "Light energy and chlorophyll."
+  },
+  "SL_OL.SCI.G10.C08.D03.01": {
+   "correct_text": "A nucleic acid (DNA or RNA) and a protein capsid."
+  },
+  "SL_OL.SCI.G10.C08.D03.02": {
+   "correct_text": "No — only with an electron microscope."
+  },
+  "SL_OL.SCI.G10.C08.D03.03": {
+   "correct_text": "Only inside a host cell."
+  }
+ }
+}
