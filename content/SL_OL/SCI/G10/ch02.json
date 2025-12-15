@@ -1,0 +1,2708 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G10.C02",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G10",
+  "part": "I",
+  "number": 2,
+  "title": "Motion in a Straight Line",
+  "strands": "Physics",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 2.1–2.7: distance/displacement, scalars/vectors, speed, velocity, acceleration, motion graphs and gravitational acceleration.",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G10.C02.Q001",
+    "kind": "mcq",
+    "topic": "Distance & Displacement",
+    "difficulty": 1,
+    "stem": "The distance travelled between two points depends on,",
+    "options": [
+     "only the starting point",
+     "only the end point",
+     "neither the path nor the points",
+     "the path taken between the points"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q002",
+    "kind": "mcq",
+    "topic": "Distance & Displacement",
+    "difficulty": 1,
+    "stem": "The change of position of a body from one point to another in a particular direction is called,",
+    "options": [
+     "speed",
+     "displacement",
+     "acceleration",
+     "distance"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q003",
+    "kind": "mcq",
+    "topic": "Distance & Displacement",
+    "difficulty": 1,
+    "stem": "The magnitude of the displacement between two points is,",
+    "options": [
+     "the longest path between them",
+     "the sum of all paths",
+     "the shortest (straight-line) distance between them",
+     "always zero"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q004",
+    "kind": "mcq",
+    "topic": "Distance & Displacement",
+    "difficulty": 1,
+    "stem": "A child travels from A to B along three different paths of 320 m, 200 m and 240 m. The displacement from A to B (straight line, 160 m east) is,",
+    "options": [
+     "320 m",
+     "the same (160 m east) for every path",
+     "different for each path",
+     "the average of the three"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q005",
+    "kind": "mcq",
+    "topic": "Distance & Displacement",
+    "difficulty": 1,
+    "stem": "Which statement about distance is correct?",
+    "options": [
+     "It is always equal to displacement",
+     "It can be negative",
+     "It has magnitude and direction",
+     "It has only magnitude"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q006",
+    "kind": "mcq",
+    "topic": "Distance & Displacement",
+    "difficulty": 1,
+    "stem": "A child walks 100 m, 400 m and 200 m along three connected sections (total 700 m) but the straight-line distance from start to finish is 500 m. The magnitude of the displacement is,",
+    "options": [
+     "700 m",
+     "200 m",
+     "500 m",
+     "1200 m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q007",
+    "kind": "mcq",
+    "topic": "Distance & Displacement",
+    "difficulty": 1,
+    "stem": "Two displacements in the same direction are combined by,",
+    "options": [
+     "multiplying",
+     "ignoring one of them",
+     "ordinary addition",
+     "always subtracting"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q008",
+    "kind": "mcq",
+    "topic": "Distance & Displacement",
+    "difficulty": 1,
+    "stem": "A child walks 60 m from A to B, then 40 m back towards A. The total displacement is,",
+    "options": [
+     "20 m",
+     "40 m",
+     "0 m",
+     "100 m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q009",
+    "kind": "mcq",
+    "topic": "Distance & Displacement",
+    "difficulty": 1,
+    "stem": "A child walks 60 m forward and then 60 m back along the same line. The displacement is,",
+    "options": [
+     "30 m",
+     "120 m",
+     "0 m",
+     "60 m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q010",
+    "kind": "mcq",
+    "topic": "Distance & Displacement",
+    "difficulty": 1,
+    "stem": "A child walks 40 m east (A→B) then 30 m north (B→C). The total distance travelled is,",
+    "options": [
+     "10 m",
+     "70 m",
+     "50 m",
+     "1200 m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q011",
+    "kind": "mcq",
+    "topic": "Distance & Displacement",
+    "difficulty": 1,
+    "stem": "For the child who walks 40 m east then 30 m north, the magnitude of the displacement (A→C) is,",
+    "options": [
+     "10 m",
+     "35 m",
+     "50 m",
+     "70 m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q012",
+    "kind": "mcq",
+    "topic": "Scalars & Vectors",
+    "difficulty": 1,
+    "stem": "A physical quantity described only by its magnitude is a,",
+    "options": [
+     "derived quantity",
+     "base quantity",
+     "vector quantity",
+     "scalar quantity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q013",
+    "kind": "mcq",
+    "topic": "Scalars & Vectors",
+    "difficulty": 1,
+    "stem": "A physical quantity described by both magnitude and direction is a,",
+    "options": [
+     "dimensionless quantity",
+     "scalar quantity",
+     "vector quantity",
+     "fundamental quantity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q014",
+    "kind": "mcq",
+    "topic": "Scalars & Vectors",
+    "difficulty": 1,
+    "stem": "Which of the following is a scalar quantity?",
+    "options": [
+     "Displacement",
+     "Speed",
+     "Velocity",
+     "Acceleration"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q015",
+    "kind": "mcq",
+    "topic": "Scalars & Vectors",
+    "difficulty": 1,
+    "stem": "Which of the following is a vector quantity?",
+    "options": [
+     "Speed",
+     "Distance",
+     "Time",
+     "Velocity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q016",
+    "kind": "mcq",
+    "topic": "Scalars & Vectors",
+    "difficulty": 1,
+    "stem": "Which group contains only scalar quantities?",
+    "options": [
+     "Weight, velocity, speed",
+     "Speed, mass, time, distance",
+     "Acceleration, velocity, displacement",
+     "Displacement, velocity, weight"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q017",
+    "kind": "mcq",
+    "topic": "Scalars & Vectors",
+    "difficulty": 1,
+    "stem": "Which group contains only vector quantities?",
+    "options": [
+     "Displacement, acceleration, velocity, weight",
+     "Distance, speed, mass",
+     "Time, distance, speed",
+     "Mass, time, speed"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q018",
+    "kind": "mcq",
+    "topic": "Scalars & Vectors",
+    "difficulty": 1,
+    "stem": "Distance is a scalar because,",
+    "options": [
+     "it is always large",
+     "it has a direction",
+     "it is measured in metres",
+     "direction is not taken into account when measuring it"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q019",
+    "kind": "mcq",
+    "topic": "2.2 Speed",
+    "difficulty": 1,
+    "stem": "Speed is defined as,",
+    "options": [
+     "the area under a graph",
+     "the displacement per unit time",
+     "the distance traversed in a unit time",
+     "the change of velocity per unit time"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q020",
+    "kind": "mcq",
+    "topic": "2.2 Speed",
+    "difficulty": 1,
+    "stem": "The correct expression for speed is,",
+    "options": [
+     "displacement / time",
+     "distance × time",
+     "distance / time",
+     "time / distance"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q021",
+    "kind": "mcq",
+    "topic": "2.2 Speed",
+    "difficulty": 1,
+    "stem": "The SI unit of speed is,",
+    "options": [
+     "m^{2} s",
+     "m s^{-2}",
+     "s m^{-1}",
+     "m s^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q022",
+    "kind": "mcq",
+    "topic": "2.2 Speed",
+    "difficulty": 1,
+    "stem": "If an object travels equal distances in equal time intervals, its motion is described as having,",
+    "options": [
+     "uniform speed",
+     "non-uniform speed",
+     "increasing speed",
+     "zero speed"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q023",
+    "kind": "mcq",
+    "topic": "2.2 Speed",
+    "difficulty": 1,
+    "stem": "The instrument that indicates the speed of a vehicle at a particular instant is the,",
+    "options": [
+     "speedometer",
+     "odometer",
+     "barometer",
+     "manometer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q024",
+    "kind": "mcq",
+    "topic": "2.2 Speed",
+    "difficulty": 1,
+    "stem": "When the speed of an object changes from one interval to another, we usually calculate its,",
+    "options": [
+     "instantaneous speed",
+     "maximum speed",
+     "mean (average) speed",
+     "vector speed"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q025",
+    "kind": "mcq",
+    "topic": "2.2 Speed",
+    "difficulty": 1,
+    "stem": "The average speed is found by,",
+    "options": [
+     "dividing total distance by total time",
+     "dividing time by distance",
+     "adding distance and time",
+     "multiplying distance by time"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q026",
+    "kind": "mcq",
+    "topic": "2.2 Speed",
+    "difficulty": 1,
+    "stem": "An object travels 18 m in 6 s at a steady rate of 3 m each second. Its speed is,",
+    "options": [
+     "6 m s^{-1}",
+     "0.3 m s^{-1}",
+     "3 m s^{-1}",
+     "18 m s^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q027",
+    "kind": "mcq",
+    "topic": "2.2 Speed",
+    "difficulty": 1,
+    "stem": "A vehicle travels 100 km in 2 hours. Its average speed is,",
+    "options": [
+     "100 km/h",
+     "200 km/h",
+     "50 km/h",
+     "25 km/h"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q028",
+    "kind": "mcq",
+    "topic": "2.3 Velocity",
+    "difficulty": 1,
+    "stem": "Velocity is defined as the,",
+    "options": [
+     "rate of change of distance",
+     "total distance / total time",
+     "rate of change of displacement",
+     "area under a graph"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q029",
+    "kind": "mcq",
+    "topic": "2.3 Velocity",
+    "difficulty": 1,
+    "stem": "Velocity is obtained by,",
+    "options": [
+     "displacement × time",
+     "distance / time",
+     "displacement / time",
+     "time / displacement"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q030",
+    "kind": "mcq",
+    "topic": "2.3 Velocity",
+    "difficulty": 1,
+    "stem": "Velocity is a,",
+    "options": [
+     "dimensionless quantity",
+     "vector quantity",
+     "scalar quantity",
+     "derived scalar"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q031",
+    "kind": "mcq",
+    "topic": "2.3 Velocity",
+    "difficulty": 1,
+    "stem": "When a body moves at constant velocity,",
+    "options": [
+     "both increase steadily",
+     "only its speed changes",
+     "only its direction changes",
+     "neither its magnitude nor direction changes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q032",
+    "kind": "mcq",
+    "topic": "2.3 Velocity",
+    "difficulty": 1,
+    "stem": "For a body moving at constant velocity, the displacement is found by,",
+    "options": [
+     "velocity + time",
+     "velocity × time",
+     "velocity / time",
+     "time / velocity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q033",
+    "kind": "mcq",
+    "topic": "2.3 Velocity",
+    "difficulty": 1,
+    "stem": "A body moves at a constant velocity of 6 m s^{-1} for 5 s. Its displacement is,",
+    "options": [
+     "11 m",
+     "1.2 m",
+     "60 m",
+     "30 m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q034",
+    "kind": "mcq",
+    "topic": "2.3 Velocity",
+    "difficulty": 1,
+    "stem": "If the displacement of a body increases by the same amount each second, the body moves at,",
+    "options": [
+     "increasing acceleration",
+     "zero velocity",
+     "uniform (constant) velocity",
+     "non-uniform velocity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q035",
+    "kind": "mcq",
+    "topic": "2.3 Velocity",
+    "difficulty": 1,
+    "stem": "A body has a displacement of 12 m in 4 s with changing values each second. Its mean velocity is,",
+    "options": [
+     "3 m s^{-1}",
+     "16 m s^{-1}",
+     "0.3 m s^{-1}",
+     "48 m s^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q036",
+    "kind": "mcq",
+    "topic": "2.4 Acceleration & Deceleration",
+    "difficulty": 1,
+    "stem": "The rate of change of velocity is called,",
+    "options": [
+     "displacement",
+     "acceleration",
+     "distance",
+     "speed"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q037",
+    "kind": "mcq",
+    "topic": "2.4 Acceleration & Deceleration",
+    "difficulty": 1,
+    "stem": "The SI unit of acceleration is,",
+    "options": [
+     "m s^{-1}",
+     "m^{2} s^{-1}",
+     "s^{-2}",
+     "m s^{-2}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q038",
+    "kind": "mcq",
+    "topic": "2.4 Acceleration & Deceleration",
+    "difficulty": 1,
+    "stem": "A positive acceleration implies that the velocity is,",
+    "options": [
+     "zero",
+     "decreasing",
+     "constant",
+     "increasing"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q039",
+    "kind": "mcq",
+    "topic": "2.4 Acceleration & Deceleration",
+    "difficulty": 1,
+    "stem": "A negative acceleration (the velocity is decreasing) is called,",
+    "options": [
+     "deceleration / retardation",
+     "uniform velocity",
+     "gravitation",
+     "momentum"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q040",
+    "kind": "mcq",
+    "topic": "2.4 Acceleration & Deceleration",
+    "difficulty": 1,
+    "stem": "A body's velocity changes from 0 to 12 m s^{-1} in 6 s. Its acceleration is,",
+    "options": [
+     "12 m s^{-2}",
+     "72 m s^{-2}",
+     "6 m s^{-2}",
+     "2 m s^{-2}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q041",
+    "kind": "mcq",
+    "topic": "2.4 Acceleration & Deceleration",
+    "difficulty": 1,
+    "stem": "If a body has an acceleration of 2 m s^{-2}, its velocity changes each second by,",
+    "options": [
+     "2 m s^{-1}",
+     "0.5 m s^{-1}",
+     "4 m s^{-1}",
+     "2 m s^{-2}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q042",
+    "kind": "mcq",
+    "topic": "2.4 Acceleration & Deceleration",
+    "difficulty": 1,
+    "stem": "A body's velocity falls from 12 m s^{-1} to 0 in 4 s. Its acceleration is,",
+    "options": [
+     "−48 m s^{-2}",
+     "+48 m s^{-2}",
+     "+3 m s^{-2}",
+     "−3 m s^{-2}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q043",
+    "kind": "mcq",
+    "topic": "2.4 Acceleration & Deceleration",
+    "difficulty": 1,
+    "stem": "If a body has an acceleration of −3 m s^{-2}, it has a deceleration of,",
+    "options": [
+     "6 m s^{-2}",
+     "0",
+     "−3 m s^{-2}",
+     "3 m s^{-2}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q044",
+    "kind": "mcq",
+    "topic": "2.4 Acceleration & Deceleration",
+    "difficulty": 1,
+    "stem": "If the velocity increases or decreases by the same amount every second, the body has,",
+    "options": [
+     "variable deceleration",
+     "uniform acceleration (or deceleration)",
+     "non-uniform acceleration",
+     "zero acceleration"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q045",
+    "kind": "mcq",
+    "topic": "2.4 Acceleration & Deceleration",
+    "difficulty": 1,
+    "stem": "For a body moving with uniform acceleration, the displacement = ,",
+    "options": [
+     "initial velocity × time",
+     "final velocity × time",
+     "mean velocity × time",
+     "acceleration × time"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q046",
+    "kind": "mcq",
+    "topic": "2.4 Acceleration & Deceleration",
+    "difficulty": 1,
+    "stem": "For uniform acceleration, the mean velocity equals,",
+    "options": [
+     "(final − initial) velocity",
+     "final velocity × 2",
+     "initial velocity / 2",
+     "(initial + final velocity) / 2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q047",
+    "kind": "mcq",
+    "topic": "2.4 Acceleration & Deceleration",
+    "difficulty": 1,
+    "stem": "A body starting from rest reaches 12 m s^{-1} after uniform acceleration for 6 s. Its displacement is,",
+    "options": [
+     "36 m",
+     "144 m",
+     "6 m",
+     "72 m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q048",
+    "kind": "mcq",
+    "topic": "2.5 Displacement–Time Graphs",
+    "difficulty": 1,
+    "stem": "In a displacement–time graph, the quantity plotted on the y-axis is,",
+    "options": [
+     "time",
+     "velocity",
+     "acceleration",
+     "displacement"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q049",
+    "kind": "mcq",
+    "topic": "2.5 Displacement–Time Graphs",
+    "difficulty": 1,
+    "stem": "In a displacement–time graph, the gradient (slope) gives the,",
+    "options": [
+     "time",
+     "distance",
+     "velocity",
+     "acceleration"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q050",
+    "kind": "mcq",
+    "topic": "2.5 Displacement–Time Graphs",
+    "difficulty": 1,
+    "stem": "A straight-line displacement–time graph represents motion at,",
+    "options": [
+     "uniform velocity",
+     "increasing acceleration",
+     "non-uniform velocity",
+     "rest"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q051",
+    "kind": "mcq",
+    "topic": "2.5 Displacement–Time Graphs",
+    "difficulty": 1,
+    "stem": "A curved displacement–time graph represents,",
+    "options": [
+     "uniform velocity",
+     "non-uniform velocity",
+     "zero velocity",
+     "constant displacement"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q052",
+    "kind": "mcq",
+    "topic": "2.5 Displacement–Time Graphs",
+    "difficulty": 1,
+    "stem": "The gradient of a straight line is found by,",
+    "options": [
+     "(difference in x) / (difference in y)",
+     "y + x",
+     "(difference in y) / (difference in x)",
+     "y × x"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q053",
+    "kind": "mcq",
+    "topic": "2.5 Displacement–Time Graphs",
+    "difficulty": 1,
+    "stem": "On a displacement–time graph, two points give Δs = 12 m over Δt = 4 s. The velocity is,",
+    "options": [
+     "16 m s^{-1}",
+     "0.3 m s^{-1}",
+     "48 m s^{-1}",
+     "3 m s^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q054",
+    "kind": "mcq",
+    "topic": "2.5 Displacement–Time Graphs",
+    "difficulty": 1,
+    "stem": "A horizontal (flat) line on a displacement–time graph means the body is,",
+    "options": [
+     "moving at constant velocity",
+     "decelerating",
+     "accelerating",
+     "at rest (not moving)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q055",
+    "kind": "mcq",
+    "topic": "2.6 Velocity–Time Graphs",
+    "difficulty": 1,
+    "stem": "In a velocity–time graph, the gradient (slope) gives the,",
+    "options": [
+     "displacement",
+     "acceleration",
+     "velocity",
+     "distance"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q056",
+    "kind": "mcq",
+    "topic": "2.6 Velocity–Time Graphs",
+    "difficulty": 1,
+    "stem": "In a velocity–time graph, the area under the line gives the,",
+    "options": [
+     "acceleration",
+     "velocity",
+     "time",
+     "displacement"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q057",
+    "kind": "mcq",
+    "topic": "2.6 Velocity–Time Graphs",
+    "difficulty": 1,
+    "stem": "A straight sloping line on a velocity–time graph represents motion with,",
+    "options": [
+     "zero velocity",
+     "changing acceleration",
+     "uniform (constant) acceleration",
+     "constant velocity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q058",
+    "kind": "mcq",
+    "topic": "2.6 Velocity–Time Graphs",
+    "difficulty": 1,
+    "stem": "A velocity–time graph that is a straight line parallel to the x-axis represents,",
+    "options": [
+     "a body at rest from the start",
+     "motion at constant velocity",
+     "deceleration",
+     "uniform acceleration"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q059",
+    "kind": "mcq",
+    "topic": "2.6 Velocity–Time Graphs",
+    "difficulty": 1,
+    "stem": "On a velocity–time graph the velocity rises from 0 to 18 m s^{-1} in 6 s. The acceleration is,",
+    "options": [
+     "0.3 m s^{-2}",
+     "18 m s^{-2}",
+     "3 m s^{-2}",
+     "108 m s^{-2}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q060",
+    "kind": "mcq",
+    "topic": "2.6 Velocity–Time Graphs",
+    "difficulty": 1,
+    "stem": "A body moves at a constant 6 m s^{-1} for 8 s. The area under its velocity–time graph (its displacement) is,",
+    "options": [
+     "0.75 m",
+     "6 m",
+     "14 m",
+     "48 m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q061",
+    "kind": "mcq",
+    "topic": "2.6 Velocity–Time Graphs",
+    "difficulty": 1,
+    "stem": "A body accelerates uniformly from rest to 12 m s^{-1} in 4 s. The displacement (area of the triangle) is,",
+    "options": [
+     "24 m",
+     "48 m",
+     "3 m",
+     "6 m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q062",
+    "kind": "mcq",
+    "topic": "2.6 Velocity–Time Graphs",
+    "difficulty": 1,
+    "stem": "A body with initial velocity 8 m s^{-1} decelerates uniformly to rest in 4 s. Its displacement (triangle area) is,",
+    "options": [
+     "12 m",
+     "32 m",
+     "16 m",
+     "2 m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q063",
+    "kind": "mcq",
+    "topic": "2.7 Gravitational Acceleration",
+    "difficulty": 1,
+    "stem": "The acceleration produced by the earth's gravitational attraction is denoted by the symbol,",
+    "options": [
+     "a",
+     "v",
+     "g",
+     "s"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q064",
+    "kind": "mcq",
+    "topic": "2.7 Gravitational Acceleration",
+    "difficulty": 1,
+    "stem": "The average value of gravitational acceleration at sea level is about,",
+    "options": [
+     "0.98 m s^{-2}",
+     "9.8 m s^{-2}",
+     "8.9 m s^{-2}",
+     "98 m s^{-2}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q065",
+    "kind": "mcq",
+    "topic": "2.7 Gravitational Acceleration",
+    "difficulty": 1,
+    "stem": "For a freely falling body, the velocity increases every second by about,",
+    "options": [
+     "9.8 m s^{-2}",
+     "19.6 m s^{-1}",
+     "9.8 m s^{-1}",
+     "4.9 m s^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q066",
+    "kind": "mcq",
+    "topic": "2.7 Gravitational Acceleration",
+    "difficulty": 1,
+    "stem": "For a body moving vertically upwards, the gravitational acceleration is taken as,",
+    "options": [
+     "zero",
+     "−9.8 m s^{-2}",
+     "+9.8 m s^{-2}",
+     "+19.6 m s^{-2}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q067",
+    "kind": "mcq",
+    "topic": "2.7 Gravitational Acceleration",
+    "difficulty": 1,
+    "stem": "A force must act on a body to produce an acceleration. The force acting on a falling body is,",
+    "options": [
+     "air resistance only",
+     "the earth's gravitational force",
+     "friction",
+     "the normal force"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q068",
+    "kind": "mcq",
+    "topic": "2.7 Gravitational Acceleration",
+    "difficulty": 1,
+    "stem": "A body falls from rest. Its velocity at the end of 2 s is (g = 9.8 m s^{-2}),",
+    "options": [
+     "9.8 m s^{-1}",
+     "19.6 m s^{-1}",
+     "39.2 m s^{-1}",
+     "4.9 m s^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q069",
+    "kind": "mcq",
+    "topic": "2.7 Gravitational Acceleration",
+    "difficulty": 1,
+    "stem": "A body falling from rest reaches the ground in 4 s. Its velocity on reaching the ground is (g = 9.8 m s^{-2}),",
+    "options": [
+     "9.8 m s^{-1}",
+     "29.4 m s^{-1}",
+     "39.2 m s^{-1}",
+     "78.4 m s^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q070",
+    "kind": "mcq",
+    "topic": "2.7 Gravitational Acceleration",
+    "difficulty": 1,
+    "stem": "A body projected upwards at 20 m s^{-1} (g = 10 m s^{-2}) reaches maximum height after,",
+    "options": [
+     "20 s",
+     "0.5 s",
+     "2 s",
+     "1 s"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q071",
+    "kind": "mcq",
+    "topic": "2.7 Gravitational Acceleration",
+    "difficulty": 1,
+    "stem": "At the maximum height of an object thrown straight up, its velocity is,",
+    "options": [
+     "equal to the initial velocity",
+     "zero",
+     "maximum",
+     "equal to g"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q072",
+    "kind": "mcq",
+    "topic": "2.7 Gravitational Acceleration",
+    "difficulty": 1,
+    "stem": "When taking upward velocities as positive, the gravitational acceleration appears on the velocity–time graph as a,",
+    "options": [
+     "positive acceleration",
+     "curve",
+     "zero gradient",
+     "negative acceleration"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q073",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "An object's velocity increases uniformly from 0 to 12 m s^{-1} in 6 s. Its acceleration is,",
+    "options": [
+     "6 m s^{-2}",
+     "2 m s^{-2}",
+     "0.5 m s^{-2}",
+     "72 m s^{-2}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q074",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "An object's velocity decreases uniformly from 16 m s^{-1} to 4 m s^{-1} in 4 s. The deceleration is,",
+    "options": [
+     "12 m s^{-2}",
+     "48 m s^{-2}",
+     "3 m s^{-2}",
+     "5 m s^{-2}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q075",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "Starting from rest with acceleration 0.5 m s^{-2} for 10 s, the final velocity is,",
+    "options": [
+     "50 m s^{-1}",
+     "20 m s^{-1}",
+     "0.05 m s^{-1}",
+     "5 m s^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q076",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "A body's velocity changes from 2 m s^{-1} to 6 m s^{-1} in 4 s. The acceleration is,",
+    "options": [
+     "2 m s^{-2}",
+     "4 m s^{-2}",
+     "1 m s^{-2}",
+     "8 m s^{-2}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q077",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "A body accelerates from rest to 12 m s^{-1} in 4 s, moves at 12 m s^{-1} for 4 s, then stops in 2 s. The total displacement is,",
+    "options": [
+     "84 m",
+     "24 m",
+     "120 m",
+     "48 m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q078",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "In the motion above, the deceleration during the last 2 s is,",
+    "options": [
+     "6 m s^{-2}",
+     "12 m s^{-2}",
+     "2 m s^{-2}",
+     "3 m s^{-2}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q079",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "An object from rest reaches 15 m s^{-1} in 6 s (uniform acceleration). The acceleration is,",
+    "options": [
+     "0.4 m s^{-2}",
+     "2.5 m s^{-2}",
+     "90 m s^{-2}",
+     "5 m s^{-2}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q080",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "For that object, the displacement during the first 6 s (triangle area) is,",
+    "options": [
+     "90 m",
+     "22.5 m",
+     "15 m",
+     "45 m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q081",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "That object then travels at 15 m s^{-1} for 6 s. The displacement during this part is,",
+    "options": [
+     "2.5 m",
+     "90 m",
+     "45 m",
+     "21 m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q082",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "A body projected upwards at 30 m s^{-1} (g = 10 m s^{-2}) reaches maximum height after,",
+    "options": [
+     "10 s",
+     "0.3 s",
+     "3 s",
+     "30 s"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q083",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "The maximum height reached by that body (area under v–t graph) is,",
+    "options": [
+     "90 m",
+     "300 m",
+     "30 m",
+     "45 m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q084",
+    "kind": "mcq",
+    "topic": "Chapter Exercise-based",
+    "difficulty": 1,
+    "stem": "For a body moving at uniform velocity, which graph is a straight line through the origin?",
+    "options": [
+     "mass–time",
+     "acceleration–time",
+     "displacement–time",
+     "force–time"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q085",
+    "kind": "mcq",
+    "topic": "Chapter Exercise-based",
+    "difficulty": 1,
+    "stem": "The displacement of a body moving under uniform acceleration equals the,",
+    "options": [
+     "y-intercept of the graph",
+     "gradient of the velocity–time graph",
+     "gradient of the displacement–time graph",
+     "area under the velocity–time graph"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q086",
+    "kind": "mcq",
+    "topic": "Chapter Exercise-based",
+    "difficulty": 1,
+    "stem": "Which of the following best describes a body whose velocity–time graph is a horizontal straight line above the x-axis?",
+    "options": [
+     "It is accelerating",
+     "It moves at a constant velocity",
+     "It is decelerating",
+     "It is at rest"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q087",
+    "kind": "mcq",
+    "topic": "Chapter Exercise-based",
+    "difficulty": 1,
+    "stem": "Reducing speed frequently in heavy traffic and then speeding up again mainly causes,",
+    "options": [
+     "a gain of fuel",
+     "an energy loss (extra power needed)",
+     "an increase in displacement",
+     "a decrease in distance"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q088",
+    "kind": "mcq",
+    "topic": "Chapter Exercise-based",
+    "difficulty": 1,
+    "stem": "A fruit detaches and falls for 4 s. Its velocity on reaching the ground is (g = 9.8 m s^{-2}),",
+    "options": [
+     "39.2 m s^{-1}",
+     "9.8 m s^{-1}",
+     "78.4 m s^{-1}",
+     "4.9 m s^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q089",
+    "kind": "mcq",
+    "topic": "Chapter Exercise-based",
+    "difficulty": 1,
+    "stem": "On a velocity–time graph for uniformly accelerated motion starting from rest, the shape under which displacement is read is a,",
+    "options": [
+     "rectangle",
+     "circle",
+     "triangle",
+     "trapezium only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q090",
+    "kind": "mcq",
+    "topic": "Chapter Exercise-based",
+    "difficulty": 1,
+    "stem": "For a trapezoidal velocity–time graph (accelerate, constant, decelerate), the total displacement is the area of the,",
+    "options": [
+     "rectangle only",
+     "straight line",
+     "trapezium",
+     "triangle only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q091",
+    "kind": "mcq",
+    "topic": "Chapter Exercise-based",
+    "difficulty": 1,
+    "stem": "Average speed and average velocity of a journey have equal magnitudes only when,",
+    "options": [
+     "the body changes direction",
+     "the motion is along a straight line without reversing",
+     "the speed is zero",
+     "the body returns to the start"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q092",
+    "kind": "mcq",
+    "topic": "Chapter Exercise-based",
+    "difficulty": 1,
+    "stem": "A velocity of −4 m s^{-1} means a velocity of,",
+    "options": [
+     "an acceleration of 4 m s^{-2}",
+     "4 m s^{-1} in the opposite direction",
+     "zero velocity",
+     "4 m s^{-1} in the same direction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q093",
+    "kind": "mcq",
+    "topic": "Chapter Exercise-based",
+    "difficulty": 1,
+    "stem": "Which pair is correctly matched (quantity → type)?",
+    "options": [
+     "Displacement → vector",
+     "Speed → vector",
+     "Distance → vector",
+     "Velocity → scalar"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q094",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "An athlete runs 200 m along a track from A to B, where the straight line AB is 160 m. The magnitude of the athlete's displacement is,",
+    "options": [
+     "360 m",
+     "200 m",
+     "40 m",
+     "160 m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q095",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "A displacement is stated as '160 m in the direction 70° from north to west'. The '70° from north to west' specifies the,",
+    "options": [
+     "direction",
+     "speed",
+     "time",
+     "magnitude"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q096",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "The speed shown by a vehicle's speedometer is the,",
+    "options": [
+     "maximum possible speed",
+     "displacement per hour",
+     "average speed of the whole journey",
+     "speed at a particular instant"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q097",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "'Mean speed' is also known as,",
+    "options": [
+     "maximum speed",
+     "instantaneous speed",
+     "uniform speed",
+     "average speed"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q098",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "To obtain a more accurate value for the gradient of a straight-line graph, you should choose,",
+    "options": [
+     "two very close points",
+     "two fairly distant points",
+     "a single point",
+     "only the origin"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q099",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "When two displacements act in opposite directions, they are combined by,",
+    "options": [
+     "adding their magnitudes",
+     "multiplying them",
+     "taking the larger only",
+     "subtracting (adding with opposite signs)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.Q100",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "The graphical (area) method gives us,",
+    "options": [
+     "a way to find mass",
+     "the only way to find velocity",
+     "the direction of motion",
+     "another way of finding the displacement of an object"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W001",
+    "kind": "one_word",
+    "topic": "Definitions",
+    "difficulty": 1,
+    "stem": "The length of the actual path travelled (a scalar).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W002",
+    "kind": "one_word",
+    "topic": "Definitions",
+    "difficulty": 1,
+    "stem": "Change of position in a particular direction (a vector).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W003",
+    "kind": "one_word",
+    "topic": "Definitions",
+    "difficulty": 1,
+    "stem": "A quantity with magnitude only.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W004",
+    "kind": "one_word",
+    "topic": "Definitions",
+    "difficulty": 1,
+    "stem": "A quantity with both magnitude and direction.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W005",
+    "kind": "one_word",
+    "topic": "Definitions",
+    "difficulty": 1,
+    "stem": "Distance travelled per unit time.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W006",
+    "kind": "one_word",
+    "topic": "Definitions",
+    "difficulty": 1,
+    "stem": "Rate of change of displacement.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W007",
+    "kind": "one_word",
+    "topic": "Definitions",
+    "difficulty": 1,
+    "stem": "Rate of change of velocity.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W008",
+    "kind": "one_word",
+    "topic": "Definitions",
+    "difficulty": 1,
+    "stem": "A negative acceleration (velocity decreasing).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W009",
+    "kind": "one_word",
+    "topic": "Definitions",
+    "difficulty": 1,
+    "stem": "Acceleration caused by the earth's gravity.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W010",
+    "kind": "one_word",
+    "topic": "Facts & Units",
+    "difficulty": 1,
+    "stem": "SI unit of speed and velocity.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W011",
+    "kind": "one_word",
+    "topic": "Facts & Units",
+    "difficulty": 1,
+    "stem": "SI unit of acceleration.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W012",
+    "kind": "one_word",
+    "topic": "Facts & Units",
+    "difficulty": 1,
+    "stem": "Formula for speed.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W013",
+    "kind": "one_word",
+    "topic": "Facts & Units",
+    "difficulty": 1,
+    "stem": "Formula for velocity.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W014",
+    "kind": "one_word",
+    "topic": "Facts & Units",
+    "difficulty": 1,
+    "stem": "Formula for acceleration.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W015",
+    "kind": "one_word",
+    "topic": "Facts & Units",
+    "difficulty": 1,
+    "stem": "Displacement of a body at constant velocity = ____.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W016",
+    "kind": "one_word",
+    "topic": "Facts & Units",
+    "difficulty": 1,
+    "stem": "Displacement of a body at uniform acceleration = ____.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W017",
+    "kind": "one_word",
+    "topic": "Facts & Units",
+    "difficulty": 1,
+    "stem": "Approximate value of g at sea level.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W018",
+    "kind": "one_word",
+    "topic": "Facts & Units",
+    "difficulty": 1,
+    "stem": "Velocity gained each second by a freely falling body.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W019",
+    "kind": "one_word",
+    "topic": "Facts & Units",
+    "difficulty": 1,
+    "stem": "Sign of gravitational acceleration for a body moving upwards.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W020",
+    "kind": "one_word",
+    "topic": "Facts & Units",
+    "difficulty": 1,
+    "stem": "Give one example of a scalar quantity.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W021",
+    "kind": "one_word",
+    "topic": "Facts & Units",
+    "difficulty": 1,
+    "stem": "Give one example of a vector quantity.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W022",
+    "kind": "one_word",
+    "topic": "Graphs",
+    "difficulty": 1,
+    "stem": "The gradient of a displacement–time graph gives the ____.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W023",
+    "kind": "one_word",
+    "topic": "Graphs",
+    "difficulty": 1,
+    "stem": "The gradient of a velocity–time graph gives the ____.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W024",
+    "kind": "one_word",
+    "topic": "Graphs",
+    "difficulty": 1,
+    "stem": "The area under a velocity–time graph gives the ____.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W025",
+    "kind": "one_word",
+    "topic": "Graphs",
+    "difficulty": 1,
+    "stem": "Shape of a displacement–time graph for uniform velocity.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W026",
+    "kind": "one_word",
+    "topic": "Graphs",
+    "difficulty": 1,
+    "stem": "Shape of a displacement–time graph for non-uniform velocity.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W027",
+    "kind": "one_word",
+    "topic": "Graphs",
+    "difficulty": 1,
+    "stem": "Shape of a velocity–time graph for uniform acceleration.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W028",
+    "kind": "one_word",
+    "topic": "Graphs",
+    "difficulty": 1,
+    "stem": "A velocity–time graph parallel to the time axis represents motion at ____.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W029",
+    "kind": "one_word",
+    "topic": "Graphs",
+    "difficulty": 1,
+    "stem": "A horizontal displacement–time line (zero gradient) means the body is ____.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W030",
+    "kind": "one_word",
+    "topic": "Quick Calculations",
+    "difficulty": 1,
+    "stem": "Average speed of a vehicle travelling 100 km in 2 h.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W031",
+    "kind": "one_word",
+    "topic": "Quick Calculations",
+    "difficulty": 1,
+    "stem": "Acceleration if velocity goes 0 → 12 m s^{-1} in 6 s.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W032",
+    "kind": "one_word",
+    "topic": "Quick Calculations",
+    "difficulty": 1,
+    "stem": "Displacement at constant 6 m s^{-1} for 5 s.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W033",
+    "kind": "one_word",
+    "topic": "Quick Calculations",
+    "difficulty": 1,
+    "stem": "Velocity of a body falling from rest after 2 s (g = 9.8).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W034",
+    "kind": "one_word",
+    "topic": "Quick Calculations",
+    "difficulty": 1,
+    "stem": "Time for a body thrown up at 20 m s^{-1} to reach the top (g = 10).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.W035",
+    "kind": "one_word",
+    "topic": "Quick Calculations",
+    "difficulty": 1,
+    "stem": "Velocity of an object at its maximum height.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.S001",
+    "kind": "structured",
+    "topic": "From the chapter exercises",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "A child walks 40 m east (A→B) then 30 m north (B→C). Find (a) the total distance and (b) the magnitude of the displacement.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.S002",
+    "kind": "structured",
+    "topic": "From the chapter exercises",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "The velocity of an object increases uniformly from 0 to 12 m s^{-1} in 6 s. Find the acceleration.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.S003",
+    "kind": "structured",
+    "topic": "From the chapter exercises",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "The velocity of an object decreases uniformly from 16 m s^{-1} to 4 m s^{-1} in 4 s. Find the deceleration.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.S004",
+    "kind": "structured",
+    "topic": "From the chapter exercises",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "Starting from rest, an object accelerates at 0.5 m s^{-2} for 10 s. Find its final velocity.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.S005",
+    "kind": "structured",
+    "topic": "From the chapter exercises",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "An object's velocity changes from 2 m s^{-1} to 6 m s^{-1} after accelerating for 4 s. Find the acceleration.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.S006",
+    "kind": "structured",
+    "topic": "From the chapter exercises",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "A body from rest reaches 12 m s^{-1} in 4 s, moves at 12 m s^{-1} for 4 s, then stops in 2 s. Find the total displacement.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.S007",
+    "kind": "structured",
+    "topic": "From the chapter exercises",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "An object from rest reaches 15 m s^{-1} in 6 s, moves at 15 m s^{-1} for 6 s, then stops in 3 s. Find the total displacement.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.S008",
+    "kind": "structured",
+    "topic": "From the chapter exercises",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "A body falls from rest and takes 4 s to reach the ground (g = 9.8 m s^{-2}). Find (a) the final velocity and (b) the height fallen.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.S009",
+    "kind": "structured",
+    "topic": "From the chapter exercises",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "An object is projected vertically upward at 30 m s^{-1} (g = 10 m s^{-2}). Find (a) the time to reach maximum height and (b) the maximum height.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.S010",
+    "kind": "structured",
+    "topic": "From the chapter exercises",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "If the velocity of a body varied uniformly from 10 m s^{-1} to 25 m s^{-1} in 5 s, find the acceleration.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.D01.01",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "What physical quantity does the gradient (slope) of this graph give?",
+    "options": null,
+    "image": "images/SCI/G10/ch02/g_dt_uniform.png",
+    "image_caption": "A displacement–time graph (passes through the origin and (5,15))"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.D01.02",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Because the graph is a straight line, the velocity is described as,",
+    "options": null,
+    "image": "images/SCI/G10/ch02/g_dt_uniform.png",
+    "image_caption": "A displacement–time graph (passes through the origin and (5,15))"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.D01.03",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Using the points (1,3) and (5,15), calculate the velocity.",
+    "options": null,
+    "image": "images/SCI/G10/ch02/g_dt_uniform.png",
+    "image_caption": "A displacement–time graph (passes through the origin and (5,15))"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.D02.01",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "What does the gradient of a velocity–time graph give?",
+    "options": null,
+    "image": "images/SCI/G10/ch02/g_vt_accel.png",
+    "image_caption": "Velocity–time graph A (a straight line from the origin to (6,18))"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.D02.02",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Calculate the acceleration shown (velocity rises 0 → 18 m s^{-1} in 6 s).",
+    "options": null,
+    "image": "images/SCI/G10/ch02/g_vt_accel.png",
+    "image_caption": "Velocity–time graph A (a straight line from the origin to (6,18))"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.D02.03",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "What does the area under a velocity–time graph give?",
+    "options": null,
+    "image": "images/SCI/G10/ch02/g_vt_accel.png",
+    "image_caption": "Velocity–time graph A (a straight line from the origin to (6,18))"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.D03.01",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "What kind of motion does this horizontal line represent?",
+    "options": null,
+    "image": "images/SCI/G10/ch02/g_vt_const.png",
+    "image_caption": "Velocity–time graph B (constant velocity 6 m s^{-1} for 8 s)"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.D03.02",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Find the displacement (the shaded area = velocity × time).",
+    "options": null,
+    "image": "images/SCI/G10/ch02/g_vt_const.png",
+    "image_caption": "Velocity–time graph B (constant velocity 6 m s^{-1} for 8 s)"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.D04.01",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "This graph represents motion with,",
+    "options": null,
+    "image": "images/SCI/G10/ch02/g_vt_triangle.png",
+    "image_caption": "Velocity–time graph C (from rest to 12 m s^{-1} in 4 s)"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.D04.02",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Find the acceleration (0 → 12 m s^{-1} in 4 s).",
+    "options": null,
+    "image": "images/SCI/G10/ch02/g_vt_triangle.png",
+    "image_caption": "Velocity–time graph C (from rest to 12 m s^{-1} in 4 s)"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C02.D04.03",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Find the displacement (area of the triangle = ½ × base × height).",
+    "options": null,
+    "image": "images/SCI/G10/ch02/g_vt_triangle.png",
+    "image_caption": "Velocity–time graph C (from rest to 12 m s^{-1} in 4 s)"
+   }
+  ],
+  "notes": {
+   "intro": "Motion is described using **distance, displacement, speed, velocity** and **acceleration**. Scalars have magnitude only; vectors have magnitude **and** direction. Graphs let us read velocity, acceleration and displacement directly.",
+   "sections": [
+    {
+     "heading": "1. Distance & Displacement",
+     "points": [
+      "**Distance** = length of the actual path; depends on the path taken; a **scalar**.",
+      "**Displacement** = change of position in a particular direction; a **vector**.",
+      "Magnitude of displacement = [[shortest straight-line distance]] between start and end.",
+      "Same-direction displacements **add**; opposite-direction ones **subtract**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "Pictures to Remember",
+     "points": [
+      "**Distance = the journey** (the whole wavy road you walk). **Displacement = the shortcut** (straight arrow, start → finish, with a direction).",
+      "**40 m East + 30 m North → 50 m** straight-line displacement — the famous **3-4-5 triangle** (√(40²+30²) = 50).",
+      "Go **60 m forward then 40 m back**: you walked 100 m (distance) but end **20 m** from the start (displacement)."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch02/d_dist_disp.png",
+       "caption": "Distance (red path) vs displacement (blue arrow)"
+      },
+      {
+       "path": "images/SCI/G10/ch02/d_triangle.png",
+       "caption": "40 m E + 30 m N = 50 m displacement"
+      },
+      {
+       "path": "images/SCI/G10/ch02/d_fwdback.png",
+       "caption": "60 m forward, 40 m back → 20 m net"
+      }
+     ]
+    },
+    {
+     "heading": "2. Scalars & Vectors",
+     "points": [
+      "**Scalar** = magnitude only. e.g. [[speed, mass, time, distance]].",
+      "**Vector** = magnitude + direction. e.g. [[displacement, velocity, acceleration, weight]]."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "3. Speed & Velocity",
+     "points": [
+      "**Speed** = distance / time (scalar); unit **m s^{-1}**.",
+      "**Velocity** = displacement / time (vector).",
+      "**Average speed** = total distance / total time.",
+      "At constant velocity: [[displacement = velocity × time]].",
+      "A speedometer shows the **instantaneous** speed."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "4. Acceleration",
+     "points": [
+      "**Acceleration** = change of velocity / time; unit **m s^{-2}**; a vector.",
+      "**Positive** acceleration → velocity increasing; **negative** → decreasing.",
+      "A negative acceleration is a [[deceleration (retardation)]].",
+      "Uniform acceleration: [[displacement = mean velocity × time]], mean velocity = (u + v)/2."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "5. Displacement–Time Graphs",
+     "points": [
+      "Gradient (slope) = [[velocity]].",
+      "Straight line → **uniform velocity**; curve → non-uniform velocity.",
+      "Horizontal line (zero gradient) → body is **at rest**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "6. Velocity–Time Graphs",
+     "points": [
+      "Gradient (slope) = [[acceleration]].",
+      "Area under the line = [[displacement]].",
+      "Sloping straight line → **uniform acceleration**; line parallel to time axis → **constant velocity**.",
+      "Triangle area = ½ × base × height; rectangle area = length × breadth."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "7. Gravitational Acceleration",
+     "points": [
+      "Caused by the earth's gravity; symbol **g** ≈ [[9.8 m s^{-2}]] at sea level.",
+      "A free-falling body gains **9.8 m s^{-1}** of velocity every second.",
+      "For a body moving **upwards**, g is taken as **−9.8 m s^{-2}**.",
+      "At maximum height of an upward throw, the velocity is [[zero]]."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "Motion Graphs at a Glance",
+     "points": [
+      "**d–t** straight line → uniform velocity (slope = velocity).",
+      "**v–t** sloping line → uniform acceleration (slope = acceleration; area = displacement)."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch02/g_dt_uniform.png",
+       "caption": "d–t: slope = velocity (3 m/s)"
+      },
+      {
+       "path": "images/SCI/G10/ch02/g_vt_accel.png",
+       "caption": "v–t: slope = acceleration"
+      },
+      {
+       "path": "images/SCI/G10/ch02/g_vt_const.png",
+       "caption": "v–t: area = displacement"
+      },
+      {
+       "path": "images/SCI/G10/ch02/g_vt_triangle.png",
+       "caption": "v–t: area of triangle = s"
+      }
+     ]
+    },
+    {
+     "heading": "All Equations",
+     "points": [],
+     "equations": [
+      {
+       "lhs": "speed",
+       "num": "distance",
+       "den": "time"
+      },
+      {
+       "lhs": "average speed",
+       "num": "total distance",
+       "den": "total time"
+      },
+      {
+       "lhs": "velocity",
+       "num": "displacement",
+       "den": "time"
+      },
+      {
+       "lhs": "acceleration",
+       "num": "v − u",
+       "den": "time",
+       "trail": "(u = initial, v = final)"
+      },
+      {
+       "lhs": "mean velocity",
+       "num": "u + v",
+       "den": "2"
+      },
+      {
+       "lhs": "displacement",
+       "rhs": "velocity × time",
+       "trail": "(constant velocity)"
+      },
+      {
+       "lhs": "displacement",
+       "rhs": "mean velocity × time",
+       "trail": "(uniform acceleration)"
+      },
+      {
+       "lhs": "velocity",
+       "rhs": "gradient of the s–t graph"
+      },
+      {
+       "lhs": "acceleration",
+       "rhs": "gradient of the v–t graph"
+      },
+      {
+       "lhs": "displacement",
+       "rhs": "area under the v–t graph"
+      },
+      {
+       "lhs": "area of triangle",
+       "num": "1",
+       "den": "2",
+       "trail": "× base × height"
+      },
+      {
+       "lhs": "g",
+       "rhs": "9.8 m s^{-2} down,  −9.8 m s^{-2} up"
+      }
+     ],
+     "images": []
+    }
+   ]
+  },
+  "activities": [],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G10.C02.Q001": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q002": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q003": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q004": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q005": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q006": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q007": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q008": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q009": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q010": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q011": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q012": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q013": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q014": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q015": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q016": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q017": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q018": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q019": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q020": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q021": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q022": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q023": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q024": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q025": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q026": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q027": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q028": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q029": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q030": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q031": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q032": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q033": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q034": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q035": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q036": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q037": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q038": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q039": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q040": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q041": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q042": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q043": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q044": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q045": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q046": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q047": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q048": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q049": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q050": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q051": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q052": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q053": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q054": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q055": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q056": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q057": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q058": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q059": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q060": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q061": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q062": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q063": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q064": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q065": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q066": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q067": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q068": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q069": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q070": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q071": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q072": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q073": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q074": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q075": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q076": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q077": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q078": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q079": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q080": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q081": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q082": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q083": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q084": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q085": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q086": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q087": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q088": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q089": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q090": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q091": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q092": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q093": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q094": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q095": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q096": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q097": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q098": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q099": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.Q100": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C02.W001": {
+   "correct_text": "Distance"
+  },
+  "SL_OL.SCI.G10.C02.W002": {
+   "correct_text": "Displacement"
+  },
+  "SL_OL.SCI.G10.C02.W003": {
+   "correct_text": "Scalar quantity"
+  },
+  "SL_OL.SCI.G10.C02.W004": {
+   "correct_text": "Vector quantity"
+  },
+  "SL_OL.SCI.G10.C02.W005": {
+   "correct_text": "Speed"
+  },
+  "SL_OL.SCI.G10.C02.W006": {
+   "correct_text": "Velocity"
+  },
+  "SL_OL.SCI.G10.C02.W007": {
+   "correct_text": "Acceleration"
+  },
+  "SL_OL.SCI.G10.C02.W008": {
+   "correct_text": "Deceleration / Retardation"
+  },
+  "SL_OL.SCI.G10.C02.W009": {
+   "correct_text": "Gravitational acceleration (g)"
+  },
+  "SL_OL.SCI.G10.C02.W010": {
+   "correct_text": "m s^{-1}"
+  },
+  "SL_OL.SCI.G10.C02.W011": {
+   "correct_text": "m s^{-2}"
+  },
+  "SL_OL.SCI.G10.C02.W012": {
+   "correct_text": "Speed = distance / time"
+  },
+  "SL_OL.SCI.G10.C02.W013": {
+   "correct_text": "Velocity = displacement / time"
+  },
+  "SL_OL.SCI.G10.C02.W014": {
+   "correct_text": "Acceleration = change of velocity / time"
+  },
+  "SL_OL.SCI.G10.C02.W015": {
+   "correct_text": "velocity × time"
+  },
+  "SL_OL.SCI.G10.C02.W016": {
+   "correct_text": "mean velocity × time"
+  },
+  "SL_OL.SCI.G10.C02.W017": {
+   "correct_text": "9.8 m s^{-2}"
+  },
+  "SL_OL.SCI.G10.C02.W018": {
+   "correct_text": "9.8 m s^{-1}"
+  },
+  "SL_OL.SCI.G10.C02.W019": {
+   "correct_text": "Negative (−9.8 m s^{-2})"
+  },
+  "SL_OL.SCI.G10.C02.W020": {
+   "correct_text": "Speed / mass / time / distance"
+  },
+  "SL_OL.SCI.G10.C02.W021": {
+   "correct_text": "Velocity / displacement / acceleration / weight"
+  },
+  "SL_OL.SCI.G10.C02.W022": {
+   "correct_text": "Velocity"
+  },
+  "SL_OL.SCI.G10.C02.W023": {
+   "correct_text": "Acceleration"
+  },
+  "SL_OL.SCI.G10.C02.W024": {
+   "correct_text": "Displacement"
+  },
+  "SL_OL.SCI.G10.C02.W025": {
+   "correct_text": "A straight line"
+  },
+  "SL_OL.SCI.G10.C02.W026": {
+   "correct_text": "A curve"
+  },
+  "SL_OL.SCI.G10.C02.W027": {
+   "correct_text": "A straight (sloping) line"
+  },
+  "SL_OL.SCI.G10.C02.W028": {
+   "correct_text": "Constant velocity"
+  },
+  "SL_OL.SCI.G10.C02.W029": {
+   "correct_text": "At rest"
+  },
+  "SL_OL.SCI.G10.C02.W030": {
+   "correct_text": "50 km/h"
+  },
+  "SL_OL.SCI.G10.C02.W031": {
+   "correct_text": "2 m s^{-2}"
+  },
+  "SL_OL.SCI.G10.C02.W032": {
+   "correct_text": "30 m"
+  },
+  "SL_OL.SCI.G10.C02.W033": {
+   "correct_text": "19.6 m s^{-1}"
+  },
+  "SL_OL.SCI.G10.C02.W034": {
+   "correct_text": "2 s"
+  },
+  "SL_OL.SCI.G10.C02.W035": {
+   "correct_text": "Zero"
+  },
+  "SL_OL.SCI.G10.C02.S001": {
+   "correct_text": "(a) 70 m  (b) 50 m"
+  },
+  "SL_OL.SCI.G10.C02.S002": {
+   "correct_text": "2 m s^{-2}"
+  },
+  "SL_OL.SCI.G10.C02.S003": {
+   "correct_text": "3 m s^{-2}"
+  },
+  "SL_OL.SCI.G10.C02.S004": {
+   "correct_text": "5 m s^{-1}"
+  },
+  "SL_OL.SCI.G10.C02.S005": {
+   "correct_text": "1 m s^{-2}"
+  },
+  "SL_OL.SCI.G10.C02.S006": {
+   "correct_text": "84 m (24 + 48 + 12)"
+  },
+  "SL_OL.SCI.G10.C02.S007": {
+   "correct_text": "157.5 m (45 + 90 + 22.5)"
+  },
+  "SL_OL.SCI.G10.C02.S008": {
+   "correct_text": "(a) 39.2 m s^{-1}  (b) 78.4 m"
+  },
+  "SL_OL.SCI.G10.C02.S009": {
+   "correct_text": "(a) 3 s  (b) 45 m"
+  },
+  "SL_OL.SCI.G10.C02.S010": {
+   "correct_text": "3 m s^{-2}"
+  },
+  "SL_OL.SCI.G10.C02.D01.01": {
+   "correct_text": "Velocity"
+  },
+  "SL_OL.SCI.G10.C02.D01.02": {
+   "correct_text": "Uniform (constant)"
+  },
+  "SL_OL.SCI.G10.C02.D01.03": {
+   "correct_text": "(15−3)/(5−1) = 12/4 = 3 m s^{-1}"
+  },
+  "SL_OL.SCI.G10.C02.D02.01": {
+   "correct_text": "Acceleration"
+  },
+  "SL_OL.SCI.G10.C02.D02.02": {
+   "correct_text": "18/6 = 3 m s^{-1}"
+  },
+  "SL_OL.SCI.G10.C02.D02.03": {
+   "correct_text": "Displacement"
+  },
+  "SL_OL.SCI.G10.C02.D03.01": {
+   "correct_text": "Motion at constant velocity"
+  },
+  "SL_OL.SCI.G10.C02.D03.02": {
+   "correct_text": "6 × 8 = 48 m"
+  },
+  "SL_OL.SCI.G10.C02.D04.01": {
+   "correct_text": "Uniform acceleration"
+  },
+  "SL_OL.SCI.G10.C02.D04.02": {
+   "correct_text": "12/4 = 3 m s^{-2}"
+  },
+  "SL_OL.SCI.G10.C02.D04.03": {
+   "correct_text": "½ × 4 × 12 = 24 m"
+  }
+ }
+}

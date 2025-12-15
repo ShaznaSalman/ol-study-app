@@ -1,0 +1,3034 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G10.C03",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G10",
+  "part": "I",
+  "number": 3,
+  "title": "Structure of Matter",
+  "strands": "Chemistry",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 3.1–3.7: atomic structure, electronic configuration, the periodic table, isotopes, periodic trends, metals/non-metals/metalloids and chemical formulae.",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G10.C03.Q001",
+    "kind": "mcq",
+    "topic": "Matter & Atomic Particles",
+    "difficulty": 1,
+    "stem": "Anything that occupies space and has a mass is called,",
+    "options": [
+     "a radical",
+     "energy",
+     "a mixture",
+     "matter"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q002",
+    "kind": "mcq",
+    "topic": "Matter & Atomic Particles",
+    "difficulty": 1,
+    "stem": "Pure substances are divided into,",
+    "options": [
+     "metals and non-metals",
+     "acids and bases",
+     "elements and compounds",
+     "solids and liquids"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q003",
+    "kind": "mcq",
+    "topic": "Matter & Atomic Particles",
+    "difficulty": 1,
+    "stem": "Which of the following is a homogeneous mixture?",
+    "options": [
+     "Rice + sand",
+     "Lime + water",
+     "Salt solution",
+     "Iron filings + sulphur"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q004",
+    "kind": "mcq",
+    "topic": "Matter & Atomic Particles",
+    "difficulty": 1,
+    "stem": "The building units of matter are,",
+    "options": [
+     "atoms",
+     "compounds",
+     "ions",
+     "molecules"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q005",
+    "kind": "mcq",
+    "topic": "Matter & Atomic Particles",
+    "difficulty": 1,
+    "stem": "Which subatomic particle carries a negative charge?",
+    "options": [
+     "Proton",
+     "Nucleus",
+     "Neutron",
+     "Electron"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q006",
+    "kind": "mcq",
+    "topic": "Matter & Atomic Particles",
+    "difficulty": 1,
+    "stem": "Which subatomic particle has no charge?",
+    "options": [
+     "Ion",
+     "Neutron",
+     "Proton",
+     "Electron"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q007",
+    "kind": "mcq",
+    "topic": "Matter & Atomic Particles",
+    "difficulty": 1,
+    "stem": "The particle that carries a positive charge is the,",
+    "options": [
+     "electron",
+     "anion",
+     "proton",
+     "neutron"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q008",
+    "kind": "mcq",
+    "topic": "Atomic Models",
+    "difficulty": 1,
+    "stem": "The nuclear model of the atom was put forward in 1911 by,",
+    "options": [
+     "Niels Bohr",
+     "Dmitri Mendeleev",
+     "Ernest Rutherford",
+     "John Dalton"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q009",
+    "kind": "mcq",
+    "topic": "Atomic Models",
+    "difficulty": 1,
+    "stem": "In the nuclear model, the small positively charged region at the centre of the atom is the,",
+    "options": [
+     "nucleus",
+     "shell",
+     "electron cloud",
+     "orbital"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q010",
+    "kind": "mcq",
+    "topic": "Atomic Models",
+    "difficulty": 1,
+    "stem": "Which particles are accumulated in the nucleus of an atom?",
+    "options": [
+     "Only electrons",
+     "Protons and electrons",
+     "Electrons and neutrons",
+     "Protons and neutrons"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q011",
+    "kind": "mcq",
+    "topic": "Atomic Models",
+    "difficulty": 1,
+    "stem": "The planetary model (electrons orbiting the nucleus like planets around the sun) is credited to,",
+    "options": [
+     "Rutherford",
+     "Pauling",
+     "Mendeleev",
+     "Bohr"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q012",
+    "kind": "mcq",
+    "topic": "Atomic Models",
+    "difficulty": 1,
+    "stem": "The scientist who stated that electrons move in definite paths or shells is,",
+    "options": [
+     "Niels Bohr",
+     "Dalton",
+     "Rutherford",
+     "Mendeleev"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q013",
+    "kind": "mcq",
+    "topic": "Atomic Models",
+    "difficulty": 1,
+    "stem": "Electrons do not fall into the nucleus despite its attraction because they,",
+    "options": [
+     "are positively charged",
+     "have no mass",
+     "revolve very fast around the nucleus",
+     "are inside the nucleus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q014",
+    "kind": "mcq",
+    "topic": "Energy Levels (Shells)",
+    "difficulty": 1,
+    "stem": "The shells in which electrons revolve are also known as,",
+    "options": [
+     "periods",
+     "energy levels",
+     "nuclei",
+     "groups"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q015",
+    "kind": "mcq",
+    "topic": "Energy Levels (Shells)",
+    "difficulty": 1,
+    "stem": "Starting from the one nearest the nucleus, the shells are lettered,",
+    "options": [
+     "A, B, C, D",
+     "X, Y, Z",
+     "1a, 2a, 3a",
+     "K, L, M, N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q016",
+    "kind": "mcq",
+    "topic": "Energy Levels (Shells)",
+    "difficulty": 1,
+    "stem": "The maximum number of electrons in the first energy level (K) is,",
+    "options": [
+     "2",
+     "32",
+     "18",
+     "8"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q017",
+    "kind": "mcq",
+    "topic": "Energy Levels (Shells)",
+    "difficulty": 1,
+    "stem": "The maximum number of electrons in the second energy level (L) is,",
+    "options": [
+     "32",
+     "18",
+     "8",
+     "2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q018",
+    "kind": "mcq",
+    "topic": "Energy Levels (Shells)",
+    "difficulty": 1,
+    "stem": "The maximum number of electrons in the third energy level (M) is,",
+    "options": [
+     "32",
+     "18",
+     "2",
+     "8"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q019",
+    "kind": "mcq",
+    "topic": "Energy Levels (Shells)",
+    "difficulty": 1,
+    "stem": "The maximum number of electrons in the fourth energy level (N) is,",
+    "options": [
+     "32",
+     "2",
+     "18",
+     "8"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q020",
+    "kind": "mcq",
+    "topic": "Energy Levels (Shells)",
+    "difficulty": 1,
+    "stem": "As we move away from the nucleus, the energy of the energy levels,",
+    "options": [
+     "stays the same",
+     "decreases",
+     "increases",
+     "becomes zero"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q021",
+    "kind": "mcq",
+    "topic": "Atomic Number & Mass Number",
+    "difficulty": 1,
+    "stem": "The atomic number of an element is the number of,",
+    "options": [
+     "protons in an atom",
+     "shells in an atom",
+     "electrons + neutrons",
+     "neutrons in an atom"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q022",
+    "kind": "mcq",
+    "topic": "Atomic Number & Mass Number",
+    "difficulty": 1,
+    "stem": "The atomic number is symbolised by,",
+    "options": [
+     "M",
+     "Z",
+     "A",
+     "N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q023",
+    "kind": "mcq",
+    "topic": "Atomic Number & Mass Number",
+    "difficulty": 1,
+    "stem": "An element whose atomic number is 6 is,",
+    "options": [
+     "oxygen",
+     "carbon",
+     "helium",
+     "nitrogen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q024",
+    "kind": "mcq",
+    "topic": "Atomic Number & Mass Number",
+    "difficulty": 1,
+    "stem": "In a neutral atom, the number of protons is equal to the number of,",
+    "options": [
+     "ions",
+     "electrons",
+     "neutrons",
+     "shells"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q025",
+    "kind": "mcq",
+    "topic": "Atomic Number & Mass Number",
+    "difficulty": 1,
+    "stem": "Charged atoms formed by losing or gaining electrons are called,",
+    "options": [
+     "radicals",
+     "molecules",
+     "isotopes",
+     "ions"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q026",
+    "kind": "mcq",
+    "topic": "Atomic Number & Mass Number",
+    "difficulty": 1,
+    "stem": "The mass number of an atom is the sum of the numbers of,",
+    "options": [
+     "electrons only",
+     "neutrons and electrons",
+     "protons and neutrons",
+     "protons and electrons"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q027",
+    "kind": "mcq",
+    "topic": "Atomic Number & Mass Number",
+    "difficulty": 1,
+    "stem": "The mass number is symbolised by,",
+    "options": [
+     "E",
+     "A",
+     "N",
+     "Z"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q028",
+    "kind": "mcq",
+    "topic": "Atomic Number & Mass Number",
+    "difficulty": 1,
+    "stem": "The mass of an electron is approximately what fraction of a proton's mass?",
+    "options": [
+     "1/18",
+     "1/184",
+     "equal",
+     "1/1840"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q029",
+    "kind": "mcq",
+    "topic": "Atomic Number & Mass Number",
+    "difficulty": 1,
+    "stem": "The number of neutrons in an atom is given by,",
+    "options": [
+     "mass number + atomic number",
+     "mass number − atomic number",
+     "atomic number − mass number",
+     "mass number × atomic number"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q030",
+    "kind": "mcq",
+    "topic": "Atomic Number & Mass Number",
+    "difficulty": 1,
+    "stem": "A sodium atom has 11 protons and 12 neutrons. Its mass number is,",
+    "options": [
+     "1",
+     "11",
+     "12",
+     "23"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q031",
+    "kind": "mcq",
+    "topic": "Atomic Number & Mass Number",
+    "difficulty": 1,
+    "stem": "In the standard notation of an element, the atomic number is written,",
+    "options": [
+     "at the bottom-right",
+     "at the top-left",
+     "at the top-right",
+     "at the bottom-left"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q032",
+    "kind": "mcq",
+    "topic": "Atomic Number & Mass Number",
+    "difficulty": 1,
+    "stem": "An atom has mass number 14 and atomic number 6. The number of electrons it contains is,",
+    "options": [
+     "6",
+     "20",
+     "8",
+     "14"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q033",
+    "kind": "mcq",
+    "topic": "Atomic Number & Mass Number",
+    "difficulty": 1,
+    "stem": "An atom with 19 protons, 19 electrons and 18 neutrons has a mass number of,",
+    "options": [
+     "1",
+     "19",
+     "37",
+     "18"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q034",
+    "kind": "mcq",
+    "topic": "Electronic Configuration",
+    "difficulty": 1,
+    "stem": "Representing how electrons are filled in the energy levels of an atom is called,",
+    "options": [
+     "electronic configuration",
+     "ionisation",
+     "the mass number",
+     "valency"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q035",
+    "kind": "mcq",
+    "topic": "Electronic Configuration",
+    "difficulty": 1,
+    "stem": "The electronic configuration of sodium (atomic number 11) is,",
+    "options": [
+     "8, 2, 1",
+     "2, 8, 1",
+     "2, 8, 8, 1",
+     "2, 9"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q036",
+    "kind": "mcq",
+    "topic": "Electronic Configuration",
+    "difficulty": 1,
+    "stem": "The electronic configuration of oxygen (atomic number 8) is,",
+    "options": [
+     "2, 6",
+     "8",
+     "2, 8",
+     "6, 2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q037",
+    "kind": "mcq",
+    "topic": "Electronic Configuration",
+    "difficulty": 1,
+    "stem": "When it is the last energy level bearing electrons, the maximum number of electrons it can hold is,",
+    "options": [
+     "18",
+     "2",
+     "32",
+     "8"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q038",
+    "kind": "mcq",
+    "topic": "Electronic Configuration",
+    "difficulty": 1,
+    "stem": "The electronic configuration of calcium (atomic number 20) is,",
+    "options": [
+     "2, 18",
+     "2, 8, 8, 2",
+     "2, 8, 10",
+     "2, 10, 8"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q039",
+    "kind": "mcq",
+    "topic": "Electronic Configuration",
+    "difficulty": 1,
+    "stem": "The electronic configuration of chlorine (atomic number 17) is,",
+    "options": [
+     "8, 7, 2",
+     "2, 7, 8",
+     "2, 8, 8",
+     "2, 8, 7"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q040",
+    "kind": "mcq",
+    "topic": "The Periodic Table",
+    "difficulty": 1,
+    "stem": "A periodic table for classifying elements was first introduced by,",
+    "options": [
+     "Rutherford",
+     "Niels Bohr",
+     "Pauling",
+     "Dmitri Mendeleev"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q041",
+    "kind": "mcq",
+    "topic": "The Periodic Table",
+    "difficulty": 1,
+    "stem": "The modern periodic table is based on the atomic number and the,",
+    "options": [
+     "electronic configuration",
+     "valency only",
+     "mass number",
+     "density"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q042",
+    "kind": "mcq",
+    "topic": "The Periodic Table",
+    "difficulty": 1,
+    "stem": "In the periodic table, the horizontal rows are called,",
+    "options": [
+     "periods",
+     "groups",
+     "shells",
+     "families"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q043",
+    "kind": "mcq",
+    "topic": "The Periodic Table",
+    "difficulty": 1,
+    "stem": "In the periodic table, the vertical columns are called,",
+    "options": [
+     "groups",
+     "rows",
+     "periods",
+     "blocks"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q044",
+    "kind": "mcq",
+    "topic": "The Periodic Table",
+    "difficulty": 1,
+    "stem": "The period to which an element belongs is decided by the number of,",
+    "options": [
+     "neutrons",
+     "protons only",
+     "energy levels carrying electrons",
+     "valence electrons"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q045",
+    "kind": "mcq",
+    "topic": "The Periodic Table",
+    "difficulty": 1,
+    "stem": "The group to which an element belongs is decided by the number of,",
+    "options": [
+     "energy levels",
+     "neutrons",
+     "protons",
+     "electrons in the outermost energy level"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q046",
+    "kind": "mcq",
+    "topic": "The Periodic Table",
+    "difficulty": 1,
+    "stem": "Electrons in the outermost energy level are called,",
+    "options": [
+     "bonding pairs",
+     "free electrons",
+     "valence electrons",
+     "core electrons"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q047",
+    "kind": "mcq",
+    "topic": "The Periodic Table",
+    "difficulty": 1,
+    "stem": "Magnesium has the electronic configuration 2, 8, 2. Its position is,",
+    "options": [
+     "Period 2, Group II",
+     "Period 3, Group II",
+     "Period 2, Group III",
+     "Period 3, Group VIII"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q048",
+    "kind": "mcq",
+    "topic": "The Periodic Table",
+    "difficulty": 1,
+    "stem": "Potassium has the electronic configuration 2, 8, 8, 1. Its position is,",
+    "options": [
+     "Period 4, Group I",
+     "Period 4, Group VIII",
+     "Period 3, Group I",
+     "Period 1, Group IV"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q049",
+    "kind": "mcq",
+    "topic": "The Periodic Table",
+    "difficulty": 1,
+    "stem": "Lithium and sodium have similar properties because they both have,",
+    "options": [
+     "one valence electron",
+     "full outer shells",
+     "two energy levels",
+     "the same mass number"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q050",
+    "kind": "mcq",
+    "topic": "The Periodic Table",
+    "difficulty": 1,
+    "stem": "An element with 8 electrons in its outer energy level belongs to,",
+    "options": [
+     "Group I",
+     "Group II",
+     "Group IV",
+     "Group VIII / 0"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q051",
+    "kind": "mcq",
+    "topic": "Isotopes",
+    "difficulty": 1,
+    "stem": "Atoms of the same element having different mass numbers are called,",
+    "options": [
+     "isotopes",
+     "ions",
+     "allotropes",
+     "radicals"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q052",
+    "kind": "mcq",
+    "topic": "Isotopes",
+    "difficulty": 1,
+    "stem": "Isotopes of an element have the same number of ____ but different numbers of ____.",
+    "options": [
+     "protons; electrons",
+     "protons; neutrons",
+     "electrons; protons",
+     "neutrons; protons"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q053",
+    "kind": "mcq",
+    "topic": "Isotopes",
+    "difficulty": 1,
+    "stem": "How many isotopes does hydrogen have?",
+    "options": [
+     "Four",
+     "One",
+     "Three",
+     "Two"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q054",
+    "kind": "mcq",
+    "topic": "Isotopes",
+    "difficulty": 1,
+    "stem": "The hydrogen isotope with one proton and no neutrons is,",
+    "options": [
+     "tritium",
+     "helium",
+     "protium",
+     "deuterium"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q055",
+    "kind": "mcq",
+    "topic": "Isotopes",
+    "difficulty": 1,
+    "stem": "The hydrogen isotope with 2 neutrons is called,",
+    "options": [
+     "tritium",
+     "protium",
+     "hydronium",
+     "deuterium"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q056",
+    "kind": "mcq",
+    "topic": "Isotopes",
+    "difficulty": 1,
+    "stem": "In 100 parts of chlorine gas, the percentages of Cl-35 and Cl-37 are approximately,",
+    "options": [
+     "75% and 25%",
+     "90% and 10%",
+     "25% and 75%",
+     "50% and 50%"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q057",
+    "kind": "mcq",
+    "topic": "Periodic Trends",
+    "difficulty": 1,
+    "stem": "The first ionisation energy is the minimum energy needed to remove an electron from,",
+    "options": [
+     "the nucleus",
+     "a negative ion",
+     "a solid atom",
+     "a gaseous atom to form a unipositive gaseous ion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q058",
+    "kind": "mcq",
+    "topic": "Periodic Trends",
+    "difficulty": 1,
+    "stem": "First ionisation energy values are usually given for,",
+    "options": [
+     "a kilogram of atoms",
+     "100 atoms",
+     "one mole (6.022 × 10^{23}) of atoms",
+     "a single atom"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q059",
+    "kind": "mcq",
+    "topic": "Periodic Trends",
+    "difficulty": 1,
+    "stem": "In a given period, which group of elements has the minimum first ionisation energy?",
+    "options": [
+     "Group IV",
+     "Group I",
+     "Group VIII",
+     "Group VII"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q060",
+    "kind": "mcq",
+    "topic": "Periodic Trends",
+    "difficulty": 1,
+    "stem": "In a given period, which group has the maximum first ionisation energy?",
+    "options": [
+     "Group I",
+     "Group III",
+     "Group II",
+     "Group VIII"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q061",
+    "kind": "mcq",
+    "topic": "Periodic Trends",
+    "difficulty": 1,
+    "stem": "Across a period from left to right, the first ionisation energy generally,",
+    "options": [
+     "becomes zero",
+     "stays constant",
+     "increases",
+     "decreases"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q062",
+    "kind": "mcq",
+    "topic": "Periodic Trends",
+    "difficulty": 1,
+    "stem": "Down a group, the first ionisation energy,",
+    "options": [
+     "decreases",
+     "doubles",
+     "stays constant",
+     "increases"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q063",
+    "kind": "mcq",
+    "topic": "Periodic Trends",
+    "difficulty": 1,
+    "stem": "Electronegativity is the ability of an atom to,",
+    "options": [
+     "gain neutrons",
+     "lose electrons easily",
+     "emit energy",
+     "attract the electrons of a bond towards itself"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q064",
+    "kind": "mcq",
+    "topic": "Periodic Trends",
+    "difficulty": 1,
+    "stem": "On the Pauling scale, the element with the highest electronegativity is,",
+    "options": [
+     "sodium",
+     "fluorine",
+     "chlorine",
+     "oxygen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q065",
+    "kind": "mcq",
+    "topic": "Periodic Trends",
+    "difficulty": 1,
+    "stem": "Across a period from left to right, electronegativity,",
+    "options": [
+     "decreases",
+     "increases",
+     "is zero",
+     "stays the same"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q066",
+    "kind": "mcq",
+    "topic": "Periodic Trends",
+    "difficulty": 1,
+    "stem": "Down a group, electronegativity,",
+    "options": [
+     "decreases",
+     "stays the same",
+     "increases",
+     "doubles"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q067",
+    "kind": "mcq",
+    "topic": "Periodic Trends",
+    "difficulty": 1,
+    "stem": "Electronegativity values are not assigned to which group of elements?",
+    "options": [
+     "the noble gases",
+     "metalloids",
+     "Group VII halogens",
+     "Group I metals"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q068",
+    "kind": "mcq",
+    "topic": "Metals",
+    "difficulty": 1,
+    "stem": "Metals generally form which type of ion?",
+    "options": [
+     "Positive ions (cations)",
+     "Neutral atoms",
+     "Negative ions (anions)",
+     "Polyatomic ions"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q069",
+    "kind": "mcq",
+    "topic": "Metals",
+    "difficulty": 1,
+    "stem": "The oxides formed by metals are generally,",
+    "options": [
+     "neutral",
+     "basic",
+     "amphoteric",
+     "acidic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q070",
+    "kind": "mcq",
+    "topic": "Metals",
+    "difficulty": 1,
+    "stem": "Which property is NOT a typical physical property of a metal?",
+    "options": [
+     "Metallic lustre",
+     "Good conductor of heat and electricity",
+     "Malleable and ductile",
+     "Brittle and dull"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q071",
+    "kind": "mcq",
+    "topic": "Metals",
+    "difficulty": 1,
+    "stem": "Which metal is a liquid at room temperature?",
+    "options": [
+     "Sodium",
+     "Iron",
+     "Mercury",
+     "Magnesium"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q072",
+    "kind": "mcq",
+    "topic": "Metals",
+    "difficulty": 1,
+    "stem": "'Malleable' means a metal can be,",
+    "options": [
+     "dissolved in water",
+     "burnt easily",
+     "drawn into wires",
+     "hammered into sheets"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q073",
+    "kind": "mcq",
+    "topic": "Metals",
+    "difficulty": 1,
+    "stem": "Sodium metal is stored in,",
+    "options": [
+     "paraffin oil (kerosene)",
+     "water",
+     "dilute acid",
+     "open air"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q074",
+    "kind": "mcq",
+    "topic": "Metals",
+    "difficulty": 1,
+    "stem": "Sodium floats on water because,",
+    "options": [
+     "it is a gas",
+     "it does not react",
+     "its density (0.97 g cm^{-3}) is less than that of water",
+     "it is hollow"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q075",
+    "kind": "mcq",
+    "topic": "Metals",
+    "difficulty": 1,
+    "stem": "Sodium reacts vigorously with cold water to form,",
+    "options": [
+     "sodium chloride and oxygen",
+     "sodium oxide and water",
+     "sodium hydroxide and hydrogen gas",
+     "only hydrogen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q076",
+    "kind": "mcq",
+    "topic": "Metals",
+    "difficulty": 1,
+    "stem": "Magnesium burns in air with a bright white flame to form,",
+    "options": [
+     "magnesium chloride",
+     "magnesium nitride",
+     "magnesium oxide (white)",
+     "magnesium hydroxide"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q077",
+    "kind": "mcq",
+    "topic": "Metals",
+    "difficulty": 1,
+    "stem": "The alloy of magnesium and aluminium used in the aircraft industry is,",
+    "options": [
+     "brass",
+     "magnelium",
+     "bronze",
+     "steel"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q078",
+    "kind": "mcq",
+    "topic": "Non-metals & Metalloids",
+    "difficulty": 1,
+    "stem": "Non-metals generally form which type of ion?",
+    "options": [
+     "no ions",
+     "anions (negative ions)",
+     "neutral atoms",
+     "cations"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q079",
+    "kind": "mcq",
+    "topic": "Non-metals & Metalloids",
+    "difficulty": 1,
+    "stem": "The oxides formed by non-metals are generally,",
+    "options": [
+     "acidic",
+     "metallic",
+     "basic",
+     "neutral"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q080",
+    "kind": "mcq",
+    "topic": "Non-metals & Metalloids",
+    "difficulty": 1,
+    "stem": "Which non-metal is a good conductor of electricity?",
+    "options": [
+     "Sulphur",
+     "Graphite",
+     "Iodine",
+     "Phosphorus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q081",
+    "kind": "mcq",
+    "topic": "Non-metals & Metalloids",
+    "difficulty": 1,
+    "stem": "Which non-metal is a liquid at room temperature?",
+    "options": [
+     "Iodine",
+     "Sulphur",
+     "Chlorine",
+     "Bromine"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q082",
+    "kind": "mcq",
+    "topic": "Non-metals & Metalloids",
+    "difficulty": 1,
+    "stem": "Nitrogen makes up about what percentage (by volume) of the atmosphere?",
+    "options": [
+     "78.1%",
+     "21%",
+     "50%",
+     "0.03%"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q083",
+    "kind": "mcq",
+    "topic": "Non-metals & Metalloids",
+    "difficulty": 1,
+    "stem": "Sulphur burns in air with a ____ flame to form sulphur dioxide.",
+    "options": [
+     "white",
+     "red",
+     "blue",
+     "green"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q084",
+    "kind": "mcq",
+    "topic": "Non-metals & Metalloids",
+    "difficulty": 1,
+    "stem": "Different physical forms of the same element (e.g. diamond and graphite) are called,",
+    "options": [
+     "radicals",
+     "ions",
+     "allotropes",
+     "isotopes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q085",
+    "kind": "mcq",
+    "topic": "Non-metals & Metalloids",
+    "difficulty": 1,
+    "stem": "Which allotrope of carbon is the hardest and has the highest density?",
+    "options": [
+     "Graphite",
+     "Diamond",
+     "Charcoal",
+     "Coal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q086",
+    "kind": "mcq",
+    "topic": "Non-metals & Metalloids",
+    "difficulty": 1,
+    "stem": "Which allotrope of carbon is used as a lubricant and in pencils?",
+    "options": [
+     "Graphite",
+     "Diamond",
+     "Charcoal",
+     "Coal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q087",
+    "kind": "mcq",
+    "topic": "Non-metals & Metalloids",
+    "difficulty": 1,
+    "stem": "Elements with properties between metals and non-metals are called,",
+    "options": [
+     "metalloids",
+     "alloys",
+     "noble gases",
+     "radicals"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q088",
+    "kind": "mcq",
+    "topic": "Non-metals & Metalloids",
+    "difficulty": 1,
+    "stem": "After oxygen, the most abundant element in the Earth's crust is,",
+    "options": [
+     "carbon",
+     "iron",
+     "aluminium",
+     "silicon"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q089",
+    "kind": "mcq",
+    "topic": "Non-metals & Metalloids",
+    "difficulty": 1,
+    "stem": "Silicon is widely used in making,",
+    "options": [
+     "fertilizers",
+     "matches",
+     "medicines",
+     "transistors, solar cells and computer equipment"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q090",
+    "kind": "mcq",
+    "topic": "Oxides & Periodic Patterns",
+    "difficulty": 1,
+    "stem": "An oxide is a compound of an element with,",
+    "options": [
+     "chlorine",
+     "oxygen",
+     "nitrogen",
+     "hydrogen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q091",
+    "kind": "mcq",
+    "topic": "Oxides & Periodic Patterns",
+    "difficulty": 1,
+    "stem": "Across Period 3 from left to right, the oxides change from,",
+    "options": [
+     "basic to acidic",
+     "neutral to basic",
+     "acidic to neutral",
+     "acidic to basic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q092",
+    "kind": "mcq",
+    "topic": "Oxides & Periodic Patterns",
+    "difficulty": 1,
+    "stem": "An oxide that shows both acidic and basic properties (e.g. Al2O3) is called,",
+    "options": [
+     "a basic oxide",
+     "an acidic oxide",
+     "an amphoteric oxide",
+     "a neutral oxide"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q093",
+    "kind": "mcq",
+    "topic": "Oxides & Periodic Patterns",
+    "difficulty": 1,
+    "stem": "Across a period, as acidity of the oxides increases, their basicity,",
+    "options": [
+     "stays the same",
+     "becomes amphoteric",
+     "increases",
+     "decreases"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q094",
+    "kind": "mcq",
+    "topic": "Valency & Chemical Formulae",
+    "difficulty": 1,
+    "stem": "The combining ability of an atom, measured relative to hydrogen, is its,",
+    "options": [
+     "electronegativity",
+     "valency",
+     "atomic number",
+     "mass number"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q095",
+    "kind": "mcq",
+    "topic": "Valency & Chemical Formulae",
+    "difficulty": 1,
+    "stem": "The valency of hydrogen is,",
+    "options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q096",
+    "kind": "mcq",
+    "topic": "Valency & Chemical Formulae",
+    "difficulty": 1,
+    "stem": "The valency of oxygen is,",
+    "options": [
+     "4",
+     "2",
+     "1",
+     "3"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q097",
+    "kind": "mcq",
+    "topic": "Valency & Chemical Formulae",
+    "difficulty": 1,
+    "stem": "The valency of carbon is,",
+    "options": [
+     "2",
+     "4",
+     "1",
+     "3"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q098",
+    "kind": "mcq",
+    "topic": "Valency & Chemical Formulae",
+    "difficulty": 1,
+    "stem": "In a chemical formula, a subscript number after a symbol shows the number of,",
+    "options": [
+     "charges",
+     "molecules",
+     "atoms of that element",
+     "electrons"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q099",
+    "kind": "mcq",
+    "topic": "Valency & Chemical Formulae",
+    "difficulty": 1,
+    "stem": "The chemical formula of water (2 hydrogen + 1 oxygen) is,",
+    "options": [
+     "HO2",
+     "H2O",
+     "H2O2",
+     "OH2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q100",
+    "kind": "mcq",
+    "topic": "Valency & Chemical Formulae",
+    "difficulty": 1,
+    "stem": "Sodium chloride is written as NaCl because the Na+ and Cl- ions are present in the ratio,",
+    "options": [
+     "1:2",
+     "1:1",
+     "3:1",
+     "2:1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q101",
+    "kind": "mcq",
+    "topic": "Valency & Chemical Formulae",
+    "difficulty": 1,
+    "stem": "The correct formula of calcium chloride (Ca valency 2, Cl valency 1) is,",
+    "options": [
+     "Ca2Cl",
+     "CaCl2",
+     "CaCl",
+     "Ca2Cl3"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q102",
+    "kind": "mcq",
+    "topic": "Valency & Chemical Formulae",
+    "difficulty": 1,
+    "stem": "The correct formula of magnesium nitride (Mg valency 2, N valency 3) is,",
+    "options": [
+     "MgN",
+     "Mg2N3",
+     "MgN2",
+     "Mg3N2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q103",
+    "kind": "mcq",
+    "topic": "Valency & Chemical Formulae",
+    "difficulty": 1,
+    "stem": "A polyatomic ion (radical) is an orderly arranged group of atoms carrying a,",
+    "options": [
+     "valency of zero",
+     "charge",
+     "neutron",
+     "mass"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q104",
+    "kind": "mcq",
+    "topic": "Valency & Chemical Formulae",
+    "difficulty": 1,
+    "stem": "The chemical formula of the ammonium ion is,",
+    "options": [
+     "NH3",
+     "NO3-",
+     "OH-",
+     "NH4+"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q105",
+    "kind": "mcq",
+    "topic": "Valency & Chemical Formulae",
+    "difficulty": 1,
+    "stem": "The valency of the sulphate ion (SO4) is,",
+    "options": [
+     "4",
+     "3",
+     "2",
+     "1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q106",
+    "kind": "mcq",
+    "topic": "Valency & Chemical Formulae",
+    "difficulty": 1,
+    "stem": "The correct formula of ammonium phosphate (NH4 valency 1, PO4 valency 3) is,",
+    "options": [
+     "NH4PO4",
+     "(NH4)3PO4",
+     "(NH4)2PO4",
+     "NH4(PO4)3"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q107",
+    "kind": "mcq",
+    "topic": "Valency & Chemical Formulae",
+    "difficulty": 1,
+    "stem": "When more than one radical appears in a formula, the radical is written,",
+    "options": [
+     "within parentheses (brackets)",
+     "in capitals only",
+     "at the front",
+     "without brackets"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q108",
+    "kind": "mcq",
+    "topic": "Chapter Exercises",
+    "difficulty": 1,
+    "stem": "An atom of aluminium has atomic number 13 and mass number 27. Its number of neutrons is,",
+    "options": [
+     "40",
+     "27",
+     "13",
+     "14"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q109",
+    "kind": "mcq",
+    "topic": "Chapter Exercises",
+    "difficulty": 1,
+    "stem": "The chemical formula of aluminium oxide is,",
+    "options": [
+     "Al2O3",
+     "AlO",
+     "Al3O2",
+     "AlO3"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q110",
+    "kind": "mcq",
+    "topic": "Chapter Exercises",
+    "difficulty": 1,
+    "stem": "The chemical formula of calcium hydroxide is,",
+    "options": [
+     "CaOH",
+     "CaH2O",
+     "Ca(OH)2",
+     "Ca2OH"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.Q111",
+    "kind": "mcq",
+    "topic": "Chapter Exercises",
+    "difficulty": 1,
+    "stem": "The chemical formula of potassium carbonate is,",
+    "options": [
+     "K2CO3",
+     "KC2O3",
+     "K(CO3)2",
+     "KCO3"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W001",
+    "kind": "one_word",
+    "topic": "Atomic Structure",
+    "difficulty": 1,
+    "stem": "Anything that occupies space and has mass.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W002",
+    "kind": "one_word",
+    "topic": "Atomic Structure",
+    "difficulty": 1,
+    "stem": "The building units of matter.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W003",
+    "kind": "one_word",
+    "topic": "Atomic Structure",
+    "difficulty": 1,
+    "stem": "Charge of a proton / electron / neutron.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W004",
+    "kind": "one_word",
+    "topic": "Atomic Structure",
+    "difficulty": 1,
+    "stem": "Scientist who proposed the nuclear model (1911).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W005",
+    "kind": "one_word",
+    "topic": "Atomic Structure",
+    "difficulty": 1,
+    "stem": "Scientist who said electrons move in definite shells.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W006",
+    "kind": "one_word",
+    "topic": "Atomic Structure",
+    "difficulty": 1,
+    "stem": "The small, dense, positively charged centre of an atom.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W007",
+    "kind": "one_word",
+    "topic": "Atomic Structure",
+    "difficulty": 1,
+    "stem": "Two particles found in the nucleus.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W008",
+    "kind": "one_word",
+    "topic": "Atomic Structure",
+    "difficulty": 1,
+    "stem": "Another name for the electron shells.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W009",
+    "kind": "one_word",
+    "topic": "Atomic Structure",
+    "difficulty": 1,
+    "stem": "Names of the first four shells.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W010",
+    "kind": "one_word",
+    "topic": "Atomic Structure",
+    "difficulty": 1,
+    "stem": "Maximum electrons in the K, L, M, N levels.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W011",
+    "kind": "one_word",
+    "topic": "Numbers & Configuration",
+    "difficulty": 1,
+    "stem": "Number of protons in an atom.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W012",
+    "kind": "one_word",
+    "topic": "Numbers & Configuration",
+    "difficulty": 1,
+    "stem": "Sum of protons and neutrons.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W013",
+    "kind": "one_word",
+    "topic": "Numbers & Configuration",
+    "difficulty": 1,
+    "stem": "Formula for number of neutrons.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W014",
+    "kind": "one_word",
+    "topic": "Numbers & Configuration",
+    "difficulty": 1,
+    "stem": "A charged atom (lost or gained electrons).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W015",
+    "kind": "one_word",
+    "topic": "Numbers & Configuration",
+    "difficulty": 1,
+    "stem": "Electronic configuration of sodium (Z = 11).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W016",
+    "kind": "one_word",
+    "topic": "Numbers & Configuration",
+    "difficulty": 1,
+    "stem": "Maximum electrons in the last (outer) occupied shell.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W017",
+    "kind": "one_word",
+    "topic": "Periodic Table",
+    "difficulty": 1,
+    "stem": "Scientist who first introduced the periodic table.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W018",
+    "kind": "one_word",
+    "topic": "Periodic Table",
+    "difficulty": 1,
+    "stem": "Horizontal rows of the periodic table.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W019",
+    "kind": "one_word",
+    "topic": "Periodic Table",
+    "difficulty": 1,
+    "stem": "Vertical columns of the periodic table.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W020",
+    "kind": "one_word",
+    "topic": "Periodic Table",
+    "difficulty": 1,
+    "stem": "What decides the period of an element.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W021",
+    "kind": "one_word",
+    "topic": "Periodic Table",
+    "difficulty": 1,
+    "stem": "What decides the group of an element.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W022",
+    "kind": "one_word",
+    "topic": "Periodic Table",
+    "difficulty": 1,
+    "stem": "Electrons in the outermost shell.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W023",
+    "kind": "one_word",
+    "topic": "Periodic Table",
+    "difficulty": 1,
+    "stem": "Period and group of magnesium (2, 8, 2).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W024",
+    "kind": "one_word",
+    "topic": "Isotopes & Trends",
+    "difficulty": 1,
+    "stem": "Atoms of the same element with different mass numbers.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W025",
+    "kind": "one_word",
+    "topic": "Isotopes & Trends",
+    "difficulty": 1,
+    "stem": "The three isotopes of hydrogen.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W026",
+    "kind": "one_word",
+    "topic": "Isotopes & Trends",
+    "difficulty": 1,
+    "stem": "Percentage abundance of Cl-35 and Cl-37.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W027",
+    "kind": "one_word",
+    "topic": "Isotopes & Trends",
+    "difficulty": 1,
+    "stem": "Minimum energy to remove an electron from a gaseous atom.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W028",
+    "kind": "one_word",
+    "topic": "Isotopes & Trends",
+    "difficulty": 1,
+    "stem": "Ability of an atom to attract bonding electrons.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W029",
+    "kind": "one_word",
+    "topic": "Isotopes & Trends",
+    "difficulty": 1,
+    "stem": "Element of highest electronegativity (Pauling scale).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W030",
+    "kind": "one_word",
+    "topic": "Isotopes & Trends",
+    "difficulty": 1,
+    "stem": "Across a period, electronegativity ____ ; down a group it ____.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W031",
+    "kind": "one_word",
+    "topic": "Metals / Non-metals / Formulae",
+    "difficulty": 1,
+    "stem": "Type of ion metals form.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W032",
+    "kind": "one_word",
+    "topic": "Metals / Non-metals / Formulae",
+    "difficulty": 1,
+    "stem": "Type of oxide metals form.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W033",
+    "kind": "one_word",
+    "topic": "Metals / Non-metals / Formulae",
+    "difficulty": 1,
+    "stem": "Liquid: Metal / Non-metal examples.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W034",
+    "kind": "one_word",
+    "topic": "Metals / Non-metals / Formulae",
+    "difficulty": 1,
+    "stem": "Liquid stored under kerosene; floats on water.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W035",
+    "kind": "one_word",
+    "topic": "Metals / Non-metals / Formulae",
+    "difficulty": 1,
+    "stem": "Different physical forms of the same element.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W036",
+    "kind": "one_word",
+    "topic": "Metals / Non-metals / Formulae",
+    "difficulty": 1,
+    "stem": "Hardest allotrope of carbon.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W037",
+    "kind": "one_word",
+    "topic": "Metals / Non-metals / Formulae",
+    "difficulty": 1,
+    "stem": "Elements between metals and non-metals.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W038",
+    "kind": "one_word",
+    "topic": "Metals / Non-metals / Formulae",
+    "difficulty": 1,
+    "stem": "Oxide that is both acidic and basic.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W039",
+    "kind": "one_word",
+    "topic": "Metals / Non-metals / Formulae",
+    "difficulty": 1,
+    "stem": "Combining ability of an atom relative to hydrogen.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W040",
+    "kind": "one_word",
+    "topic": "Metals / Non-metals / Formulae",
+    "difficulty": 1,
+    "stem": "Valency of oxygen / carbon.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W041",
+    "kind": "one_word",
+    "topic": "Metals / Non-metals / Formulae",
+    "difficulty": 1,
+    "stem": "Formula of water / ammonia / methane.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W042",
+    "kind": "one_word",
+    "topic": "Metals / Non-metals / Formulae",
+    "difficulty": 1,
+    "stem": "Formula of the sulphate / nitrate / carbonate ion.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.W043",
+    "kind": "one_word",
+    "topic": "Metals / Non-metals / Formulae",
+    "difficulty": 1,
+    "stem": "Formula of calcium chloride / magnesium nitride.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.S001",
+    "kind": "structured",
+    "topic": "Activity 1 — Sodium metal",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "How is sodium metal stored in the laboratory, and why?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.S002",
+    "kind": "structured",
+    "topic": "Activity 1 — Sodium metal",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "What happens to the shiny surface of freshly cut sodium after a few minutes in air?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.S003",
+    "kind": "structured",
+    "topic": "Activity 1 — Sodium metal",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "Why can sodium be cut easily with a knife?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.S004",
+    "kind": "structured",
+    "topic": "Assignments",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "What does Assignment 3.1 ask you to make?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.S005",
+    "kind": "structured",
+    "topic": "Assignments",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "What graph does Assignment 3.2 ask you to draw?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.S006",
+    "kind": "structured",
+    "topic": "Assignments",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "What does Assignment 3.3 ask you to study and report on?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.S007",
+    "kind": "structured",
+    "topic": "Assignments",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "What does Assignment 3.4 ask you to make and present about an element?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.S008",
+    "kind": "structured",
+    "topic": "From the chapter exercises",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "An atom has 19 protons, 19 electrons and 18 neutrons. State its mass number.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.S009",
+    "kind": "structured",
+    "topic": "From the chapter exercises",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "Aluminium has atomic number 13 and mass number 27. How many neutrons are in its atom?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.S010",
+    "kind": "structured",
+    "topic": "From the chapter exercises",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "Write the chemical formula of lithium fluoride.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.S011",
+    "kind": "structured",
+    "topic": "From the chapter exercises",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "Write the chemical formula of calcium phosphate.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.S012",
+    "kind": "structured",
+    "topic": "From the chapter exercises",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "Write the chemical formula of ammonium dichromate.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.S013",
+    "kind": "structured",
+    "topic": "From the chapter exercises",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "Write the chemical formula of potassium permanganate.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.S014",
+    "kind": "structured",
+    "topic": "From the chapter exercises",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "What valencies are shown by sulphur and by chlorine?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.D01.01",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Pure substances are divided into which two categories?",
+    "options": null,
+    "image": "images/SCI/G10/ch03/a_matter.png",
+    "image_caption": "Classification of matter by chemical composition"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.D01.02",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Give one example each of a homogeneous and a heterogeneous mixture from the chart.",
+    "options": null,
+    "image": "images/SCI/G10/ch03/a_matter.png",
+    "image_caption": "Classification of matter by chemical composition"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.D01.03",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Into which two main groups is all matter first divided?",
+    "options": null,
+    "image": "images/SCI/G10/ch03/a_matter.png",
+    "image_caption": "Classification of matter by chemical composition"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.D02.01",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Write the electronic configuration shown.",
+    "options": null,
+    "image": "images/SCI/G10/ch03/a_bohr_na.png",
+    "image_caption": "Atomic model of sodium"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.D02.02",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "How many protons and neutrons are in the nucleus?",
+    "options": null,
+    "image": "images/SCI/G10/ch03/a_bohr_na.png",
+    "image_caption": "Atomic model of sodium"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.D02.03",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "How many occupied energy levels (shells) does this atom have, and so which period is it in?",
+    "options": null,
+    "image": "images/SCI/G10/ch03/a_bohr_na.png",
+    "image_caption": "Atomic model of sodium"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.D02.04",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "How many valence electrons does it have, and so which group is it in?",
+    "options": null,
+    "image": "images/SCI/G10/ch03/a_bohr_na.png",
+    "image_caption": "Atomic model of sodium"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.D03.01",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "What does the top-left number (23) represent?",
+    "options": null,
+    "image": "images/SCI/G10/ch03/a_az.png",
+    "image_caption": "Standard notation of an element"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.D03.02",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "What does the bottom-left number (11) represent?",
+    "options": null,
+    "image": "images/SCI/G10/ch03/a_az.png",
+    "image_caption": "Standard notation of an element"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.D03.03",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Calculate the number of neutrons.",
+    "options": null,
+    "image": "images/SCI/G10/ch03/a_az.png",
+    "image_caption": "Standard notation of an element"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.D04.01",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Name the three isotopes shown.",
+    "options": null,
+    "image": "images/SCI/G10/ch03/a_isotopes.png",
+    "image_caption": "The three isotopes of hydrogen"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.D04.02",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "What is the same in all three, and what is different?",
+    "options": null,
+    "image": "images/SCI/G10/ch03/a_isotopes.png",
+    "image_caption": "The three isotopes of hydrogen"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C03.D04.03",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Give the mass numbers of protium, deuterium and tritium.",
+    "options": null,
+    "image": "images/SCI/G10/ch03/a_isotopes.png",
+    "image_caption": "The three isotopes of hydrogen"
+   }
+  ],
+  "notes": {
+   "intro": "Matter is made of **atoms**. An atom has a tiny positive **nucleus** (protons + neutrons) with **electrons** in shells around it. The **periodic table** arranges elements by atomic number and electronic configuration.",
+   "sections": [
+    {
+     "heading": "1. Sub-atomic Particles",
+     "points": [
+      "**Proton** +1 charge (in nucleus); **Neutron** 0 charge (in nucleus); **Electron** −1 charge (in shells).",
+      "Electron mass ≈ [[1/1840 of a proton]] — so almost all the atom's mass is in the nucleus.",
+      "In a neutral atom: **number of protons = number of electrons**."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch03/a_bohr_na.png",
+       "caption": "Sodium atom: nucleus + shells (2, 8, 1)"
+      }
+     ]
+    },
+    {
+     "heading": "2. Atomic Number & Mass Number",
+     "points": [
+      "**Atomic number (Z)** = number of protons (unique to each element).",
+      "**Mass number (A)** = protons + neutrons.",
+      "**Number of neutrons = A − Z**.",
+      "Notation: A on top-left, Z on bottom-left of the symbol."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch03/a_az.png",
+       "caption": "Standard A/Z notation of sodium"
+      }
+     ]
+    },
+    {
+     "heading": "3. Energy Levels & Configuration",
+     "points": [
+      "Shells (energy levels): **K, L, M, N** hold a maximum of **[[2, 8, 18, 32]]** electrons.",
+      "The last (outer) occupied shell holds a **maximum of 8**.",
+      "**Electronic configuration** = how electrons fill the shells, e.g. Na = **2, 8, 1**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "4. The Periodic Table",
+     "points": [
+      "First proposed by **Mendeleev**; modern table is based on **atomic number + configuration**.",
+      "**Periods** = horizontal rows = **number of shells** with electrons.",
+      "**Groups** = vertical columns = **number of valence (outer) electrons**.",
+      "Find position: Mg (2,8,2) → [[Period 3, Group II]]; K (2,8,8,1) → [[Period 4, Group I]]."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "5. Isotopes",
+     "points": [
+      "**Isotopes** = atoms of the same element with **different mass numbers** (same protons, different neutrons).",
+      "Hydrogen: **protium (0n), deuterium (1n), tritium (2n)**.",
+      "Chlorine: **Cl-35 (75%)** and **Cl-37 (25%)** — percentage abundance."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch03/a_isotopes.png",
+       "caption": "Isotopes of hydrogen: same protons, different neutrons"
+      }
+     ]
+    },
+    {
+     "heading": "6. Periodic Trends",
+     "points": [
+      "**First ionisation energy** = energy to remove 1 electron from a gaseous atom (per mole).",
+      "Across a period → ionisation energy & electronegativity **[[increase]]**.",
+      "Down a group → ionisation energy & electronegativity **[[decrease]]**.",
+      "**Fluorine** has the highest electronegativity (Pauling scale); noble gases are not assigned."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "7. Metals, Non-metals, Metalloids",
+     "points": [
+      "**Metals**: lustrous, sonorous, malleable & ductile, good conductors; form **positive ions** & **basic oxides**.",
+      "**Non-metals**: dull, brittle, poor conductors (except graphite); form **negative ions** & **acidic oxides**.",
+      "**Metalloids** (Si, B): properties in between.",
+      "Sodium stored in **kerosene**, floats on water; Magnesium burns with a **white flame**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "8. Oxides Across a Period",
+     "points": [
+      "Left → right across Period 3: oxides go **basic → amphoteric → acidic**.",
+      "Na2O strongly basic … Al2O3 **amphoteric** … Cl2O7 very strongly acidic.",
+      "So across a period: **basicity decreases, acidity increases**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "9. Valency & Chemical Formulae",
+     "points": [
+      "**Valency** = combining power of an atom (relative to hydrogen) = number of valence electrons lost/gained/shared.",
+      "Valencies: H 1, O 2, N 3, C 4, Na 1, Mg 2, Al 3, Ca 2.",
+      "Write a formula by **crossing over the valencies**: Ca(2) + Cl(1) → **CaCl2**; Mg(2) + N(3) → **Mg3N2**.",
+      "**Radicals** (polyatomic ions): NH4+ , NO3- , OH- , CO3 2- , SO4 2- , PO4 3- — bracket them if more than one, e.g. **(NH4)3PO4**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "Matter at a Glance",
+     "points": [
+      "Matter = **pure substances** (elements, compounds) + **mixtures** (homogeneous, heterogeneous)."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch03/a_matter.png",
+       "caption": "Classification of matter"
+      }
+     ]
+    }
+   ]
+  },
+  "activities": [
+   {
+    "title": "Activity 1 — Observing Sodium Metal",
+    "aim": "To observe the physical properties and reactivity of sodium metal. (Do this only under your teacher's directions.)",
+    "materials": [
+     "a piece of sodium metal (stored under paraffin oil / kerosene)",
+     "forceps",
+     "a knife",
+     "a dry surface"
+    ],
+    "steps": [
+     "Observe and note how the sodium is stored in the laboratory.",
+     "Using forceps, take out a small piece of sodium and place it on a dry surface.",
+     "Cut the piece with a knife and observe the freshly cut surface.",
+     "Leave it in the air for about five minutes and note the change."
+    ],
+    "observation": "Sodium is soft and easily cut; the freshly cut surface is silvery and shiny, but it tarnishes (loses its lustre) after a few minutes in air.",
+    "conclusion": "Sodium is a soft, very reactive metal; it reacts quickly with oxygen in the air, so it is stored under paraffin oil / kerosene.",
+    "setup_image": "images/SCI/G10/ch03/setup_observe.png"
+   }
+  ],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G10.C03.Q001": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q002": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q003": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q004": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q005": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q006": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q007": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q008": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q009": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q010": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q011": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q012": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q013": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q014": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q015": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q016": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q017": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q018": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q019": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q020": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q021": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q022": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q023": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q024": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q025": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q026": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q027": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q028": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q029": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q030": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q031": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q032": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q033": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q034": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q035": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q036": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q037": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q038": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q039": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q040": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q041": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q042": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q043": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q044": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q045": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q046": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q047": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q048": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q049": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q050": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q051": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q052": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q053": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q054": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q055": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q056": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q057": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q058": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q059": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q060": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q061": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q062": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q063": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q064": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q065": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q066": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q067": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q068": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q069": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q070": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q071": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q072": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q073": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q074": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q075": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q076": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q077": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q078": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q079": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q080": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q081": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q082": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q083": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q084": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q085": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q086": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q087": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q088": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q089": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q090": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q091": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q092": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q093": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q094": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q095": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q096": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q097": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q098": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q099": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q100": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q101": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q102": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q103": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q104": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q105": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q106": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q107": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q108": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q109": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q110": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.Q111": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C03.W001": {
+   "correct_text": "Matter"
+  },
+  "SL_OL.SCI.G10.C03.W002": {
+   "correct_text": "Atoms"
+  },
+  "SL_OL.SCI.G10.C03.W003": {
+   "correct_text": "Positive / Negative / No charge"
+  },
+  "SL_OL.SCI.G10.C03.W004": {
+   "correct_text": "Ernest Rutherford"
+  },
+  "SL_OL.SCI.G10.C03.W005": {
+   "correct_text": "Niels Bohr"
+  },
+  "SL_OL.SCI.G10.C03.W006": {
+   "correct_text": "Nucleus"
+  },
+  "SL_OL.SCI.G10.C03.W007": {
+   "correct_text": "Protons and neutrons"
+  },
+  "SL_OL.SCI.G10.C03.W008": {
+   "correct_text": "Energy levels"
+  },
+  "SL_OL.SCI.G10.C03.W009": {
+   "correct_text": "K, L, M, N"
+  },
+  "SL_OL.SCI.G10.C03.W010": {
+   "correct_text": "2, 8, 18, 32"
+  },
+  "SL_OL.SCI.G10.C03.W011": {
+   "correct_text": "Atomic number (Z)"
+  },
+  "SL_OL.SCI.G10.C03.W012": {
+   "correct_text": "Mass number (A)"
+  },
+  "SL_OL.SCI.G10.C03.W013": {
+   "correct_text": "Mass number − Atomic number (A − Z)"
+  },
+  "SL_OL.SCI.G10.C03.W014": {
+   "correct_text": "Ion"
+  },
+  "SL_OL.SCI.G10.C03.W015": {
+   "correct_text": "2, 8, 1"
+  },
+  "SL_OL.SCI.G10.C03.W016": {
+   "correct_text": "8"
+  },
+  "SL_OL.SCI.G10.C03.W017": {
+   "correct_text": "Dmitri Mendeleev"
+  },
+  "SL_OL.SCI.G10.C03.W018": {
+   "correct_text": "Periods"
+  },
+  "SL_OL.SCI.G10.C03.W019": {
+   "correct_text": "Groups"
+  },
+  "SL_OL.SCI.G10.C03.W020": {
+   "correct_text": "Number of energy levels carrying electrons"
+  },
+  "SL_OL.SCI.G10.C03.W021": {
+   "correct_text": "Number of valence (outer) electrons"
+  },
+  "SL_OL.SCI.G10.C03.W022": {
+   "correct_text": "Valence electrons"
+  },
+  "SL_OL.SCI.G10.C03.W023": {
+   "correct_text": "Period 3, Group II"
+  },
+  "SL_OL.SCI.G10.C03.W024": {
+   "correct_text": "Isotopes"
+  },
+  "SL_OL.SCI.G10.C03.W025": {
+   "correct_text": "Protium, Deuterium, Tritium"
+  },
+  "SL_OL.SCI.G10.C03.W026": {
+   "correct_text": "75% and 25%"
+  },
+  "SL_OL.SCI.G10.C03.W027": {
+   "correct_text": "First ionisation energy"
+  },
+  "SL_OL.SCI.G10.C03.W028": {
+   "correct_text": "Electronegativity"
+  },
+  "SL_OL.SCI.G10.C03.W029": {
+   "correct_text": "Fluorine"
+  },
+  "SL_OL.SCI.G10.C03.W030": {
+   "correct_text": "increases ; decreases"
+  },
+  "SL_OL.SCI.G10.C03.W031": {
+   "correct_text": "Positive ions (cations)"
+  },
+  "SL_OL.SCI.G10.C03.W032": {
+   "correct_text": "Basic oxides"
+  },
+  "SL_OL.SCI.G10.C03.W033": {
+   "correct_text": "Mercury (metal) / Bromine (non-metal)"
+  },
+  "SL_OL.SCI.G10.C03.W034": {
+   "correct_text": "Sodium"
+  },
+  "SL_OL.SCI.G10.C03.W035": {
+   "correct_text": "Allotropes"
+  },
+  "SL_OL.SCI.G10.C03.W036": {
+   "correct_text": "Diamond"
+  },
+  "SL_OL.SCI.G10.C03.W037": {
+   "correct_text": "Metalloids"
+  },
+  "SL_OL.SCI.G10.C03.W038": {
+   "correct_text": "Amphoteric oxide (e.g. Al2O3)"
+  },
+  "SL_OL.SCI.G10.C03.W039": {
+   "correct_text": "Valency"
+  },
+  "SL_OL.SCI.G10.C03.W040": {
+   "correct_text": "2 / 4"
+  },
+  "SL_OL.SCI.G10.C03.W041": {
+   "correct_text": "H2O / NH3 / CH4"
+  },
+  "SL_OL.SCI.G10.C03.W042": {
+   "correct_text": "SO4 2- / NO3 - / CO3 2-"
+  },
+  "SL_OL.SCI.G10.C03.W043": {
+   "correct_text": "CaCl2 / Mg3N2"
+  },
+  "SL_OL.SCI.G10.C03.S001": {
+   "correct_text": "Under paraffin oil / kerosene, so it does not come into contact with air (it is very reactive)."
+  },
+  "SL_OL.SCI.G10.C03.S002": {
+   "correct_text": "The silvery lustre gets tarnished (reacts with oxygen in the air)."
+  },
+  "SL_OL.SCI.G10.C03.S003": {
+   "correct_text": "It is a soft metal."
+  },
+  "SL_OL.SCI.G10.C03.S004": {
+   "correct_text": "Three-dimensional models of the atom."
+  },
+  "SL_OL.SCI.G10.C03.S005": {
+   "correct_text": "First ionisation energy against atomic number (for elements 1–20)."
+  },
+  "SL_OL.SCI.G10.C03.S006": {
+   "correct_text": "A long-form periodic table — study it and report information on the elements."
+  },
+  "SL_OL.SCI.G10.C03.S007": {
+   "correct_text": "A poster of information on a chosen metal, non-metal or metalloid, presented to the class."
+  },
+  "SL_OL.SCI.G10.C03.S008": {
+   "correct_text": "37 (19 + 18)"
+  },
+  "SL_OL.SCI.G10.C03.S009": {
+   "correct_text": "14 (27 − 13)"
+  },
+  "SL_OL.SCI.G10.C03.S010": {
+   "correct_text": "LiF"
+  },
+  "SL_OL.SCI.G10.C03.S011": {
+   "correct_text": "Ca3(PO4)2"
+  },
+  "SL_OL.SCI.G10.C03.S012": {
+   "correct_text": "(NH4)2Cr2O7"
+  },
+  "SL_OL.SCI.G10.C03.S013": {
+   "correct_text": "KMnO4"
+  },
+  "SL_OL.SCI.G10.C03.S014": {
+   "correct_text": "Sulphur: 6 and 2 ; Chlorine: 7 and 1"
+  },
+  "SL_OL.SCI.G10.C03.D01.01": {
+   "correct_text": "Elements and compounds"
+  },
+  "SL_OL.SCI.G10.C03.D01.02": {
+   "correct_text": "Homogeneous: salt solution; Heterogeneous: lime + water (or rice + sand)"
+  },
+  "SL_OL.SCI.G10.C03.D01.03": {
+   "correct_text": "Pure substances and mixtures"
+  },
+  "SL_OL.SCI.G10.C03.D02.01": {
+   "correct_text": "2, 8, 1"
+  },
+  "SL_OL.SCI.G10.C03.D02.02": {
+   "correct_text": "11 protons and 12 neutrons"
+  },
+  "SL_OL.SCI.G10.C03.D02.03": {
+   "correct_text": "3 shells → Period 3"
+  },
+  "SL_OL.SCI.G10.C03.D02.04": {
+   "correct_text": "1 valence electron → Group I"
+  },
+  "SL_OL.SCI.G10.C03.D03.01": {
+   "correct_text": "The mass number (A)"
+  },
+  "SL_OL.SCI.G10.C03.D03.02": {
+   "correct_text": "The atomic number (Z) = number of protons"
+  },
+  "SL_OL.SCI.G10.C03.D03.03": {
+   "correct_text": "A − Z = 23 − 11 = 12"
+  },
+  "SL_OL.SCI.G10.C03.D04.01": {
+   "correct_text": "Protium, Deuterium, Tritium"
+  },
+  "SL_OL.SCI.G10.C03.D04.02": {
+   "correct_text": "Same: number of protons (1); Different: number of neutrons (0, 1, 2)"
+  },
+  "SL_OL.SCI.G10.C03.D04.03": {
+   "correct_text": "1, 2 and 3"
+  }
+ }
+}
