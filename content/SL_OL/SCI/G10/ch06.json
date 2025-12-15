@@ -1,0 +1,2715 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G10.C06",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G10",
+  "part": "I",
+  "number": 6,
+  "title": "Structure and Functions of the Plant and Animal Cell",
+  "strands": "Biology",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 6.1–6.5: the cell theory, cell structure, animal vs plant cells, organelles and their functions, and cell growth & division (mitosis and meiosis).",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G10.C06.Q001",
+    "kind": "mcq",
+    "topic": "Discovery & Cell Theory",
+    "difficulty": 1,
+    "stem": "Who first observed cells (in a section of cork) in 1665?",
+    "options": [
+     "Schleiden",
+     "Virchow",
+     "Schwann",
+     "Robert Hooke"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q002",
+    "kind": "mcq",
+    "topic": "Discovery & Cell Theory",
+    "difficulty": 1,
+    "stem": "Robert Hooke named the chamber-like structures he saw in cork,",
+    "options": [
+     "organs",
+     "organelles",
+     "cells",
+     "tissues"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q003",
+    "kind": "mcq",
+    "topic": "Discovery & Cell Theory",
+    "difficulty": 1,
+    "stem": "The cell theory was introduced by,",
+    "options": [
+     "Mendel and Pauling",
+     "Schleiden, Schwann and Virchow",
+     "Hooke and Darwin",
+     "Newton and Bohr"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q004",
+    "kind": "mcq",
+    "topic": "Discovery & Cell Theory",
+    "difficulty": 1,
+    "stem": "Which statement is part of the cell theory?",
+    "options": [
+     "Only animals are made of cells",
+     "New cells are formed from pre-existing cells",
+     "Cells arise from non-living matter",
+     "Cells have no function"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q005",
+    "kind": "mcq",
+    "topic": "Discovery & Cell Theory",
+    "difficulty": 1,
+    "stem": "According to the cell theory, the structural and functional unit of life is the,",
+    "options": [
+     "tissue",
+     "cell",
+     "organelle",
+     "organ"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q006",
+    "kind": "mcq",
+    "topic": "Discovery & Cell Theory",
+    "difficulty": 1,
+    "stem": "According to the cell theory, all organisms are made up of,",
+    "options": [
+     "one or more cells",
+     "only many cells",
+     "no cells",
+     "only one cell"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q007",
+    "kind": "mcq",
+    "topic": "The Cell",
+    "difficulty": 1,
+    "stem": "The smallest structural unit of the living body is the,",
+    "options": [
+     "molecule",
+     "atom",
+     "cell",
+     "tissue"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q008",
+    "kind": "mcq",
+    "topic": "The Cell",
+    "difficulty": 1,
+    "stem": "Organisms made of a single cell are called,",
+    "options": [
+     "colonial",
+     "multicellular",
+     "acellular",
+     "unicellular"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q009",
+    "kind": "mcq",
+    "topic": "The Cell",
+    "difficulty": 1,
+    "stem": "Organisms made of many cells are called,",
+    "options": [
+     "non-cellular",
+     "unicellular",
+     "single-celled",
+     "multicellular"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q010",
+    "kind": "mcq",
+    "topic": "The Cell",
+    "difficulty": 1,
+    "stem": "In the human body, the transport of oxygen is carried out by,",
+    "options": [
+     "muscle cells",
+     "red blood cells",
+     "neurons",
+     "skin cells"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q011",
+    "kind": "mcq",
+    "topic": "The Cell",
+    "difficulty": 1,
+    "stem": "The transmission of impulses in the body is done by,",
+    "options": [
+     "white blood cells",
+     "bone cells",
+     "red blood cells",
+     "neurons"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q012",
+    "kind": "mcq",
+    "topic": "The Cell",
+    "difficulty": 1,
+    "stem": "Cells differ from one another in their,",
+    "options": [
+     "temperature",
+     "colour only",
+     "shape, size and function",
+     "atomic number"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q013",
+    "kind": "mcq",
+    "topic": "Studying Cells",
+    "difficulty": 1,
+    "stem": "To study animal cells in the activity, which cells are observed?",
+    "options": [
+     "Cheek cells",
+     "Blood cells",
+     "Onion peel cells",
+     "Nerve cells"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q014",
+    "kind": "mcq",
+    "topic": "Studying Cells",
+    "difficulty": 1,
+    "stem": "To study plant cells in the activity, which cells are observed?",
+    "options": [
+     "Root cells",
+     "Cheek cells",
+     "Onion epidermal (peel) cells",
+     "Leaf hair cells"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q015",
+    "kind": "mcq",
+    "topic": "Studying Cells",
+    "difficulty": 1,
+    "stem": "Most cells are studied using a,",
+    "options": [
+     "hand lens only",
+     "telescope",
+     "barometer",
+     "light microscope"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q016",
+    "kind": "mcq",
+    "topic": "Studying Cells",
+    "difficulty": 1,
+    "stem": "When mounting a specimen on a slide, a cover slip is placed carefully so as not to trap,",
+    "options": [
+     "air bubbles",
+     "stain",
+     "light",
+     "water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q017",
+    "kind": "mcq",
+    "topic": "Studying Cells",
+    "difficulty": 1,
+    "stem": "Small structures within a cell that carry out particular functions are called,",
+    "options": [
+     "molecules",
+     "organs",
+     "organelles",
+     "tissues"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q018",
+    "kind": "mcq",
+    "topic": "Studying Cells",
+    "difficulty": 1,
+    "stem": "A 'typical cell' (one drawn with all the organelles),",
+    "options": [
+     "is the commonest real cell",
+     "is found only in animals",
+     "is found only in plants",
+     "does not actually exist in living things"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q019",
+    "kind": "mcq",
+    "topic": "Studying Cells",
+    "difficulty": 1,
+    "stem": "Most organelles cannot be seen with a light microscope; they require a(n),",
+    "options": [
+     "hand lens",
+     "electron microscope",
+     "telescope",
+     "magnifying glass"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q020",
+    "kind": "mcq",
+    "topic": "Animal vs Plant Cells",
+    "difficulty": 1,
+    "stem": "Which structure is present in a plant cell but ABSENT in an animal cell?",
+    "options": [
+     "Plasma membrane",
+     "Cell wall",
+     "Cytoplasm",
+     "Nucleus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q021",
+    "kind": "mcq",
+    "topic": "Animal vs Plant Cells",
+    "difficulty": 1,
+    "stem": "The cell wall of a plant cell is made mainly of,",
+    "options": [
+     "cellulose",
+     "protein",
+     "chitin",
+     "lipid"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q022",
+    "kind": "mcq",
+    "topic": "Animal vs Plant Cells",
+    "difficulty": 1,
+    "stem": "Which organelle, present in plant cells, is absent in animal cells?",
+    "options": [
+     "Nucleus",
+     "Mitochondrion",
+     "Ribosome",
+     "Chloroplast"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q023",
+    "kind": "mcq",
+    "topic": "Animal vs Plant Cells",
+    "difficulty": 1,
+    "stem": "A large central vacuole is typically found in,",
+    "options": [
+     "neither",
+     "animal cells",
+     "plant cells",
+     "bacteria only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q024",
+    "kind": "mcq",
+    "topic": "Animal vs Plant Cells",
+    "difficulty": 1,
+    "stem": "In a plant cell, the cytoplasm is usually,",
+    "options": [
+     "in the nucleus",
+     "pushed towards the periphery (edge) by the vacuole",
+     "spread evenly through the cell",
+     "absent"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q025",
+    "kind": "mcq",
+    "topic": "Animal vs Plant Cells",
+    "difficulty": 1,
+    "stem": "The outer boundary of an animal cell is the,",
+    "options": [
+     "cell wall",
+     "tonoplast",
+     "nuclear envelope",
+     "plasma (cell) membrane"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q026",
+    "kind": "mcq",
+    "topic": "Animal vs Plant Cells",
+    "difficulty": 1,
+    "stem": "Which of these is found in BOTH animal and plant cells?",
+    "options": [
+     "Large central vacuole",
+     "Mitochondrion",
+     "Chloroplast",
+     "Cell wall"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q027",
+    "kind": "mcq",
+    "topic": "Cell Wall & Membrane",
+    "difficulty": 1,
+    "stem": "The outermost covering of a plant cell is the,",
+    "options": [
+     "nuclear envelope",
+     "tonoplast",
+     "plasma membrane",
+     "cell wall"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q028",
+    "kind": "mcq",
+    "topic": "Cell Wall & Membrane",
+    "difficulty": 1,
+    "stem": "The cell wall is best described as a,",
+    "options": [
+     "gelatinous liquid",
+     "membrane of phospholipids",
+     "living, selectively permeable layer",
+     "dead structure made of cellulose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q029",
+    "kind": "mcq",
+    "topic": "Cell Wall & Membrane",
+    "difficulty": 1,
+    "stem": "Which is NOT a function of the cell wall?",
+    "options": [
+     "Support",
+     "Protection",
+     "Maintaining the shape of the cell",
+     "Controlling what enters and leaves the cell"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q030",
+    "kind": "mcq",
+    "topic": "Cell Wall & Membrane",
+    "difficulty": 1,
+    "stem": "The plasma membrane is made up of,",
+    "options": [
+     "phospholipids and proteins",
+     "chromatin",
+     "cellulose",
+     "starch"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q031",
+    "kind": "mcq",
+    "topic": "Cell Wall & Membrane",
+    "difficulty": 1,
+    "stem": "The plasma membrane is described as a,",
+    "options": [
+     "fully permeable membrane",
+     "semi-permeable (selectively permeable) membrane",
+     "rigid wall",
+     "dead layer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q032",
+    "kind": "mcq",
+    "topic": "Cell Wall & Membrane",
+    "difficulty": 1,
+    "stem": "The main function of the plasma membrane is to,",
+    "options": [
+     "release energy",
+     "make food",
+     "store genetic material",
+     "control the entry and exit of materials"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q033",
+    "kind": "mcq",
+    "topic": "Cytoplasm & Nucleus",
+    "difficulty": 1,
+    "stem": "The gelatinous liquid part of the cell (excluding the organelles) is the,",
+    "options": [
+     "nucleus",
+     "vacuole",
+     "cytoplasm",
+     "cell sap"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q034",
+    "kind": "mcq",
+    "topic": "Cytoplasm & Nucleus",
+    "difficulty": 1,
+    "stem": "Which is a function of the cytoplasm?",
+    "options": [
+     "Photosynthesis",
+     "Protecting with cellulose",
+     "Storing genetic material",
+     "Carrying out metabolic processes and bearing the organelles"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q035",
+    "kind": "mcq",
+    "topic": "Cytoplasm & Nucleus",
+    "difficulty": 1,
+    "stem": "The main (controlling) organelle of the cell is the,",
+    "options": [
+     "mitochondrion",
+     "ribosome",
+     "nucleus",
+     "golgi complex"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q036",
+    "kind": "mcq",
+    "topic": "Cytoplasm & Nucleus",
+    "difficulty": 1,
+    "stem": "The nucleus is surrounded by a,",
+    "options": [
+     "tonoplast",
+     "nuclear envelope",
+     "cell wall",
+     "plasma membrane only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q037",
+    "kind": "mcq",
+    "topic": "Cytoplasm & Nucleus",
+    "difficulty": 1,
+    "stem": "Inside the nucleus are one or two nucleolus and the,",
+    "options": [
+     "mitochondria",
+     "chromatin body",
+     "vacuole",
+     "ribosomes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q038",
+    "kind": "mcq",
+    "topic": "Cytoplasm & Nucleus",
+    "difficulty": 1,
+    "stem": "During cell division, the chromatin body converts into,",
+    "options": [
+     "ribosomes",
+     "lysosomes",
+     "chromosomes",
+     "vacuoles"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q039",
+    "kind": "mcq",
+    "topic": "Cytoplasm & Nucleus",
+    "difficulty": 1,
+    "stem": "The main function of the nucleus is to,",
+    "options": [
+     "release energy",
+     "synthesise lipids",
+     "control the life activities of the cell",
+     "make the cell wall"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q040",
+    "kind": "mcq",
+    "topic": "Mitochondrion, Golgi, Ribosome, ER, Vacuole",
+    "difficulty": 1,
+    "stem": "Aerobic respiration (energy release) takes place in the,",
+    "options": [
+     "mitochondrion",
+     "vacuole",
+     "golgi complex",
+     "ribosome"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q041",
+    "kind": "mcq",
+    "topic": "Mitochondrion, Golgi, Ribosome, ER, Vacuole",
+    "difficulty": 1,
+    "stem": "The mitochondrion is often called the,",
+    "options": [
+     "brain of the cell",
+     "storehouse of the cell",
+     "power house of the cell",
+     "post office of the cell"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q042",
+    "kind": "mcq",
+    "topic": "Mitochondrion, Golgi, Ribosome, ER, Vacuole",
+    "difficulty": 1,
+    "stem": "Membrane-bound sacs stacked together with secretory vesicles form the,",
+    "options": [
+     "ribosome",
+     "golgi complex",
+     "nucleus",
+     "mitochondrion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q043",
+    "kind": "mcq",
+    "topic": "Mitochondrion, Golgi, Ribosome, ER, Vacuole",
+    "difficulty": 1,
+    "stem": "The function of the golgi complex is the,",
+    "options": [
+     "protein synthesis only",
+     "production, packaging and secretion of substances",
+     "storage of water",
+     "release of energy"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q044",
+    "kind": "mcq",
+    "topic": "Mitochondrion, Golgi, Ribosome, ER, Vacuole",
+    "difficulty": 1,
+    "stem": "Which organelle has NO membrane and is made of a large and a small subunit?",
+    "options": [
+     "Mitochondrion",
+     "Vacuole",
+     "Golgi complex",
+     "Ribosome"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q045",
+    "kind": "mcq",
+    "topic": "Mitochondrion, Golgi, Ribosome, ER, Vacuole",
+    "difficulty": 1,
+    "stem": "The function of the ribosome is to provide the site for,",
+    "options": [
+     "protein synthesis",
+     "lipid synthesis",
+     "respiration",
+     "water storage"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q046",
+    "kind": "mcq",
+    "topic": "Mitochondrion, Golgi, Ribosome, ER, Vacuole",
+    "difficulty": 1,
+    "stem": "Endoplasmic reticulum with ribosomes attached to it is called,",
+    "options": [
+     "nuclear ER",
+     "golgi ER",
+     "smooth ER",
+     "rough ER"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q047",
+    "kind": "mcq",
+    "topic": "Mitochondrion, Golgi, Ribosome, ER, Vacuole",
+    "difficulty": 1,
+    "stem": "The function of rough endoplasmic reticulum is the,",
+    "options": [
+     "release of energy",
+     "storage of pigments",
+     "transport of proteins within the cell",
+     "synthesis of lipids"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q048",
+    "kind": "mcq",
+    "topic": "Mitochondrion, Golgi, Ribosome, ER, Vacuole",
+    "difficulty": 1,
+    "stem": "Smooth endoplasmic reticulum (no ribosomes) is involved in the,",
+    "options": [
+     "transport of proteins",
+     "synthesis and transport of lipids and steroids",
+     "respiration",
+     "protein synthesis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q049",
+    "kind": "mcq",
+    "topic": "Mitochondrion, Golgi, Ribosome, ER, Vacuole",
+    "difficulty": 1,
+    "stem": "The membrane that surrounds a plant vacuole is called the,",
+    "options": [
+     "plasma membrane",
+     "cell wall",
+     "tonoplast",
+     "nuclear envelope"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q050",
+    "kind": "mcq",
+    "topic": "Mitochondrion, Golgi, Ribosome, ER, Vacuole",
+    "difficulty": 1,
+    "stem": "The fluid contained inside the vacuole is called,",
+    "options": [
+     "chromatin",
+     "cell sap",
+     "cytoplasm",
+     "plasma"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q051",
+    "kind": "mcq",
+    "topic": "Mitochondrion, Golgi, Ribosome, ER, Vacuole",
+    "difficulty": 1,
+    "stem": "Which is NOT stored in the vacuole?",
+    "options": [
+     "Chromosomes",
+     "Sugar and ions",
+     "Pigments",
+     "Water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q052",
+    "kind": "mcq",
+    "topic": "Mitochondrion, Golgi, Ribosome, ER, Vacuole",
+    "difficulty": 1,
+    "stem": "Contractile vacuoles (for water balance) are found in,",
+    "options": [
+     "all plant cells",
+     "all animal cells",
+     "no cells",
+     "unicellular organisms"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q053",
+    "kind": "mcq",
+    "topic": "Chromosomes",
+    "difficulty": 1,
+    "stem": "The cellular structures that carry and transfer genetic information are the,",
+    "options": [
+     "ribosomes",
+     "mitochondria",
+     "vacuoles",
+     "chromosomes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q054",
+    "kind": "mcq",
+    "topic": "Chromosomes",
+    "difficulty": 1,
+    "stem": "How many chromosomes are present in a human somatic cell?",
+    "options": [
+     "24",
+     "23",
+     "26",
+     "46"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q055",
+    "kind": "mcq",
+    "topic": "Chromosomes",
+    "difficulty": 1,
+    "stem": "How many chromosomes are in a frog's cell?",
+    "options": [
+     "46",
+     "24",
+     "23",
+     "26"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q056",
+    "kind": "mcq",
+    "topic": "Chromosomes",
+    "difficulty": 1,
+    "stem": "How many chromosomes are in a paddy (rice) plant cell?",
+    "options": [
+     "26",
+     "46",
+     "48",
+     "24"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q057",
+    "kind": "mcq",
+    "topic": "Chromosomes",
+    "difficulty": 1,
+    "stem": "The 46 human chromosomes are arranged as,",
+    "options": [
+     "92 pairs",
+     "23 pairs",
+     "46 single chromosomes",
+     "2 groups of 23 singles"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q058",
+    "kind": "mcq",
+    "topic": "Chromosomes",
+    "difficulty": 1,
+    "stem": "A pair of chromosomes carrying the same hereditary information is called a,",
+    "options": [
+     "daughter pair",
+     "homologous pair",
+     "sister pair",
+     "gamete pair"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q059",
+    "kind": "mcq",
+    "topic": "Chromosomes",
+    "difficulty": 1,
+    "stem": "In a homologous pair, the chromosomes come from,",
+    "options": [
+     "one from each parent (father and mother)",
+     "the father only",
+     "the mother only",
+     "neither parent"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q060",
+    "kind": "mcq",
+    "topic": "Chromosomes",
+    "difficulty": 1,
+    "stem": "A human child inherits how many chromosomes from each parent?",
+    "options": [
+     "23",
+     "46",
+     "12",
+     "2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q061",
+    "kind": "mcq",
+    "topic": "Cell Growth & Division",
+    "difficulty": 1,
+    "stem": "Cell growth is defined as the irreversible increase of,",
+    "options": [
+     "temperature",
+     "number of organelles",
+     "water content only",
+     "size or dry mass of the cell"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q062",
+    "kind": "mcq",
+    "topic": "Cell Growth & Division",
+    "difficulty": 1,
+    "stem": "A cell can grow only up to a maximum limit, beyond which it,",
+    "options": [
+     "shrinks",
+     "divides",
+     "dies",
+     "stops all activity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q063",
+    "kind": "mcq",
+    "topic": "Cell Growth & Division",
+    "difficulty": 1,
+    "stem": "Cell division is the process by which,",
+    "options": [
+     "new cells are formed by the division of cellular material",
+     "cells lose their nucleus",
+     "organelles are destroyed",
+     "cells grow larger"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q064",
+    "kind": "mcq",
+    "topic": "Cell Growth & Division",
+    "difficulty": 1,
+    "stem": "In a eukaryotic cell division, which divides FIRST?",
+    "options": [
+     "the cell wall",
+     "the nucleus",
+     "the cytoplasm",
+     "the vacuole"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q065",
+    "kind": "mcq",
+    "topic": "Cell Growth & Division",
+    "difficulty": 1,
+    "stem": "The number of chromosomes in an ordinary (somatic) cell of a species is,",
+    "options": [
+     "constant and specific to the species",
+     "always 46",
+     "halved each division",
+     "always changing"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q066",
+    "kind": "mcq",
+    "topic": "Cell Growth & Division",
+    "difficulty": 1,
+    "stem": "The two methods of cell division are,",
+    "options": [
+     "fusion and fission",
+     "growth and repair",
+     "mitosis and meiosis",
+     "rough and smooth"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q067",
+    "kind": "mcq",
+    "topic": "Mitosis",
+    "difficulty": 1,
+    "stem": "Mitosis produces daughter cells with a chromosome number that is,",
+    "options": [
+     "halved",
+     "the same as the mother cell (constant)",
+     "doubled",
+     "zero"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q068",
+    "kind": "mcq",
+    "topic": "Mitosis",
+    "difficulty": 1,
+    "stem": "How many daughter cells are produced by mitosis?",
+    "options": [
+     "One",
+     "Four",
+     "Two",
+     "Eight"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q069",
+    "kind": "mcq",
+    "topic": "Mitosis",
+    "difficulty": 1,
+    "stem": "The daughter cells produced by mitosis are,",
+    "options": [
+     "identical to the mother cell",
+     "gametes",
+     "half the mother cell's chromosomes",
+     "different from the mother cell"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q070",
+    "kind": "mcq",
+    "topic": "Mitosis",
+    "difficulty": 1,
+    "stem": "Which is NOT a significance (use) of mitosis?",
+    "options": [
+     "Formation of gametes",
+     "Wound healing and cell replacement",
+     "Growth of multicellular organisms",
+     "Asexual reproduction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q071",
+    "kind": "mcq",
+    "topic": "Mitosis",
+    "difficulty": 1,
+    "stem": "Mitosis maintains a chromosome number of,",
+    "options": [
+     "2n → 2n",
+     "n → n/2",
+     "2n → n",
+     "n → 2n"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q072",
+    "kind": "mcq",
+    "topic": "Meiosis",
+    "difficulty": 1,
+    "stem": "Meiosis makes the chromosome number of the daughter cells,",
+    "options": [
+     "double the parent",
+     "zero",
+     "the same as the parent",
+     "half (n) that of the parent"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q073",
+    "kind": "mcq",
+    "topic": "Meiosis",
+    "difficulty": 1,
+    "stem": "Meiosis takes place during the formation of,",
+    "options": [
+     "gametes (eggs and sperms)",
+     "skin cells",
+     "blood cells",
+     "body (somatic) cells"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q074",
+    "kind": "mcq",
+    "topic": "Meiosis",
+    "difficulty": 1,
+    "stem": "How many daughter cells are produced by meiosis?",
+    "options": [
+     "One",
+     "Three",
+     "Four",
+     "Two"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q075",
+    "kind": "mcq",
+    "topic": "Meiosis",
+    "difficulty": 1,
+    "stem": "A cell with half the chromosome number (n) is described as,",
+    "options": [
+     "somatic",
+     "haploid",
+     "diploid",
+     "triploid"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q076",
+    "kind": "mcq",
+    "topic": "Meiosis",
+    "difficulty": 1,
+    "stem": "When two gametes (n + n) fuse to form the zygote, the chromosome number becomes,",
+    "options": [
+     "4n",
+     "n/2",
+     "n",
+     "2n"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q077",
+    "kind": "mcq",
+    "topic": "Meiosis",
+    "difficulty": 1,
+    "stem": "Meiosis takes place in how many stages?",
+    "options": [
+     "Four",
+     "Three",
+     "Two",
+     "One"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q078",
+    "kind": "mcq",
+    "topic": "Meiosis",
+    "difficulty": 1,
+    "stem": "The variations that occur in chromosomes during meiosis are important in,",
+    "options": [
+     "excretion",
+     "digestion",
+     "respiration",
+     "evolution"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q079",
+    "kind": "mcq",
+    "topic": "Meiosis",
+    "difficulty": 1,
+    "stem": "Which is a significance of meiosis?",
+    "options": [
+     "Growth only",
+     "Asexual reproduction",
+     "Wound healing",
+     "Keeping the chromosome number constant from generation to generation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q080",
+    "kind": "mcq",
+    "topic": "Mitosis vs Meiosis",
+    "difficulty": 1,
+    "stem": "How many divisions occur in meiosis compared with mitosis?",
+    "options": [
+     "Both have 2",
+     "Meiosis 2, mitosis 1",
+     "Meiosis 1, mitosis 2",
+     "Both have 1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q081",
+    "kind": "mcq",
+    "topic": "Mitosis vs Meiosis",
+    "difficulty": 1,
+    "stem": "Which division produces daughter cells that are DIFFERENT from the mother cell?",
+    "options": [
+     "Neither",
+     "Meiosis",
+     "Both",
+     "Mitosis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q082",
+    "kind": "mcq",
+    "topic": "Mitosis vs Meiosis",
+    "difficulty": 1,
+    "stem": "Which division produces daughter cells IDENTICAL to the mother cell?",
+    "options": [
+     "Neither",
+     "Meiosis",
+     "Both",
+     "Mitosis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q083",
+    "kind": "mcq",
+    "topic": "Mitosis vs Meiosis",
+    "difficulty": 1,
+    "stem": "In which division do variations normally occur in the chromosomes?",
+    "options": [
+     "Both equally",
+     "Meiosis",
+     "Mitosis",
+     "Neither"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q084",
+    "kind": "mcq",
+    "topic": "Mitosis vs Meiosis",
+    "difficulty": 1,
+    "stem": "Meiosis takes place only in ____ cells.",
+    "options": [
+     "dead",
+     "haploid",
+     "nerve",
+     "diploid"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q085",
+    "kind": "mcq",
+    "topic": "Mitosis vs Meiosis",
+    "difficulty": 1,
+    "stem": "Mitosis can take place in,",
+    "options": [
+     "no cells",
+     "only haploid cells",
+     "both diploid and haploid cells",
+     "only diploid cells"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q086",
+    "kind": "mcq",
+    "topic": "Exercises",
+    "difficulty": 1,
+    "stem": "Which organelle is responsible for storing and transferring inherited characters?",
+    "options": [
+     "Nucleus (chromosomes)",
+     "Golgi complex",
+     "Mitochondrion",
+     "Ribosome"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q087",
+    "kind": "mcq",
+    "topic": "Exercises",
+    "difficulty": 1,
+    "stem": "Which organelle produces, packages and secretes substances?",
+    "options": [
+     "Golgi complex",
+     "Nucleus",
+     "Vacuole",
+     "Ribosome"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q088",
+    "kind": "mcq",
+    "topic": "Exercises",
+    "difficulty": 1,
+    "stem": "Which organelle maintains water balance and gives colour (by pigments) to a plant cell?",
+    "options": [
+     "Nucleus",
+     "Vacuole",
+     "Mitochondrion",
+     "Ribosome"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q089",
+    "kind": "mcq",
+    "topic": "Exercises",
+    "difficulty": 1,
+    "stem": "Which organelle provides the site of protein synthesis?",
+    "options": [
+     "Mitochondrion",
+     "Ribosome",
+     "Vacuole",
+     "Golgi complex"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q090",
+    "kind": "mcq",
+    "topic": "Exercises",
+    "difficulty": 1,
+    "stem": "Which pair is correctly matched (organelle → function)?",
+    "options": [
+     "Vacuole → respiration",
+     "Ribosome → energy release",
+     "Nucleus → control of cell activities",
+     "Mitochondrion → protein synthesis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q091",
+    "kind": "mcq",
+    "topic": "Exercises",
+    "difficulty": 1,
+    "stem": "A cell with a cell wall, chloroplasts and a large central vacuole is a,",
+    "options": [
+     "plant cell",
+     "animal cell",
+     "bacterial cell",
+     "nerve cell"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q092",
+    "kind": "mcq",
+    "topic": "Exercises",
+    "difficulty": 1,
+    "stem": "Which structure controls what enters and leaves BOTH plant and animal cells?",
+    "options": [
+     "Plasma membrane",
+     "Vacuole",
+     "Cell wall",
+     "Nucleolus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q093",
+    "kind": "mcq",
+    "topic": "Exercises",
+    "difficulty": 1,
+    "stem": "Division of labour in a cell means that,",
+    "options": [
+     "all organelles do the same job",
+     "there are no organelles",
+     "each organelle performs a specific function",
+     "the cell cannot divide"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q094",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "The shape of a mitochondrion is usually,",
+    "options": [
+     "oval or rod-shaped",
+     "star-shaped",
+     "flat and square",
+     "spherical only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q095",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "The types and number of organelles in a cell differ according to the cell's,",
+    "options": [
+     "function",
+     "colour",
+     "temperature",
+     "age only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q096",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "Just before the nucleus divides, the chromosomes appear as,",
+    "options": [
+     "liquid droplets",
+     "thread-like structures",
+     "flat sheets",
+     "round balls"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q097",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "The first stage of meiosis is a,",
+    "options": [
+     "fusion",
+     "growth phase",
+     "reduction (meiotic) division",
+     "mitotic division only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q098",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "A human gamete (egg or sperm) contains how many chromosomes?",
+    "options": [
+     "23",
+     "46",
+     "12",
+     "24"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q099",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "Which process is responsible for wound healing and the replacement of cells?",
+    "options": [
+     "Fertilisation",
+     "Meiosis",
+     "Respiration",
+     "Mitosis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.Q100",
+    "kind": "mcq",
+    "topic": "Further Facts",
+    "difficulty": 1,
+    "stem": "The pigments stored in the cell sap of a vacuole give the cell its,",
+    "options": [
+     "energy",
+     "colour",
+     "genetic material",
+     "shape"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W001",
+    "kind": "one_word",
+    "topic": "Discovery & Theory",
+    "difficulty": 1,
+    "stem": "Scientist who first observed and named cells (1665).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W002",
+    "kind": "one_word",
+    "topic": "Discovery & Theory",
+    "difficulty": 1,
+    "stem": "Three scientists who gave the cell theory.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W003",
+    "kind": "one_word",
+    "topic": "Discovery & Theory",
+    "difficulty": 1,
+    "stem": "The structural and functional unit of life.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W004",
+    "kind": "one_word",
+    "topic": "Discovery & Theory",
+    "difficulty": 1,
+    "stem": "New cells are formed from ____.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W005",
+    "kind": "one_word",
+    "topic": "Discovery & Theory",
+    "difficulty": 1,
+    "stem": "Organism made of a single cell.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W006",
+    "kind": "one_word",
+    "topic": "Studying Cells",
+    "difficulty": 1,
+    "stem": "Animal cells observed in the activity.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W007",
+    "kind": "one_word",
+    "topic": "Studying Cells",
+    "difficulty": 1,
+    "stem": "Plant cells observed in the activity.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W008",
+    "kind": "one_word",
+    "topic": "Studying Cells",
+    "difficulty": 1,
+    "stem": "Instrument used to study most cells.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W009",
+    "kind": "one_word",
+    "topic": "Studying Cells",
+    "difficulty": 1,
+    "stem": "Instrument needed to see most organelles.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W010",
+    "kind": "one_word",
+    "topic": "Studying Cells",
+    "difficulty": 1,
+    "stem": "Small structures inside a cell that perform functions.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W011",
+    "kind": "one_word",
+    "topic": "Plant vs Animal",
+    "difficulty": 1,
+    "stem": "Structure present in plant cells but not animal cells (made of cellulose).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W012",
+    "kind": "one_word",
+    "topic": "Plant vs Animal",
+    "difficulty": 1,
+    "stem": "Organelle for photosynthesis, found only in plant cells.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W013",
+    "kind": "one_word",
+    "topic": "Plant vs Animal",
+    "difficulty": 1,
+    "stem": "Large fluid-filled organelle typical of plant cells.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W014",
+    "kind": "one_word",
+    "topic": "Plant vs Animal",
+    "difficulty": 1,
+    "stem": "The boundary of an animal cell.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W015",
+    "kind": "one_word",
+    "topic": "Organelles",
+    "difficulty": 1,
+    "stem": "Dead outer layer of a plant cell; gives shape, support, protection.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W016",
+    "kind": "one_word",
+    "topic": "Organelles",
+    "difficulty": 1,
+    "stem": "What the plasma membrane is made of.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W017",
+    "kind": "one_word",
+    "topic": "Organelles",
+    "difficulty": 1,
+    "stem": "Gelatinous liquid of the cell (excluding organelles).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W018",
+    "kind": "one_word",
+    "topic": "Organelles",
+    "difficulty": 1,
+    "stem": "Main controlling organelle of the cell.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W019",
+    "kind": "one_word",
+    "topic": "Organelles",
+    "difficulty": 1,
+    "stem": "The 'power house of the cell'.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W020",
+    "kind": "one_word",
+    "topic": "Organelles",
+    "difficulty": 1,
+    "stem": "Organelle for production, packaging and secretion.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W021",
+    "kind": "one_word",
+    "topic": "Organelles",
+    "difficulty": 1,
+    "stem": "Membrane-less organelle; site of protein synthesis.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W022",
+    "kind": "one_word",
+    "topic": "Organelles",
+    "difficulty": 1,
+    "stem": "ER type with ribosomes attached (transports proteins).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W023",
+    "kind": "one_word",
+    "topic": "Organelles",
+    "difficulty": 1,
+    "stem": "ER type without ribosomes (makes lipids/steroids).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W024",
+    "kind": "one_word",
+    "topic": "Organelles",
+    "difficulty": 1,
+    "stem": "Membrane around the plant vacuole.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W025",
+    "kind": "one_word",
+    "topic": "Organelles",
+    "difficulty": 1,
+    "stem": "Fluid inside the vacuole.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W026",
+    "kind": "one_word",
+    "topic": "Chromosomes & Division",
+    "difficulty": 1,
+    "stem": "Structures in the nucleus that carry genetic information.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W027",
+    "kind": "one_word",
+    "topic": "Chromosomes & Division",
+    "difficulty": 1,
+    "stem": "Number of chromosomes in a human somatic cell.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W028",
+    "kind": "one_word",
+    "topic": "Chromosomes & Division",
+    "difficulty": 1,
+    "stem": "Chromosome numbers in a frog / paddy plant.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W029",
+    "kind": "one_word",
+    "topic": "Chromosomes & Division",
+    "difficulty": 1,
+    "stem": "A pair of chromosomes with the same hereditary information.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W030",
+    "kind": "one_word",
+    "topic": "Chromosomes & Division",
+    "difficulty": 1,
+    "stem": "Irreversible increase of size or dry mass of a cell.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W031",
+    "kind": "one_word",
+    "topic": "Chromosomes & Division",
+    "difficulty": 1,
+    "stem": "In eukaryotic division, which divides first: nucleus or cytoplasm?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W032",
+    "kind": "one_word",
+    "topic": "Chromosomes & Division",
+    "difficulty": 1,
+    "stem": "The two methods of cell division.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W033",
+    "kind": "one_word",
+    "topic": "Mitosis vs Meiosis",
+    "difficulty": 1,
+    "stem": "Division that keeps the chromosome number constant (2n → 2n).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W034",
+    "kind": "one_word",
+    "topic": "Mitosis vs Meiosis",
+    "difficulty": 1,
+    "stem": "Division that halves the chromosome number (2n → n).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W035",
+    "kind": "one_word",
+    "topic": "Mitosis vs Meiosis",
+    "difficulty": 1,
+    "stem": "Number of daughter cells from mitosis / meiosis.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W036",
+    "kind": "one_word",
+    "topic": "Mitosis vs Meiosis",
+    "difficulty": 1,
+    "stem": "Division that occurs during gamete (egg & sperm) formation.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W037",
+    "kind": "one_word",
+    "topic": "Mitosis vs Meiosis",
+    "difficulty": 1,
+    "stem": "A cell with half the chromosome number (n) is said to be ____.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W038",
+    "kind": "one_word",
+    "topic": "Mitosis vs Meiosis",
+    "difficulty": 1,
+    "stem": "Give one significance of mitosis.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.W039",
+    "kind": "one_word",
+    "topic": "Mitosis vs Meiosis",
+    "difficulty": 1,
+    "stem": "Why is meiosis important in evolution?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.S001",
+    "kind": "structured",
+    "topic": "Activity 01 — Cheek cells",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "What is used to scrape the cheek cells for the slide?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.S002",
+    "kind": "structured",
+    "topic": "Activity 01 — Cheek cells",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "Why must the cover slip be lowered carefully?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.S003",
+    "kind": "structured",
+    "topic": "Activity 02 — Onion peel cells",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "Which part of the onion is used, and how is the peel transferred to the slide?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.S004",
+    "kind": "structured",
+    "topic": "Activity 02 — Onion peel cells",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "What is the plant material observed in Activity 02?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.S005",
+    "kind": "structured",
+    "topic": "Activity 03 — Organelles",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "What two things are observed in Activity 03 to study organelles?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.S006",
+    "kind": "structured",
+    "topic": "From the chapter exercises",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "State the function of the mitochondrion.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.S007",
+    "kind": "structured",
+    "topic": "From the chapter exercises",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "State the function of the golgi complex.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.S008",
+    "kind": "structured",
+    "topic": "From the chapter exercises",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "State the function of the rough endoplasmic reticulum.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.S009",
+    "kind": "structured",
+    "topic": "From the chapter exercises",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "State the function of the vacuole.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.S010",
+    "kind": "structured",
+    "topic": "From the chapter exercises",
+    "difficulty": 2,
+    "section_title": "Activities / Exercises",
+    "stem": "Explain the importance of meiosis.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.D01.01",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Name the structure that forms the outer boundary of this cell.",
+    "options": null,
+    "image": "images/SCI/G10/ch06/cell_animal.png",
+    "image_caption": "A typical animal cell"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.D01.02",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Name the large central organelle that controls the cell.",
+    "options": null,
+    "image": "images/SCI/G10/ch06/cell_animal.png",
+    "image_caption": "A typical animal cell"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.D01.03",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Name the organelle labelled as the 'power house' of the cell.",
+    "options": null,
+    "image": "images/SCI/G10/ch06/cell_animal.png",
+    "image_caption": "A typical animal cell"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.D01.04",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Give one structure that is present here but ABSENT in a plant cell... (name one found only in plant cells instead).",
+    "options": null,
+    "image": "images/SCI/G10/ch06/cell_animal.png",
+    "image_caption": "A typical animal cell"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.D02.01",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Name the dead, outermost layer made of cellulose.",
+    "options": null,
+    "image": "images/SCI/G10/ch06/cell_plant.png",
+    "image_caption": "A typical plant cell"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.D02.02",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Name the large fluid-filled organelle in the centre.",
+    "options": null,
+    "image": "images/SCI/G10/ch06/cell_plant.png",
+    "image_caption": "A typical plant cell"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.D02.03",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Name the green organelle (for photosynthesis) shown here.",
+    "options": null,
+    "image": "images/SCI/G10/ch06/cell_plant.png",
+    "image_caption": "A typical plant cell"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.D02.04",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Why is the cytoplasm pushed to the edge of the cell?",
+    "options": null,
+    "image": "images/SCI/G10/ch06/cell_plant.png",
+    "image_caption": "A typical plant cell"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.D03.01",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "In mitosis, how many daughter cells form and what is their chromosome number?",
+    "options": null,
+    "image": "images/SCI/G10/ch06/cell_division.png",
+    "image_caption": "Mitosis and meiosis compared"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.D03.02",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "In meiosis, how many daughter cells form and what is their chromosome number?",
+    "options": null,
+    "image": "images/SCI/G10/ch06/cell_division.png",
+    "image_caption": "Mitosis and meiosis compared"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C06.D03.03",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Which division occurs during gamete formation?",
+    "options": null,
+    "image": "images/SCI/G10/ch06/cell_division.png",
+    "image_caption": "Mitosis and meiosis compared"
+   }
+  ],
+  "notes": {
+   "intro": "The **cell** is the structural and functional unit of life. Cells contain **organelles**, each with a special job. **Plant** and **animal** cells differ, and cells multiply by **mitosis** and **meiosis**.",
+   "sections": [
+    {
+     "heading": "1. Cell Theory",
+     "points": [
+      "**Robert Hooke** (1665) first saw and named **cells** in cork.",
+      "Cell theory (**Schleiden, Schwann, Virchow**): the cell is the **unit of life**; all organisms are made of **one or more cells**; new cells come from **pre-existing cells**.",
+      "**Unicellular** = one cell; **multicellular** = many cells."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "2. Animal Cell",
+     "points": [
+      "Boundary = **plasma (cell) membrane** (phospholipids + proteins, semi-permeable).",
+      "Has a central **nucleus** and **cytoplasm**; **no** cell wall, chloroplasts or large vacuole."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch06/cell_animal.png",
+       "caption": "A typical animal cell"
+      }
+     ]
+    },
+    {
+     "heading": "3. Plant Cell",
+     "points": [
+      "Extra features: **cell wall** (cellulose, dead), **chloroplasts**, and a **large central vacuole**.",
+      "The big vacuole pushes the **cytoplasm to the edge**."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch06/cell_plant.png",
+       "caption": "A typical plant cell"
+      }
+     ]
+    },
+    {
+     "heading": "4. Organelles & Their Jobs",
+     "points": [
+      "**Cell wall** — shape, support, protection (plant only).",
+      "**Plasma membrane** — controls entry/exit of materials.",
+      "**Nucleus** — controls the cell; holds the **chromosomes**.",
+      "**Mitochondrion** — respiration / energy = **[[power house of the cell]]**.",
+      "**Golgi complex** — production, packaging, secretion.",
+      "**Ribosome** — **protein synthesis** (no membrane).",
+      "**Rough ER** → transports proteins; **Smooth ER** → makes lipids.",
+      "**Vacuole** — stores cell sap (water, sugar, pigments); membrane = **tonoplast**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "5. Chromosomes",
+     "points": [
+      "**Chromosomes** (in the nucleus) carry and pass on **genetic information**.",
+      "Human body cell = **[[46 chromosomes (23 pairs)]]**; frog 26; paddy 24.",
+      "A **homologous pair** = one chromosome from each parent, same information."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "6. Cell Growth & Division",
+     "points": [
+      "**Cell growth** = irreversible increase in size / dry mass (up to a limit, then it divides).",
+      "In division the **nucleus divides first**, then the cytoplasm.",
+      "Two types: **Mitosis** and **Meiosis**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "7. Mitosis vs Meiosis",
+     "points": [
+      "**Mitosis**: 1 division → **2** identical cells, chromosome number kept **[[2n → 2n]]**. Used for **growth, repair, asexual reproduction**.",
+      "**Meiosis**: 2 divisions → **4** cells, chromosome number **[[halved 2n → n]]**. Happens in **gamete** formation; gives **variation** (evolution).",
+      "When gametes fuse: n + n → **2n** (zygote)."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch06/cell_division.png",
+       "caption": "Mitosis keeps 2n; meiosis halves to n"
+      }
+     ]
+    }
+   ]
+  },
+  "activities": [
+   {
+    "title": "Activity 01 — Studying Animal Cells (Cheek Cells)",
+    "aim": "To observe animal cells under the light microscope.",
+    "materials": [
+     "a sample of cheek cells",
+     "a glass slide",
+     "a cover slip",
+     "a light microscope",
+     "water",
+     "a (yoghurt) spoon"
+    ],
+    "steps": [
+     "Wash the mouth, then gently scrape the inner side of the cheek with a spoon.",
+     "Put a drop of water on a clean glass slide and transfer the specimen onto it.",
+     "Lower a cover slip carefully without trapping any air bubbles.",
+     "Observe the cells through the light microscope."
+    ],
+    "observation": "Separate, roughly rounded cells are seen, each with a cell membrane, cytoplasm and a central nucleus (no cell wall).",
+    "conclusion": "Animal (cheek) cells have a plasma membrane, cytoplasm and a nucleus but no cell wall, chloroplasts or large vacuole.",
+    "setup_image": "images/SCI/G10/ch06/setup_microscope.png"
+   },
+   {
+    "title": "Activity 02 — Studying Plant Cells (Onion Peel)",
+    "aim": "To observe plant cells under the light microscope.",
+    "materials": [
+     "an onion peel (inner fleshy tissue)",
+     "a watch glass",
+     "a glass slide",
+     "a cover slip",
+     "a paint brush",
+     "a light microscope",
+     "water"
+    ],
+    "steps": [
+     "Cut an onion and remove a thin peel from the inner fleshy tissue.",
+     "Transfer the peel to a watch glass containing water.",
+     "Put a water drop on a clean slide and move the peel onto it with a paint brush.",
+     "Cover with a cover slip (no air bubbles) and observe through the microscope."
+    ],
+    "observation": "Regular, box-shaped cells are seen, each with a cell wall, cytoplasm, a nucleus and a large vacuole.",
+    "conclusion": "Plant (onion) cells have a cell wall and a large vacuole in addition to the membrane, cytoplasm and nucleus.",
+    "setup_image": "images/SCI/G10/ch06/setup_microscope.png"
+   },
+   {
+    "title": "Activity 03 — Studying Cell Organelles",
+    "aim": "To identify cells and organelles using prepared slides and electron micrographs.",
+    "materials": [
+     "permanent (prepared) slides",
+     "electron micrographs of organelles",
+     "a light microscope"
+    ],
+    "steps": [
+     "With your teacher's help, observe the permanent slides under the light microscope and identify cells and organelles.",
+     "Study the detailed structure of the organelles using the electron micrographs."
+    ],
+    "observation": "Larger structures (nucleus, cell wall, vacuole) are visible under the light microscope; fine organelles are seen only in the electron micrographs.",
+    "conclusion": "Most organelles are too small for the light microscope and need an electron microscope to be seen clearly.",
+    "setup_image": "images/SCI/G10/ch06/setup_microscope.png"
+   }
+  ],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G10.C06.Q001": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q002": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q003": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q004": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q005": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q006": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q007": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q008": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q009": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q010": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q011": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q012": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q013": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q014": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q015": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q016": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q017": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q018": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q019": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q020": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q021": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q022": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q023": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q024": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q025": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q026": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q027": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q028": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q029": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q030": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q031": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q032": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q033": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q034": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q035": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q036": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q037": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q038": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q039": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q040": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q041": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q042": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q043": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q044": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q045": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q046": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q047": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q048": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q049": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q050": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q051": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q052": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q053": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q054": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q055": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q056": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q057": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q058": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q059": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q060": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q061": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q062": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q063": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q064": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q065": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q066": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q067": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q068": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q069": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q070": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q071": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q072": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q073": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q074": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q075": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q076": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q077": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q078": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q079": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q080": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q081": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q082": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q083": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q084": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q085": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q086": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q087": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q088": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q089": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q090": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q091": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q092": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q093": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q094": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q095": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q096": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q097": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q098": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q099": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.Q100": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C06.W001": {
+   "correct_text": "Robert Hooke"
+  },
+  "SL_OL.SCI.G10.C06.W002": {
+   "correct_text": "Schleiden, Schwann and Virchow"
+  },
+  "SL_OL.SCI.G10.C06.W003": {
+   "correct_text": "The cell"
+  },
+  "SL_OL.SCI.G10.C06.W004": {
+   "correct_text": "Pre-existing cells"
+  },
+  "SL_OL.SCI.G10.C06.W005": {
+   "correct_text": "Unicellular organism"
+  },
+  "SL_OL.SCI.G10.C06.W006": {
+   "correct_text": "Cheek cells"
+  },
+  "SL_OL.SCI.G10.C06.W007": {
+   "correct_text": "Onion epidermal (peel) cells"
+  },
+  "SL_OL.SCI.G10.C06.W008": {
+   "correct_text": "Light microscope"
+  },
+  "SL_OL.SCI.G10.C06.W009": {
+   "correct_text": "Electron microscope"
+  },
+  "SL_OL.SCI.G10.C06.W010": {
+   "correct_text": "Organelles"
+  },
+  "SL_OL.SCI.G10.C06.W011": {
+   "correct_text": "Cell wall"
+  },
+  "SL_OL.SCI.G10.C06.W012": {
+   "correct_text": "Chloroplast"
+  },
+  "SL_OL.SCI.G10.C06.W013": {
+   "correct_text": "(Large central) Vacuole"
+  },
+  "SL_OL.SCI.G10.C06.W014": {
+   "correct_text": "Plasma (cell) membrane"
+  },
+  "SL_OL.SCI.G10.C06.W015": {
+   "correct_text": "Cell wall"
+  },
+  "SL_OL.SCI.G10.C06.W016": {
+   "correct_text": "Phospholipids and proteins"
+  },
+  "SL_OL.SCI.G10.C06.W017": {
+   "correct_text": "Cytoplasm"
+  },
+  "SL_OL.SCI.G10.C06.W018": {
+   "correct_text": "Nucleus"
+  },
+  "SL_OL.SCI.G10.C06.W019": {
+   "correct_text": "Mitochondrion"
+  },
+  "SL_OL.SCI.G10.C06.W020": {
+   "correct_text": "Golgi complex"
+  },
+  "SL_OL.SCI.G10.C06.W021": {
+   "correct_text": "Ribosome"
+  },
+  "SL_OL.SCI.G10.C06.W022": {
+   "correct_text": "Rough endoplasmic reticulum"
+  },
+  "SL_OL.SCI.G10.C06.W023": {
+   "correct_text": "Smooth endoplasmic reticulum"
+  },
+  "SL_OL.SCI.G10.C06.W024": {
+   "correct_text": "Tonoplast"
+  },
+  "SL_OL.SCI.G10.C06.W025": {
+   "correct_text": "Cell sap"
+  },
+  "SL_OL.SCI.G10.C06.W026": {
+   "correct_text": "Chromosomes"
+  },
+  "SL_OL.SCI.G10.C06.W027": {
+   "correct_text": "46 (23 pairs)"
+  },
+  "SL_OL.SCI.G10.C06.W028": {
+   "correct_text": "26 / 24"
+  },
+  "SL_OL.SCI.G10.C06.W029": {
+   "correct_text": "Homologous pair"
+  },
+  "SL_OL.SCI.G10.C06.W030": {
+   "correct_text": "Cell growth"
+  },
+  "SL_OL.SCI.G10.C06.W031": {
+   "correct_text": "The nucleus"
+  },
+  "SL_OL.SCI.G10.C06.W032": {
+   "correct_text": "Mitosis and Meiosis"
+  },
+  "SL_OL.SCI.G10.C06.W033": {
+   "correct_text": "Mitosis"
+  },
+  "SL_OL.SCI.G10.C06.W034": {
+   "correct_text": "Meiosis"
+  },
+  "SL_OL.SCI.G10.C06.W035": {
+   "correct_text": "2 / 4"
+  },
+  "SL_OL.SCI.G10.C06.W036": {
+   "correct_text": "Meiosis"
+  },
+  "SL_OL.SCI.G10.C06.W037": {
+   "correct_text": "Haploid"
+  },
+  "SL_OL.SCI.G10.C06.W038": {
+   "correct_text": "Growth / asexual reproduction / wound healing"
+  },
+  "SL_OL.SCI.G10.C06.W039": {
+   "correct_text": "It produces variations (new characters) in chromosomes"
+  },
+  "SL_OL.SCI.G10.C06.S001": {
+   "correct_text": "A (yoghurt) spoon — scrape the inner side of the cheek after washing the mouth."
+  },
+  "SL_OL.SCI.G10.C06.S002": {
+   "correct_text": "To avoid trapping air bubbles."
+  },
+  "SL_OL.SCI.G10.C06.S003": {
+   "correct_text": "A peel from the inner fleshy tissue; transferred with a paint brush onto a water drop on the slide."
+  },
+  "SL_OL.SCI.G10.C06.S004": {
+   "correct_text": "Onion epidermal (peel) cells."
+  },
+  "SL_OL.SCI.G10.C06.S005": {
+   "correct_text": "Permanent slides (light microscope) and electron micrographs of organelles."
+  },
+  "SL_OL.SCI.G10.C06.S006": {
+   "correct_text": "Aerobic respiration to release energy (the 'power house' of the cell)."
+  },
+  "SL_OL.SCI.G10.C06.S007": {
+   "correct_text": "Production, packaging and secretion of substances."
+  },
+  "SL_OL.SCI.G10.C06.S008": {
+   "correct_text": "Transport of proteins within the cell."
+  },
+  "SL_OL.SCI.G10.C06.S009": {
+   "correct_text": "Maintains water balance, gives support, and provides colour (pigments) to the cell."
+  },
+  "SL_OL.SCI.G10.C06.S010": {
+   "correct_text": "Keeps the chromosome number constant from generation to generation, and produces variations that help in evolution."
+  },
+  "SL_OL.SCI.G10.C06.D01.01": {
+   "correct_text": "The plasma (cell) membrane."
+  },
+  "SL_OL.SCI.G10.C06.D01.02": {
+   "correct_text": "The nucleus."
+  },
+  "SL_OL.SCI.G10.C06.D01.03": {
+   "correct_text": "The mitochondrion."
+  },
+  "SL_OL.SCI.G10.C06.D01.04": {
+   "correct_text": "Plant-only structures: cell wall, chloroplast, large central vacuole."
+  },
+  "SL_OL.SCI.G10.C06.D02.01": {
+   "correct_text": "The cell wall."
+  },
+  "SL_OL.SCI.G10.C06.D02.02": {
+   "correct_text": "The (large central) vacuole."
+  },
+  "SL_OL.SCI.G10.C06.D02.03": {
+   "correct_text": "The chloroplast."
+  },
+  "SL_OL.SCI.G10.C06.D02.04": {
+   "correct_text": "Because of the large central vacuole."
+  },
+  "SL_OL.SCI.G10.C06.D03.01": {
+   "correct_text": "2 daughter cells, each with the same number (2n)."
+  },
+  "SL_OL.SCI.G10.C06.D03.02": {
+   "correct_text": "4 daughter cells, each with half the number (n)."
+  },
+  "SL_OL.SCI.G10.C06.D03.03": {
+   "correct_text": "Meiosis."
+  }
+ }
+}

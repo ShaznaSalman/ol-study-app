@@ -1,0 +1,2422 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G10.C07",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G10",
+  "part": "I",
+  "number": 7,
+  "title": "Quantification of Elements and Compounds",
+  "strands": "Chemistry",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 7.1–7.4: relative atomic mass, relative molecular/formula mass, the Avogadro constant, the mole and molar mass (R.A.M: H 1, C 12, N 14, O 16, Na 23, Mg 24, S 32, Cl 35.5, K 39, Ca 40).",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G10.C07.Q001",
+    "kind": "mcq",
+    "topic": "Relative Atomic Mass",
+    "difficulty": 1,
+    "stem": "Ordinary units like kilogram and gram are unsuitable for the mass of an atom because the value obtained is,",
+    "options": [
+     "extremely small",
+     "exactly one",
+     "too large",
+     "negative"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q002",
+    "kind": "mcq",
+    "topic": "Relative Atomic Mass",
+    "difficulty": 1,
+    "stem": "The present standard against which relative atomic masses are measured is,",
+    "options": [
+     "an atom of hydrogen",
+     "1/12 the mass of a carbon-12 atom",
+     "an atom of oxygen",
+     "a molecule of water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q003",
+    "kind": "mcq",
+    "topic": "Relative Atomic Mass",
+    "difficulty": 1,
+    "stem": "The relative atomic mass (Ar) of an element tells us how many times an atom is heavier than,",
+    "options": [
+     "a hydrogen atom",
+     "1/12 the mass of a carbon-12 atom",
+     "an oxygen atom",
+     "a proton"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q004",
+    "kind": "mcq",
+    "topic": "Relative Atomic Mass",
+    "difficulty": 1,
+    "stem": "The relative atomic mass has,",
+    "options": [
+     "units of grams",
+     "units of kilograms",
+     "no units",
+     "units of g mol^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q005",
+    "kind": "mcq",
+    "topic": "Relative Atomic Mass",
+    "difficulty": 1,
+    "stem": "The atomic mass unit is defined as,",
+    "options": [
+     "the mass of a hydrogen atom",
+     "the mass of an oxygen atom",
+     "1/12 of the mass of a carbon-12 atom",
+     "the mass of a proton"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q006",
+    "kind": "mcq",
+    "topic": "Relative Atomic Mass",
+    "difficulty": 1,
+    "stem": "The relative atomic mass of carbon is,",
+    "options": [
+     "14",
+     "12",
+     "1",
+     "16"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q007",
+    "kind": "mcq",
+    "topic": "Relative Atomic Mass",
+    "difficulty": 1,
+    "stem": "The relative atomic mass of oxygen is,",
+    "options": [
+     "14",
+     "16",
+     "32",
+     "8"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q008",
+    "kind": "mcq",
+    "topic": "Relative Atomic Mass",
+    "difficulty": 1,
+    "stem": "The relative atomic mass of chlorine is,",
+    "options": [
+     "35.5",
+     "35",
+     "37",
+     "17"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q009",
+    "kind": "mcq",
+    "topic": "Relative Atomic Mass",
+    "difficulty": 1,
+    "stem": "Which element has a relative atomic mass of 23?",
+    "options": [
+     "Aluminium",
+     "Magnesium",
+     "Sodium",
+     "Neon"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q010",
+    "kind": "mcq",
+    "topic": "Relative Atomic Mass",
+    "difficulty": 1,
+    "stem": "The relative atomic mass of hydrogen (the lightest element) is,",
+    "options": [
+     "2",
+     "1",
+     "0",
+     "12"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q011",
+    "kind": "mcq",
+    "topic": "Relative Atomic Mass",
+    "difficulty": 1,
+    "stem": "An atom of element A has a mass eight times that of a carbon-12 atom. Its relative atomic mass is,",
+    "options": [
+     "8",
+     "96",
+     "12",
+     "20"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q012",
+    "kind": "mcq",
+    "topic": "Relative Molecular / Formula Mass",
+    "difficulty": 1,
+    "stem": "The relative molecular mass (Mr) of a substance is equal to the,",
+    "options": [
+     "mass of a mole",
+     "relative atomic mass of one atom",
+     "number of atoms in a molecule",
+     "sum of the relative atomic masses of all the atoms in a molecule"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q013",
+    "kind": "mcq",
+    "topic": "Relative Molecular / Formula Mass",
+    "difficulty": 1,
+    "stem": "The relative molecular mass of water (H2O) is (H=1, O=16),",
+    "options": [
+     "17",
+     "32",
+     "18",
+     "34"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q014",
+    "kind": "mcq",
+    "topic": "Relative Molecular / Formula Mass",
+    "difficulty": 1,
+    "stem": "The relative molecular mass of carbon dioxide (CO2) is (C=12, O=16),",
+    "options": [
+     "28",
+     "44",
+     "40",
+     "56"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q015",
+    "kind": "mcq",
+    "topic": "Relative Molecular / Formula Mass",
+    "difficulty": 1,
+    "stem": "The relative molecular mass of oxygen gas (O2) is,",
+    "options": [
+     "48",
+     "8",
+     "16",
+     "32"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q016",
+    "kind": "mcq",
+    "topic": "Relative Molecular / Formula Mass",
+    "difficulty": 1,
+    "stem": "The relative molecular mass of hydrogen gas (H2) is,",
+    "options": [
+     "4",
+     "2",
+     "18",
+     "1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q017",
+    "kind": "mcq",
+    "topic": "Relative Molecular / Formula Mass",
+    "difficulty": 1,
+    "stem": "The relative molecular mass of ammonia (NH3) is (N=14, H=1),",
+    "options": [
+     "17",
+     "16",
+     "18",
+     "15"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q018",
+    "kind": "mcq",
+    "topic": "Relative Molecular / Formula Mass",
+    "difficulty": 1,
+    "stem": "The relative molecular mass of sulphuric acid (H2SO4) is (H=1, S=32, O=16),",
+    "options": [
+     "114",
+     "80",
+     "49",
+     "98"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q019",
+    "kind": "mcq",
+    "topic": "Relative Molecular / Formula Mass",
+    "difficulty": 1,
+    "stem": "The relative molecular mass of glucose (C6H12O6) is,",
+    "options": [
+     "150",
+     "120",
+     "180",
+     "90"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q020",
+    "kind": "mcq",
+    "topic": "Relative Molecular / Formula Mass",
+    "difficulty": 1,
+    "stem": "Does the relative molecular mass have units?",
+    "options": [
+     "Yes, kilograms",
+     "No, it has no units",
+     "Yes, grams",
+     "Yes, g mol^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q021",
+    "kind": "mcq",
+    "topic": "Relative Molecular / Formula Mass",
+    "difficulty": 1,
+    "stem": "For ionic compounds (which exist as lattices, not molecules), the quantity calculated is the,",
+    "options": [
+     "molar volume",
+     "density",
+     "relative atomic mass",
+     "relative formula mass"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q022",
+    "kind": "mcq",
+    "topic": "Relative Molecular / Formula Mass",
+    "difficulty": 1,
+    "stem": "The relative formula mass of sodium chloride (NaCl) is (Na=23, Cl=35.5),",
+    "options": [
+     "35.5",
+     "58.5",
+     "48",
+     "23"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q023",
+    "kind": "mcq",
+    "topic": "Relative Molecular / Formula Mass",
+    "difficulty": 1,
+    "stem": "The relative formula mass of magnesium oxide (MgO) is (Mg=24, O=16),",
+    "options": [
+     "24",
+     "48",
+     "16",
+     "40"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q024",
+    "kind": "mcq",
+    "topic": "Relative Molecular / Formula Mass",
+    "difficulty": 1,
+    "stem": "The relative formula mass of calcium carbonate (CaCO3) is (Ca=40, C=12, O=16),",
+    "options": [
+     "68",
+     "100",
+     "84",
+     "116"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q025",
+    "kind": "mcq",
+    "topic": "Avogadro Constant",
+    "difficulty": 1,
+    "stem": "When a mass equal to the relative atomic mass (in grams) of any element is taken, it contains,",
+    "options": [
+     "the same number of atoms for every element",
+     "a different number of atoms for each element",
+     "exactly 100 atoms",
+     "one atom"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q026",
+    "kind": "mcq",
+    "topic": "Avogadro Constant",
+    "difficulty": 1,
+    "stem": "The value of the Avogadro constant is,",
+    "options": [
+     "6.022 × 10^{23}",
+     "3.011 × 10^{23}",
+     "1.66 × 10^{-24}",
+     "6.022 × 10^{-23}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q027",
+    "kind": "mcq",
+    "topic": "Avogadro Constant",
+    "difficulty": 1,
+    "stem": "The Avogadro constant is symbolised by,",
+    "options": [
+     "M",
+     "A",
+     "N",
+     "L"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q028",
+    "kind": "mcq",
+    "topic": "Avogadro Constant",
+    "difficulty": 1,
+    "stem": "The Avogadro constant is named after the scientist,",
+    "options": [
+     "Mendeleev",
+     "Rutherford",
+     "Amedeo Avogadro",
+     "Dalton"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q029",
+    "kind": "mcq",
+    "topic": "Avogadro Constant",
+    "difficulty": 1,
+    "stem": "23 g of sodium (Ar = 23) contains how many atoms?",
+    "options": [
+     "1.66 × 10^{-24}",
+     "6.022 × 10^{23}",
+     "12",
+     "23"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q030",
+    "kind": "mcq",
+    "topic": "The Mole",
+    "difficulty": 1,
+    "stem": "In the SI system, the unit used to measure the amount of a substance is the,",
+    "options": [
+     "dozen",
+     "gram",
+     "mole",
+     "litre"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q031",
+    "kind": "mcq",
+    "topic": "The Mole",
+    "difficulty": 1,
+    "stem": "A mole of a substance contains as many basic units as there are atoms in exactly,",
+    "options": [
+     "1 g of hydrogen",
+     "12.00 g of carbon-12",
+     "100 g of any element",
+     "16 g of oxygen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q032",
+    "kind": "mcq",
+    "topic": "The Mole",
+    "difficulty": 1,
+    "stem": "The number of basic units in one mole is,",
+    "options": [
+     "6.022 × 10^{-23}",
+     "1000",
+     "6.022 × 10^{23}",
+     "12"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q033",
+    "kind": "mcq",
+    "topic": "The Mole",
+    "difficulty": 1,
+    "stem": "One mole of sodium atoms (Ar = 23) has a mass of,",
+    "options": [
+     "46 g",
+     "23 g",
+     "6.022 × 10^{23} g",
+     "1 g"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q034",
+    "kind": "mcq",
+    "topic": "The Mole",
+    "difficulty": 1,
+    "stem": "One mole of glucose molecules (Mr = 180) has a mass of,",
+    "options": [
+     "360 g",
+     "180 g",
+     "90 g",
+     "18 g"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q035",
+    "kind": "mcq",
+    "topic": "The Mole",
+    "difficulty": 1,
+    "stem": "One mole of carbon dioxide molecules (Mr = 44) has a mass of,",
+    "options": [
+     "12 g",
+     "88 g",
+     "22 g",
+     "44 g"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q036",
+    "kind": "mcq",
+    "topic": "The Mole",
+    "difficulty": 1,
+    "stem": "The relative atomic mass of an element taken in grams always contains,",
+    "options": [
+     "one mole of atoms (6.022 × 10^{23})",
+     "one atom",
+     "12 atoms",
+     "a different number for each element"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q037",
+    "kind": "mcq",
+    "topic": "Molar Mass & n = m/M",
+    "difficulty": 1,
+    "stem": "The mass of one mole of a substance is called its,",
+    "options": [
+     "molar mass",
+     "atomic mass unit",
+     "formula mass",
+     "relative atomic mass"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q038",
+    "kind": "mcq",
+    "topic": "Molar Mass & n = m/M",
+    "difficulty": 1,
+    "stem": "The unit of molar mass is,",
+    "options": [
+     "mol",
+     "g",
+     "no unit",
+     "g mol^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q039",
+    "kind": "mcq",
+    "topic": "Molar Mass & n = m/M",
+    "difficulty": 1,
+    "stem": "The molar mass of sodium (Ar = 23) is,",
+    "options": [
+     "23 g",
+     "46 g mol^{-1}",
+     "1 g mol^{-1}",
+     "23 g mol^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q040",
+    "kind": "mcq",
+    "topic": "Molar Mass & n = m/M",
+    "difficulty": 1,
+    "stem": "The number of moles (n) of a substance is found using,",
+    "options": [
+     "n = M × m",
+     "n = m + M",
+     "n = m / M",
+     "n = M / m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q041",
+    "kind": "mcq",
+    "topic": "Molar Mass & n = m/M",
+    "difficulty": 1,
+    "stem": "In the formula n = m/M, 'm' stands for the,",
+    "options": [
+     "mass of the substance",
+     "molar mass",
+     "number of moles",
+     "number of atoms"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q042",
+    "kind": "mcq",
+    "topic": "Molar Mass & n = m/M",
+    "difficulty": 1,
+    "stem": "The number of moles in 24 g of carbon (molar mass 12 g mol^{-1}) is,",
+    "options": [
+     "0.5 mol",
+     "2 mol",
+     "24 mol",
+     "12 mol"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q043",
+    "kind": "mcq",
+    "topic": "Molar Mass & n = m/M",
+    "difficulty": 1,
+    "stem": "The number of moles in 22 g of CO2 (molar mass 44 g mol^{-1}) is,",
+    "options": [
+     "2 mol",
+     "22 mol",
+     "0.5 mol",
+     "1 mol"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q044",
+    "kind": "mcq",
+    "topic": "Molar Mass & n = m/M",
+    "difficulty": 1,
+    "stem": "The number of moles in 12 g of magnesium (molar mass 24 g mol^{-1}) is,",
+    "options": [
+     "24 mol",
+     "2 mol",
+     "12 mol",
+     "0.5 mol"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q045",
+    "kind": "mcq",
+    "topic": "Molar Mass & n = m/M",
+    "difficulty": 1,
+    "stem": "The mass of 2 mol of sodium (molar mass 23 g mol^{-1}) is,",
+    "options": [
+     "46 g",
+     "2 g",
+     "11.5 g",
+     "23 g"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q046",
+    "kind": "mcq",
+    "topic": "Molar Mass & n = m/M",
+    "difficulty": 1,
+    "stem": "The number of molecules in 2 mol of any substance is,",
+    "options": [
+     "3.011 × 10^{23}",
+     "1.2044 × 10^{24}",
+     "6.022 × 10^{23}",
+     "2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q047",
+    "kind": "mcq",
+    "topic": "Molar Mass & n = m/M",
+    "difficulty": 1,
+    "stem": "The number of atoms in 4 mol of carbon is,",
+    "options": [
+     "1.5 × 10^{23}",
+     "2.409 × 10^{24}",
+     "4",
+     "6.022 × 10^{23}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q048",
+    "kind": "mcq",
+    "topic": "Molar Mass & n = m/M",
+    "difficulty": 1,
+    "stem": "One molecule of CO2 contains how many atoms in total?",
+    "options": [
+     "4",
+     "2",
+     "1",
+     "3"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q049",
+    "kind": "mcq",
+    "topic": "Molar Mass & n = m/M",
+    "difficulty": 1,
+    "stem": "One molecule of CO2 contains how many oxygen atoms?",
+    "options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q050",
+    "kind": "mcq",
+    "topic": "Molar Mass & n = m/M",
+    "difficulty": 1,
+    "stem": "Which quantity DOES have a unit?",
+    "options": [
+     "Relative molecular mass",
+     "Relative formula mass",
+     "Molar mass",
+     "Relative atomic mass"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q051",
+    "kind": "mcq",
+    "topic": "Molar Mass & n = m/M",
+    "difficulty": 1,
+    "stem": "How many moles of oxygen atoms are in one mole of CO2?",
+    "options": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q052",
+    "kind": "mcq",
+    "topic": "Molar Mass & n = m/M",
+    "difficulty": 1,
+    "stem": "How many moles of oxygen atoms are in one mole of Al2O3?",
+    "options": [
+     "2",
+     "5",
+     "1",
+     "3"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q053",
+    "kind": "mcq",
+    "topic": "More Relative Atomic Masses",
+    "difficulty": 1,
+    "stem": "The relative atomic mass of nitrogen is,",
+    "options": [
+     "28",
+     "14",
+     "16",
+     "7"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q054",
+    "kind": "mcq",
+    "topic": "More Relative Atomic Masses",
+    "difficulty": 1,
+    "stem": "The relative atomic mass of magnesium is,",
+    "options": [
+     "24",
+     "32",
+     "16",
+     "12"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q055",
+    "kind": "mcq",
+    "topic": "More Relative Atomic Masses",
+    "difficulty": 1,
+    "stem": "The relative atomic mass of sulphur is,",
+    "options": [
+     "34",
+     "32",
+     "8",
+     "16"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q056",
+    "kind": "mcq",
+    "topic": "More Relative Atomic Masses",
+    "difficulty": 1,
+    "stem": "The relative atomic mass of calcium is,",
+    "options": [
+     "80",
+     "24",
+     "20",
+     "40"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q057",
+    "kind": "mcq",
+    "topic": "More Relative Atomic Masses",
+    "difficulty": 1,
+    "stem": "Which element has a relative atomic mass of 39?",
+    "options": [
+     "Potassium",
+     "Calcium",
+     "Sodium",
+     "Argon"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q058",
+    "kind": "mcq",
+    "topic": "More Relative Atomic Masses",
+    "difficulty": 1,
+    "stem": "The relative atomic mass of aluminium is,",
+    "options": [
+     "13",
+     "54",
+     "26",
+     "27"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q059",
+    "kind": "mcq",
+    "topic": "More Relative Atomic Masses",
+    "difficulty": 1,
+    "stem": "The relative atomic mass of helium is,",
+    "options": [
+     "1",
+     "8",
+     "2",
+     "4"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q060",
+    "kind": "mcq",
+    "topic": "More Relative Atomic Masses",
+    "difficulty": 1,
+    "stem": "Which element has the smallest relative atomic mass?",
+    "options": [
+     "Hydrogen",
+     "Lithium",
+     "Helium",
+     "Carbon"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q061",
+    "kind": "mcq",
+    "topic": "More Mr / Formula Mass",
+    "difficulty": 1,
+    "stem": "The relative molecular mass of methane (CH4) is (C=12, H=1),",
+    "options": [
+     "13",
+     "17",
+     "20",
+     "16"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q062",
+    "kind": "mcq",
+    "topic": "More Mr / Formula Mass",
+    "difficulty": 1,
+    "stem": "The relative molecular mass of nitrogen gas (N2) is,",
+    "options": [
+     "7",
+     "14",
+     "32",
+     "28"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q063",
+    "kind": "mcq",
+    "topic": "More Mr / Formula Mass",
+    "difficulty": 1,
+    "stem": "The relative molecular mass of hydrogen chloride (HCl) is (H=1, Cl=35.5),",
+    "options": [
+     "37",
+     "18",
+     "36.5",
+     "35.5"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q064",
+    "kind": "mcq",
+    "topic": "More Mr / Formula Mass",
+    "difficulty": 1,
+    "stem": "The relative molecular mass of methanol (CH3OH) is,",
+    "options": [
+     "34",
+     "48",
+     "30",
+     "32"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q065",
+    "kind": "mcq",
+    "topic": "More Mr / Formula Mass",
+    "difficulty": 1,
+    "stem": "The relative molecular mass of urea, CO(NH2)2, is (C=12,O=16,N=14,H=1),",
+    "options": [
+     "58",
+     "46",
+     "74",
+     "60"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q066",
+    "kind": "mcq",
+    "topic": "More Mr / Formula Mass",
+    "difficulty": 1,
+    "stem": "The relative molecular mass of nitric acid (HNO3) is,",
+    "options": [
+     "53",
+     "47",
+     "80",
+     "63"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q067",
+    "kind": "mcq",
+    "topic": "More Mr / Formula Mass",
+    "difficulty": 1,
+    "stem": "The relative molecular mass of carbon tetrachloride (CCl4) is (C=12, Cl=35.5),",
+    "options": [
+     "142",
+     "154",
+     "47.5",
+     "120"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q068",
+    "kind": "mcq",
+    "topic": "More Mr / Formula Mass",
+    "difficulty": 1,
+    "stem": "The relative formula mass of ammonium chloride (NH4Cl) is,",
+    "options": [
+     "49.5",
+     "53.5",
+     "71",
+     "51.5"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q069",
+    "kind": "mcq",
+    "topic": "More Mr / Formula Mass",
+    "difficulty": 1,
+    "stem": "The relative formula mass of calcium oxide (CaO) is (Ca=40, O=16),",
+    "options": [
+     "48",
+     "56",
+     "40",
+     "64"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q070",
+    "kind": "mcq",
+    "topic": "More Mr / Formula Mass",
+    "difficulty": 1,
+    "stem": "The relative formula mass of aluminium oxide (Al2O3) is (Al=27, O=16),",
+    "options": [
+     "75",
+     "102",
+     "86",
+     "43"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q071",
+    "kind": "mcq",
+    "topic": "More Mr / Formula Mass",
+    "difficulty": 1,
+    "stem": "The relative molecular mass of sulphur dioxide (SO2) is,",
+    "options": [
+     "64",
+     "80",
+     "32",
+     "48"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q072",
+    "kind": "mcq",
+    "topic": "More Mr / Formula Mass",
+    "difficulty": 1,
+    "stem": "The relative molecular mass of hydrogen sulphide (H2S) is (H=1, S=32),",
+    "options": [
+     "48",
+     "33",
+     "16",
+     "34"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q073",
+    "kind": "mcq",
+    "topic": "More Mole Calculations",
+    "difficulty": 1,
+    "stem": "The number of moles in 23 g of sodium (M = 23 g mol^{-1}) is,",
+    "options": [
+     "2 mol",
+     "23 mol",
+     "1 mol",
+     "0.5 mol"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q074",
+    "kind": "mcq",
+    "topic": "More Mole Calculations",
+    "difficulty": 1,
+    "stem": "The number of moles in 180 g of glucose (M = 180 g mol^{-1}) is,",
+    "options": [
+     "0.5 mol",
+     "180 mol",
+     "2 mol",
+     "1 mol"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q075",
+    "kind": "mcq",
+    "topic": "More Mole Calculations",
+    "difficulty": 1,
+    "stem": "The number of moles in 20 g of water (M = 18 g mol^{-1}) is approximately,",
+    "options": [
+     "0.9 mol",
+     "1.11 mol",
+     "0.5 mol",
+     "2 mol"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q076",
+    "kind": "mcq",
+    "topic": "More Mole Calculations",
+    "difficulty": 1,
+    "stem": "The mass of 0.5 mol of CaCO3 (M = 100 g mol^{-1}) is,",
+    "options": [
+     "100 g",
+     "200 g",
+     "50 g",
+     "25 g"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q077",
+    "kind": "mcq",
+    "topic": "More Mole Calculations",
+    "difficulty": 1,
+    "stem": "The mass of 3 mol of carbon (M = 12 g mol^{-1}) is,",
+    "options": [
+     "15 g",
+     "4 g",
+     "36 g",
+     "12 g"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q078",
+    "kind": "mcq",
+    "topic": "More Mole Calculations",
+    "difficulty": 1,
+    "stem": "The number of moles in 8 g of oxygen gas, O2 (M = 32 g mol^{-1}), is,",
+    "options": [
+     "0.25 mol",
+     "0.5 mol",
+     "4 mol",
+     "2 mol"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q079",
+    "kind": "mcq",
+    "topic": "More Mole Calculations",
+    "difficulty": 1,
+    "stem": "How many moles of water are there in 36 g of water (M = 18 g mol^{-1})?",
+    "options": [
+     "2 mol",
+     "0.5 mol",
+     "1 mol",
+     "18 mol"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q080",
+    "kind": "mcq",
+    "topic": "More Mole Calculations",
+    "difficulty": 1,
+    "stem": "The number of molecules in 0.5 mol of any gas is,",
+    "options": [
+     "6.022 × 10^{23}",
+     "1.2044 × 10^{24}",
+     "0.5",
+     "3.011 × 10^{23}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q081",
+    "kind": "mcq",
+    "topic": "More Mole Calculations",
+    "difficulty": 1,
+    "stem": "The number of molecules in 5 mol of CO2 is,",
+    "options": [
+     "3.011 × 10^{24}",
+     "1.2 × 10^{23}",
+     "5",
+     "6.022 × 10^{23}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q082",
+    "kind": "mcq",
+    "topic": "More Mole Calculations",
+    "difficulty": 1,
+    "stem": "The total number of atoms in 5 mol of CO2 (3 atoms per molecule) is,",
+    "options": [
+     "15",
+     "6.022 × 10^{23}",
+     "9.033 × 10^{24}",
+     "3.011 × 10^{24}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q083",
+    "kind": "mcq",
+    "topic": "More Mole Calculations",
+    "difficulty": 1,
+    "stem": "How many water molecules are present in 4 mol of water?",
+    "options": [
+     "2.409 × 10^{24}",
+     "4",
+     "6.022 × 10^{23}",
+     "1.5 × 10^{23}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q084",
+    "kind": "mcq",
+    "topic": "Concepts",
+    "difficulty": 1,
+    "stem": "Relative atomic masses were introduced mainly because the actual masses of atoms are,",
+    "options": [
+     "too small and awkward to use in calculations",
+     "always whole numbers",
+     "too large to write",
+     "impossible to measure"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q085",
+    "kind": "mcq",
+    "topic": "Concepts",
+    "difficulty": 1,
+    "stem": "On the present scale, the relative atomic mass of the carbon-12 atom is exactly,",
+    "options": [
+     "1",
+     "12",
+     "6",
+     "14"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q086",
+    "kind": "mcq",
+    "topic": "Concepts",
+    "difficulty": 1,
+    "stem": "Equal numbers of moles of two different substances contain,",
+    "options": [
+     "the same molar mass",
+     "equal volumes always",
+     "the same number of particles",
+     "equal masses"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q087",
+    "kind": "mcq",
+    "topic": "Concepts",
+    "difficulty": 1,
+    "stem": "Which contains the greater number of particles: 1 mol of CO2 or 1 mol of H2O?",
+    "options": [
+     "1 mol of H2O",
+     "Cannot be compared",
+     "They contain the same number",
+     "1 mol of CO2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q088",
+    "kind": "mcq",
+    "topic": "Concepts",
+    "difficulty": 1,
+    "stem": "A 'dozen' means 12; similarly, a 'mole' is a fixed number equal to,",
+    "options": [
+     "6.022 × 10^{23}",
+     "1000",
+     "12",
+     "100"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q089",
+    "kind": "mcq",
+    "topic": "Concepts",
+    "difficulty": 1,
+    "stem": "Which statement is correct?",
+    "options": [
+     "The mole measures mass",
+     "Relative molecular mass has the unit g mol^{-1}",
+     "Relative atomic mass has no units",
+     "Molar mass has no units"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q090",
+    "kind": "mcq",
+    "topic": "Concepts",
+    "difficulty": 1,
+    "stem": "To obtain one mole of atoms of an element you should weigh out its,",
+    "options": [
+     "mass number in grams",
+     "atomic number in grams",
+     "relative atomic mass in kilograms",
+     "relative atomic mass in grams"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q091",
+    "kind": "mcq",
+    "topic": "Concepts",
+    "difficulty": 1,
+    "stem": "The amount of substance (in moles) is directly proportional to the ____ for a given substance.",
+    "options": [
+     "molar mass",
+     "Avogadro constant",
+     "mass taken",
+     "density"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q092",
+    "kind": "mcq",
+    "topic": "Concepts",
+    "difficulty": 1,
+    "stem": "One mole of carbon atoms and one mole of magnesium atoms contain,",
+    "options": [
+     "different numbers of atoms",
+     "one atom each",
+     "the same mass",
+     "the same number of atoms"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q093",
+    "kind": "mcq",
+    "topic": "Concepts",
+    "difficulty": 1,
+    "stem": "Which has a larger mass: 1 mol of carbon (M 12) or 1 mol of sodium (M 23)?",
+    "options": [
+     "Carbon has no mass",
+     "1 mol of carbon",
+     "1 mol of sodium",
+     "They are equal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q094",
+    "kind": "mcq",
+    "topic": "Concepts",
+    "difficulty": 1,
+    "stem": "The relative formula mass is used (instead of relative molecular mass) for compounds that are,",
+    "options": [
+     "ionic lattices (e.g. NaCl)",
+     "gaseous",
+     "liquids",
+     "organic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q095",
+    "kind": "mcq",
+    "topic": "Concepts",
+    "difficulty": 1,
+    "stem": "If the molar mass of a substance is M and you have a mass m, the number of particles is,",
+    "options": [
+     "m × M",
+     "(m/M) × 6.022 × 10^{23}",
+     "M/m",
+     "6.022 × 10^{23} / m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q096",
+    "kind": "mcq",
+    "topic": "Concepts",
+    "difficulty": 1,
+    "stem": "Which pair is correctly matched?",
+    "options": [
+     "Mole → unit of mass",
+     "Molar mass → no unit",
+     "Ar → g mol^{-1}",
+     "Avogadro constant → 6.022 × 10^{23}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q097",
+    "kind": "mcq",
+    "topic": "Concepts",
+    "difficulty": 1,
+    "stem": "The number of atoms in 1 mol of helium (a monatomic gas) is,",
+    "options": [
+     "4",
+     "2 × 6.022 × 10^{23}",
+     "12",
+     "6.022 × 10^{23}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q098",
+    "kind": "mcq",
+    "topic": "Concepts",
+    "difficulty": 1,
+    "stem": "The number of atoms in 1 mol of oxygen gas (O2) is,",
+    "options": [
+     "1.2044 × 10^{24}",
+     "2",
+     "32",
+     "6.022 × 10^{23}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q099",
+    "kind": "mcq",
+    "topic": "Concepts",
+    "difficulty": 1,
+    "stem": "Which represents the largest amount of substance?",
+    "options": [
+     "0.5 mol",
+     "0.1 mol",
+     "2 mol",
+     "1 mol"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.Q100",
+    "kind": "mcq",
+    "topic": "Concepts",
+    "difficulty": 1,
+    "stem": "To find the mass (m) when the number of moles (n) and molar mass (M) are known, you use,",
+    "options": [
+     "m = n × M",
+     "m = M / n",
+     "m = n / M",
+     "m = n + M"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.W001",
+    "kind": "one_word",
+    "topic": "Relative Masses",
+    "difficulty": 1,
+    "stem": "How many times an atom is heavier than 1/12 of a C-12 atom.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.W002",
+    "kind": "one_word",
+    "topic": "Relative Masses",
+    "difficulty": 1,
+    "stem": "The standard used to define relative atomic mass.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.W003",
+    "kind": "one_word",
+    "topic": "Relative Masses",
+    "difficulty": 1,
+    "stem": "Do relative atomic and molecular masses have units?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.W004",
+    "kind": "one_word",
+    "topic": "Relative Masses",
+    "difficulty": 1,
+    "stem": "Relative molecular mass = the sum of the ____ of the atoms in a molecule.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.W005",
+    "kind": "one_word",
+    "topic": "Relative Masses",
+    "difficulty": 1,
+    "stem": "Ar of C / O / H.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.W006",
+    "kind": "one_word",
+    "topic": "Relative Masses",
+    "difficulty": 1,
+    "stem": "Ar of Na / Cl.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.W007",
+    "kind": "one_word",
+    "topic": "Relative Masses",
+    "difficulty": 1,
+    "stem": "Quantity calculated for ionic compounds (lattices).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.W008",
+    "kind": "one_word",
+    "topic": "Mr values",
+    "difficulty": 1,
+    "stem": "Mr of water (H2O).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.W009",
+    "kind": "one_word",
+    "topic": "Mr values",
+    "difficulty": 1,
+    "stem": "Mr of carbon dioxide (CO2).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.W010",
+    "kind": "one_word",
+    "topic": "Mr values",
+    "difficulty": 1,
+    "stem": "Mr of oxygen gas (O2).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.W011",
+    "kind": "one_word",
+    "topic": "Mr values",
+    "difficulty": 1,
+    "stem": "Mr of ammonia (NH3).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.W012",
+    "kind": "one_word",
+    "topic": "Mr values",
+    "difficulty": 1,
+    "stem": "Mr of glucose (C6H12O6).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.W013",
+    "kind": "one_word",
+    "topic": "Mr values",
+    "difficulty": 1,
+    "stem": "Formula mass of NaCl.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.W014",
+    "kind": "one_word",
+    "topic": "Mr values",
+    "difficulty": 1,
+    "stem": "Formula mass of CaCO3.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.W015",
+    "kind": "one_word",
+    "topic": "Avogadro & Mole",
+    "difficulty": 1,
+    "stem": "Value of the Avogadro constant.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.W016",
+    "kind": "one_word",
+    "topic": "Avogadro & Mole",
+    "difficulty": 1,
+    "stem": "Symbol for the Avogadro constant.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.W017",
+    "kind": "one_word",
+    "topic": "Avogadro & Mole",
+    "difficulty": 1,
+    "stem": "SI unit for the amount of a substance.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.W018",
+    "kind": "one_word",
+    "topic": "Avogadro & Mole",
+    "difficulty": 1,
+    "stem": "Number of particles in one mole.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.W019",
+    "kind": "one_word",
+    "topic": "Avogadro & Mole",
+    "difficulty": 1,
+    "stem": "Mass of one mole of a substance.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.W020",
+    "kind": "one_word",
+    "topic": "Avogadro & Mole",
+    "difficulty": 1,
+    "stem": "Unit of molar mass.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.W021",
+    "kind": "one_word",
+    "topic": "Avogadro & Mole",
+    "difficulty": 1,
+    "stem": "Formula connecting moles, mass and molar mass.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.W022",
+    "kind": "one_word",
+    "topic": "Quick Calculations",
+    "difficulty": 1,
+    "stem": "Mass of 1 mol of sodium (Ar 23).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.W023",
+    "kind": "one_word",
+    "topic": "Quick Calculations",
+    "difficulty": 1,
+    "stem": "Moles in 24 g of carbon (M = 12).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.W024",
+    "kind": "one_word",
+    "topic": "Quick Calculations",
+    "difficulty": 1,
+    "stem": "Moles in 22 g of CO2 (M = 44).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.W025",
+    "kind": "one_word",
+    "topic": "Quick Calculations",
+    "difficulty": 1,
+    "stem": "Number of atoms in 2 mol.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.W026",
+    "kind": "one_word",
+    "topic": "Quick Calculations",
+    "difficulty": 1,
+    "stem": "Moles of O atoms in 1 mol of CO2.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.S001",
+    "kind": "structured",
+    "topic": "Relative molecular mass",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "Find the Mr of ammonia, NH3 (N=14, H=1).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.S002",
+    "kind": "structured",
+    "topic": "Relative molecular mass",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "Find the Mr of sulphuric acid, H2SO4 (H=1, S=32, O=16).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.S003",
+    "kind": "structured",
+    "topic": "Relative molecular mass",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "Find the Mr of sucrose, C12H22O11 (C=12, H=1, O=16).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.S004",
+    "kind": "structured",
+    "topic": "Relative formula mass",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "Find the formula mass of MgO (Mg=24, O=16).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.S005",
+    "kind": "structured",
+    "topic": "Relative formula mass",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "Find the formula mass of K2SO4 (K=39, S=32, O=16).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.S006",
+    "kind": "structured",
+    "topic": "The mole (n = m/M)",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "Find the number of moles in 10 g of carbon (M = 12 g mol^{-1}).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.S007",
+    "kind": "structured",
+    "topic": "The mole (n = m/M)",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "Find the number of moles in 20 g of water (M = 18 g mol^{-1}).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.S008",
+    "kind": "structured",
+    "topic": "The mole (n = m/M)",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "Find the mass of 2 mol of urea, CO(NH2)2 (Mr = 60).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.S009",
+    "kind": "structured",
+    "topic": "The mole (n = m/M)",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "Find the number of molecules in 0.1 mol of CO2.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.S010",
+    "kind": "structured",
+    "topic": "The mole (n = m/M)",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "Find the number of oxygen atoms in 5 mol of CO2.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.D01.01",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "What mass is one mole of each substance equal to?",
+    "options": null,
+    "image": "images/SCI/G10/ch07/mole_concept.png",
+    "image_caption": "One mole of different substances"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.D01.02",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "What do all four amounts have in common?",
+    "options": null,
+    "image": "images/SCI/G10/ch07/mole_concept.png",
+    "image_caption": "One mole of different substances"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.D01.03",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "State the number of particles in one mole (the Avogadro constant).",
+    "options": null,
+    "image": "images/SCI/G10/ch07/mole_concept.png",
+    "image_caption": "One mole of different substances"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.D02.01",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Write the formula for the number of moles, n.",
+    "options": null,
+    "image": "images/SCI/G10/ch07/mole_triangle.png",
+    "image_caption": "The mole formula triangle (m, n, M)"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.D02.02",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Write the formula for the mass, m.",
+    "options": null,
+    "image": "images/SCI/G10/ch07/mole_triangle.png",
+    "image_caption": "The mole formula triangle (m, n, M)"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C07.D02.03",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Use the triangle to find the moles in 44 g of CO2 (M = 44 g mol^{-1}).",
+    "options": null,
+    "image": "images/SCI/G10/ch07/mole_triangle.png",
+    "image_caption": "The mole formula triangle (m, n, M)"
+   }
+  ],
+  "notes": {
+   "intro": "Atoms are far too light to weigh in grams, so we use **relative masses** (compared with 1/12 of a carbon-12 atom). The **mole** counts particles: one mole = **6.022 × 10²³** of them.",
+   "sections": [
+    {
+     "heading": "1. Relative Atomic Mass (Ar)",
+     "points": [
+      "**Ar** = how many times an atom is heavier than **1/12 of a carbon-12 atom**.",
+      "It has **no units**. Carbon-12 is exactly **12**.",
+      "Common values: H 1, C 12, N 14, O 16, Na 23, Mg 24, S 32, Cl 35.5, K 39, Ca 40."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "2. Relative Molecular / Formula Mass (Mr)",
+     "points": [
+      "**Mr** = the **sum of the Ar** of all the atoms in a molecule (no units).",
+      "e.g. H2O = 2(1)+16 = **18**; CO2 = 12+2(16) = **44**; glucose C6H12O6 = **180**.",
+      "For ionic lattices (e.g. NaCl), use the **relative formula mass**: NaCl = **58.5**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "3. The Avogadro Constant",
+     "points": [
+      "A mass equal to Ar (or Mr) in grams always contains the **same number of particles**.",
+      "That number is the **Avogadro constant, L = [[6.022 × 10²³]]**."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch07/mole_concept.png",
+       "caption": "1 mole of any substance = 6.022 × 10²³ particles"
+      }
+     ]
+    },
+    {
+     "heading": "4. The Mole & Molar Mass",
+     "points": [
+      "The **mole** = the SI unit for amount of substance = **6.022 × 10²³** particles.",
+      "1 mol of atoms = **Ar in grams**; 1 mol of molecules = **Mr in grams**.",
+      "**Molar mass** = mass of one mole; unit **g mol^{-1}** (this one DOES have a unit)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "5. The Mole Formula",
+     "points": [
+      "Use the triangle: cover the quantity you want."
+     ],
+     "equations": [
+      {
+       "lhs": "n (moles)",
+       "num": "m (mass)",
+       "den": "M (molar mass)"
+      },
+      {
+       "lhs": "m",
+       "rhs": "n × M"
+      },
+      {
+       "lhs": "M",
+       "num": "m",
+       "den": "n"
+      },
+      {
+       "lhs": "particles",
+       "rhs": "n × 6.022 × 10²³"
+      }
+     ],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch07/mole_triangle.png",
+       "caption": "The m, n, M triangle"
+      }
+     ]
+    }
+   ]
+  },
+  "activities": [],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G10.C07.Q001": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q002": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q003": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q004": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q005": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q006": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q007": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q008": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q009": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q010": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q011": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q012": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q013": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q014": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q015": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q016": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q017": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q018": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q019": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q020": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q021": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q022": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q023": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q024": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q025": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q026": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q027": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q028": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q029": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q030": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q031": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q032": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q033": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q034": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q035": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q036": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q037": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q038": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q039": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q040": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q041": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q042": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q043": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q044": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q045": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q046": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q047": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q048": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q049": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q050": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q051": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q052": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q053": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q054": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q055": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q056": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q057": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q058": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q059": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q060": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q061": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q062": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q063": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q064": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q065": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q066": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q067": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q068": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q069": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q070": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q071": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q072": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q073": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q074": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q075": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q076": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q077": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q078": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q079": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q080": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q081": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q082": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q083": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q084": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q085": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q086": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q087": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q088": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q089": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q090": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q091": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q092": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q093": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q094": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q095": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q096": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q097": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q098": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q099": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.Q100": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C07.W001": {
+   "correct_text": "Relative atomic mass (Ar)"
+  },
+  "SL_OL.SCI.G10.C07.W002": {
+   "correct_text": "1/12 the mass of a carbon-12 atom"
+  },
+  "SL_OL.SCI.G10.C07.W003": {
+   "correct_text": "No"
+  },
+  "SL_OL.SCI.G10.C07.W004": {
+   "correct_text": "relative atomic masses"
+  },
+  "SL_OL.SCI.G10.C07.W005": {
+   "correct_text": "12 / 16 / 1"
+  },
+  "SL_OL.SCI.G10.C07.W006": {
+   "correct_text": "23 / 35.5"
+  },
+  "SL_OL.SCI.G10.C07.W007": {
+   "correct_text": "Relative formula mass"
+  },
+  "SL_OL.SCI.G10.C07.W008": {
+   "correct_text": "18"
+  },
+  "SL_OL.SCI.G10.C07.W009": {
+   "correct_text": "44"
+  },
+  "SL_OL.SCI.G10.C07.W010": {
+   "correct_text": "32"
+  },
+  "SL_OL.SCI.G10.C07.W011": {
+   "correct_text": "17"
+  },
+  "SL_OL.SCI.G10.C07.W012": {
+   "correct_text": "180"
+  },
+  "SL_OL.SCI.G10.C07.W013": {
+   "correct_text": "58.5"
+  },
+  "SL_OL.SCI.G10.C07.W014": {
+   "correct_text": "100"
+  },
+  "SL_OL.SCI.G10.C07.W015": {
+   "correct_text": "6.022 × 10^{23}"
+  },
+  "SL_OL.SCI.G10.C07.W016": {
+   "correct_text": "L"
+  },
+  "SL_OL.SCI.G10.C07.W017": {
+   "correct_text": "The mole"
+  },
+  "SL_OL.SCI.G10.C07.W018": {
+   "correct_text": "6.022 × 10^{23}"
+  },
+  "SL_OL.SCI.G10.C07.W019": {
+   "correct_text": "Molar mass"
+  },
+  "SL_OL.SCI.G10.C07.W020": {
+   "correct_text": "g mol^{-1}"
+  },
+  "SL_OL.SCI.G10.C07.W021": {
+   "correct_text": "n = m / M"
+  },
+  "SL_OL.SCI.G10.C07.W022": {
+   "correct_text": "23 g"
+  },
+  "SL_OL.SCI.G10.C07.W023": {
+   "correct_text": "2 mol"
+  },
+  "SL_OL.SCI.G10.C07.W024": {
+   "correct_text": "0.5 mol"
+  },
+  "SL_OL.SCI.G10.C07.W025": {
+   "correct_text": "1.2044 × 10^{24}"
+  },
+  "SL_OL.SCI.G10.C07.W026": {
+   "correct_text": "2 mol"
+  },
+  "SL_OL.SCI.G10.C07.S001": {
+   "correct_text": "14 + (3×1) = 17"
+  },
+  "SL_OL.SCI.G10.C07.S002": {
+   "correct_text": "(2×1) + 32 + (4×16) = 98"
+  },
+  "SL_OL.SCI.G10.C07.S003": {
+   "correct_text": "(12×12) + (22×1) + (11×16) = 342"
+  },
+  "SL_OL.SCI.G10.C07.S004": {
+   "correct_text": "24 + 16 = 40"
+  },
+  "SL_OL.SCI.G10.C07.S005": {
+   "correct_text": "(2×39) + 32 + (4×16) = 174"
+  },
+  "SL_OL.SCI.G10.C07.S006": {
+   "correct_text": "n = 10/12 = 0.83 mol"
+  },
+  "SL_OL.SCI.G10.C07.S007": {
+   "correct_text": "n = 20/18 = 1.11 mol"
+  },
+  "SL_OL.SCI.G10.C07.S008": {
+   "correct_text": "m = n×M = 2×60 = 120 g"
+  },
+  "SL_OL.SCI.G10.C07.S009": {
+   "correct_text": "0.1 × 6.022×10^{23} = 6.022 × 10^{22}"
+  },
+  "SL_OL.SCI.G10.C07.S010": {
+   "correct_text": "5 × 6.022×10^{23} × 2 = 6.022 × 10^{24}"
+  },
+  "SL_OL.SCI.G10.C07.D01.01": {
+   "correct_text": "Its relative atomic or molecular mass taken in grams (C 12 g, Na 23 g, H2O 18 g, CO2 44 g)."
+  },
+  "SL_OL.SCI.G10.C07.D01.02": {
+   "correct_text": "They each contain the same number of particles."
+  },
+  "SL_OL.SCI.G10.C07.D01.03": {
+   "correct_text": "6.022 × 10^{23}"
+  },
+  "SL_OL.SCI.G10.C07.D02.01": {
+   "correct_text": "n = m / M"
+  },
+  "SL_OL.SCI.G10.C07.D02.02": {
+   "correct_text": "m = n × M"
+  },
+  "SL_OL.SCI.G10.C07.D02.03": {
+   "correct_text": "n = 44/44 = 1 mol"
+  }
+ }
+}
