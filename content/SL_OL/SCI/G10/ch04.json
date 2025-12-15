@@ -1,0 +1,2666 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G10.C04",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G10",
+  "part": "I",
+  "number": 4,
+  "title": "Newton's Laws of Motion",
+  "strands": "Physics",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 4.1–4.3: nature of force, Newton's three laws of motion, momentum, and mass & weight.",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G10.C04.Q001",
+    "kind": "mcq",
+    "topic": "Nature of Force",
+    "difficulty": 1,
+    "stem": "Which of the following is NOT an example of applying a force?",
+    "options": [
+     "Seeing",
+     "Pulling",
+     "Pushing",
+     "Lifting"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q002",
+    "kind": "mcq",
+    "topic": "Nature of Force",
+    "difficulty": 1,
+    "stem": "A force is a vector quantity because it has,",
+    "options": [
+     "only magnitude",
+     "neither",
+     "both magnitude and direction",
+     "only direction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q003",
+    "kind": "mcq",
+    "topic": "Nature of Force",
+    "difficulty": 1,
+    "stem": "The straight line that shows the direction of a force acting at a point is called the,",
+    "options": [
+     "normal line",
+     "axis of force",
+     "line of action",
+     "line of symmetry"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q004",
+    "kind": "mcq",
+    "topic": "Nature of Force",
+    "difficulty": 1,
+    "stem": "The resistive force that opposes the motion of an object on a surface is called,",
+    "options": [
+     "tension",
+     "momentum",
+     "gravity",
+     "friction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q005",
+    "kind": "mcq",
+    "topic": "Nature of Force",
+    "difficulty": 1,
+    "stem": "If the applied force exactly balances the resistive force, the net (unbalanced) force is,",
+    "options": [
+     "maximum",
+     "doubled",
+     "zero",
+     "negative"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q006",
+    "kind": "mcq",
+    "topic": "Nature of Force",
+    "difficulty": 1,
+    "stem": "When the net force on a body at rest is zero, the body,",
+    "options": [
+     "accelerates",
+     "moves at constant velocity",
+     "does not move",
+     "decelerates"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q007",
+    "kind": "mcq",
+    "topic": "Nature of Force",
+    "difficulty": 1,
+    "stem": "An object at rest begins to move only when there is,",
+    "options": [
+     "a balanced force",
+     "no force",
+     "an unbalanced force",
+     "friction only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q008",
+    "kind": "mcq",
+    "topic": "Nature of Force",
+    "difficulty": 1,
+    "stem": "On a very smooth surface such as ice, even a small force can start motion because,",
+    "options": [
+     "there is more friction",
+     "gravity is stronger",
+     "the resistive force is almost zero, so the whole applied force is unbalanced",
+     "the mass is smaller"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q009",
+    "kind": "mcq",
+    "topic": "Nature of Force",
+    "difficulty": 1,
+    "stem": "Pushing a moving cart from behind (in its direction of motion) makes it,",
+    "options": [
+     "move faster",
+     "change direction only",
+     "slow down",
+     "stop"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q010",
+    "kind": "mcq",
+    "topic": "Nature of Force",
+    "difficulty": 1,
+    "stem": "The result of applying a force depends on the force's,",
+    "options": [
+     "colour",
+     "temperature",
+     "mass",
+     "magnitude and direction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q011",
+    "kind": "mcq",
+    "topic": "Newton's First Law",
+    "difficulty": 1,
+    "stem": "Newton's first law states that, until an unbalanced force acts, a body at rest,",
+    "options": [
+     "accelerates",
+     "vibrates",
+     "starts to move",
+     "remains stationary"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q012",
+    "kind": "mcq",
+    "topic": "Newton's First Law",
+    "difficulty": 1,
+    "stem": "According to the first law, a body in motion continues to move at,",
+    "options": [
+     "increasing velocity",
+     "decreasing velocity",
+     "uniform velocity",
+     "rest"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q013",
+    "kind": "mcq",
+    "topic": "Newton's First Law",
+    "difficulty": 1,
+    "stem": "A struck carom disc travels farther when talcum powder is applied because the powder,",
+    "options": [
+     "increases the disc's mass",
+     "increases friction",
+     "adds a forward force",
+     "reduces the resistive (frictional) force"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q014",
+    "kind": "mcq",
+    "topic": "Newton's First Law",
+    "difficulty": 1,
+    "stem": "If friction could be made zero, a moving carom disc would,",
+    "options": [
+     "speed up forever",
+     "move backward",
+     "move without stopping",
+     "stop immediately"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q015",
+    "kind": "mcq",
+    "topic": "Newton's First Law",
+    "difficulty": 1,
+    "stem": "When a moving bus suddenly brakes, a standing passenger falls forward because,",
+    "options": [
+     "the upper body keeps its forward velocity while the feet are stopped",
+     "gravity increases",
+     "the bus pushes him",
+     "the floor pushes him forward"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q016",
+    "kind": "mcq",
+    "topic": "Newton's First Law",
+    "difficulty": 1,
+    "stem": "When a bus at rest suddenly starts, a standing passenger falls backward because,",
+    "options": [
+     "gravity pulls him back",
+     "the bus pulls him",
+     "the upper body remains at rest while the feet are moved forward",
+     "he is pushed back by the seat"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q017",
+    "kind": "mcq",
+    "topic": "Newton's First Law",
+    "difficulty": 1,
+    "stem": "Wearing a seat belt helps because, on braking, it,",
+    "options": [
+     "removes friction",
+     "exerts a force on the upper body so the whole body stops together",
+     "increases the car's speed",
+     "reduces the mass"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q018",
+    "kind": "mcq",
+    "topic": "Newton's First Law",
+    "difficulty": 1,
+    "stem": "The tendency of a body to resist a change in its state of rest or motion is explained by,",
+    "options": [
+     "Newton's first law",
+     "Boyle's law",
+     "Ohm's law",
+     "Archimedes' principle"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q019",
+    "kind": "mcq",
+    "topic": "Newton's Second Law",
+    "difficulty": 1,
+    "stem": "Newton's second law states that the acceleration of a body is directly proportional to the,",
+    "options": [
+     "mass",
+     "unbalanced force",
+     "weight",
+     "velocity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q020",
+    "kind": "mcq",
+    "topic": "Newton's Second Law",
+    "difficulty": 1,
+    "stem": "The acceleration of a body is inversely proportional to its,",
+    "options": [
+     "momentum",
+     "velocity",
+     "force",
+     "mass"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q021",
+    "kind": "mcq",
+    "topic": "Newton's Second Law",
+    "difficulty": 1,
+    "stem": "Newton's second law in equation form is,",
+    "options": [
+     "F = m / a",
+     "F = a / m",
+     "F = m + a",
+     "F = ma"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q022",
+    "kind": "mcq",
+    "topic": "Newton's Second Law",
+    "difficulty": 1,
+    "stem": "One newton (1 N) is the force that gives a 1 kg mass an acceleration of,",
+    "options": [
+     "1 m s^{-1}",
+     "1 m s^{-2}",
+     "9.8 m s^{-2}",
+     "10 m s^{-2}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q023",
+    "kind": "mcq",
+    "topic": "Newton's Second Law",
+    "difficulty": 1,
+    "stem": "1 N is equivalent to,",
+    "options": [
+     "1 kg m s^{-2}",
+     "1 kg m s^{-1}",
+     "1 kg / m",
+     "1 kg m^{2}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q024",
+    "kind": "mcq",
+    "topic": "Newton's Second Law",
+    "difficulty": 1,
+    "stem": "For a constant force, if the mass is increased, the acceleration,",
+    "options": [
+     "decreases",
+     "stays the same",
+     "becomes zero",
+     "increases"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q025",
+    "kind": "mcq",
+    "topic": "Newton's Second Law",
+    "difficulty": 1,
+    "stem": "In the trolley-and-rubber-band experiment, using two rubber bands instead of one gives,",
+    "options": [
+     "a smaller acceleration",
+     "a larger acceleration",
+     "no motion",
+     "the same acceleration"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q026",
+    "kind": "mcq",
+    "topic": "Newton's Second Law",
+    "difficulty": 1,
+    "stem": "Placing an extra mass on the trolley (same force) makes the acceleration,",
+    "options": [
+     "increase",
+     "stay the same",
+     "reverse",
+     "decrease"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q027",
+    "kind": "mcq",
+    "topic": "Newton's Second Law",
+    "difficulty": 1,
+    "stem": "The force needed to give a 5 kg mass an acceleration of 2 m s^{-2} is,",
+    "options": [
+     "10 N",
+     "7 N",
+     "20 N",
+     "2.5 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q028",
+    "kind": "mcq",
+    "topic": "Newton's Second Law",
+    "difficulty": 1,
+    "stem": "A 12 N force on a 6 kg body produces an acceleration of,",
+    "options": [
+     "2 m s^{-2}",
+     "6 m s^{-2}",
+     "0.5 m s^{-2}",
+     "72 m s^{-2}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q029",
+    "kind": "mcq",
+    "topic": "Newton's Second Law",
+    "difficulty": 1,
+    "stem": "If an 8 N force gives an object an acceleration of 2 m s^{-2}, the object's mass is,",
+    "options": [
+     "6 kg",
+     "4 kg",
+     "10 kg",
+     "16 kg"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q030",
+    "kind": "mcq",
+    "topic": "Newton's Third Law",
+    "difficulty": 1,
+    "stem": "Newton's third law states that for every action there is an,",
+    "options": [
+     "equal and same-direction reaction",
+     "larger reaction",
+     "smaller reaction",
+     "equal and opposite reaction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q031",
+    "kind": "mcq",
+    "topic": "Newton's Third Law",
+    "difficulty": 1,
+    "stem": "In Newton's third law, action and reaction forces are,",
+    "options": [
+     "unequal and opposite",
+     "equal in size and same direction",
+     "equal in size and opposite in direction",
+     "always zero"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q032",
+    "kind": "mcq",
+    "topic": "Newton's Third Law",
+    "difficulty": 1,
+    "stem": "A released inflated balloon shoots forward because,",
+    "options": [
+     "gravity pushes it",
+     "the rubber contracts only",
+     "the air pushed out exerts a reaction force on the balloon",
+     "the air pulls it"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q033",
+    "kind": "mcq",
+    "topic": "Newton's Third Law",
+    "difficulty": 1,
+    "stem": "When rowing a boat, the oars push the water backward and the boat moves forward due to,",
+    "options": [
+     "the weight of the boat",
+     "friction of air",
+     "the wind",
+     "the reaction force of the water on the oars"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q034",
+    "kind": "mcq",
+    "topic": "Newton's Third Law",
+    "difficulty": 1,
+    "stem": "A swimmer moves forward by pushing water,",
+    "options": [
+     "backward",
+     "downward only",
+     "upward",
+     "forward"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q035",
+    "kind": "mcq",
+    "topic": "Newton's Third Law",
+    "difficulty": 1,
+    "stem": "Two children on planks on glass balls push each other and move,",
+    "options": [
+     "in the same direction",
+     "not at all",
+     "in circles",
+     "in opposite directions"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q036",
+    "kind": "mcq",
+    "topic": "Momentum",
+    "difficulty": 1,
+    "stem": "The momentum of a moving body is a measure of,",
+    "options": [
+     "how difficult it is to stop its motion",
+     "its temperature",
+     "how fast it spins",
+     "its volume"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q037",
+    "kind": "mcq",
+    "topic": "Momentum",
+    "difficulty": 1,
+    "stem": "The momentum of a body depends on its,",
+    "options": [
+     "mass and velocity",
+     "mass and acceleration",
+     "mass only",
+     "velocity only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q038",
+    "kind": "mcq",
+    "topic": "Momentum",
+    "difficulty": 1,
+    "stem": "Momentum is defined as,",
+    "options": [
+     "mass × acceleration",
+     "force × time",
+     "mass / velocity",
+     "mass × velocity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q039",
+    "kind": "mcq",
+    "topic": "Momentum",
+    "difficulty": 1,
+    "stem": "The symbol and formula for momentum are,",
+    "options": [
+     "p = m v",
+     "a = v / t",
+     "W = m g",
+     "F = m a"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q040",
+    "kind": "mcq",
+    "topic": "Momentum",
+    "difficulty": 1,
+    "stem": "The SI unit of momentum is,",
+    "options": [
+     "kg m s^{-1}",
+     "N s^{-1}",
+     "kg m s^{-2}",
+     "kg / m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q041",
+    "kind": "mcq",
+    "topic": "Momentum",
+    "difficulty": 1,
+    "stem": "Momentum is a vector quantity because,",
+    "options": [
+     "mass is a vector",
+     "it is a scalar",
+     "it has no direction",
+     "velocity is a vector"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q042",
+    "kind": "mcq",
+    "topic": "Momentum",
+    "difficulty": 1,
+    "stem": "A fired bullet is hard to stop despite its small mass because of its very high,",
+    "options": [
+     "temperature",
+     "density",
+     "velocity",
+     "charge"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q043",
+    "kind": "mcq",
+    "topic": "Momentum",
+    "difficulty": 1,
+    "stem": "When a moving vehicle speeds up, its momentum,",
+    "options": [
+     "increases",
+     "stays constant",
+     "becomes zero",
+     "decreases"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q044",
+    "kind": "mcq",
+    "topic": "Momentum",
+    "difficulty": 1,
+    "stem": "The momentum of a 2000 kg body moving at 20 m s^{-1} is,",
+    "options": [
+     "400 kg m s^{-1}",
+     "100 kg m s^{-1}",
+     "40 000 kg m s^{-1}",
+     "2020 kg m s^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q045",
+    "kind": "mcq",
+    "topic": "Momentum",
+    "difficulty": 1,
+    "stem": "A 10 g bullet moving at 400 m s^{-1} has a momentum of (convert g to kg),",
+    "options": [
+     "4 kg m s^{-1}",
+     "0.4 kg m s^{-1}",
+     "4000 kg m s^{-1}",
+     "40 kg m s^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q046",
+    "kind": "mcq",
+    "topic": "Mass & Weight",
+    "difficulty": 1,
+    "stem": "The mass of an object is,",
+    "options": [
+     "the amount of matter in it",
+     "its volume",
+     "its weight in newtons",
+     "the force of gravity on it"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q047",
+    "kind": "mcq",
+    "topic": "Mass & Weight",
+    "difficulty": 1,
+    "stem": "The SI unit of mass is the,",
+    "options": [
+     "kilogram",
+     "metre",
+     "pascal",
+     "newton"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q048",
+    "kind": "mcq",
+    "topic": "Mass & Weight",
+    "difficulty": 1,
+    "stem": "The weight of an object is,",
+    "options": [
+     "the force with which it is attracted towards the earth",
+     "the amount of matter in it",
+     "its momentum",
+     "its density"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q049",
+    "kind": "mcq",
+    "topic": "Mass & Weight",
+    "difficulty": 1,
+    "stem": "Weight is calculated using the formula,",
+    "options": [
+     "W = m + g",
+     "W = m g",
+     "W = m a / g",
+     "W = m / g"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q050",
+    "kind": "mcq",
+    "topic": "Mass & Weight",
+    "difficulty": 1,
+    "stem": "The SI unit of weight is the,",
+    "options": [
+     "newton",
+     "kilogram",
+     "pascal",
+     "gram"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q051",
+    "kind": "mcq",
+    "topic": "Mass & Weight",
+    "difficulty": 1,
+    "stem": "The point at which the weight of a body acts is its,",
+    "options": [
+     "centre of mass only",
+     "axis",
+     "centre of gravity",
+     "pivot"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q052",
+    "kind": "mcq",
+    "topic": "Mass & Weight",
+    "difficulty": 1,
+    "stem": "The weight of a 1 kg object (g = 9.8 m s^{-2}) is,",
+    "options": [
+     "0.98 N",
+     "9.8 N",
+     "1 N",
+     "98 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q053",
+    "kind": "mcq",
+    "topic": "Mass & Weight",
+    "difficulty": 1,
+    "stem": "The weight of a 3 kg mass (g = 9.8 m s^{-2}) is,",
+    "options": [
+     "3 N",
+     "9.8 N",
+     "2.94 N",
+     "29.4 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q054",
+    "kind": "mcq",
+    "topic": "Mass & Weight",
+    "difficulty": 1,
+    "stem": "As an object is taken up a high mountain, its,",
+    "options": [
+     "weight increases",
+     "mass decreases",
+     "weight decreases while mass stays the same",
+     "mass and weight both increase"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q055",
+    "kind": "mcq",
+    "topic": "Mass & Weight",
+    "difficulty": 1,
+    "stem": "On the moon, the gravitational acceleration is about 1/6 of the earth's. So the weight of an object on the moon is,",
+    "options": [
+     "about 6 times its earth weight",
+     "the same as on earth",
+     "zero",
+     "about 1/6 of its earth weight"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q056",
+    "kind": "mcq",
+    "topic": "Mass & Weight",
+    "difficulty": 1,
+    "stem": "Which quantity of an object stays the same everywhere in the universe?",
+    "options": [
+     "Mass",
+     "Acceleration",
+     "Weight",
+     "Momentum"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q057",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "A 10 kg mass accelerates at 2 m s^{-2}. The force acting is,",
+    "options": [
+     "12 N",
+     "5 N",
+     "20 N",
+     "0.2 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q058",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "A 60 N force acts on a 12 kg body. Its acceleration is,",
+    "options": [
+     "72 m s^{-2}",
+     "720 m s^{-2}",
+     "5 m s^{-2}",
+     "0.2 m s^{-2}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q059",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "A 500 g body accelerates at 4 m s^{-2} (0.5 kg). The force is,",
+    "options": [
+     "0.125 N",
+     "8 N",
+     "2 N",
+     "2000 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q060",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "A 6 kg object's velocity rises from 5 to 13 m s^{-1} in 5 s. Its acceleration is,",
+    "options": [
+     "40 m s^{-2}",
+     "8 m s^{-2}",
+     "1.6 m s^{-2}",
+     "3.6 m s^{-2}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q061",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "For the object above, the force acting is (F = ma),",
+    "options": [
+     "1.6 N",
+     "9.6 N",
+     "60 N",
+     "6 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q062",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "The momentum of a 10 kg object moving at 4 m s^{-1} is,",
+    "options": [
+     "2.5 kg m s^{-1}",
+     "400 kg m s^{-1}",
+     "40 kg m s^{-1}",
+     "14 kg m s^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q063",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "The momentum of a 750 g object (0.75 kg) at 8 m s^{-1} is,",
+    "options": [
+     "6 kg m s^{-1}",
+     "60 kg m s^{-1}",
+     "93.75 kg m s^{-1}",
+     "0.6 kg m s^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q064",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "An object has momentum 6 kg m s^{-1} at a velocity of 3 m s^{-1}. Its mass is,",
+    "options": [
+     "0.5 kg",
+     "18 kg",
+     "9 kg",
+     "2 kg"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q065",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "A 60 kg object's weight (g = 10 m s^{-2}) is,",
+    "options": [
+     "0.6 N",
+     "600 N",
+     "6 N",
+     "60 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q066",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "That 60 kg object's weight on the moon (1/6 of earth) is about,",
+    "options": [
+     "100 N",
+     "60 N",
+     "600 N",
+     "10 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q067",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "A 3 kg object is projected upwards at 10 m s^{-1}. Its momentum at the moment of projection is,",
+    "options": [
+     "30 kg m s^{-1}",
+     "0.3 kg m s^{-1}",
+     "300 kg m s^{-1}",
+     "13 kg m s^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q068",
+    "kind": "mcq",
+    "topic": "Mixed Numerical Reasoning",
+    "difficulty": 1,
+    "stem": "The momentum of the same object at its highest point (velocity = 0) is,",
+    "options": [
+     "10 kg m s^{-1}",
+     "3 kg m s^{-1}",
+     "30 kg m s^{-1}",
+     "zero"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q069",
+    "kind": "mcq",
+    "topic": "Concepts & Exercises",
+    "difficulty": 1,
+    "stem": "Which law explains why a rocket or balloon moves when gas is expelled?",
+    "options": [
+     "Newton's first law",
+     "Newton's second law",
+     "Law of momentum only",
+     "Newton's third law"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q070",
+    "kind": "mcq",
+    "topic": "Concepts & Exercises",
+    "difficulty": 1,
+    "stem": "Which law gives the relation F = ma?",
+    "options": [
+     "None",
+     "First law",
+     "Second law",
+     "Third law"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q071",
+    "kind": "mcq",
+    "topic": "Concepts & Exercises",
+    "difficulty": 1,
+    "stem": "Which law is also called the law of inertia?",
+    "options": [
+     "Law of gravity",
+     "First law",
+     "Second law",
+     "Third law"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q072",
+    "kind": "mcq",
+    "topic": "Concepts & Exercises",
+    "difficulty": 1,
+    "stem": "Which pair are both vector quantities?",
+    "options": [
+     "Force and momentum",
+     "Mass and speed",
+     "Mass and time",
+     "Distance and mass"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q073",
+    "kind": "mcq",
+    "topic": "Concepts & Exercises",
+    "difficulty": 1,
+    "stem": "Weight equals mass × ____.",
+    "options": [
+     "time",
+     "gravitational acceleration (g)",
+     "acceleration of the object",
+     "velocity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q074",
+    "kind": "mcq",
+    "topic": "Concepts & Exercises",
+    "difficulty": 1,
+    "stem": "If the unbalanced force on a moving body is zero, the body,",
+    "options": [
+     "speeds up",
+     "changes direction",
+     "continues at uniform velocity",
+     "stops at once"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q075",
+    "kind": "mcq",
+    "topic": "Concepts & Exercises",
+    "difficulty": 1,
+    "stem": "Doubling the force on a fixed mass will ____ the acceleration.",
+    "options": [
+     "not change",
+     "double",
+     "halve",
+     "quarter"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q076",
+    "kind": "mcq",
+    "topic": "Concepts & Exercises",
+    "difficulty": 1,
+    "stem": "Doubling the mass for a fixed force will ____ the acceleration.",
+    "options": [
+     "halve",
+     "quadruple",
+     "double",
+     "not change"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q077",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "When an unbalanced force acts on a body, the body will,",
+    "options": [
+     "accelerate (change its motion)",
+     "remain at uniform velocity",
+     "stay at rest",
+     "disappear"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q078",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "When pushing a heavy table along a rough floor, the force that opposes you is,",
+    "options": [
+     "friction",
+     "weight",
+     "tension",
+     "gravity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q079",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "A gun recoils (kicks back) when fired because of,",
+    "options": [
+     "Newton's first law",
+     "the weight of the gun",
+     "the reaction to the bullet moving forward (third law)",
+     "friction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q080",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "We are able to walk because we push the ground backward and the ground pushes us,",
+    "options": [
+     "backward",
+     "upward",
+     "downward",
+     "forward"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q081",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "Action and reaction forces act on,",
+    "options": [
+     "two different objects",
+     "the same object",
+     "the ground only",
+     "no objects"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q082",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "Action and reaction forces are always equal in,",
+    "options": [
+     "speed",
+     "direction",
+     "magnitude",
+     "mass"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q083",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "The momentum of a stationary object is,",
+    "options": [
+     "zero",
+     "maximum",
+     "equal to its mass",
+     "equal to its weight"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q084",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "If the velocity of a body doubles (mass unchanged), its momentum,",
+    "options": [
+     "stays the same",
+     "doubles",
+     "halves",
+     "becomes zero"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q085",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "A heavy truck and a light car move at the same speed. Which has the greater momentum?",
+    "options": [
+     "Both equal",
+     "Neither has momentum",
+     "The truck",
+     "The car"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q086",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "Weight is best described as a,",
+    "options": [
+     "unit of mass",
+     "scalar quantity",
+     "force (a vector)",
+     "form of energy"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q087",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "Which of the following is a scalar quantity?",
+    "options": [
+     "Mass",
+     "Force",
+     "Momentum",
+     "Weight"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q088",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "An astronaut's mass on the moon compared with on earth is,",
+    "options": [
+     "the same",
+     "zero",
+     "six times greater",
+     "one-sixth"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q089",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "The weight of a 10 kg object (g = 10 m s^{-2}) is,",
+    "options": [
+     "10 N",
+     "1000 N",
+     "1 N",
+     "100 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q090",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "The momentum of a 500 g (0.5 kg) ball moving at 10 m s^{-1} is,",
+    "options": [
+     "50 kg m s^{-1}",
+     "0.5 kg m s^{-1}",
+     "5000 kg m s^{-1}",
+     "5 kg m s^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q091",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "Rearranging F = ma to find the mass gives,",
+    "options": [
+     "m = a / F",
+     "m = F + a",
+     "m = F / a",
+     "m = F × a"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q092",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "Rearranging F = ma to find the acceleration gives,",
+    "options": [
+     "a = F + m",
+     "a = F / m",
+     "a = F × m",
+     "a = m / F"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q093",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "The SI unit of force is the,",
+    "options": [
+     "newton",
+     "kilogram",
+     "pascal",
+     "joule"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q094",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "In the trolley experiment, using three rubber bands applies a force that is,",
+    "options": [
+     "half that of one band",
+     "the same as one band",
+     "twice that of one band",
+     "three times that of one band"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q095",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "The unit of force (newton) is defined so that the constant in a = constant × (F/m) becomes,",
+    "options": [
+     "one",
+     "zero",
+     "nine point eight",
+     "ten"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q096",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "If the force on a fixed mass is tripled, its acceleration becomes,",
+    "options": [
+     "nine times",
+     "three times as large",
+     "one-third",
+     "unchanged"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q097",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "Mass is measured in kilograms and weight is measured in,",
+    "options": [
+     "grams",
+     "kilograms",
+     "newtons",
+     "metres"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q098",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "A body continues in its state of rest or uniform motion unless acted on by an,",
+    "options": [
+     "reaction force",
+     "internal force",
+     "equal force",
+     "unbalanced (external) force"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q099",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "When a vehicle slows down, its momentum,",
+    "options": [
+     "stays constant",
+     "increases",
+     "decreases",
+     "becomes negative mass"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.Q100",
+    "kind": "mcq",
+    "topic": "Further Concepts",
+    "difficulty": 1,
+    "stem": "Which quantity is found by multiplying mass by gravitational acceleration?",
+    "options": [
+     "Momentum",
+     "Acceleration",
+     "Velocity",
+     "Weight"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W001",
+    "kind": "one_word",
+    "topic": "Force & Laws",
+    "difficulty": 1,
+    "stem": "A push or a pull (a vector quantity).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W002",
+    "kind": "one_word",
+    "topic": "Force & Laws",
+    "difficulty": 1,
+    "stem": "The resistive force opposing motion on a surface.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W003",
+    "kind": "one_word",
+    "topic": "Force & Laws",
+    "difficulty": 1,
+    "stem": "The line showing the direction of a force.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W004",
+    "kind": "one_word",
+    "topic": "Force & Laws",
+    "difficulty": 1,
+    "stem": "The type of force needed to start a body at rest moving.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W005",
+    "kind": "one_word",
+    "topic": "Force & Laws",
+    "difficulty": 1,
+    "stem": "Scientist who formulated the three laws of motion.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W006",
+    "kind": "one_word",
+    "topic": "Force & Laws",
+    "difficulty": 1,
+    "stem": "The law also known as the law of inertia.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W007",
+    "kind": "one_word",
+    "topic": "Force & Laws",
+    "difficulty": 1,
+    "stem": "The law that gives F = ma.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W008",
+    "kind": "one_word",
+    "topic": "Force & Laws",
+    "difficulty": 1,
+    "stem": "The law of action and reaction.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W009",
+    "kind": "one_word",
+    "topic": "Force & Laws",
+    "difficulty": 1,
+    "stem": "Why a standing passenger lurches forward when a bus brakes.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W010",
+    "kind": "one_word",
+    "topic": "Force & Laws",
+    "difficulty": 1,
+    "stem": "Safety device that stops the whole body together on braking.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W011",
+    "kind": "one_word",
+    "topic": "Second Law & Units",
+    "difficulty": 1,
+    "stem": "Equation form of Newton's second law.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W012",
+    "kind": "one_word",
+    "topic": "Second Law & Units",
+    "difficulty": 1,
+    "stem": "Acceleration is directly proportional to ____ and inversely proportional to ____.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W013",
+    "kind": "one_word",
+    "topic": "Second Law & Units",
+    "difficulty": 1,
+    "stem": "One newton = force giving a 1 kg mass an acceleration of ____.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W014",
+    "kind": "one_word",
+    "topic": "Second Law & Units",
+    "difficulty": 1,
+    "stem": "1 N in base units.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W015",
+    "kind": "one_word",
+    "topic": "Momentum",
+    "difficulty": 1,
+    "stem": "Measure of how hard it is to stop a moving body.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W016",
+    "kind": "one_word",
+    "topic": "Momentum",
+    "difficulty": 1,
+    "stem": "Formula for momentum.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W017",
+    "kind": "one_word",
+    "topic": "Momentum",
+    "difficulty": 1,
+    "stem": "SI unit of momentum.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W018",
+    "kind": "one_word",
+    "topic": "Momentum",
+    "difficulty": 1,
+    "stem": "Two factors that momentum depends on.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W019",
+    "kind": "one_word",
+    "topic": "Momentum",
+    "difficulty": 1,
+    "stem": "Is momentum a scalar or a vector?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W020",
+    "kind": "one_word",
+    "topic": "Mass & Weight",
+    "difficulty": 1,
+    "stem": "The amount of matter in an object.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W021",
+    "kind": "one_word",
+    "topic": "Mass & Weight",
+    "difficulty": 1,
+    "stem": "SI unit of mass.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W022",
+    "kind": "one_word",
+    "topic": "Mass & Weight",
+    "difficulty": 1,
+    "stem": "The force with which the earth attracts an object.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W023",
+    "kind": "one_word",
+    "topic": "Mass & Weight",
+    "difficulty": 1,
+    "stem": "Formula for weight.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W024",
+    "kind": "one_word",
+    "topic": "Mass & Weight",
+    "difficulty": 1,
+    "stem": "SI unit of weight.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W025",
+    "kind": "one_word",
+    "topic": "Mass & Weight",
+    "difficulty": 1,
+    "stem": "The point at which the weight of a body acts.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W026",
+    "kind": "one_word",
+    "topic": "Mass & Weight",
+    "difficulty": 1,
+    "stem": "Weight of a 1 kg mass (g = 9.8 m s^{-2}).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W027",
+    "kind": "one_word",
+    "topic": "Mass & Weight",
+    "difficulty": 1,
+    "stem": "Which stays constant on the moon: mass or weight?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W028",
+    "kind": "one_word",
+    "topic": "Mass & Weight",
+    "difficulty": 1,
+    "stem": "Weight on the moon compared to earth.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W029",
+    "kind": "one_word",
+    "topic": "Quick Calculations",
+    "difficulty": 1,
+    "stem": "Force on a 5 kg mass accelerating at 2 m s^{-2}.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W030",
+    "kind": "one_word",
+    "topic": "Quick Calculations",
+    "difficulty": 1,
+    "stem": "Acceleration of a 6 kg body under 12 N.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W031",
+    "kind": "one_word",
+    "topic": "Quick Calculations",
+    "difficulty": 1,
+    "stem": "Momentum of a 2000 kg body at 20 m s^{-1}.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W032",
+    "kind": "one_word",
+    "topic": "Quick Calculations",
+    "difficulty": 1,
+    "stem": "Momentum of a 10 g (0.01 kg) bullet at 400 m s^{-1}.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.W033",
+    "kind": "one_word",
+    "topic": "Quick Calculations",
+    "difficulty": 1,
+    "stem": "Weight of a 3 kg mass (g = 9.8).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.S001",
+    "kind": "structured",
+    "topic": "F = ma (Exercise 4.1)",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "A force gives a 3 kg mass an acceleration of 2 m s^{-2}. Find the force.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.S002",
+    "kind": "structured",
+    "topic": "F = ma (Exercise 4.1)",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "A 40 N force acts on a 10 kg mass. Find the acceleration.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.S003",
+    "kind": "structured",
+    "topic": "F = ma (Exercise 4.1)",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "A 30 N force produces an acceleration of 1.5 m s^{-2}. Find the mass.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.S004",
+    "kind": "structured",
+    "topic": "F = ma (Exercise 4.1)",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "A 2 N force acts on a 500 kg mass. Find the acceleration.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.S005",
+    "kind": "structured",
+    "topic": "Momentum (Exercise 4.2)",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "Find the momentum of an 800 kg car moving at 5 m s^{-1}.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.S006",
+    "kind": "structured",
+    "topic": "Momentum (Exercise 4.2)",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "Find the momentum of a 600 g (0.6 kg) object moving at 5 m s^{-1}.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.S007",
+    "kind": "structured",
+    "topic": "Momentum (Exercise 4.2)",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "A moving object has momentum 6 kg m s^{-1} and mass 500 g (0.5 kg). Find its velocity.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.S008",
+    "kind": "structured",
+    "topic": "Weight (Miscellaneous)",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "A 60 kg object: find its weight (g = 10 m s^{-2}) and its weight on the moon (1/6).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.S009",
+    "kind": "structured",
+    "topic": "Weight (Miscellaneous)",
+    "difficulty": 2,
+    "section_title": "Numerical Problems",
+    "stem": "A 6 kg object's velocity rises from 5 to 13 m s^{-1} in 5 s. Find the force acting.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.D01.01",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "In the left block the two forces are equal. Will it move? Why?",
+    "options": null,
+    "image": "images/SCI/G10/ch04/f_balanced.png",
+    "image_caption": "Balanced and unbalanced forces on a block"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.D01.02",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "In the right block, what is the size and direction of the net force?",
+    "options": null,
+    "image": "images/SCI/G10/ch04/f_balanced.png",
+    "image_caption": "Balanced and unbalanced forces on a block"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.D01.03",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "What will the right block do?",
+    "options": null,
+    "image": "images/SCI/G10/ch04/f_balanced.png",
+    "image_caption": "Balanced and unbalanced forces on a block"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.D02.01",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Write the equation linking force, mass and acceleration.",
+    "options": null,
+    "image": "images/SCI/G10/ch04/f_fma.png",
+    "image_caption": "Force, mass and acceleration (F = ma)"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.D02.02",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "For a fixed mass, what happens to a if F is increased?",
+    "options": null,
+    "image": "images/SCI/G10/ch04/f_fma.png",
+    "image_caption": "Force, mass and acceleration (F = ma)"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.D02.03",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "For a fixed force, what happens to a if m is increased?",
+    "options": null,
+    "image": "images/SCI/G10/ch04/f_fma.png",
+    "image_caption": "Force, mass and acceleration (F = ma)"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.D03.01",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "How do the action and reaction forces compare in size and direction?",
+    "options": null,
+    "image": "images/SCI/G10/ch04/f_action.png",
+    "image_caption": "Action and reaction (Newton's third law)"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.D03.02",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Do the two forces act on the same object or on different objects?",
+    "options": null,
+    "image": "images/SCI/G10/ch04/f_action.png",
+    "image_caption": "Action and reaction (Newton's third law)"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.D03.03",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Name one everyday example of this law.",
+    "options": null,
+    "image": "images/SCI/G10/ch04/f_action.png",
+    "image_caption": "Action and reaction (Newton's third law)"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.D04.01",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Write the formula for weight.",
+    "options": null,
+    "image": "images/SCI/G10/ch04/f_weight.png",
+    "image_caption": "Weight of an object"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.D04.02",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "Find the weight of a 2 kg object (g = 10 m s⁻²).",
+    "options": null,
+    "image": "images/SCI/G10/ch04/f_weight.png",
+    "image_caption": "Weight of an object"
+   },
+   {
+    "id": "SL_OL.SCI.G10.C04.D04.03",
+    "kind": "diagram",
+    "topic": null,
+    "difficulty": 2,
+    "stem": "At which point of the body does the weight act?",
+    "options": null,
+    "image": "images/SCI/G10/ch04/f_weight.png",
+    "image_caption": "Weight of an object"
+   }
+  ],
+  "notes": {
+   "intro": "A **force** is a push or a pull — a **vector**. Newton's **three laws** describe how forces change motion. **Momentum** = mass × velocity, and **weight** = mass × g.",
+   "sections": [
+    {
+     "heading": "1. Force & Friction",
+     "points": [
+      "A **force** can push, pull, lift or compress; it is a **vector** (magnitude + direction).",
+      "The line showing a force's direction is its **line of action**.",
+      "**Friction** = resistive force opposing motion on a surface.",
+      "**Balanced** forces → net force 0 → [[no motion]]; **unbalanced** force → [[motion / acceleration]]."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch04/f_balanced.png",
+       "caption": "Balanced vs unbalanced forces"
+      }
+     ]
+    },
+    {
+     "heading": "2. Newton's First Law (Inertia)",
+     "points": [
+      "Until an **unbalanced force** acts, a body at rest **stays at rest** and a moving body keeps moving at **uniform velocity**.",
+      "Carom disc + talcum powder: less friction → travels farther.",
+      "Bus brakes → standing passenger falls **forward**; bus starts → falls **backward**.",
+      "**Seat belts** keep the whole body moving together, preventing a forward lurch."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "3. Newton's Second Law (F = ma)",
+     "points": [
+      "Acceleration is **directly proportional to force** (a ∝ F) and **inversely proportional to mass** (a ∝ 1/m).",
+      "So **[[F = m a]]**. One newton gives a 1 kg mass an acceleration of **1 m s^{-2}** (1 N = 1 kg m s^{-2}).",
+      "Trolley + rubber bands: more bands (more force) → bigger a; more mass → smaller a."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch04/f_fma.png",
+       "caption": "Force, mass and acceleration"
+      }
+     ]
+    },
+    {
+     "heading": "4. Newton's Third Law",
+     "points": [
+      "For every **action** there is an **equal and opposite reaction**.",
+      "The two forces are **equal in size, opposite in direction**, and act on **different objects**.",
+      "Examples: rowing, swimming, a balloon/rocket, a recoiling gun, walking."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch04/f_action.png",
+       "caption": "Action and reaction"
+      }
+     ]
+    },
+    {
+     "heading": "5. Momentum",
+     "points": [
+      "**Momentum** = a measure of how hard it is to stop a moving body; depends on **mass and velocity**.",
+      "**[[p = m v]]**; unit **kg m s^{-1}**; it is a **vector**.",
+      "At rest, momentum = 0; faster or heavier → more momentum."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "6. Mass & Weight",
+     "points": [
+      "**Mass** = amount of matter (unit **kg**, a scalar) — the **same everywhere**.",
+      "**Weight** = force of gravity on the object = **[[W = m g]]** (unit **N**, a vector).",
+      "Weight acts at the **centre of gravity**; on the moon weight ≈ **1/6** of earth (mass unchanged)."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch04/f_weight.png",
+       "caption": "Weight = m g"
+      }
+     ]
+    },
+    {
+     "heading": "Key Equations",
+     "points": [],
+     "equations": [
+      {
+       "lhs": "F",
+       "rhs": "m × a",
+       "trail": "(Newton's 2nd law)"
+      },
+      {
+       "lhs": "a",
+       "num": "F",
+       "den": "m"
+      },
+      {
+       "lhs": "m",
+       "num": "F",
+       "den": "a"
+      },
+      {
+       "lhs": "p",
+       "rhs": "m × v",
+       "trail": "(momentum)"
+      },
+      {
+       "lhs": "W",
+       "rhs": "m × g",
+       "trail": "(weight)"
+      },
+      {
+       "lhs": "1 N",
+       "rhs": "1 kg m s^{-2}"
+      }
+     ],
+     "images": []
+    }
+   ]
+  },
+  "activities": [
+   {
+    "title": "Activity 1 — Verifying Newton's Second Law (Trolley)",
+    "aim": "To show that the acceleration of a trolley increases with force and decreases with mass.",
+    "materials": [
+     "a trolley",
+     "a horizontal surface",
+     "identical rubber bands",
+     "extra masses"
+    ],
+    "steps": [
+     "Attach a rubber band to the trolley and stretch it to the far end of the trolley.",
+     "Release and move your hand with the trolley, keeping the extension the same — the trolley accelerates.",
+     "Repeat with two, then three rubber bands (2× and 3× the force), keeping the same extension.",
+     "Now add a mass to the trolley and repeat with one rubber band."
+    ],
+    "observation": "More rubber bands (more force) give a larger acceleration; adding mass gives a smaller acceleration.",
+    "conclusion": "Acceleration is directly proportional to the force and inversely proportional to the mass (a ∝ F, a ∝ 1/m), i.e. F = ma.",
+    "setup_image": "images/SCI/G10/ch04/setup_trolley_band.png"
+   },
+   {
+    "title": "Activity 2 — Action and Reaction (Balloon)",
+    "aim": "To demonstrate Newton's third law using an inflated balloon.",
+    "materials": [
+     "a balloon",
+     "(optional) a straw, a long wire and sticky tape"
+    ],
+    "steps": [
+     "Inflate the balloon and hold the opening closed.",
+     "Release the opening and let the air rush out.",
+     "(Optional) Tape a straw to the balloon, thread a wire through the straw, and release the air."
+    ],
+    "observation": "The balloon shoots off in the direction opposite to the escaping air.",
+    "conclusion": "The balloon pushes the air out (action) and the air pushes the balloon the opposite way (reaction) — equal and opposite forces.",
+    "setup_image": "images/SCI/G10/ch04/setup_balloon.png"
+   },
+   {
+    "title": "Activity 3 — Two Children Pushing (Third Law)",
+    "aim": "To show action and reaction using two children on low-friction planks.",
+    "materials": [
+     "two planks of wood",
+     "several glass balls (marbles)",
+     "two children"
+    ],
+    "steps": [
+     "Rest the two planks on the glass balls so they can slide easily.",
+     "Let one child sit on each plank, facing each other.",
+     "Ask them to push each other with their palms and observe what happens."
+    ],
+    "observation": "Both children move apart — in opposite directions.",
+    "conclusion": "Each child exerts a force on the other (action) and feels an equal and opposite force back (reaction), so they move apart — Newton's third law.",
+    "setup_image": null
+   }
+  ],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G10.C04.Q001": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q002": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q003": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q004": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q005": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q006": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q007": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q008": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q009": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q010": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q011": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q012": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q013": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q014": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q015": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q016": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q017": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q018": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q019": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q020": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q021": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q022": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q023": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q024": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q025": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q026": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q027": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q028": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q029": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q030": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q031": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q032": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q033": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q034": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q035": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q036": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q037": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q038": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q039": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q040": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q041": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q042": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q043": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q044": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q045": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q046": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q047": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q048": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q049": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q050": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q051": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q052": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q053": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q054": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q055": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q056": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q057": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q058": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q059": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q060": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q061": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q062": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q063": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q064": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q065": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q066": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q067": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q068": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q069": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q070": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q071": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q072": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q073": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q074": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q075": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q076": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q077": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q078": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q079": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q080": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q081": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q082": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q083": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q084": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q085": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q086": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q087": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q088": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q089": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q090": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q091": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q092": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q093": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q094": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q095": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q096": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q097": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q098": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q099": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.Q100": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C04.W001": {
+   "correct_text": "Force"
+  },
+  "SL_OL.SCI.G10.C04.W002": {
+   "correct_text": "Friction"
+  },
+  "SL_OL.SCI.G10.C04.W003": {
+   "correct_text": "Line of action"
+  },
+  "SL_OL.SCI.G10.C04.W004": {
+   "correct_text": "An unbalanced force"
+  },
+  "SL_OL.SCI.G10.C04.W005": {
+   "correct_text": "Sir Isaac Newton"
+  },
+  "SL_OL.SCI.G10.C04.W006": {
+   "correct_text": "Newton's first law"
+  },
+  "SL_OL.SCI.G10.C04.W007": {
+   "correct_text": "Newton's second law"
+  },
+  "SL_OL.SCI.G10.C04.W008": {
+   "correct_text": "Newton's third law"
+  },
+  "SL_OL.SCI.G10.C04.W009": {
+   "correct_text": "Inertia (upper body keeps moving)"
+  },
+  "SL_OL.SCI.G10.C04.W010": {
+   "correct_text": "Seat belt"
+  },
+  "SL_OL.SCI.G10.C04.W011": {
+   "correct_text": "F = ma"
+  },
+  "SL_OL.SCI.G10.C04.W012": {
+   "correct_text": "force ; mass"
+  },
+  "SL_OL.SCI.G10.C04.W013": {
+   "correct_text": "1 m s^{-2}"
+  },
+  "SL_OL.SCI.G10.C04.W014": {
+   "correct_text": "1 kg m s^{-2}"
+  },
+  "SL_OL.SCI.G10.C04.W015": {
+   "correct_text": "Momentum"
+  },
+  "SL_OL.SCI.G10.C04.W016": {
+   "correct_text": "p = m × v"
+  },
+  "SL_OL.SCI.G10.C04.W017": {
+   "correct_text": "kg m s^{-1}"
+  },
+  "SL_OL.SCI.G10.C04.W018": {
+   "correct_text": "Mass and velocity"
+  },
+  "SL_OL.SCI.G10.C04.W019": {
+   "correct_text": "Vector"
+  },
+  "SL_OL.SCI.G10.C04.W020": {
+   "correct_text": "Mass"
+  },
+  "SL_OL.SCI.G10.C04.W021": {
+   "correct_text": "Kilogram (kg)"
+  },
+  "SL_OL.SCI.G10.C04.W022": {
+   "correct_text": "Weight"
+  },
+  "SL_OL.SCI.G10.C04.W023": {
+   "correct_text": "W = m g"
+  },
+  "SL_OL.SCI.G10.C04.W024": {
+   "correct_text": "Newton (N)"
+  },
+  "SL_OL.SCI.G10.C04.W025": {
+   "correct_text": "Centre of gravity"
+  },
+  "SL_OL.SCI.G10.C04.W026": {
+   "correct_text": "9.8 N"
+  },
+  "SL_OL.SCI.G10.C04.W027": {
+   "correct_text": "Mass"
+  },
+  "SL_OL.SCI.G10.C04.W028": {
+   "correct_text": "About 1/6"
+  },
+  "SL_OL.SCI.G10.C04.W029": {
+   "correct_text": "10 N"
+  },
+  "SL_OL.SCI.G10.C04.W030": {
+   "correct_text": "2 m s^{-2}"
+  },
+  "SL_OL.SCI.G10.C04.W031": {
+   "correct_text": "40 000 kg m s^{-1}"
+  },
+  "SL_OL.SCI.G10.C04.W032": {
+   "correct_text": "4 kg m s^{-1}"
+  },
+  "SL_OL.SCI.G10.C04.W033": {
+   "correct_text": "29.4 N"
+  },
+  "SL_OL.SCI.G10.C04.S001": {
+   "correct_text": "6 N (F = 3 × 2)"
+  },
+  "SL_OL.SCI.G10.C04.S002": {
+   "correct_text": "4 m s^{-2} (a = 40/10)"
+  },
+  "SL_OL.SCI.G10.C04.S003": {
+   "correct_text": "20 kg (m = 30/1.5)"
+  },
+  "SL_OL.SCI.G10.C04.S004": {
+   "correct_text": "0.004 m s^{-2} (2/500)"
+  },
+  "SL_OL.SCI.G10.C04.S005": {
+   "correct_text": "4000 kg m s^{-1}"
+  },
+  "SL_OL.SCI.G10.C04.S006": {
+   "correct_text": "3 kg m s^{-1}"
+  },
+  "SL_OL.SCI.G10.C04.S007": {
+   "correct_text": "12 m s^{-1} (v = p/m)"
+  },
+  "SL_OL.SCI.G10.C04.S008": {
+   "correct_text": "Earth: 600 N ; Moon: 100 N"
+  },
+  "SL_OL.SCI.G10.C04.S009": {
+   "correct_text": "a = 8/5 = 1.6 m s^{-2}; F = 6 × 1.6 = 9.6 N"
+  },
+  "SL_OL.SCI.G10.C04.D01.01": {
+   "correct_text": "No — the forces are balanced, so the net (unbalanced) force is zero."
+  },
+  "SL_OL.SCI.G10.C04.D01.02": {
+   "correct_text": "5 N to the right (15 N − 10 N)."
+  },
+  "SL_OL.SCI.G10.C04.D01.03": {
+   "correct_text": "Accelerate (move) in the direction of the larger force."
+  },
+  "SL_OL.SCI.G10.C04.D02.01": {
+   "correct_text": "F = m a"
+  },
+  "SL_OL.SCI.G10.C04.D02.02": {
+   "correct_text": "The acceleration increases (a ∝ F)."
+  },
+  "SL_OL.SCI.G10.C04.D02.03": {
+   "correct_text": "The acceleration decreases (a ∝ 1/m)."
+  },
+  "SL_OL.SCI.G10.C04.D03.01": {
+   "correct_text": "Equal in size, opposite in direction."
+  },
+  "SL_OL.SCI.G10.C04.D03.02": {
+   "correct_text": "On two different objects (A and B)."
+  },
+  "SL_OL.SCI.G10.C04.D03.03": {
+   "correct_text": "Rowing a boat / swimming / a gun recoiling / a balloon releasing air (any one)."
+  },
+  "SL_OL.SCI.G10.C04.D04.01": {
+   "correct_text": "W = m g"
+  },
+  "SL_OL.SCI.G10.C04.D04.02": {
+   "correct_text": "W = 2 × 10 = 20 N"
+  },
+  "SL_OL.SCI.G10.C04.D04.03": {
+   "correct_text": "The centre of gravity."
+  }
+ }
+}
