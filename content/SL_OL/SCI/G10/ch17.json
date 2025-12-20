@@ -1,0 +1,2288 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G10.C17",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G10",
+  "part": "II",
+  "number": 17,
+  "title": "Rate of Reactions",
+  "strands": "Chemistry",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 17.1: the rate of a reaction and how it is measured; collision theory; and the factors that affect the rate — surface area, temperature, concentration (pressure for gases) and catalysts.",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G10.C17.Q001",
+    "kind": "mcq",
+    "topic": "Rate of Reaction — Basics",
+    "difficulty": 1,
+    "stem": "The rate of a reaction is the amount of change that occurs in,",
+    "options": [
+     "one gram",
+     "unit time",
+     "one litre",
+     "one reaction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q002",
+    "kind": "mcq",
+    "topic": "Rate of Reaction — Basics",
+    "difficulty": 1,
+    "stem": "The rate of a reaction can be found from the amount of reactants used up or the amount of,",
+    "options": [
+     "heat lost",
+     "water evaporated",
+     "catalyst added",
+     "products formed"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q003",
+    "kind": "mcq",
+    "topic": "Rate of Reaction — Basics",
+    "difficulty": 1,
+    "stem": "Rate of reaction =",
+    "options": [
+     "amount of change × time",
+     "amount of change ÷ time taken",
+     "time ÷ amount",
+     "amount + time"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q004",
+    "kind": "mcq",
+    "topic": "Rate of Reaction — Basics",
+    "difficulty": 1,
+    "stem": "Which is a FAST (rapid) reaction?",
+    "options": [
+     "digestion of food",
+     "ripening of fruit",
+     "rusting of iron",
+     "blasting of a cracker"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q005",
+    "kind": "mcq",
+    "topic": "Rate of Reaction — Basics",
+    "difficulty": 1,
+    "stem": "Which is a SLOW reaction?",
+    "options": [
+     "blast of a cracker",
+     "ignition of petrol",
+     "reaction of zinc with acid",
+     "rusting of iron"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q006",
+    "kind": "mcq",
+    "topic": "Rate of Reaction — Basics",
+    "difficulty": 1,
+    "stem": "Reactions can take place in a second, a minute, or even over,",
+    "options": [
+     "only seconds",
+     "no time",
+     "exactly one hour",
+     "several years"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q007",
+    "kind": "mcq",
+    "topic": "Rate of Reaction — Basics",
+    "difficulty": 1,
+    "stem": "In CaCO3 + 2HCl → CaCl2 + H2O + CO2, the rate can be followed by the rate of,",
+    "options": [
+     "heating of the beaker",
+     "colour of the acid",
+     "loss of water",
+     "evolution of carbon dioxide"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q008",
+    "kind": "mcq",
+    "topic": "Measuring the Rate",
+    "difficulty": 1,
+    "stem": "One way to measure the rate is to measure the amount of reactant used in a,",
+    "options": [
+     "given colour",
+     "given time",
+     "given mass",
+     "given volume of air"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q009",
+    "kind": "mcq",
+    "topic": "Measuring the Rate",
+    "difficulty": 1,
+    "stem": "Another way is to measure the TIME taken for a given amount of,",
+    "options": [
+     "reactant to be used up or product to form",
+     "water",
+     "catalyst",
+     "heat"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q010",
+    "kind": "mcq",
+    "topic": "Collision Theory",
+    "difficulty": 1,
+    "stem": "For a reaction, the particles of the reactants must,",
+    "options": [
+     "collide with one another",
+     "dissolve",
+     "stay still",
+     "evaporate"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q011",
+    "kind": "mcq",
+    "topic": "Collision Theory",
+    "difficulty": 1,
+    "stem": "During a reaction, chemical bonds in the reactants are ___ and new bonds form.",
+    "options": [
+     "broken",
+     "frozen",
+     "coloured",
+     "ignored"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q012",
+    "kind": "mcq",
+    "topic": "Collision Theory",
+    "difficulty": 1,
+    "stem": "Anything that increases the NUMBER of collisions per unit time will ___ the rate.",
+    "options": [
+     "decrease",
+     "increase",
+     "stop",
+     "reverse"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q013",
+    "kind": "mcq",
+    "topic": "Surface Area",
+    "difficulty": 1,
+    "stem": "When a solid reacts with a liquid, the reaction occurs on the ___ of the solid.",
+    "options": [
+     "surface",
+     "inside",
+     "edge only",
+     "bottom"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q014",
+    "kind": "mcq",
+    "topic": "Surface Area",
+    "difficulty": 1,
+    "stem": "Breaking a large lump into a powder ___ the surface area.",
+    "options": [
+     "increases",
+     "removes",
+     "decreases",
+     "does not change"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q015",
+    "kind": "mcq",
+    "topic": "Surface Area",
+    "difficulty": 1,
+    "stem": "In Activity 17.1, which reacts FASTER with acid?",
+    "options": [
+     "neither",
+     "calcium carbonate chips",
+     "calcium carbonate powder",
+     "both the same"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q016",
+    "kind": "mcq",
+    "topic": "Surface Area",
+    "difficulty": 1,
+    "stem": "A larger surface area gives a faster rate because there are more,",
+    "options": [
+     "catalysts",
+     "products",
+     "collisions between particles",
+     "bonds"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q017",
+    "kind": "mcq",
+    "topic": "Surface Area",
+    "difficulty": 1,
+    "stem": "A total surface area of a 2 cm marble cube cut into eight 1 cm cubes changes from 24 cm² to,",
+    "options": [
+     "6 cm²",
+     "48 cm²",
+     "24 cm²",
+     "12 cm²"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q018",
+    "kind": "mcq",
+    "topic": "Surface Area",
+    "difficulty": 1,
+    "stem": "Firewood burns more easily when split into small splints because of its larger,",
+    "options": [
+     "density",
+     "colour",
+     "surface area",
+     "mass"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q019",
+    "kind": "mcq",
+    "topic": "Surface Area",
+    "difficulty": 1,
+    "stem": "Chewing food well speeds digestion because it,",
+    "options": [
+     "reduces the surface area",
+     "heats the food",
+     "adds a catalyst",
+     "increases the surface area for enzymes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q020",
+    "kind": "mcq",
+    "topic": "Temperature",
+    "difficulty": 1,
+    "stem": "At a higher temperature the rate of a reaction,",
+    "options": [
+     "decreases",
+     "stays the same",
+     "becomes zero",
+     "increases"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q021",
+    "kind": "mcq",
+    "topic": "Temperature",
+    "difficulty": 1,
+    "stem": "Food is kept in a refrigerator because low temperature ___ the rate of spoilage reactions.",
+    "options": [
+     "increases",
+     "reduces",
+     "does not affect",
+     "reverses"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q022",
+    "kind": "mcq",
+    "topic": "Temperature",
+    "difficulty": 1,
+    "stem": "In Activity 17.2, the heated potassium permanganate tube decolourises,",
+    "options": [
+     "faster",
+     "not at all",
+     "at the same rate",
+     "slower"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q023",
+    "kind": "mcq",
+    "topic": "Temperature",
+    "difficulty": 1,
+    "stem": "At a higher temperature, the particles have greater ___ energy.",
+    "options": [
+     "potential",
+     "kinetic",
+     "nuclear",
+     "chemical"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q024",
+    "kind": "mcq",
+    "topic": "Temperature",
+    "difficulty": 1,
+    "stem": "Greater kinetic energy increases the rate because it increases the number of,",
+    "options": [
+     "collisions per unit time",
+     "catalysts",
+     "products",
+     "bonds broken slowly"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q025",
+    "kind": "mcq",
+    "topic": "Temperature",
+    "difficulty": 1,
+    "stem": "Sugar dissolves more quickly in hot water than in cold water because the rate,",
+    "options": [
+     "is unaffected",
+     "decreases with temperature",
+     "increases with temperature",
+     "reverses"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q026",
+    "kind": "mcq",
+    "topic": "Concentration & Pressure",
+    "difficulty": 1,
+    "stem": "Increasing the concentration of a reactant usually ___ the rate.",
+    "options": [
+     "does not change",
+     "stops",
+     "decreases",
+     "increases"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q027",
+    "kind": "mcq",
+    "topic": "Concentration & Pressure",
+    "difficulty": 1,
+    "stem": "In Activity 17.3, the magnesium ribbon fizzes fastest in the tube with the ___ acid.",
+    "options": [
+     "most dilute",
+     "largest",
+     "most concentrated",
+     "coldest"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q028",
+    "kind": "mcq",
+    "topic": "Concentration & Pressure",
+    "difficulty": 1,
+    "stem": "A higher concentration gives more particles in a unit volume, so there are more,",
+    "options": [
+     "bonds",
+     "catalysts",
+     "collisions per unit time",
+     "products at once"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q029",
+    "kind": "mcq",
+    "topic": "Concentration & Pressure",
+    "difficulty": 1,
+    "stem": "For GASEOUS reactants, the rate can be increased by increasing the,",
+    "options": [
+     "colour",
+     "surface area",
+     "mass only",
+     "pressure"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q030",
+    "kind": "mcq",
+    "topic": "Concentration & Pressure",
+    "difficulty": 1,
+    "stem": "Increasing the pressure on gaseous reactants raises the rate because it increases the,",
+    "options": [
+     "volume",
+     "number of collisions per unit time",
+     "temperature",
+     "catalyst"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q031",
+    "kind": "mcq",
+    "topic": "Concentration & Pressure",
+    "difficulty": 1,
+    "stem": "Reducing the volume of a gas mixture (higher pressure) makes the reaction,",
+    "options": [
+     "faster",
+     "slower",
+     "reverse",
+     "stop"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q032",
+    "kind": "mcq",
+    "topic": "Catalysts",
+    "difficulty": 1,
+    "stem": "A substance that increases the rate of a reaction without being used up is a,",
+    "options": [
+     "product",
+     "catalyst",
+     "reactant",
+     "solvent"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q033",
+    "kind": "mcq",
+    "topic": "Catalysts",
+    "difficulty": 1,
+    "stem": "In Activity 17.4, which speeds up the decomposition of hydrogen peroxide?",
+    "options": [
+     "sugar",
+     "water",
+     "manganese dioxide (MnO2)",
+     "sodium chloride"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q034",
+    "kind": "mcq",
+    "topic": "Catalysts",
+    "difficulty": 1,
+    "stem": "After the reaction, the mass of the manganese dioxide catalyst is,",
+    "options": [
+     "zero",
+     "less than before",
+     "the same (not consumed)",
+     "more than before"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q035",
+    "kind": "mcq",
+    "topic": "Catalysts",
+    "difficulty": 1,
+    "stem": "2H2O2 → 2H2O + O2 is speeded up by MnO2, which acts as a,",
+    "options": [
+     "product",
+     "catalyst",
+     "inhibitor",
+     "reactant"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q036",
+    "kind": "mcq",
+    "topic": "Catalysts",
+    "difficulty": 1,
+    "stem": "A substance that SLOWS a reaction is called a(n),",
+    "options": [
+     "inhibitor",
+     "reactant",
+     "catalyst",
+     "solvent"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q037",
+    "kind": "mcq",
+    "topic": "The Four Factors",
+    "difficulty": 1,
+    "stem": "Which is NOT a factor that affects the rate of a reaction?",
+    "options": [
+     "concentration",
+     "temperature",
+     "the colour of the beaker",
+     "surface area"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q038",
+    "kind": "mcq",
+    "topic": "The Four Factors",
+    "difficulty": 1,
+    "stem": "The four main factors affecting rate are surface area, temperature, concentration and,",
+    "options": [
+     "container shape",
+     "time of day",
+     "presence of a catalyst",
+     "colour"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q039",
+    "kind": "mcq",
+    "topic": "The Four Factors",
+    "difficulty": 1,
+    "stem": "All four factors change the rate by affecting the number of,",
+    "options": [
+     "bonds only",
+     "products",
+     "catalysts",
+     "collisions between particles"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q040",
+    "kind": "mcq",
+    "topic": "Applications & Review",
+    "difficulty": 1,
+    "stem": "Powdered reactants are used in industry to make reactions,",
+    "options": [
+     "slower",
+     "faster",
+     "coloured",
+     "reversible"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q041",
+    "kind": "mcq",
+    "topic": "Applications & Review",
+    "difficulty": 1,
+    "stem": "Storing milk in a fridge keeps it fresh because cold,",
+    "options": [
+     "speeds up souring",
+     "adds a catalyst",
+     "slows the souring reactions",
+     "removes bacteria instantly"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q042",
+    "kind": "mcq",
+    "topic": "Applications & Review",
+    "difficulty": 1,
+    "stem": "A catalyst lowers the time a reaction takes but is,",
+    "options": [
+     "an inhibitor",
+     "used up",
+     "recovered unchanged",
+     "turned into product"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q043",
+    "kind": "mcq",
+    "topic": "Applications & Review",
+    "difficulty": 1,
+    "stem": "Compared with cold water, hot water makes most reactions go,",
+    "options": [
+     "faster",
+     "slower",
+     "at the same rate",
+     "backwards"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q044",
+    "kind": "mcq",
+    "topic": "Applications & Review",
+    "difficulty": 1,
+    "stem": "Which pair both INCREASE the rate of a reaction?",
+    "options": [
+     "dilution and cooling",
+     "lower temperature and lower concentration",
+     "larger lumps and cooling",
+     "higher temperature and larger surface area"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q045",
+    "kind": "mcq",
+    "topic": "Applications & Review",
+    "difficulty": 1,
+    "stem": "A marble chip reacts slower than marble powder because the chip has a,",
+    "options": [
+     "catalyst",
+     "higher concentration",
+     "smaller surface area",
+     "larger surface area"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q046",
+    "kind": "mcq",
+    "topic": "Applications & Review",
+    "difficulty": 1,
+    "stem": "The rate of rusting is ___ compared with the blast of a cracker.",
+    "options": [
+     "the same",
+     "faster",
+     "much slower",
+     "instant"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q047",
+    "kind": "mcq",
+    "topic": "Applications & Review",
+    "difficulty": 1,
+    "stem": "When reactant particles collide more often, the reaction becomes,",
+    "options": [
+     "slower",
+     "coloured",
+     "faster",
+     "reversible"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q048",
+    "kind": "mcq",
+    "topic": "Applications & Review",
+    "difficulty": 1,
+    "stem": "Which change would SLOW a reaction between a metal and acid?",
+    "options": [
+     "diluting the acid",
+     "heating the acid",
+     "increasing concentration",
+     "using powdered metal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q049",
+    "kind": "mcq",
+    "topic": "Applications & Review",
+    "difficulty": 1,
+    "stem": "The gas released when calcium carbonate reacts with acid (used to follow the rate) is,",
+    "options": [
+     "carbon dioxide",
+     "oxygen",
+     "hydrogen",
+     "chlorine"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q050",
+    "kind": "mcq",
+    "topic": "Applications & Review",
+    "difficulty": 1,
+    "stem": "To speed up a reaction of a gas, you could,",
+    "options": [
+     "cool it",
+     "lower the pressure",
+     "dilute it",
+     "increase the pressure"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q051",
+    "kind": "mcq",
+    "topic": "Applications & Review",
+    "difficulty": 1,
+    "stem": "Keeping food in a deep freezer works because very low temperatures,",
+    "options": [
+     "add catalysts",
+     "increase collisions",
+     "speed up biochemical reactions",
+     "almost stop biochemical reactions"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q052",
+    "kind": "mcq",
+    "topic": "Applications & Review",
+    "difficulty": 1,
+    "stem": "The number of collisions of reactant particles per unit time is increased by,",
+    "options": [
+     "cooling",
+     "higher concentration, temperature or surface area",
+     "dilution",
+     "larger lumps"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q053",
+    "kind": "mcq",
+    "topic": "Applications & Review",
+    "difficulty": 1,
+    "stem": "Which statement is TRUE about a catalyst?",
+    "options": [
+     "it always slows the reaction",
+     "it is used up in the reaction",
+     "it changes the rate but is recovered unchanged",
+     "it becomes a product"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q054",
+    "kind": "mcq",
+    "topic": "Applications & Review",
+    "difficulty": 1,
+    "stem": "In the marble cube calculation, dividing the cube into smaller pieces,",
+    "options": [
+     "removes the marble",
+     "reduces total surface area",
+     "keeps it the same",
+     "increases total surface area"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q055",
+    "kind": "mcq",
+    "topic": "Applications & Review",
+    "difficulty": 1,
+    "stem": "A reaction that occurs almost instantly is described as,",
+    "options": [
+     "inhibited",
+     "rapid (instantaneous)",
+     "reversible",
+     "slow"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q056",
+    "kind": "mcq",
+    "topic": "Applications & Review",
+    "difficulty": 1,
+    "stem": "Which everyday example shows temperature affecting reaction rate?",
+    "options": [
+     "adding a catalyst",
+     "using a fridge to slow food spoilage",
+     "cutting wood into splints",
+     "increasing acid concentration"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q057",
+    "kind": "mcq",
+    "topic": "Applications & Review",
+    "difficulty": 1,
+    "stem": "Which everyday example shows surface area affecting rate?",
+    "options": [
+     "splitting firewood into splints",
+     "increasing pressure",
+     "heating a solution",
+     "refrigerating milk"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q058",
+    "kind": "mcq",
+    "topic": "Applications & Review",
+    "difficulty": 1,
+    "stem": "Which everyday example shows concentration affecting rate?",
+    "options": [
+     "using stronger acid for faster fizzing",
+     "using a catalyst",
+     "cooling food",
+     "chewing food"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q059",
+    "kind": "mcq",
+    "topic": "Applications & Review",
+    "difficulty": 1,
+    "stem": "Reaction rate generally increases when particles collide,",
+    "options": [
+     "less often",
+     "at lower speed",
+     "never",
+     "more often and with more energy"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q060",
+    "kind": "mcq",
+    "topic": "Applications & Review",
+    "difficulty": 1,
+    "stem": "A balanced reaction used to study rate in the lab is,",
+    "options": [
+     "none",
+     "NaCl → Na + Cl",
+     "CaCO3 + 2HCl → CaCl2 + H2O + CO2",
+     "2H2 + O2 → 2H2O only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q061",
+    "kind": "mcq",
+    "topic": "Applications & Review",
+    "difficulty": 1,
+    "stem": "Which does a catalyst NOT do?",
+    "options": [
+     "get used up permanently",
+     "speed up the reaction",
+     "stay chemically unchanged",
+     "lower the time taken"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q062",
+    "kind": "mcq",
+    "topic": "Applications & Review",
+    "difficulty": 1,
+    "stem": "If the temperature of a reaction is lowered, the rate usually,",
+    "options": [
+     "stays the same",
+     "doubles",
+     "decreases",
+     "increases"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q063",
+    "kind": "mcq",
+    "topic": "Applications & Review",
+    "difficulty": 1,
+    "stem": "The reaction of sodium with water compared with iron rusting is,",
+    "options": [
+     "slower",
+     "reversible",
+     "much faster",
+     "the same"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q064",
+    "kind": "mcq",
+    "topic": "Applications & Review",
+    "difficulty": 1,
+    "stem": "Powdering a solid reactant works by increasing the number of particles,",
+    "options": [
+     "exposed on the surface to collide",
+     "in solution only",
+     "in the air",
+     "in the nucleus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q065",
+    "kind": "mcq",
+    "topic": "Applications & Review",
+    "difficulty": 1,
+    "stem": "Increasing concentration, temperature, surface area or adding a catalyst all tend to,",
+    "options": [
+     "slow the reaction",
+     "have no effect",
+     "stop the reaction",
+     "speed up the reaction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q066",
+    "kind": "mcq",
+    "topic": "Applications & Review",
+    "difficulty": 1,
+    "stem": "Which factor affects ONLY reactions involving gases?",
+    "options": [
+     "temperature",
+     "surface area",
+     "catalyst",
+     "pressure"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q067",
+    "kind": "mcq",
+    "topic": "Applications & Review",
+    "difficulty": 1,
+    "stem": "An inhibitor differs from a catalyst because it,",
+    "options": [
+     "is a reactant",
+     "is a product",
+     "speeds up the reaction",
+     "slows down the reaction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q068",
+    "kind": "mcq",
+    "topic": "Applications & Review",
+    "difficulty": 1,
+    "stem": "To measure a reaction's rate you need to measure a change AND the,",
+    "options": [
+     "volume of the beaker",
+     "time taken",
+     "mass of catalyst",
+     "colour"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q069",
+    "kind": "mcq",
+    "topic": "More on Surface Area",
+    "difficulty": 1,
+    "stem": "Which has the LARGEST surface area for the same mass of marble?",
+    "options": [
+     "a single block",
+     "chips",
+     "one large lump",
+     "fine powder"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q070",
+    "kind": "mcq",
+    "topic": "More on Surface Area",
+    "difficulty": 1,
+    "stem": "The surface area of one face of a 2 cm cube is,",
+    "options": [
+     "8 cm²",
+     "4 cm²",
+     "2 cm²",
+     "24 cm²"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q071",
+    "kind": "mcq",
+    "topic": "More on Surface Area",
+    "difficulty": 1,
+    "stem": "The total surface area of a 2 cm cube (6 faces) is,",
+    "options": [
+     "4 cm²",
+     "12 cm²",
+     "24 cm²",
+     "48 cm²"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q072",
+    "kind": "mcq",
+    "topic": "More on Surface Area",
+    "difficulty": 1,
+    "stem": "Granulated sugar dissolves faster than a sugar cube because it has,",
+    "options": [
+     "less surface area",
+     "more surface area",
+     "a catalyst",
+     "more mass"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q073",
+    "kind": "mcq",
+    "topic": "More on Surface Area",
+    "difficulty": 1,
+    "stem": "To make coal burn faster in a furnace it is often,",
+    "options": [
+     "crushed to a powder",
+     "left in big lumps",
+     "wetted",
+     "cooled"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q074",
+    "kind": "mcq",
+    "topic": "More on Temperature",
+    "difficulty": 1,
+    "stem": "Milk turns sour faster on a hot day because the rate,",
+    "options": [
+     "increases with heat",
+     "reverses",
+     "is unaffected",
+     "decreases with heat"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q075",
+    "kind": "mcq",
+    "topic": "More on Temperature",
+    "difficulty": 1,
+    "stem": "A deep freezer preserves food better than a fridge because it is,",
+    "options": [
+     "warmer",
+     "colder (slower reactions)",
+     "drier only",
+     "brighter"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q076",
+    "kind": "mcq",
+    "topic": "More on Temperature",
+    "difficulty": 1,
+    "stem": "Cooking food is faster at higher temperatures because chemical reactions,",
+    "options": [
+     "reverse",
+     "stop",
+     "speed up",
+     "slow down"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q077",
+    "kind": "mcq",
+    "topic": "More on Temperature",
+    "difficulty": 1,
+    "stem": "When particles move faster (hotter), they collide,",
+    "options": [
+     "less often and softly",
+     "never",
+     "more often and harder",
+     "the same"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q078",
+    "kind": "mcq",
+    "topic": "More on Concentration & Pressure",
+    "difficulty": 1,
+    "stem": "Concentrated acid reacts with a metal ___ than dilute acid.",
+    "options": [
+     "faster",
+     "at the same rate",
+     "slower",
+     "not at all"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q079",
+    "kind": "mcq",
+    "topic": "More on Concentration & Pressure",
+    "difficulty": 1,
+    "stem": "Diluting a reactant solution ___ its reaction rate.",
+    "options": [
+     "decreases",
+     "reverses",
+     "increases",
+     "does not change"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q080",
+    "kind": "mcq",
+    "topic": "More on Concentration & Pressure",
+    "difficulty": 1,
+    "stem": "Higher concentration means ___ reactant particles in a given volume.",
+    "options": [
+     "more",
+     "the same",
+     "fewer",
+     "no"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q081",
+    "kind": "mcq",
+    "topic": "More on Concentration & Pressure",
+    "difficulty": 1,
+    "stem": "Increasing pressure affects the rate mainly for reactants that are,",
+    "options": [
+     "solids",
+     "metals",
+     "liquids",
+     "gases"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q082",
+    "kind": "mcq",
+    "topic": "More on Concentration & Pressure",
+    "difficulty": 1,
+    "stem": "Compressing a gas mixture into a smaller volume makes collisions,",
+    "options": [
+     "weaker",
+     "more frequent",
+     "impossible",
+     "rarer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q083",
+    "kind": "mcq",
+    "topic": "More on Catalysts",
+    "difficulty": 1,
+    "stem": "A catalyst changes the rate of a reaction but not the,",
+    "options": [
+     "speed",
+     "time taken",
+     "final products' identity",
+     "amount of product it is eventually consumed into"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q084",
+    "kind": "mcq",
+    "topic": "More on Catalysts",
+    "difficulty": 1,
+    "stem": "Enzymes in the body act as biological,",
+    "options": [
+     "catalysts",
+     "inhibitors",
+     "reactants",
+     "products"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q085",
+    "kind": "mcq",
+    "topic": "More on Catalysts",
+    "difficulty": 1,
+    "stem": "If 0.2 g of MnO2 is added and recovered after the reaction, its mass is still about,",
+    "options": [
+     "0.1 g",
+     "0.2 g",
+     "0 g",
+     "0.4 g"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q086",
+    "kind": "mcq",
+    "topic": "More on Catalysts",
+    "difficulty": 1,
+    "stem": "A catalyst provides a faster route for a reaction while remaining,",
+    "options": [
+     "a gas",
+     "chemically unchanged",
+     "a product",
+     "consumed"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q087",
+    "kind": "mcq",
+    "topic": "Collision Theory Deeper",
+    "difficulty": 1,
+    "stem": "A reaction happens only when colliding particles have enough,",
+    "options": [
+     "mass",
+     "energy",
+     "volume",
+     "colour"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q088",
+    "kind": "mcq",
+    "topic": "Collision Theory Deeper",
+    "difficulty": 1,
+    "stem": "More frequent successful collisions lead to a,",
+    "options": [
+     "slower reaction",
+     "reversed reaction",
+     "stopped reaction",
+     "faster reaction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q089",
+    "kind": "mcq",
+    "topic": "Collision Theory Deeper",
+    "difficulty": 1,
+    "stem": "Breaking old bonds and forming new ones requires the particles to,",
+    "options": [
+     "cool down",
+     "collide",
+     "dissolve",
+     "separate"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q090",
+    "kind": "mcq",
+    "topic": "Scenario Questions",
+    "difficulty": 1,
+    "stem": "A student wants a metal-acid reaction to go faster. Best choice:",
+    "options": [
+     "cool the mixture",
+     "dilute the acid",
+     "use a bigger lump of metal",
+     "warm the acid and use powdered metal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q091",
+    "kind": "mcq",
+    "topic": "Scenario Questions",
+    "difficulty": 1,
+    "stem": "To SLOW a reaction between marble and acid, you could,",
+    "options": [
+     "use more concentrated acid",
+     "heat the acid",
+     "powder the marble",
+     "use marble chips and dilute the acid"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q092",
+    "kind": "mcq",
+    "topic": "Scenario Questions",
+    "difficulty": 1,
+    "stem": "Two identical reactions differ only in temperature; the hotter one will,",
+    "options": [
+     "react the same",
+     "finish last",
+     "not react",
+     "finish first"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q093",
+    "kind": "mcq",
+    "topic": "Scenario Questions",
+    "difficulty": 1,
+    "stem": "Two identical acid-metal reactions differ only in acid concentration; the more concentrated one,",
+    "options": [
+     "fizzes faster",
+     "is unchanged",
+     "fizzes slower",
+     "does not fizz"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q094",
+    "kind": "mcq",
+    "topic": "Scenario Questions",
+    "difficulty": 1,
+    "stem": "Adding a catalyst to a reaction will,",
+    "options": [
+     "stop it",
+     "speed it up without being used up",
+     "change the products",
+     "slow it down"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q095",
+    "kind": "mcq",
+    "topic": "Scenario Questions",
+    "difficulty": 1,
+    "stem": "The best way to speed the rusting experiments for study would be to,",
+    "options": [
+     "cool the iron",
+     "paint the iron",
+     "dry the iron",
+     "increase temperature/surface area"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q096",
+    "kind": "mcq",
+    "topic": "Scenario Questions",
+    "difficulty": 1,
+    "stem": "Which combination gives the FASTEST reaction of a metal with acid?",
+    "options": [
+     "hot dilute acid, large lump",
+     "cold dilute acid, large lump",
+     "hot concentrated acid, powdered metal",
+     "cold concentrated acid, large lump"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q097",
+    "kind": "mcq",
+    "topic": "Scenario Questions",
+    "difficulty": 1,
+    "stem": "Which combination gives the SLOWEST reaction?",
+    "options": [
+     "hot dilute acid, powder",
+     "warm concentrated acid, chips",
+     "cold dilute acid, large lump",
+     "hot concentrated acid, powder"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q098",
+    "kind": "mcq",
+    "topic": "Scenario Questions",
+    "difficulty": 1,
+    "stem": "If gas bubbles come off more quickly, the reaction rate has,",
+    "options": [
+     "reversed",
+     "decreased",
+     "stopped",
+     "increased"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q099",
+    "kind": "mcq",
+    "topic": "Scenario Questions",
+    "difficulty": 1,
+    "stem": "A reaction that is over in a shorter time has a ___ rate.",
+    "options": [
+     "higher",
+     "lower",
+     "negative",
+     "zero"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.Q100",
+    "kind": "mcq",
+    "topic": "Scenario Questions",
+    "difficulty": 1,
+    "stem": "Which statement correctly links a factor to its particle-level reason?",
+    "options": [
+     "higher temperature → fewer collisions",
+     "catalyst → is used up",
+     "higher concentration → fewer particles",
+     "larger surface area → more collisions"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.W001",
+    "kind": "one_word",
+    "topic": "Rate Basics",
+    "difficulty": 1,
+    "stem": "Amount of change in unit time.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.W002",
+    "kind": "one_word",
+    "topic": "Rate Basics",
+    "difficulty": 1,
+    "stem": "Formula for the rate of a reaction.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.W003",
+    "kind": "one_word",
+    "topic": "Rate Basics",
+    "difficulty": 1,
+    "stem": "A reaction that happens almost instantly.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.W004",
+    "kind": "one_word",
+    "topic": "Rate Basics",
+    "difficulty": 1,
+    "stem": "Rusting, ripening and digestion are examples of ___ reactions.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.W005",
+    "kind": "one_word",
+    "topic": "Collision & Factors",
+    "difficulty": 1,
+    "stem": "Reactant particles must do this for a reaction.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.W006",
+    "kind": "one_word",
+    "topic": "Collision & Factors",
+    "difficulty": 1,
+    "stem": "The four factors that affect reaction rate.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.W007",
+    "kind": "one_word",
+    "topic": "Collision & Factors",
+    "difficulty": 1,
+    "stem": "Effect of breaking a solid into powder.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.W008",
+    "kind": "one_word",
+    "topic": "Collision & Factors",
+    "difficulty": 1,
+    "stem": "Effect of raising the temperature.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.W009",
+    "kind": "one_word",
+    "topic": "Collision & Factors",
+    "difficulty": 1,
+    "stem": "Effect of increasing concentration.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.W010",
+    "kind": "one_word",
+    "topic": "Collision & Factors",
+    "difficulty": 1,
+    "stem": "Factor that affects only gaseous reactants.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.W011",
+    "kind": "one_word",
+    "topic": "Catalysts",
+    "difficulty": 1,
+    "stem": "Substance that speeds a reaction without being used up.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.W012",
+    "kind": "one_word",
+    "topic": "Catalysts",
+    "difficulty": 1,
+    "stem": "Catalyst used to decompose hydrogen peroxide.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.W013",
+    "kind": "one_word",
+    "topic": "Catalysts",
+    "difficulty": 1,
+    "stem": "Substance that slows down a reaction.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.W014",
+    "kind": "one_word",
+    "topic": "Catalysts",
+    "difficulty": 1,
+    "stem": "What all four factors change at the particle level.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.W015",
+    "kind": "one_word",
+    "topic": "Catalysts",
+    "difficulty": 1,
+    "stem": "Gas followed to measure the rate of CaCO3 + HCl.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.S001",
+    "kind": "structured",
+    "topic": "Activity 17.1 — Surface Area",
+    "difficulty": 2,
+    "section_title": "Experiments & Activities",
+    "stem": "How is the effect of surface area shown using calcium carbonate?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.S002",
+    "kind": "structured",
+    "topic": "Activity 17.1 — Surface Area",
+    "difficulty": 2,
+    "section_title": "Experiments & Activities",
+    "stem": "Why does the powder react faster than the chips?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.S003",
+    "kind": "structured",
+    "topic": "Activity 17.2 — Temperature",
+    "difficulty": 2,
+    "section_title": "Experiments & Activities",
+    "stem": "How is the effect of temperature shown?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.S004",
+    "kind": "structured",
+    "topic": "Activity 17.2 — Temperature",
+    "difficulty": 2,
+    "section_title": "Experiments & Activities",
+    "stem": "Why does heating speed up the reaction?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.S005",
+    "kind": "structured",
+    "topic": "Activity 17.3 — Concentration",
+    "difficulty": 2,
+    "section_title": "Experiments & Activities",
+    "stem": "How is the effect of concentration shown?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.S006",
+    "kind": "structured",
+    "topic": "Activity 17.4 — Catalyst",
+    "difficulty": 2,
+    "section_title": "Experiments & Activities",
+    "stem": "How is the effect of a catalyst shown with hydrogen peroxide?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.S007",
+    "kind": "structured",
+    "topic": "Activity 17.4 — Catalyst",
+    "difficulty": 2,
+    "section_title": "Experiments & Activities",
+    "stem": "How do you confirm the manganese dioxide was not used up?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.S008",
+    "kind": "structured",
+    "topic": "Interpreting",
+    "difficulty": 2,
+    "section_title": "Experiments & Activities",
+    "stem": "State the collision-theory reason why all four factors change the rate.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.S009",
+    "kind": "structured",
+    "topic": "Interpreting",
+    "difficulty": 2,
+    "section_title": "Experiments & Activities",
+    "stem": "Give one everyday use of slowing a reaction down.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C17.S010",
+    "kind": "structured",
+    "topic": "Interpreting",
+    "difficulty": 2,
+    "section_title": "Experiments & Activities",
+    "stem": "Give one everyday use of speeding a reaction up.",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "The **rate of a reaction** is how much change happens in unit time. Reactions go faster when reactant particles **collide more often** — which four key factors control.",
+   "sections": [
+    {
+     "heading": "1. Rate of Reaction",
+     "points": [
+      "**[[Rate of reaction]]** = the amount of change in **unit time**.",
+      "Measured as the **reactants used up** (or **products formed**) per unit time.",
+      "Found by measuring the amount of change in a given **time**, or the **time** for a given amount of change.",
+      "Reactions vary: **fast** (cracker blast, Zn + acid) to **slow** (rusting, ripening, digestion)."
+     ],
+     "equations": [
+      {
+       "lhs": "Rate",
+       "num": "amount of change",
+       "den": "time taken"
+      }
+     ],
+     "images": []
+    },
+    {
+     "heading": "2. Collision Theory",
+     "points": [
+      "For a reaction, reactant particles must **collide** to break old bonds and form new ones.",
+      "Anything that increases the **number of collisions per unit time** increases the rate."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "3. Surface Area",
+     "points": [
+      "A solid reacts on its **surface**; breaking it into **powder** gives a **larger surface area**.",
+      "Activity 17.1: CaCO3 **powder** reacts faster than **chips** with acid.",
+      "Bigger surface → more collisions → **faster** reaction (split firewood, chew food)."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch17/rt_collisions.png",
+       "caption": "Surface area & collisions"
+      }
+     ]
+    },
+    {
+     "heading": "4. Temperature",
+     "points": [
+      "A **higher temperature** makes the reaction **faster** (Activity 17.2 — heated tube decolourises first).",
+      "Hotter particles have more **kinetic energy**, so they collide **more often**.",
+      "Lower temperature slows reactions — why a **fridge/freezer** preserves food."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "5. Concentration & Pressure",
+     "points": [
+      "A **higher concentration** gives more particles per unit volume → more collisions → **faster** (Activity 17.3).",
+      "For **gaseous** reactants, increasing the **pressure** (smaller volume) speeds the reaction the same way."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "6. Catalysts & Summary",
+     "points": [
+      "A **[[catalyst]]** speeds up a reaction **without being used up** (e.g. **MnO2** on H2O2 in Activity 17.4).",
+      "A substance that **slows** a reaction is an **[[inhibitor]]**.",
+      "The four factors — **surface area, temperature, concentration/pressure, catalyst** — all work by changing the number of collisions."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch17/rt_factors.png",
+       "caption": "Factors affecting rate"
+      }
+     ]
+    }
+   ]
+  },
+  "activities": [
+   {
+    "title": "Activity 17.1 — Effect of Surface Area",
+    "aim": "To show that a larger surface area speeds up a reaction.",
+    "materials": [
+     "calcium carbonate chips and powder of equal mass",
+     "dilute hydrochloric acid",
+     "two beakers",
+     "a stop watch"
+    ],
+    "steps": [
+     "Add equal volumes of dilute acid to two beakers.",
+     "Add calcium carbonate CHIPS to one and time how long they take to disappear.",
+     "Repeat with the same mass of calcium carbonate POWDER.",
+     "Compare the two times."
+    ],
+    "observation": "Gas bubbles evolve faster with the powder, and the powder disappears in a shorter time.",
+    "conclusion": "A larger surface area (powder) gives more collisions between particles, so the rate of reaction is faster.",
+    "setup_image": "images/SCI/G10/ch17/setup_two_tubes.png"
+   },
+   {
+    "title": "Activity 17.2 — Effect of Temperature",
+    "aim": "To show that a higher temperature speeds up a reaction.",
+    "materials": [
+     "two iron nails",
+     "dilute potassium permanganate solution",
+     "dilute sulphuric acid",
+     "a stop watch",
+     "two test tubes",
+     "a burner"
+    ],
+    "steps": [
+     "Put equal volumes of dilute, acidified potassium permanganate into two test tubes.",
+     "Heat ONE test tube to a fairly high temperature.",
+     "Add an equal, clean iron nail to each tube.",
+     "Time how long the purple colour takes to disappear in each."
+    ],
+    "observation": "The colour disappears faster in the HEATED tube.",
+    "conclusion": "A higher temperature gives the particles more kinetic energy, so they collide more often — the rate increases with temperature.",
+    "setup_image": "images/SCI/G10/ch17/setup_two_tubes.png"
+   },
+   {
+    "title": "Activity 17.3 — Effect of Concentration",
+    "aim": "To show that a higher concentration speeds up a reaction.",
+    "materials": [
+     "three pieces of magnesium ribbon of equal surface area",
+     "three test tubes",
+     "dilute hydrochloric acid",
+     "water"
+    ],
+    "steps": [
+     "Mark the same level on three tubes; add 2.5 ml, 5.0 ml and 7.5 ml of acid, then top each up to the mark with water.",
+     "Add an equal piece of magnesium ribbon to each tube.",
+     "Compare the speed of fizzing."
+    ],
+    "observation": "The tube with the MOST concentrated acid (7.5 ml) fizzes the fastest.",
+    "conclusion": "A higher concentration means more reactant particles in a unit volume, giving more collisions — so the rate increases with concentration.",
+    "setup_image": "images/SCI/G10/ch17/setup_two_tubes.png"
+   },
+   {
+    "title": "Activity 17.4 — Effect of a Catalyst",
+    "aim": "To show that a catalyst speeds up a reaction without being used up.",
+    "materials": [
+     "two test tubes",
+     "fresh hydrogen peroxide solution",
+     "0.2 g of manganese dioxide"
+    ],
+    "steps": [
+     "Add equal volumes of fresh hydrogen peroxide to two test tubes.",
+     "Add 0.2 g of manganese dioxide to ONE tube.",
+     "Compare the speed at which oxygen bubbles evolve.",
+     "After the reaction, filter, dry and re-weigh the manganese dioxide."
+    ],
+    "observation": "Oxygen evolves faster in the tube with manganese dioxide, and its mass is unchanged afterwards.",
+    "conclusion": "Manganese dioxide speeds up the decomposition of hydrogen peroxide (2H2O2 → 2H2O + O2) without being consumed — it is a catalyst.",
+    "setup_image": "images/SCI/G10/ch17/setup_two_tubes.png"
+   }
+  ],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G10.C17.Q001": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q002": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q003": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q004": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q005": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q006": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q007": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q008": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q009": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q010": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q011": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q012": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q013": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q014": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q015": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q016": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q017": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q018": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q019": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q020": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q021": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q022": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q023": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q024": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q025": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q026": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q027": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q028": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q029": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q030": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q031": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q032": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q033": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q034": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q035": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q036": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q037": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q038": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q039": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q040": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q041": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q042": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q043": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q044": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q045": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q046": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q047": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q048": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q049": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q050": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q051": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q052": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q053": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q054": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q055": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q056": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q057": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q058": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q059": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q060": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q061": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q062": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q063": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q064": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q065": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q066": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q067": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q068": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q069": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q070": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q071": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q072": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q073": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q074": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q075": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q076": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q077": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q078": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q079": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q080": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q081": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q082": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q083": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q084": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q085": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q086": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q087": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q088": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q089": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q090": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q091": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q092": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q093": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q094": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q095": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q096": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q097": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q098": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q099": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.Q100": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C17.W001": {
+   "correct_text": "Rate of reaction"
+  },
+  "SL_OL.SCI.G10.C17.W002": {
+   "correct_text": "Amount of change ÷ time taken"
+  },
+  "SL_OL.SCI.G10.C17.W003": {
+   "correct_text": "Rapid (fast) reaction"
+  },
+  "SL_OL.SCI.G10.C17.W004": {
+   "correct_text": "Slow reactions"
+  },
+  "SL_OL.SCI.G10.C17.W005": {
+   "correct_text": "Collide"
+  },
+  "SL_OL.SCI.G10.C17.W006": {
+   "correct_text": "Surface area, temperature, concentration, catalyst"
+  },
+  "SL_OL.SCI.G10.C17.W007": {
+   "correct_text": "Increases surface area (and rate)"
+  },
+  "SL_OL.SCI.G10.C17.W008": {
+   "correct_text": "Increases the rate"
+  },
+  "SL_OL.SCI.G10.C17.W009": {
+   "correct_text": "Increases the rate"
+  },
+  "SL_OL.SCI.G10.C17.W010": {
+   "correct_text": "Pressure"
+  },
+  "SL_OL.SCI.G10.C17.W011": {
+   "correct_text": "Catalyst"
+  },
+  "SL_OL.SCI.G10.C17.W012": {
+   "correct_text": "Manganese dioxide (MnO2)"
+  },
+  "SL_OL.SCI.G10.C17.W013": {
+   "correct_text": "Inhibitor"
+  },
+  "SL_OL.SCI.G10.C17.W014": {
+   "correct_text": "The number of collisions per unit time"
+  },
+  "SL_OL.SCI.G10.C17.W015": {
+   "correct_text": "Carbon dioxide"
+  },
+  "SL_OL.SCI.G10.C17.S001": {
+   "correct_text": "Equal masses of CaCO3 chips and powder are added to equal volumes of acid; the powder disappears faster (larger surface area → faster rate)."
+  },
+  "SL_OL.SCI.G10.C17.S002": {
+   "correct_text": "The powder has a larger surface area, so there are more collisions between the reactant particles per unit time."
+  },
+  "SL_OL.SCI.G10.C17.S003": {
+   "correct_text": "Two tubes of acidified potassium permanganate with iron nails are compared; the HEATED tube decolourises faster."
+  },
+  "SL_OL.SCI.G10.C17.S004": {
+   "correct_text": "At a higher temperature the particles have greater kinetic energy and collide more often per unit time."
+  },
+  "SL_OL.SCI.G10.C17.S005": {
+   "correct_text": "Magnesium ribbon of equal surface area is added to 2.5, 5.0 and 7.5 ml of acid (topped with water); the most concentrated acid fizzes fastest."
+  },
+  "SL_OL.SCI.G10.C17.S006": {
+   "correct_text": "Adding manganese dioxide to one tube of H2O2 makes oxygen evolve faster; the MnO2 is recovered unchanged, so it is a catalyst."
+  },
+  "SL_OL.SCI.G10.C17.S007": {
+   "correct_text": "Filter, dry and weigh it after the reaction — its mass is the same as before."
+  },
+  "SL_OL.SCI.G10.C17.S008": {
+   "correct_text": "They change how often (and how energetically) reactant particles collide — more collisions per unit time means a faster reaction."
+  },
+  "SL_OL.SCI.G10.C17.S009": {
+   "correct_text": "Refrigerating or freezing food slows the biochemical reactions that cause spoilage."
+  },
+  "SL_OL.SCI.G10.C17.S010": {
+   "correct_text": "Splitting firewood into thin splints (more surface area) so it burns faster."
+  }
+ }
+}
