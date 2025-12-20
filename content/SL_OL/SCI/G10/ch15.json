@@ -1,0 +1,2368 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G10.C15",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G10",
+  "part": "II",
+  "number": 15,
+  "title": "Hydrostatic Pressure & its Applications",
+  "strands": "Physics",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 15.1–15.4: pressure (P = F/A); hydrostatic pressure (P = hρg); transmission of pressure (hydraulic machines); gas & atmospheric pressure (barometers); and floatation (upthrust, Archimedes' principle).",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G10.C15.Q001",
+    "kind": "mcq",
+    "topic": "Pressure — Basics",
+    "difficulty": 1,
+    "stem": "Pressure is defined as,",
+    "options": [
+     "force × area",
+     "perpendicular force per unit area",
+     "force + area",
+     "mass × area"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q002",
+    "kind": "mcq",
+    "topic": "Pressure — Basics",
+    "difficulty": 1,
+    "stem": "The formula for pressure is,",
+    "options": [
+     "P = A / F",
+     "P = F + A",
+     "P = F / A",
+     "P = F × A"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q003",
+    "kind": "mcq",
+    "topic": "Pressure — Basics",
+    "difficulty": 1,
+    "stem": "The SI unit of pressure is the,",
+    "options": [
+     "pascal (Pa)",
+     "newton",
+     "watt",
+     "joule"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q004",
+    "kind": "mcq",
+    "topic": "Pressure — Basics",
+    "difficulty": 1,
+    "stem": "One pascal is equal to,",
+    "options": [
+     "1 N m²",
+     "1 kg/m³",
+     "1 N/m²",
+     "1 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q005",
+    "kind": "mcq",
+    "topic": "Pressure — Basics",
+    "difficulty": 1,
+    "stem": "The unit 'pascal' is named after the scientist,",
+    "options": [
+     "Archimedes",
+     "Torricelli",
+     "Newton",
+     "Blaise Pascal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q006",
+    "kind": "mcq",
+    "topic": "Pressure — Basics",
+    "difficulty": 1,
+    "stem": "Pressure is a,",
+    "options": [
+     "base unit",
+     "vector quantity",
+     "force",
+     "scalar quantity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q007",
+    "kind": "mcq",
+    "topic": "Pressure — Basics",
+    "difficulty": 1,
+    "stem": "For the same force, a SMALLER area gives,",
+    "options": [
+     "the same pressure",
+     "lower pressure",
+     "no pressure",
+     "higher pressure"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q008",
+    "kind": "mcq",
+    "topic": "Pressure — Basics",
+    "difficulty": 1,
+    "stem": "A sharp knife cuts better than a blunt one because its thin edge gives a,",
+    "options": [
+     "larger force",
+     "larger pressure over a small area",
+     "smaller force",
+     "smaller pressure"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q009",
+    "kind": "mcq",
+    "topic": "Pressure Calculations (P = F/A)",
+    "difficulty": 1,
+    "stem": "A box weighing 400 N rests on an area of 0.2 m². The pressure is,",
+    "options": [
+     "80 Pa",
+     "2000 Pa",
+     "200 Pa",
+     "0.2 Pa"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q010",
+    "kind": "mcq",
+    "topic": "Pressure Calculations (P = F/A)",
+    "difficulty": 1,
+    "stem": "A force of 600 N acts on an area of 3 m². The pressure is,",
+    "options": [
+     "0.005 Pa",
+     "2 Pa",
+     "1800 Pa",
+     "200 Pa"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q011",
+    "kind": "mcq",
+    "topic": "Pressure Calculations (P = F/A)",
+    "difficulty": 1,
+    "stem": "A pressure of 150 Pa acts over 8 m². The force is,",
+    "options": [
+     "158 N",
+     "1200 N",
+     "18.75 N",
+     "0.05 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q012",
+    "kind": "mcq",
+    "topic": "Pressure Calculations (P = F/A)",
+    "difficulty": 1,
+    "stem": "A force of 500 N on an area of 0.25 m² gives a pressure of,",
+    "options": [
+     "500 Pa",
+     "0.0005 Pa",
+     "125 Pa",
+     "2000 Pa"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q013",
+    "kind": "mcq",
+    "topic": "Pressure Calculations (P = F/A)",
+    "difficulty": 1,
+    "stem": "A pressure of 2000 Pa acts on 0.5 m². The force is,",
+    "options": [
+     "1000 N",
+     "2000.5 N",
+     "0.00025 N",
+     "4000 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q014",
+    "kind": "mcq",
+    "topic": "Pressure Calculations (P = F/A)",
+    "difficulty": 1,
+    "stem": "A 1000 N load spread over 2 m² gives a pressure of,",
+    "options": [
+     "2000 Pa",
+     "1002 Pa",
+     "0.002 Pa",
+     "500 Pa"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q015",
+    "kind": "mcq",
+    "topic": "Hydrostatic Pressure — Characteristics",
+    "difficulty": 1,
+    "stem": "A polythene bag full of water with holes all over leaks from every hole, showing liquid pressure acts,",
+    "options": [
+     "in every direction",
+     "only upward",
+     "only downward",
+     "only sideways"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q016",
+    "kind": "mcq",
+    "topic": "Hydrostatic Pressure — Characteristics",
+    "difficulty": 1,
+    "stem": "Water jets from holes at the SAME level on a bottle travel equal distances, showing pressure,",
+    "options": [
+     "is the same at the same level",
+     "acts upward",
+     "increases with depth",
+     "is zero"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q017",
+    "kind": "mcq",
+    "topic": "Hydrostatic Pressure — Characteristics",
+    "difficulty": 1,
+    "stem": "Water leaves lower holes of a bottle faster than upper holes because pressure,",
+    "options": [
+     "increases with depth",
+     "decreases with depth",
+     "acts sideways only",
+     "is the same everywhere"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q018",
+    "kind": "mcq",
+    "topic": "Hydrostatic Pressure — Characteristics",
+    "difficulty": 1,
+    "stem": "Activity 15.1 (tubes of various shapes) shows that liquid pressure depends on,",
+    "options": [
+     "the colour of the liquid",
+     "the amount of liquid",
+     "the vertical height of the column",
+     "the shape of the column"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q019",
+    "kind": "mcq",
+    "topic": "Hydrostatic Pressure — Characteristics",
+    "difficulty": 1,
+    "stem": "At a given point in a liquid, the pressure is,",
+    "options": [
+     "zero",
+     "the same in all directions",
+     "only horizontal",
+     "greatest downward"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q020",
+    "kind": "mcq",
+    "topic": "P = hρg Calculations",
+    "difficulty": 1,
+    "stem": "The formula for pressure due to a liquid column is,",
+    "options": [
+     "P = hg/ρ",
+     "P = hρg",
+     "P = h/ρg",
+     "P = ρg/h"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q021",
+    "kind": "mcq",
+    "topic": "P = hρg Calculations",
+    "difficulty": 1,
+    "stem": "In P = hρg, the symbol ρ stands for,",
+    "options": [
+     "gravity",
+     "density of the liquid",
+     "height",
+     "area"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q022",
+    "kind": "mcq",
+    "topic": "P = hρg Calculations",
+    "difficulty": 1,
+    "stem": "Water at a depth of 1.5 m (ρ = 1000, g = 10) exerts a pressure of,",
+    "options": [
+     "6.7 Pa",
+     "15 000 Pa",
+     "1500 Pa",
+     "150 Pa"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q023",
+    "kind": "mcq",
+    "topic": "P = hρg Calculations",
+    "difficulty": 1,
+    "stem": "Sea water of density 1050 kg/m³ at 10 m depth (g = 10) gives a pressure of,",
+    "options": [
+     "1050 Pa",
+     "10 500 Pa",
+     "1050000 Pa",
+     "105 000 Pa"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q024",
+    "kind": "mcq",
+    "topic": "P = hρg Calculations",
+    "difficulty": 1,
+    "stem": "A pond 1.2 m deep (water ρ = 1000, g = 10) has a bottom pressure of,",
+    "options": [
+     "120 Pa",
+     "12 000 Pa",
+     "1200 Pa",
+     "8.3 Pa"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q025",
+    "kind": "mcq",
+    "topic": "P = hρg Calculations",
+    "difficulty": 1,
+    "stem": "A mercury column 0.1 m high (ρ = 13600, g = 10) exerts a pressure of,",
+    "options": [
+     "136 000 Pa",
+     "13 600 Pa",
+     "1360 Pa",
+     "136 Pa"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q026",
+    "kind": "mcq",
+    "topic": "P = hρg Calculations",
+    "difficulty": 1,
+    "stem": "The pressure due to a liquid column does NOT depend on,",
+    "options": [
+     "gravity",
+     "the density of the liquid",
+     "the shape of the container",
+     "the height of the column"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q027",
+    "kind": "mcq",
+    "topic": "P = hρg Calculations",
+    "difficulty": 1,
+    "stem": "If the depth of water is doubled, the pressure at that point,",
+    "options": [
+     "stays the same",
+     "doubles",
+     "halves",
+     "becomes zero"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q028",
+    "kind": "mcq",
+    "topic": "P = hρg Calculations",
+    "difficulty": 1,
+    "stem": "A tank 2 m deep holds liquid of density 800 kg/m³ (g = 10). The bottom pressure is,",
+    "options": [
+     "1600000 Pa",
+     "16 000 Pa",
+     "1600 Pa",
+     "160 Pa"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q029",
+    "kind": "mcq",
+    "topic": "Transmission of Pressure",
+    "difficulty": 1,
+    "stem": "Pressure applied to an enclosed liquid is transmitted equally, because liquids are,",
+    "options": [
+     "gases",
+     "practically incompressible",
+     "elastic",
+     "easily compressed"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q030",
+    "kind": "mcq",
+    "topic": "Transmission of Pressure",
+    "difficulty": 1,
+    "stem": "A machine that uses transmitted liquid pressure to multiply force is a,",
+    "options": [
+     "hydrometer",
+     "thermometer",
+     "barometer",
+     "hydraulic press"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q031",
+    "kind": "mcq",
+    "topic": "Transmission of Pressure",
+    "difficulty": 1,
+    "stem": "In a hydraulic press, 20 N on a 10 cm² piston gives a pressure of,",
+    "options": [
+     "2 N/cm²",
+     "0.5 N/cm²",
+     "10 N/cm²",
+     "200 N/cm²"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q032",
+    "kind": "mcq",
+    "topic": "Transmission of Pressure",
+    "difficulty": 1,
+    "stem": "If that 2 N/cm² pressure acts on a 200 cm² piston, the output force is,",
+    "options": [
+     "40 N",
+     "4000 N",
+     "400 N",
+     "100 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q033",
+    "kind": "mcq",
+    "topic": "Transmission of Pressure",
+    "difficulty": 1,
+    "stem": "A hydraulic machine lets a small force lift a heavy load because it,",
+    "options": [
+     "adds energy",
+     "transmits pressure to a larger piston",
+     "removes gravity",
+     "reduces the pressure"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q034",
+    "kind": "mcq",
+    "topic": "Transmission of Pressure",
+    "difficulty": 1,
+    "stem": "Which does NOT work on the transmission of liquid pressure?",
+    "options": [
+     "a mercury barometer",
+     "vehicle hydraulic brakes",
+     "a vehicle hoist",
+     "a hydraulic jack"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q035",
+    "kind": "mcq",
+    "topic": "Transmission of Pressure",
+    "difficulty": 1,
+    "stem": "In a car brake system, the force on the brake pads is larger than on the pedal because the slave cylinder has a,",
+    "options": [
+     "larger cross-sectional area",
+     "lighter fluid",
+     "longer piston",
+     "smaller area"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q036",
+    "kind": "mcq",
+    "topic": "Gas & Atmospheric Pressure",
+    "difficulty": 1,
+    "stem": "Atmospheric pressure is caused by the,",
+    "options": [
+     "weight of the air above a point",
+     "rotation of the earth",
+     "heat of the sun",
+     "moisture in air"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q037",
+    "kind": "mcq",
+    "topic": "Gas & Atmospheric Pressure",
+    "difficulty": 1,
+    "stem": "Atmospheric pressure was first measured by,",
+    "options": [
+     "Torricelli",
+     "Archimedes",
+     "Newton",
+     "Pascal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q038",
+    "kind": "mcq",
+    "topic": "Gas & Atmospheric Pressure",
+    "difficulty": 1,
+    "stem": "The instrument that uses mercury to measure atmospheric pressure is the,",
+    "options": [
+     "mercury barometer",
+     "hydrometer",
+     "thermometer",
+     "manometer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q039",
+    "kind": "mcq",
+    "topic": "Gas & Atmospheric Pressure",
+    "difficulty": 1,
+    "stem": "At sea level, the atmospheric pressure supports a mercury column of about,",
+    "options": [
+     "100 cm",
+     "76 cm",
+     "25 cm",
+     "10 cm"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q040",
+    "kind": "mcq",
+    "topic": "Gas & Atmospheric Pressure",
+    "difficulty": 1,
+    "stem": "The empty space above the mercury in a barometer tube is a,",
+    "options": [
+     "gas",
+     "mixture",
+     "vacuum",
+     "liquid"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q041",
+    "kind": "mcq",
+    "topic": "Gas & Atmospheric Pressure",
+    "difficulty": 1,
+    "stem": "If a barometer tube is tilted, the vertical height of the mercury column,",
+    "options": [
+     "decreases",
+     "increases",
+     "stays at 76 cm",
+     "becomes zero"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q042",
+    "kind": "mcq",
+    "topic": "Gas & Atmospheric Pressure",
+    "difficulty": 1,
+    "stem": "As altitude increases, the atmospheric pressure,",
+    "options": [
+     "doubles",
+     "increases",
+     "stays the same",
+     "decreases"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q043",
+    "kind": "mcq",
+    "topic": "Gas & Atmospheric Pressure",
+    "difficulty": 1,
+    "stem": "The atmospheric pressure at the top of Mount Everest is about,",
+    "options": [
+     "76 cm Hg",
+     "0 cm Hg",
+     "100 cm Hg",
+     "25 cm Hg"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q044",
+    "kind": "mcq",
+    "topic": "Gas & Atmospheric Pressure",
+    "difficulty": 1,
+    "stem": "A barometer that uses an evacuated metal cavity instead of a liquid is the,",
+    "options": [
+     "mercury barometer",
+     "manometer",
+     "hydrometer",
+     "aneroid barometer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q045",
+    "kind": "mcq",
+    "topic": "Gas & Atmospheric Pressure",
+    "difficulty": 1,
+    "stem": "76 cm Hg (ρ = 13600, g = 10) equals a pressure of about,",
+    "options": [
+     "10 336 Pa",
+     "1360 Pa",
+     "1 033 600 Pa",
+     "103 360 Pa"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q046",
+    "kind": "mcq",
+    "topic": "Atmospheric Pressure — Applications",
+    "difficulty": 1,
+    "stem": "When you drink through a straw, the liquid rises because,",
+    "options": [
+     "gravity pulls it up",
+     "the straw is magnetic",
+     "you blow air in",
+     "the pressure in the straw drops below atmospheric and air pushes liquid up"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q047",
+    "kind": "mcq",
+    "topic": "Atmospheric Pressure — Applications",
+    "difficulty": 1,
+    "stem": "A siphon moves water from a higher tank to a lower one using,",
+    "options": [
+     "differences in pressure (and atmospheric pressure)",
+     "electricity",
+     "a pump",
+     "magnetism"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q048",
+    "kind": "mcq",
+    "topic": "Atmospheric Pressure — Applications",
+    "difficulty": 1,
+    "stem": "A rubber sucker sticks to a smooth surface because,",
+    "options": [
+     "it is heavy",
+     "glue holds it",
+     "atmospheric pressure outside pushes it on (low pressure inside)",
+     "of friction only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q049",
+    "kind": "mcq",
+    "topic": "Floatation & Upthrust",
+    "difficulty": 1,
+    "stem": "The upward force a fluid exerts on an immersed object is called,",
+    "options": [
+     "tension",
+     "upthrust",
+     "friction",
+     "weight"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q050",
+    "kind": "mcq",
+    "topic": "Floatation & Upthrust",
+    "difficulty": 1,
+    "stem": "An object weighs LESS in water than in air because of the,",
+    "options": [
+     "friction",
+     "loss of mass",
+     "upthrust (upward force of water)",
+     "surface tension"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q051",
+    "kind": "mcq",
+    "topic": "Floatation & Upthrust",
+    "difficulty": 1,
+    "stem": "Archimedes' principle states that the upthrust equals the,",
+    "options": [
+     "weight of the fluid displaced",
+     "weight of the object",
+     "volume of the object",
+     "density of the fluid"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q052",
+    "kind": "mcq",
+    "topic": "Floatation & Upthrust",
+    "difficulty": 1,
+    "stem": "A floating object displaces a weight of liquid that is ___ its own weight.",
+    "options": [
+     "greater than",
+     "double",
+     "less than",
+     "equal to"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q053",
+    "kind": "mcq",
+    "topic": "Floatation & Upthrust",
+    "difficulty": 1,
+    "stem": "An object sinks when the upthrust on it is,",
+    "options": [
+     "less than its weight",
+     "equal to its weight",
+     "zero",
+     "greater than its weight"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q054",
+    "kind": "mcq",
+    "topic": "Floatation & Upthrust",
+    "difficulty": 1,
+    "stem": "An object floats fully submerged when the upthrust is,",
+    "options": [
+     "negative",
+     "less than its weight",
+     "equal to its weight",
+     "greater than its weight"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q055",
+    "kind": "mcq",
+    "topic": "Floatation & Upthrust",
+    "difficulty": 1,
+    "stem": "An object floats partly submerged when the upthrust (fully immersed) is,",
+    "options": [
+     "less than its weight",
+     "greater than its weight",
+     "zero",
+     "equal to its weight"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q056",
+    "kind": "mcq",
+    "topic": "Floatation & Upthrust",
+    "difficulty": 1,
+    "stem": "An instrument that uses Archimedes' principle to measure the density of a liquid is the,",
+    "options": [
+     "barometer",
+     "thermometer",
+     "hydrometer",
+     "manometer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q057",
+    "kind": "mcq",
+    "topic": "Floatation & Upthrust",
+    "difficulty": 1,
+    "stem": "A hydrometer sinks LESS deeply in a liquid of,",
+    "options": [
+     "equal density",
+     "high density",
+     "low density",
+     "no density"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q058",
+    "kind": "mcq",
+    "topic": "Floatation — Calculations",
+    "difficulty": 1,
+    "stem": "A metal piece weighs 20 N in air and 5 N in water. The upthrust is,",
+    "options": [
+     "4 N",
+     "15 N",
+     "100 N",
+     "25 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q059",
+    "kind": "mcq",
+    "topic": "Floatation — Calculations",
+    "difficulty": 1,
+    "stem": "In that case, the weight of water displaced is,",
+    "options": [
+     "25 N",
+     "5 N",
+     "15 N",
+     "20 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q060",
+    "kind": "mcq",
+    "topic": "Floatation — Calculations",
+    "difficulty": 1,
+    "stem": "An object weighs 12 N in air and 9 N in water. The upthrust is,",
+    "options": [
+     "21 N",
+     "1.3 N",
+     "108 N",
+     "3 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q061",
+    "kind": "mcq",
+    "topic": "Floatation — Calculations",
+    "difficulty": 1,
+    "stem": "A floating block weighs 8 N. The weight of water it displaces is,",
+    "options": [
+     "16 N",
+     "0 N",
+     "4 N",
+     "8 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q062",
+    "kind": "mcq",
+    "topic": "Floatation — Calculations",
+    "difficulty": 1,
+    "stem": "An object of weight 1.1 N floats; the upthrust on it equals,",
+    "options": [
+     "1.1 N",
+     "2.2 N",
+     "0.55 N",
+     "0 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q063",
+    "kind": "mcq",
+    "topic": "Floatation — Calculations",
+    "difficulty": 1,
+    "stem": "A stone weighs 2.4 N in air and 1.9 N in water. The upthrust is,",
+    "options": [
+     "2.4 N",
+     "0.5 N",
+     "4.3 N",
+     "1.9 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q064",
+    "kind": "mcq",
+    "topic": "Floatation — Calculations",
+    "difficulty": 1,
+    "stem": "Since that stone's weight (2.4 N) is GREATER than the upthrust (1.9 N), it will,",
+    "options": [
+     "rise",
+     "sink",
+     "float partly submerged",
+     "float fully submerged"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q065",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Pressure increases with depth in a liquid because of the,",
+    "options": [
+     "greater area",
+     "greater weight of liquid above",
+     "lower density",
+     "higher temperature"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q066",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which exerts pressure?",
+    "options": [
+     "only solids",
+     "only liquids",
+     "solids, liquids and gases",
+     "only gases"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q067",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Dam walls are built thicker at the bottom because water pressure is,",
+    "options": [
+     "the same everywhere",
+     "greatest at the bottom",
+     "zero at the bottom",
+     "greatest at the top"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q068",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The standard atmospheric pressure at sea level is about,",
+    "options": [
+     "76 cm Hg",
+     "200 cm Hg",
+     "25 cm Hg",
+     "10 cm Hg"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q069",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "In P = hρg, doubling the density ρ (same h, g) makes the pressure,",
+    "options": [
+     "unchanged",
+     "double",
+     "half",
+     "zero"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q070",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "A force of 20 N on a small piston produces 400 N on a large one; the force has been,",
+    "options": [
+     "multiplied 20 times",
+     "reduced 20 times",
+     "multiplied 2 times",
+     "unchanged"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q071",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which instrument measures the density of a solution directly?",
+    "options": [
+     "thermometer",
+     "barometer",
+     "hydrometer",
+     "ruler"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q072",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The height of a water column balancing 76 cm Hg (103 360 Pa, water ρ=1000) is about,",
+    "options": [
+     "1.03 m",
+     "103 m",
+     "0.76 m",
+     "10.3 m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q073",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Why is mercury (not water) used in a barometer?",
+    "options": [
+     "it is very dense, so the column is short (≈76 cm)",
+     "it is cheaper",
+     "it is a gas",
+     "it is transparent"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q074",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "A liquid transmits an applied pressure to all parts equally. This is the basis of,",
+    "options": [
+     "Archimedes' principle",
+     "Hooke's law",
+     "Newton's law",
+     "Pascal's principle (hydraulic machines)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q075",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The apparent loss of weight of a submerged object equals the,",
+    "options": [
+     "pressure at the surface",
+     "density of the object",
+     "weight of the object",
+     "upthrust (weight of displaced fluid)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q076",
+    "kind": "mcq",
+    "topic": "More Pressure Calculations",
+    "difficulty": 1,
+    "stem": "A force of 240 N acts on an area of 0.4 m². The pressure is,",
+    "options": [
+     "0.0017 Pa",
+     "600 Pa",
+     "240.4 Pa",
+     "96 Pa"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q077",
+    "kind": "mcq",
+    "topic": "More Pressure Calculations",
+    "difficulty": 1,
+    "stem": "A pressure of 500 Pa acts over 0.2 m². The force is,",
+    "options": [
+     "0.0004 N",
+     "100 N",
+     "2500 N",
+     "500.2 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q078",
+    "kind": "mcq",
+    "topic": "More Pressure Calculations",
+    "difficulty": 1,
+    "stem": "A woman of weight 500 N stands on one heel of area 0.001 m². The pressure is,",
+    "options": [
+     "0.5 Pa",
+     "500 000 Pa",
+     "5 Pa",
+     "500 Pa"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q079",
+    "kind": "mcq",
+    "topic": "More Pressure Calculations",
+    "difficulty": 1,
+    "stem": "An elephant's weight 40 000 N on 0.4 m² of feet gives a pressure of,",
+    "options": [
+     "100 000 Pa",
+     "16 000 Pa",
+     "100 Pa",
+     "1000 Pa"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q080",
+    "kind": "mcq",
+    "topic": "More Pressure Calculations",
+    "difficulty": 1,
+    "stem": "A force of 90 N on 0.3 m² gives a pressure of,",
+    "options": [
+     "90.3 Pa",
+     "0.003 Pa",
+     "300 Pa",
+     "27 Pa"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q081",
+    "kind": "mcq",
+    "topic": "More P = hρg",
+    "difficulty": 1,
+    "stem": "Water 5 m deep (ρ = 1000, g = 10) gives a pressure of,",
+    "options": [
+     "500 Pa",
+     "50 Pa",
+     "5000 Pa",
+     "50 000 Pa"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q082",
+    "kind": "mcq",
+    "topic": "More P = hρg",
+    "difficulty": 1,
+    "stem": "A liquid of density 1200 kg/m³ at 2 m depth (g = 10) gives,",
+    "options": [
+     "240 000 Pa",
+     "2400 Pa",
+     "2.4 Pa",
+     "24 000 Pa"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q083",
+    "kind": "mcq",
+    "topic": "More P = hρg",
+    "difficulty": 1,
+    "stem": "Oil of density 900 kg/m³ at 0.5 m depth (g = 10) gives,",
+    "options": [
+     "4500 Pa",
+     "450 Pa",
+     "45 000 Pa",
+     "9000 Pa"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q084",
+    "kind": "mcq",
+    "topic": "More P = hρg",
+    "difficulty": 1,
+    "stem": "A diver is 20 m deep in water (ρ = 1000, g = 10). The water pressure is,",
+    "options": [
+     "200 000 Pa",
+     "2000 Pa",
+     "2 000 000 Pa",
+     "20 000 Pa"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q085",
+    "kind": "mcq",
+    "topic": "More P = hρg",
+    "difficulty": 1,
+    "stem": "At what depth in water (ρ = 1000, g = 10) is the pressure 30 000 Pa?",
+    "options": [
+     "300 m",
+     "0.3 m",
+     "3 m",
+     "30 m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q086",
+    "kind": "mcq",
+    "topic": "More Floatation Problems",
+    "difficulty": 1,
+    "stem": "A body weighs 15 N in air and 11 N in water. The upthrust is,",
+    "options": [
+     "1.4 N",
+     "165 N",
+     "26 N",
+     "4 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q087",
+    "kind": "mcq",
+    "topic": "More Floatation Problems",
+    "difficulty": 1,
+    "stem": "The weight of water displaced by that body is,",
+    "options": [
+     "15 N",
+     "4 N",
+     "26 N",
+     "11 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q088",
+    "kind": "mcq",
+    "topic": "More Floatation Problems",
+    "difficulty": 1,
+    "stem": "A floating log displaces 50 N of water. The weight of the log is,",
+    "options": [
+     "0 N",
+     "25 N",
+     "100 N",
+     "50 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q089",
+    "kind": "mcq",
+    "topic": "More Floatation Problems",
+    "difficulty": 1,
+    "stem": "A crown weighs 30 N in air and 28 N in water. The upthrust is,",
+    "options": [
+     "2 N",
+     "30 N",
+     "1.07 N",
+     "58 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q090",
+    "kind": "mcq",
+    "topic": "More Floatation Problems",
+    "difficulty": 1,
+    "stem": "If an object's weight is 10 N and the upthrust when fully immersed is 12 N, the object will,",
+    "options": [
+     "float partly submerged",
+     "stay at the bottom",
+     "sink",
+     "have no motion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q091",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "Tractors have wide tyres so that their weight gives a ___ pressure on soft ground.",
+    "options": [
+     "negative",
+     "zero",
+     "higher",
+     "lower"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q092",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "A camel's broad feet reduce the pressure on sand by,",
+    "options": [
+     "reducing its weight",
+     "increasing the force",
+     "removing gravity",
+     "increasing the contact area"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q093",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "The pressure of a gas can be produced by the weight of a gas column or by,",
+    "options": [
+     "freezing it",
+     "adding water",
+     "a compressed gas trying to expand",
+     "cooling it"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q094",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "If a barometer is pushed deeper into the mercury reservoir, the column height,",
+    "options": [
+     "falls to zero",
+     "stays at 76 cm",
+     "doubles",
+     "increases"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q095",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "Liquid pressure acts on the ___ of a container as well as the bottom.",
+    "options": [
+     "handle",
+     "vertical walls",
+     "lid only",
+     "outside"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q096",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "Which statement about atmospheric pressure is TRUE?",
+    "options": [
+     "it is zero at sea level",
+     "it increases with altitude",
+     "it is the same everywhere",
+     "it decreases with altitude"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q097",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "When a floating object is pushed fully under water and released, it,",
+    "options": [
+     "rises back up (upthrust > weight)",
+     "dissolves",
+     "stays submerged",
+     "sinks further"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q098",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "A ship made of steel floats because its shape displaces a large weight of water, giving a large,",
+    "options": [
+     "density",
+     "friction",
+     "upthrust",
+     "weight"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q099",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "Pressure and the pascal are related to force and area; which has units N/m²?",
+    "options": [
+     "pressure",
+     "force",
+     "mass",
+     "area"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.Q100",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "Two points at the same depth in the same liquid have pressures that are,",
+    "options": [
+     "equal",
+     "zero",
+     "increasing",
+     "different"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.W001",
+    "kind": "one_word",
+    "topic": "Pressure",
+    "difficulty": 1,
+    "stem": "Perpendicular force per unit area.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.W002",
+    "kind": "one_word",
+    "topic": "Pressure",
+    "difficulty": 1,
+    "stem": "SI unit of pressure.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.W003",
+    "kind": "one_word",
+    "topic": "Pressure",
+    "difficulty": 1,
+    "stem": "Formula for pressure.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.W004",
+    "kind": "one_word",
+    "topic": "Pressure",
+    "difficulty": 1,
+    "stem": "Formula for pressure due to a liquid column.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.W005",
+    "kind": "one_word",
+    "topic": "Pressure",
+    "difficulty": 1,
+    "stem": "Is pressure a scalar or a vector?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.W006",
+    "kind": "one_word",
+    "topic": "Hydrostatic & Transmission",
+    "difficulty": 1,
+    "stem": "How liquid pressure changes with depth.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.W007",
+    "kind": "one_word",
+    "topic": "Hydrostatic & Transmission",
+    "difficulty": 1,
+    "stem": "On what the liquid pressure depends (not shape/amount).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.W008",
+    "kind": "one_word",
+    "topic": "Hydrostatic & Transmission",
+    "difficulty": 1,
+    "stem": "Principle that liquids transmit applied pressure equally.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.W009",
+    "kind": "one_word",
+    "topic": "Hydrostatic & Transmission",
+    "difficulty": 1,
+    "stem": "Machine that multiplies force using liquid pressure.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.W010",
+    "kind": "one_word",
+    "topic": "Hydrostatic & Transmission",
+    "difficulty": 1,
+    "stem": "Two cylinders in a car brake system.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.W011",
+    "kind": "one_word",
+    "topic": "Atmospheric Pressure",
+    "difficulty": 1,
+    "stem": "Pressure due to the weight of air.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.W012",
+    "kind": "one_word",
+    "topic": "Atmospheric Pressure",
+    "difficulty": 1,
+    "stem": "Scientist who first measured atmospheric pressure.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.W013",
+    "kind": "one_word",
+    "topic": "Atmospheric Pressure",
+    "difficulty": 1,
+    "stem": "Mercury column supported at sea level.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.W014",
+    "kind": "one_word",
+    "topic": "Atmospheric Pressure",
+    "difficulty": 1,
+    "stem": "Space above the mercury in a barometer tube.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.W015",
+    "kind": "one_word",
+    "topic": "Atmospheric Pressure",
+    "difficulty": 1,
+    "stem": "Liquid-free barometer with an evacuated metal cavity.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.W016",
+    "kind": "one_word",
+    "topic": "Floatation",
+    "difficulty": 1,
+    "stem": "Upward force a fluid exerts on an immersed object.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.W017",
+    "kind": "one_word",
+    "topic": "Floatation",
+    "difficulty": 1,
+    "stem": "Principle: upthrust = weight of fluid displaced.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.W018",
+    "kind": "one_word",
+    "topic": "Floatation",
+    "difficulty": 1,
+    "stem": "Condition for an object to float (weight vs displaced-liquid weight).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.W019",
+    "kind": "one_word",
+    "topic": "Floatation",
+    "difficulty": 1,
+    "stem": "Instrument that measures the density of a liquid.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.W020",
+    "kind": "one_word",
+    "topic": "Floatation",
+    "difficulty": 1,
+    "stem": "What happens when upthrust is less than weight.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.S001",
+    "kind": "structured",
+    "topic": "Numerical — Pressure",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "A box of weight 400 N rests on an area of 0.2 m². Find the pressure.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.S002",
+    "kind": "structured",
+    "topic": "Numerical — Pressure",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "A pile of soil exerts 150 Pa over 8 m². Find the force on the ground.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.S003",
+    "kind": "structured",
+    "topic": "Numerical — P = hρg",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "Find the pressure at the bottom of a lake 1.5 m deep (ρ = 1000, g = 10).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.S004",
+    "kind": "structured",
+    "topic": "Numerical — P = hρg",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "Find the pressure 10 m deep in the sea (ρ = 1050, g = 10).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.S005",
+    "kind": "structured",
+    "topic": "Numerical — Hydraulic & Barometer",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "A 20 N force on a 10 cm² piston acts on a 200 cm² piston. Find the output force.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.S006",
+    "kind": "structured",
+    "topic": "Numerical — Hydraulic & Barometer",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "Find the atmospheric pressure for 76 cm Hg (ρ = 13600, g = 10) in pascals.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.S007",
+    "kind": "structured",
+    "topic": "Numerical — Floatation",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "A metal piece weighs 20 N in air and 5 N in water. Find (a) the upthrust and (b) the weight of water displaced.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.S008",
+    "kind": "structured",
+    "topic": "Experiments",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "Describe a simple experiment to show that liquid pressure increases with depth.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.S009",
+    "kind": "structured",
+    "topic": "Experiments",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "How does the balloon + U-tube activity (15.2) show that compressed gas has pressure?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C15.S010",
+    "kind": "structured",
+    "topic": "Experiments",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "In Activity 15.4, what relationship is found between the upthrust and the displaced water?",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "**Pressure** is the perpendicular force on unit area. Solids, liquids and gases all exert pressure; liquids follow **P = hρg**, and immersed objects feel an **upthrust**.",
+   "sections": [
+    {
+     "heading": "1. Pressure",
+     "points": [
+      "**[[Pressure]]** = perpendicular force ÷ area. Unit: **pascal (Pa) = N/m²** (after Blaise Pascal).",
+      "Pressure is a **scalar**. The same force over a **smaller area** gives a **larger pressure** (sharp knife, needle)."
+     ],
+     "equations": [
+      {
+       "lhs": "Pressure (P)",
+       "num": "Force (F)",
+       "den": "Area (A)"
+      },
+      {
+       "lhs": "P",
+       "rhs": "400 / 0.2 = 2000 Pa",
+       "trail": "(example)"
+      }
+     ],
+     "images": []
+    },
+    {
+     "heading": "2. Hydrostatic Pressure",
+     "points": [
+      "Liquid pressure acts in **every direction** and **increases with depth**.",
+      "At the **same level** the pressure is **equal**; it depends only on the **vertical height** (and density), not the shape.",
+      "**P = hρg** — h = height, ρ = density, g = gravity."
+     ],
+     "equations": [
+      {
+       "lhs": "P",
+       "rhs": "h ρ g"
+      },
+      {
+       "lhs": "P",
+       "rhs": "1.5 × 1000 × 10 = 15 000 Pa",
+       "trail": "(1.5 m deep)"
+      }
+     ],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch15/pr_depth.png",
+       "caption": "Pressure increases with depth"
+      }
+     ]
+    },
+    {
+     "heading": "3. Transmission of Pressure",
+     "points": [
+      "Liquids are **incompressible**, so an applied pressure is **transmitted equally** (Pascal's principle).",
+      "A **hydraulic press** multiplies force: 20 N on a small piston (10 cm²) gives 2 N/cm², which on a 200 cm² piston gives **400 N**.",
+      "Uses: **hydraulic jack, vehicle hoist, car brakes** (master → slave cylinder)."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch15/pr_hydraulic.png",
+       "caption": "Hydraulic force multiplication"
+      }
+     ]
+    },
+    {
+     "heading": "4. Gas & Atmospheric Pressure",
+     "points": [
+      "Gases exert pressure by their weight or when **compressed** (U-tube + balloon activity).",
+      "**Atmospheric pressure** = weight of the air column; first measured by **Torricelli**.",
+      "A **mercury barometer** reads **76 cm Hg** at sea level, with a **vacuum** above the column (≈ 103 360 Pa).",
+      "Pressure **decreases with altitude** (Everest ≈ 25 cm Hg). The **aneroid barometer** uses an evacuated metal cavity (no liquid).",
+      "Uses: drinking **straw**, **siphon**, **rubber sucker**."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch15/pr_barometer.png",
+       "caption": "Mercury barometer"
+      }
+     ]
+    },
+    {
+     "heading": "5. Floatation & Upthrust",
+     "points": [
+      "A fluid exerts an upward **[[upthrust]]** on an immersed object, so it seems lighter in water.",
+      "**[[Archimedes' principle]]:** upthrust = weight of the fluid **displaced**.",
+      "**Law of floatation:** a floating object displaces its own weight of liquid.",
+      "If upthrust **< weight** → sinks; **= weight** → floats fully submerged; **> weight** → floats partly submerged.",
+      "A **hydrometer** uses this to measure a liquid's density (sinks less in a dense liquid)."
+     ],
+     "equations": [
+      {
+       "lhs": "Upthrust",
+       "rhs": "weight in air − apparent weight"
+      }
+     ],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch15/pr_upthrust.png",
+       "caption": "Upthrust & Archimedes"
+      }
+     ]
+    }
+   ]
+  },
+  "activities": [
+   {
+    "title": "Activity 15.1 — Pressure & the Shape of the Column",
+    "aim": "To show that liquid pressure depends only on the vertical height, not the shape of the column.",
+    "materials": [
+     "five transparent tubes of different shapes (a–e)",
+     "a PVC tube with closed ends",
+     "water"
+    ],
+    "steps": [
+     "Fix the five differently shaped tubes onto the common PVC tube.",
+     "Fill the whole system with water.",
+     "Record the vertical height of the water column in each tube."
+    ],
+    "observation": "The water rises to the SAME vertical height in every tube, whatever its shape.",
+    "conclusion": "Liquid pressure depends only on the vertical height of the column (and density) — not on the shape or amount of liquid. Pressure is equal at equal levels.",
+    "setup_image": "images/SCI/G10/ch15/setup_utube.png"
+   },
+   {
+    "title": "Activity 15.2 — Pressure of a Compressed Gas",
+    "aim": "To show that a compressed gas exerts a pressure.",
+    "materials": [
+     "a U-tube",
+     "water",
+     "an air-filled balloon",
+     "thread"
+    ],
+    "steps": [
+     "Pour water into the U-tube so the levels in arms X and Y are equal.",
+     "Tie an air-filled balloon and connect it to arm X.",
+     "Slowly undo the knot and watch the water levels in X and Y."
+    ],
+    "observation": "The water level in arm X falls and the level in arm Y rises.",
+    "conclusion": "The compressed air in the balloon adds extra pressure on arm X — showing that a compressed gas exerts pressure.",
+    "setup_image": "images/SCI/G10/ch15/setup_utube.png"
+   },
+   {
+    "title": "Activity 15.3 — Demonstrating Upthrust",
+    "aim": "To show that a liquid exerts an upward force (upthrust) on an immersed object.",
+    "materials": [
+     "a piece of metal",
+     "a spring balance",
+     "a beaker of water"
+    ],
+    "steps": [
+     "Hang the metal on the spring balance and read its weight in air.",
+     "Push down on the object — the reading increases (downward force adds).",
+     "Push up on the object — the reading decreases (upward force subtracts).",
+     "Now lower the object into the water and read the balance again."
+    ],
+    "observation": "The spring-balance reading DECREASES when the object is immersed in water, just as it does when an upward force is applied.",
+    "conclusion": "A liquid exerts an upward force (upthrust) on an immersed object, so the object seems to weigh less in water.",
+    "setup_image": "images/SCI/G10/ch15/setup_spring_water.png"
+   },
+   {
+    "title": "Activity 15.4/15.5 — Archimedes' Principle",
+    "aim": "To show that the upthrust equals the weight of the liquid displaced.",
+    "materials": [
+     "a cubic metal block",
+     "a spring balance",
+     "a beaker and water",
+     "a container to catch displaced water"
+    ],
+    "steps": [
+     "Weigh the block in air with the spring balance.",
+     "Lower it step by step into the water and record the balance reading and the weight of water displaced at each stage.",
+     "Work out the upthrust (weight in air − apparent weight) at each stage.",
+     "Compare the upthrust with the weight of water displaced."
+    ],
+    "observation": "At every stage the upthrust equals the weight of the water displaced; a floating object's weight equals the upthrust, while a sinking object's weight is greater than the upthrust.",
+    "conclusion": "Archimedes' principle: the upthrust on an immersed object equals the weight of the fluid it displaces. Floats if weight ≤ upthrust; sinks if weight > upthrust.",
+    "setup_image": "images/SCI/G10/ch15/setup_spring_water.png"
+   }
+  ],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G10.C15.Q001": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q002": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q003": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q004": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q005": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q006": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q007": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q008": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q009": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q010": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q011": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q012": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q013": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q014": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q015": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q016": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q017": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q018": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q019": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q020": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q021": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q022": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q023": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q024": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q025": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q026": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q027": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q028": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q029": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q030": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q031": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q032": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q033": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q034": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q035": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q036": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q037": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q038": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q039": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q040": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q041": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q042": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q043": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q044": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q045": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q046": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q047": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q048": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q049": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q050": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q051": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q052": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q053": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q054": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q055": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q056": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q057": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q058": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q059": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q060": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q061": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q062": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q063": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q064": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q065": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q066": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q067": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q068": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q069": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q070": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q071": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q072": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q073": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q074": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q075": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q076": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q077": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q078": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q079": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q080": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q081": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q082": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q083": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q084": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q085": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q086": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q087": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q088": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q089": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q090": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q091": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q092": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q093": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q094": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q095": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q096": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q097": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q098": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q099": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.Q100": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C15.W001": {
+   "correct_text": "Pressure"
+  },
+  "SL_OL.SCI.G10.C15.W002": {
+   "correct_text": "Pascal (Pa) = N/m²"
+  },
+  "SL_OL.SCI.G10.C15.W003": {
+   "correct_text": "P = F / A"
+  },
+  "SL_OL.SCI.G10.C15.W004": {
+   "correct_text": "P = hρg"
+  },
+  "SL_OL.SCI.G10.C15.W005": {
+   "correct_text": "Scalar"
+  },
+  "SL_OL.SCI.G10.C15.W006": {
+   "correct_text": "Increases with depth"
+  },
+  "SL_OL.SCI.G10.C15.W007": {
+   "correct_text": "Vertical height of the column (and density)"
+  },
+  "SL_OL.SCI.G10.C15.W008": {
+   "correct_text": "Pascal's principle"
+  },
+  "SL_OL.SCI.G10.C15.W009": {
+   "correct_text": "Hydraulic press (jack)"
+  },
+  "SL_OL.SCI.G10.C15.W010": {
+   "correct_text": "Master and slave cylinders"
+  },
+  "SL_OL.SCI.G10.C15.W011": {
+   "correct_text": "Atmospheric pressure"
+  },
+  "SL_OL.SCI.G10.C15.W012": {
+   "correct_text": "Torricelli"
+  },
+  "SL_OL.SCI.G10.C15.W013": {
+   "correct_text": "76 cm Hg"
+  },
+  "SL_OL.SCI.G10.C15.W014": {
+   "correct_text": "Vacuum"
+  },
+  "SL_OL.SCI.G10.C15.W015": {
+   "correct_text": "Aneroid barometer"
+  },
+  "SL_OL.SCI.G10.C15.W016": {
+   "correct_text": "Upthrust"
+  },
+  "SL_OL.SCI.G10.C15.W017": {
+   "correct_text": "Archimedes' principle"
+  },
+  "SL_OL.SCI.G10.C15.W018": {
+   "correct_text": "Weight = weight of displaced liquid"
+  },
+  "SL_OL.SCI.G10.C15.W019": {
+   "correct_text": "Hydrometer"
+  },
+  "SL_OL.SCI.G10.C15.W020": {
+   "correct_text": "The object sinks"
+  },
+  "SL_OL.SCI.G10.C15.S001": {
+   "correct_text": "P = F/A = 400 / 0.2 = 2000 Pa"
+  },
+  "SL_OL.SCI.G10.C15.S002": {
+   "correct_text": "F = P × A = 150 × 8 = 1200 N"
+  },
+  "SL_OL.SCI.G10.C15.S003": {
+   "correct_text": "P = hρg = 1.5 × 1000 × 10 = 15 000 Pa"
+  },
+  "SL_OL.SCI.G10.C15.S004": {
+   "correct_text": "P = 10 × 1050 × 10 = 105 000 Pa"
+  },
+  "SL_OL.SCI.G10.C15.S005": {
+   "correct_text": "Pressure = 20/10 = 2 N/cm²; output = 2 × 200 = 400 N"
+  },
+  "SL_OL.SCI.G10.C15.S006": {
+   "correct_text": "P = 0.76 × 13600 × 10 = 103 360 Pa"
+  },
+  "SL_OL.SCI.G10.C15.S007": {
+   "correct_text": "(a) Upthrust = 20 − 5 = 15 N; (b) weight of water displaced = 15 N (Archimedes)."
+  },
+  "SL_OL.SCI.G10.C15.S008": {
+   "correct_text": "Make holes from top to bottom of a tall bottle and fill with water: the lower jets travel farther (higher pressure), showing pressure rises with depth."
+  },
+  "SL_OL.SCI.G10.C15.S009": {
+   "correct_text": "Connecting the compressed-air balloon to one arm pushes that water level down and the other up — the gas adds pressure to the liquid."
+  },
+  "SL_OL.SCI.G10.C15.S010": {
+   "correct_text": "The upthrust on the cube equals the weight of the water it displaces (Archimedes' principle)."
+  }
+ }
+}

@@ -1,0 +1,2659 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G10.C14",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G10",
+  "part": "II",
+  "number": 14,
+  "title": "Reproduction",
+  "strands": "Biology",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 14.1–14.4: asexual & sexual reproduction; vegetative propagation; flower structure; pollination, fertilization, dispersal & germination; human reproduction and the menstrual cycle; and sexually transmitted diseases.",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G10.C14.Q001",
+    "kind": "mcq",
+    "topic": "Types of Reproduction",
+    "difficulty": 1,
+    "stem": "The life process that produces a new generation from an existing one is,",
+    "options": [
+     "reproduction",
+     "excretion",
+     "respiration",
+     "digestion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q002",
+    "kind": "mcq",
+    "topic": "Types of Reproduction",
+    "difficulty": 1,
+    "stem": "Reproduction involving only one parent and no gametes is,",
+    "options": [
+     "fertilization",
+     "sexual reproduction",
+     "asexual reproduction",
+     "pollination"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q003",
+    "kind": "mcq",
+    "topic": "Types of Reproduction",
+    "difficulty": 1,
+    "stem": "Reproduction by the fusion of two gametes from male and female structures is,",
+    "options": [
+     "asexual",
+     "vegetative",
+     "budding",
+     "sexual"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q004",
+    "kind": "mcq",
+    "topic": "Types of Reproduction",
+    "difficulty": 1,
+    "stem": "Offspring of asexual reproduction are,",
+    "options": [
+     "more or less identical to the parent",
+     "always sterile",
+     "always male",
+     "genetically different from the parent"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q005",
+    "kind": "mcq",
+    "topic": "Types of Reproduction",
+    "difficulty": 1,
+    "stem": "Offspring of sexual reproduction have,",
+    "options": [
+     "identical genes to one parent",
+     "only the mother's features",
+     "mixed characteristics of both parents",
+     "no characteristics"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q006",
+    "kind": "mcq",
+    "topic": "Types of Reproduction",
+    "difficulty": 1,
+    "stem": "The special structure for sexual reproduction in plants is the,",
+    "options": [
+     "flower",
+     "stem",
+     "leaf",
+     "root"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q007",
+    "kind": "mcq",
+    "topic": "Natural Vegetative Propagation",
+    "difficulty": 1,
+    "stem": "A reproductive structure formed by a modified bud, as in pineapple, is a,",
+    "options": [
+     "rhizome",
+     "tuber",
+     "corm",
+     "bulbil"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q008",
+    "kind": "mcq",
+    "topic": "Natural Vegetative Propagation",
+    "difficulty": 1,
+    "stem": "Ginger and turmeric grow from which underground stem?",
+    "options": [
+     "corm",
+     "rhizome",
+     "bulb",
+     "stem tuber"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q009",
+    "kind": "mcq",
+    "topic": "Natural Vegetative Propagation",
+    "difficulty": 1,
+    "stem": "Red onion and big onion are examples of a,",
+    "options": [
+     "bulb",
+     "rhizome",
+     "stem tuber",
+     "corm"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q010",
+    "kind": "mcq",
+    "topic": "Natural Vegetative Propagation",
+    "difficulty": 1,
+    "stem": "The potato is an example of a,",
+    "options": [
+     "bulb",
+     "corm",
+     "rhizome",
+     "stem tuber"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q011",
+    "kind": "mcq",
+    "topic": "Natural Vegetative Propagation",
+    "difficulty": 1,
+    "stem": "Habarala (big-rooted taro) is an example of a,",
+    "options": [
+     "corm",
+     "stem tuber",
+     "bulb",
+     "rhizome"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q012",
+    "kind": "mcq",
+    "topic": "Natural Vegetative Propagation",
+    "difficulty": 1,
+    "stem": "Underground stems help a plant to,",
+    "options": [
+     "produce flowers",
+     "attract insects",
+     "store food and survive dormancy",
+     "photosynthesize"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q013",
+    "kind": "mcq",
+    "topic": "Artificial Vegetative Propagation",
+    "difficulty": 1,
+    "stem": "Propagating plants vegetatively by humans is called,",
+    "options": [
+     "pollination",
+     "natural propagation",
+     "fertilization",
+     "artificial vegetative propagation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q014",
+    "kind": "mcq",
+    "topic": "Artificial Vegetative Propagation",
+    "difficulty": 1,
+    "stem": "Rose, Ixora and Bougainvillea are usually propagated by,",
+    "options": [
+     "tissue culture",
+     "stem cuttings",
+     "grafting",
+     "seeds"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q015",
+    "kind": "mcq",
+    "topic": "Artificial Vegetative Propagation",
+    "difficulty": 1,
+    "stem": "Starting roots on a branch while it is still attached to the parent is,",
+    "options": [
+     "grafting",
+     "cutting",
+     "layering",
+     "budding"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q016",
+    "kind": "mcq",
+    "topic": "Artificial Vegetative Propagation",
+    "difficulty": 1,
+    "stem": "Removing a ring of bark and wrapping it with compost to root a high branch is,",
+    "options": [
+     "ground layering",
+     "aerial layering",
+     "tissue culture",
+     "grafting"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q017",
+    "kind": "mcq",
+    "topic": "Artificial Vegetative Propagation",
+    "difficulty": 1,
+    "stem": "In grafting, the rooted lower part of the plant is the,",
+    "options": [
+     "clone",
+     "scion",
+     "callus",
+     "stock"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q018",
+    "kind": "mcq",
+    "topic": "Artificial Vegetative Propagation",
+    "difficulty": 1,
+    "stem": "In grafting, the twig or bud joined to the stock is the,",
+    "options": [
+     "callus",
+     "scion",
+     "stock",
+     "cambium"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q019",
+    "kind": "mcq",
+    "topic": "Artificial Vegetative Propagation",
+    "difficulty": 1,
+    "stem": "Grafting is possible only on dicot plants because they have,",
+    "options": [
+     "tap roots",
+     "flowers",
+     "chlorophyll",
+     "cambium tissue"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q020",
+    "kind": "mcq",
+    "topic": "Artificial Vegetative Propagation",
+    "difficulty": 1,
+    "stem": "Two types of grafting are,",
+    "options": [
+     "bud grafting and twig grafting",
+     "ground and aerial",
+     "hypogeal and epigeal",
+     "self and cross"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q021",
+    "kind": "mcq",
+    "topic": "Artificial Vegetative Propagation",
+    "difficulty": 1,
+    "stem": "Growing new plants from a small tissue in a culture medium is,",
+    "options": [
+     "budding",
+     "tissue culture",
+     "layering",
+     "grafting"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q022",
+    "kind": "mcq",
+    "topic": "Artificial Vegetative Propagation",
+    "difficulty": 1,
+    "stem": "Genetically identical offspring produced by tissue culture are called,",
+    "options": [
+     "zygotes",
+     "gametes",
+     "hybrids",
+     "clones"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q023",
+    "kind": "mcq",
+    "topic": "Artificial Vegetative Propagation",
+    "difficulty": 1,
+    "stem": "The undifferentiated mass of cells grown from the tissue in tissue culture is the,",
+    "options": [
+     "scion",
+     "clone",
+     "callus",
+     "embryo"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q024",
+    "kind": "mcq",
+    "topic": "Artificial Vegetative Propagation",
+    "difficulty": 1,
+    "stem": "Which is used to solidify the tissue-culture medium?",
+    "options": [
+     "vitamins",
+     "salt",
+     "sucrose",
+     "agar"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q025",
+    "kind": "mcq",
+    "topic": "Artificial Vegetative Propagation",
+    "difficulty": 1,
+    "stem": "A disadvantage of vegetative propagation is that,",
+    "options": [
+     "offspring are identical",
+     "it is fast",
+     "no new varieties are evolved",
+     "plants resist disease"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q026",
+    "kind": "mcq",
+    "topic": "Flower Structure",
+    "difficulty": 1,
+    "stem": "The four main parts of a flower are calyx, corolla, androecium and,",
+    "options": [
+     "nectary",
+     "receptacle",
+     "pedicel",
+     "gynoecium"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q027",
+    "kind": "mcq",
+    "topic": "Flower Structure",
+    "difficulty": 1,
+    "stem": "The outermost whorl of green sepals is the,",
+    "options": [
+     "gynoecium",
+     "calyx",
+     "androecium",
+     "corolla"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q028",
+    "kind": "mcq",
+    "topic": "Flower Structure",
+    "difficulty": 1,
+    "stem": "The whorl of colourful petals that attracts insects is the,",
+    "options": [
+     "androecium",
+     "corolla",
+     "calyx",
+     "gynoecium"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q029",
+    "kind": "mcq",
+    "topic": "Flower Structure",
+    "difficulty": 1,
+    "stem": "The male part of a flower (stamen) is the,",
+    "options": [
+     "calyx",
+     "gynoecium",
+     "androecium",
+     "corolla"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q030",
+    "kind": "mcq",
+    "topic": "Flower Structure",
+    "difficulty": 1,
+    "stem": "A stamen consists of a filament and a(n),",
+    "options": [
+     "anther",
+     "stigma",
+     "style",
+     "ovary"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q031",
+    "kind": "mcq",
+    "topic": "Flower Structure",
+    "difficulty": 1,
+    "stem": "Pollen grains are the ___ gametes of a plant.",
+    "options": [
+     "female",
+     "neutral",
+     "male",
+     "asexual"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q032",
+    "kind": "mcq",
+    "topic": "Flower Structure",
+    "difficulty": 1,
+    "stem": "The female part of a flower (pistil) is the,",
+    "options": [
+     "androecium",
+     "corolla",
+     "gynoecium",
+     "calyx"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q033",
+    "kind": "mcq",
+    "topic": "Flower Structure",
+    "difficulty": 1,
+    "stem": "The three parts of the gynoecium are stigma, style and,",
+    "options": [
+     "ovary",
+     "petal",
+     "anther",
+     "filament"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q034",
+    "kind": "mcq",
+    "topic": "Flower Structure",
+    "difficulty": 1,
+    "stem": "Ovules, the female gametes, are found in the,",
+    "options": [
+     "anther",
+     "stigma",
+     "style",
+     "ovary"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q035",
+    "kind": "mcq",
+    "topic": "Flower Structure",
+    "difficulty": 1,
+    "stem": "A flower with both male and female parts is,",
+    "options": [
+     "unisexual",
+     "staminate",
+     "bisexual",
+     "pistillate"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q036",
+    "kind": "mcq",
+    "topic": "Flower Structure",
+    "difficulty": 1,
+    "stem": "A flower with only a stamen is a ___ flower.",
+    "options": [
+     "bisexual",
+     "pistillate",
+     "perfect",
+     "staminate"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q037",
+    "kind": "mcq",
+    "topic": "Flower Structure",
+    "difficulty": 1,
+    "stem": "A plant bearing both staminate and pistillate flowers is,",
+    "options": [
+     "bisexual",
+     "unisexual",
+     "dioecious",
+     "monoecious"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q038",
+    "kind": "mcq",
+    "topic": "Flower Structure",
+    "difficulty": 1,
+    "stem": "Papaw and Vallisneria, with male and female flowers on separate plants, are,",
+    "options": [
+     "self-pollinated",
+     "bisexual",
+     "dioecious",
+     "monoecious"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q039",
+    "kind": "mcq",
+    "topic": "Pollination",
+    "difficulty": 1,
+    "stem": "Transfer of pollen onto a stigma of the same species is,",
+    "options": [
+     "pollination",
+     "dispersal",
+     "germination",
+     "fertilization"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q040",
+    "kind": "mcq",
+    "topic": "Pollination",
+    "difficulty": 1,
+    "stem": "Pollen landing on the stigma of the SAME flower is,",
+    "options": [
+     "self-pollination",
+     "artificial pollination",
+     "wind pollination",
+     "cross-pollination"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q041",
+    "kind": "mcq",
+    "topic": "Pollination",
+    "difficulty": 1,
+    "stem": "Pollen carried to a flower of another plant of the same species is,",
+    "options": [
+     "parthenocarpy",
+     "cross-pollination",
+     "implantation",
+     "self-pollination"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q042",
+    "kind": "mcq",
+    "topic": "Pollination",
+    "difficulty": 1,
+    "stem": "Cross-pollination is advantageous because it,",
+    "options": [
+     "keeps offspring identical",
+     "needs no agent",
+     "mixes characteristics for a stronger generation",
+     "prevents fruit"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q043",
+    "kind": "mcq",
+    "topic": "Pollination",
+    "difficulty": 1,
+    "stem": "When stamens mature before the pistil (or vice versa), the adaptation is,",
+    "options": [
+     "dichogamy",
+     "cross-pollination",
+     "self-sterility",
+     "hercogamy"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q044",
+    "kind": "mcq",
+    "topic": "Pollination",
+    "difficulty": 1,
+    "stem": "Positioning the stamens and stigma far apart to avoid self-pollination is,",
+    "options": [
+     "hercogamy",
+     "dichogamy",
+     "parthenocarpy",
+     "self-sterility"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q045",
+    "kind": "mcq",
+    "topic": "Pollination",
+    "difficulty": 1,
+    "stem": "Flowers pollinated by animals are called,",
+    "options": [
+     "hydrophilous",
+     "zoophilous",
+     "autophilous",
+     "anemophilous"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q046",
+    "kind": "mcq",
+    "topic": "Pollination",
+    "difficulty": 1,
+    "stem": "Which is an adaptation of insect-pollinated flowers?",
+    "options": [
+     "very light pollen",
+     "fragrance, colour and nectar",
+     "small dull flowers",
+     "branched stigma"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q047",
+    "kind": "mcq",
+    "topic": "Pollination",
+    "difficulty": 1,
+    "stem": "Wind-pollinated flowers are called,",
+    "options": [
+     "anemophilous",
+     "hydrophilous",
+     "zoophilous",
+     "entomophilous"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q048",
+    "kind": "mcq",
+    "topic": "Pollination",
+    "difficulty": 1,
+    "stem": "Which is an adaptation of wind-pollinated flowers?",
+    "options": [
+     "nectaries",
+     "bright petals and scent",
+     "large amounts of light pollen and branched stigmas",
+     "sticky pollen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q049",
+    "kind": "mcq",
+    "topic": "Pollination",
+    "difficulty": 1,
+    "stem": "Paddy, corn and coconut are pollinated mainly by,",
+    "options": [
+     "insects",
+     "wind",
+     "water",
+     "birds"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q050",
+    "kind": "mcq",
+    "topic": "Pollination",
+    "difficulty": 1,
+    "stem": "Vallisneria is pollinated by,",
+    "options": [
+     "water",
+     "birds",
+     "wind",
+     "insects"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q051",
+    "kind": "mcq",
+    "topic": "Fertilization & Fruit Formation",
+    "difficulty": 1,
+    "stem": "After landing on the stigma, a pollen grain germinates and grows a,",
+    "options": [
+     "pollen tube",
+     "root",
+     "seed",
+     "leaf"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q052",
+    "kind": "mcq",
+    "topic": "Fertilization & Fruit Formation",
+    "difficulty": 1,
+    "stem": "The pollen tube grows through the style towards the,",
+    "options": [
+     "anther",
+     "sepal",
+     "ovule in the ovary",
+     "petal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q053",
+    "kind": "mcq",
+    "topic": "Fertilization & Fruit Formation",
+    "difficulty": 1,
+    "stem": "Fusion of the male gamete with the ovum is called,",
+    "options": [
+     "dispersal",
+     "germination",
+     "fertilization",
+     "pollination"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q054",
+    "kind": "mcq",
+    "topic": "Fertilization & Fruit Formation",
+    "difficulty": 1,
+    "stem": "After fertilization, the ovary develops into the,",
+    "options": [
+     "root",
+     "seed",
+     "flower",
+     "fruit"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q055",
+    "kind": "mcq",
+    "topic": "Fertilization & Fruit Formation",
+    "difficulty": 1,
+    "stem": "After fertilization, the ovule becomes the,",
+    "options": [
+     "fruit",
+     "stigma",
+     "pericarp",
+     "seed"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q056",
+    "kind": "mcq",
+    "topic": "Fertilization & Fruit Formation",
+    "difficulty": 1,
+    "stem": "The wall of the ovary becomes the,",
+    "options": [
+     "embryo",
+     "testa",
+     "pericarp",
+     "seed coat"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q057",
+    "kind": "mcq",
+    "topic": "Fertilization & Fruit Formation",
+    "difficulty": 1,
+    "stem": "The wall of the ovule becomes the,",
+    "options": [
+     "testa (seed coat)",
+     "embryo",
+     "pericarp",
+     "fruit"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q058",
+    "kind": "mcq",
+    "topic": "Fertilization & Fruit Formation",
+    "difficulty": 1,
+    "stem": "Development of seedless fruits without fertilization is called,",
+    "options": [
+     "parthenogenesis",
+     "germination",
+     "pollination",
+     "parthenocarpy"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q059",
+    "kind": "mcq",
+    "topic": "Dispersal of Fruits & Seeds",
+    "difficulty": 1,
+    "stem": "Spreading fruits and seeds away from the parent plant is,",
+    "options": [
+     "fertilization",
+     "germination",
+     "pollination",
+     "dispersal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q060",
+    "kind": "mcq",
+    "topic": "Dispersal of Fruits & Seeds",
+    "difficulty": 1,
+    "stem": "Which is NOT a benefit of seed dispersal?",
+    "options": [
+     "less competition",
+     "increased diversity",
+     "keeping all seeds under the parent",
+     "finding new habitats"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q061",
+    "kind": "mcq",
+    "topic": "Dispersal of Fruits & Seeds",
+    "difficulty": 1,
+    "stem": "Fruits with hooks or hairs (e.g. love grass) are dispersed by,",
+    "options": [
+     "explosion",
+     "water",
+     "wind",
+     "animals"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q062",
+    "kind": "mcq",
+    "topic": "Dispersal of Fruits & Seeds",
+    "difficulty": 1,
+    "stem": "Seeds with wing-like or thread-like structures are dispersed by,",
+    "options": [
+     "wind",
+     "water",
+     "explosion",
+     "animals"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q063",
+    "kind": "mcq",
+    "topic": "Dispersal of Fruits & Seeds",
+    "difficulty": 1,
+    "stem": "Coconut, with its fibrous husk, is dispersed by,",
+    "options": [
+     "animals",
+     "explosion",
+     "wind",
+     "water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q064",
+    "kind": "mcq",
+    "topic": "Dispersal of Fruits & Seeds",
+    "difficulty": 1,
+    "stem": "Rubber and ladies' fingers scatter their seeds by,",
+    "options": [
+     "wind",
+     "animals",
+     "an explosive mechanism",
+     "water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q065",
+    "kind": "mcq",
+    "topic": "Germination & Dormancy",
+    "difficulty": 1,
+    "stem": "Activation of the embryo in a seed to form a seedling is,",
+    "options": [
+     "germination",
+     "dormancy",
+     "dispersal",
+     "pollination"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q066",
+    "kind": "mcq",
+    "topic": "Germination & Dormancy",
+    "difficulty": 1,
+    "stem": "Which is NOT essential for seed germination?",
+    "options": [
+     "water/moisture",
+     "bright sunlight",
+     "optimum temperature",
+     "oxygen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q067",
+    "kind": "mcq",
+    "topic": "Germination & Dormancy",
+    "difficulty": 1,
+    "stem": "During germination, water activates ___ in the cotyledons.",
+    "options": [
+     "pollen",
+     "hormones",
+     "enzymes",
+     "chlorophyll"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q068",
+    "kind": "mcq",
+    "topic": "Germination & Dormancy",
+    "difficulty": 1,
+    "stem": "A seed that does not germinate even when conditions are suitable is in,",
+    "options": [
+     "dormancy",
+     "dispersal",
+     "germination",
+     "fertilization"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q069",
+    "kind": "mcq",
+    "topic": "Germination & Dormancy",
+    "difficulty": 1,
+    "stem": "Which can cause seed dormancy?",
+    "options": [
+     "bright light",
+     "an immature embryo or impermeable testa",
+     "warm soil",
+     "too much oxygen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q070",
+    "kind": "mcq",
+    "topic": "Germination & Dormancy",
+    "difficulty": 1,
+    "stem": "Germination in which the cotyledons stay below the soil (e.g. coconut, corn) is,",
+    "options": [
+     "explosive",
+     "aerial",
+     "epigeal",
+     "hypogeal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q071",
+    "kind": "mcq",
+    "topic": "Germination & Dormancy",
+    "difficulty": 1,
+    "stem": "Germination in which the cotyledons come above the soil and photosynthesize (e.g. bean) is,",
+    "options": [
+     "dormant",
+     "vegetative",
+     "hypogeal",
+     "epigeal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q072",
+    "kind": "mcq",
+    "topic": "Puberty & Secondary Characteristics",
+    "difficulty": 1,
+    "stem": "The attainment of sexual maturity is called,",
+    "options": [
+     "parturition",
+     "fertilization",
+     "puberty",
+     "menopause"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q073",
+    "kind": "mcq",
+    "topic": "Puberty & Secondary Characteristics",
+    "difficulty": 1,
+    "stem": "Male secondary sexual characteristics are controlled by the hormone,",
+    "options": [
+     "oestrogen",
+     "insulin",
+     "progesterone",
+     "testosterone"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q074",
+    "kind": "mcq",
+    "topic": "Puberty & Secondary Characteristics",
+    "difficulty": 1,
+    "stem": "Female secondary sexual characteristics are controlled by oestrogen and,",
+    "options": [
+     "progesterone",
+     "insulin",
+     "adrenaline",
+     "testosterone"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q075",
+    "kind": "mcq",
+    "topic": "Puberty & Secondary Characteristics",
+    "difficulty": 1,
+    "stem": "Which is a male secondary sexual characteristic?",
+    "options": [
+     "voice becomes deep (larynx enlarges)",
+     "mammary glands grow",
+     "pubic region widens",
+     "menstruation begins"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q076",
+    "kind": "mcq",
+    "topic": "Puberty & Secondary Characteristics",
+    "difficulty": 1,
+    "stem": "Which is a female secondary sexual characteristic?",
+    "options": [
+     "broad shoulders",
+     "the menstrual cycle begins",
+     "deep voice",
+     "sperm production"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q077",
+    "kind": "mcq",
+    "topic": "Male Reproductive System",
+    "difficulty": 1,
+    "stem": "Sperms are produced in the,",
+    "options": [
+     "prostate gland",
+     "epididymis",
+     "penis",
+     "seminiferous tubules of the testes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q078",
+    "kind": "mcq",
+    "topic": "Male Reproductive System",
+    "difficulty": 1,
+    "stem": "The testes are held outside the body in the scrotum because sperm production needs a temperature that is,",
+    "options": [
+     "lower than body temperature",
+     "exactly body temperature",
+     "very hot",
+     "higher than body temperature"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q079",
+    "kind": "mcq",
+    "topic": "Male Reproductive System",
+    "difficulty": 1,
+    "stem": "Sperms are temporarily stored in the,",
+    "options": [
+     "urethra",
+     "vas deferens",
+     "epididymis",
+     "prostate"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q080",
+    "kind": "mcq",
+    "topic": "Male Reproductive System",
+    "difficulty": 1,
+    "stem": "Sperms plus the fluid from the prostate and other glands together form,",
+    "options": [
+     "plasma",
+     "semen (seminal fluid)",
+     "mucus",
+     "urine"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q081",
+    "kind": "mcq",
+    "topic": "Male Reproductive System",
+    "difficulty": 1,
+    "stem": "A mature sperm has three parts: head, body and,",
+    "options": [
+     "neck",
+     "tail",
+     "foot",
+     "wing"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q082",
+    "kind": "mcq",
+    "topic": "Female Reproductive System",
+    "difficulty": 1,
+    "stem": "Ova (egg cells) are produced in the,",
+    "options": [
+     "ovary",
+     "fallopian tube",
+     "vagina",
+     "uterus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q083",
+    "kind": "mcq",
+    "topic": "Female Reproductive System",
+    "difficulty": 1,
+    "stem": "The finger-like projections that guide the ovum into the fallopian tube are the,",
+    "options": [
+     "villi",
+     "cervix",
+     "fimbria",
+     "fundus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q084",
+    "kind": "mcq",
+    "topic": "Female Reproductive System",
+    "difficulty": 1,
+    "stem": "The hollow organ where the embryo develops is the,",
+    "options": [
+     "fallopian tube",
+     "ovary",
+     "uterus",
+     "vagina"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q085",
+    "kind": "mcq",
+    "topic": "Female Reproductive System",
+    "difficulty": 1,
+    "stem": "A mature follicle ready to release an ovum is the,",
+    "options": [
+     "corpus albicans",
+     "primary follicle",
+     "corpus luteum",
+     "graafian follicle"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q086",
+    "kind": "mcq",
+    "topic": "Female Reproductive System",
+    "difficulty": 1,
+    "stem": "After ovulation (if no fertilization), the follicle becomes the corpus luteum and finally the,",
+    "options": [
+     "graafian follicle",
+     "fimbria",
+     "primary follicle",
+     "corpus albicans"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q087",
+    "kind": "mcq",
+    "topic": "Menstrual Cycle",
+    "difficulty": 1,
+    "stem": "One menstrual cycle takes approximately,",
+    "options": [
+     "7 days",
+     "14 days",
+     "28 days",
+     "60 days"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q088",
+    "kind": "mcq",
+    "topic": "Menstrual Cycle",
+    "difficulty": 1,
+    "stem": "In the follicular phase, a follicle develops under the influence of,",
+    "options": [
+     "LH",
+     "testosterone",
+     "FSH",
+     "progesterone"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q089",
+    "kind": "mcq",
+    "topic": "Menstrual Cycle",
+    "difficulty": 1,
+    "stem": "Ovulation (release of the ovum) is triggered by,",
+    "options": [
+     "FSH",
+     "oestrogen",
+     "Luteinising Hormone (LH)",
+     "progesterone"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q090",
+    "kind": "mcq",
+    "topic": "Menstrual Cycle",
+    "difficulty": 1,
+    "stem": "During the luteal phase the ovary mainly secretes,",
+    "options": [
+     "progesterone",
+     "LH",
+     "oestrogen",
+     "FSH"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q091",
+    "kind": "mcq",
+    "topic": "Menstrual Cycle",
+    "difficulty": 1,
+    "stem": "The shedding of the uterine wall with blood is the ___ phase.",
+    "options": [
+     "luteal",
+     "proliferation",
+     "secretory",
+     "menstrual"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q092",
+    "kind": "mcq",
+    "topic": "Menstrual Cycle",
+    "difficulty": 1,
+    "stem": "The menstrual flow lasts about,",
+    "options": [
+     "10 days",
+     "28 days",
+     "4 days",
+     "14 days"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q093",
+    "kind": "mcq",
+    "topic": "Menstrual Cycle",
+    "difficulty": 1,
+    "stem": "Rebuilding of the uterine wall under oestrogen is the ___ phase.",
+    "options": [
+     "luteal",
+     "secretory",
+     "proliferation",
+     "menstrual"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q094",
+    "kind": "mcq",
+    "topic": "Fertilization to Birth",
+    "difficulty": 1,
+    "stem": "In humans, fertilization normally occurs in the,",
+    "options": [
+     "ovary",
+     "uterus",
+     "vagina",
+     "fallopian tube"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q095",
+    "kind": "mcq",
+    "topic": "Fertilization to Birth",
+    "difficulty": 1,
+    "stem": "A fertilized ovum is called a,",
+    "options": [
+     "blastula",
+     "embryo",
+     "zygote",
+     "morula"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q096",
+    "kind": "mcq",
+    "topic": "Fertilization to Birth",
+    "difficulty": 1,
+    "stem": "The solid ball of cells formed as the zygote divides is the,",
+    "options": [
+     "morula",
+     "zygote",
+     "foetus",
+     "placenta"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q097",
+    "kind": "mcq",
+    "topic": "Fertilization to Birth",
+    "difficulty": 1,
+    "stem": "The embedding of the developing embryo in the uterine wall is,",
+    "options": [
+     "ovulation",
+     "implantation",
+     "fertilization",
+     "parturition"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q098",
+    "kind": "mcq",
+    "topic": "Fertilization to Birth",
+    "difficulty": 1,
+    "stem": "Exchange of nutrients, oxygen and wastes between mother and foetus occurs through the,",
+    "options": [
+     "umbilical cord / placenta",
+     "cervix",
+     "fallopian tube",
+     "vagina"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q099",
+    "kind": "mcq",
+    "topic": "Fertilization to Birth",
+    "difficulty": 1,
+    "stem": "Through the umbilical cord, which does NOT normally pass between mother and foetus?",
+    "options": [
+     "nutrients",
+     "carbon dioxide",
+     "oxygen",
+     "blood (direct mixing)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q100",
+    "kind": "mcq",
+    "topic": "Fertilization to Birth",
+    "difficulty": 1,
+    "stem": "Human pregnancy (development to birth) lasts about,",
+    "options": [
+     "90 days",
+     "180 days",
+     "280 days",
+     "365 days"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q101",
+    "kind": "mcq",
+    "topic": "Fertilization to Birth",
+    "difficulty": 1,
+    "stem": "Birth of the baby by contraction of the uterus is called,",
+    "options": [
+     "implantation",
+     "parturition",
+     "fertilization",
+     "ovulation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q102",
+    "kind": "mcq",
+    "topic": "Sexually Transmitted Diseases",
+    "difficulty": 1,
+    "stem": "Diseases spread mainly by sexual contact are,",
+    "options": [
+     "sexually transmitted diseases",
+     "waterborne diseases",
+     "genetic diseases",
+     "airborne diseases"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q103",
+    "kind": "mcq",
+    "topic": "Sexually Transmitted Diseases",
+    "difficulty": 1,
+    "stem": "Gonorrhoea is caused by a,",
+    "options": [
+     "fungus",
+     "protozoan",
+     "virus",
+     "bacterium (Neisseria gonorrhoeae)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q104",
+    "kind": "mcq",
+    "topic": "Sexually Transmitted Diseases",
+    "difficulty": 1,
+    "stem": "Syphilis is caused by the bacterium,",
+    "options": [
+     "Neisseria",
+     "Treponema pallidum",
+     "HIV",
+     "Herpes simplex"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q105",
+    "kind": "mcq",
+    "topic": "Sexually Transmitted Diseases",
+    "difficulty": 1,
+    "stem": "Herpes is caused by a,",
+    "options": [
+     "worm",
+     "virus (Herpes simplex)",
+     "bacterium",
+     "fungus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q106",
+    "kind": "mcq",
+    "topic": "Sexually Transmitted Diseases",
+    "difficulty": 1,
+    "stem": "AIDS is caused by,",
+    "options": [
+     "Neisseria gonorrhoeae",
+     "Human Immunodeficiency Virus (HIV)",
+     "Treponema pallidum",
+     "Herpes simplex"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q107",
+    "kind": "mcq",
+    "topic": "Sexually Transmitted Diseases",
+    "difficulty": 1,
+    "stem": "Which STD is fatal and currently cannot be cured?",
+    "options": [
+     "none of these",
+     "gonorrhoea",
+     "syphilis",
+     "AIDS"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q108",
+    "kind": "mcq",
+    "topic": "Sexually Transmitted Diseases",
+    "difficulty": 1,
+    "stem": "Besides sexual contact, AIDS can also spread through,",
+    "options": [
+     "blood",
+     "water",
+     "food",
+     "air"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q109",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which produces offspring identical to the parent?",
+    "options": [
+     "vegetative propagation",
+     "sexual reproduction",
+     "cross-pollination",
+     "fertilization"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.Q110",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The hormones FSH and LH are secreted by the,",
+    "options": [
+     "testes",
+     "uterus",
+     "ovary",
+     "pituitary gland"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.W001",
+    "kind": "one_word",
+    "topic": "Reproduction & Propagation",
+    "difficulty": 1,
+    "stem": "Reproduction with one parent and no gametes.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.W002",
+    "kind": "one_word",
+    "topic": "Reproduction & Propagation",
+    "difficulty": 1,
+    "stem": "Underground stem of ginger and turmeric.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.W003",
+    "kind": "one_word",
+    "topic": "Reproduction & Propagation",
+    "difficulty": 1,
+    "stem": "Underground stem of the potato.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.W004",
+    "kind": "one_word",
+    "topic": "Reproduction & Propagation",
+    "difficulty": 1,
+    "stem": "Rooting a branch while still attached to the parent.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.W005",
+    "kind": "one_word",
+    "topic": "Reproduction & Propagation",
+    "difficulty": 1,
+    "stem": "Rooted lower part used in grafting.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.W006",
+    "kind": "one_word",
+    "topic": "Reproduction & Propagation",
+    "difficulty": 1,
+    "stem": "Twig or bud grafted onto the stock.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.W007",
+    "kind": "one_word",
+    "topic": "Reproduction & Propagation",
+    "difficulty": 1,
+    "stem": "Identical offspring produced by tissue culture.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.W008",
+    "kind": "one_word",
+    "topic": "Flower & Pollination",
+    "difficulty": 1,
+    "stem": "Outer green protective whorl of a flower.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.W009",
+    "kind": "one_word",
+    "topic": "Flower & Pollination",
+    "difficulty": 1,
+    "stem": "Male part of a flower.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.W010",
+    "kind": "one_word",
+    "topic": "Flower & Pollination",
+    "difficulty": 1,
+    "stem": "Female part of a flower.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.W011",
+    "kind": "one_word",
+    "topic": "Flower & Pollination",
+    "difficulty": 1,
+    "stem": "The male gametes of a flower.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.W012",
+    "kind": "one_word",
+    "topic": "Flower & Pollination",
+    "difficulty": 1,
+    "stem": "Plant with male and female flowers on separate plants.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.W013",
+    "kind": "one_word",
+    "topic": "Flower & Pollination",
+    "difficulty": 1,
+    "stem": "Transfer of pollen to a stigma of the same species.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.W014",
+    "kind": "one_word",
+    "topic": "Flower & Pollination",
+    "difficulty": 1,
+    "stem": "Flowers pollinated by wind.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.W015",
+    "kind": "one_word",
+    "topic": "Fertilization & Seeds",
+    "difficulty": 1,
+    "stem": "Fusion of male gamete with the ovum.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.W016",
+    "kind": "one_word",
+    "topic": "Fertilization & Seeds",
+    "difficulty": 1,
+    "stem": "What the ovary becomes after fertilization.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.W017",
+    "kind": "one_word",
+    "topic": "Fertilization & Seeds",
+    "difficulty": 1,
+    "stem": "What the ovule becomes after fertilization.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.W018",
+    "kind": "one_word",
+    "topic": "Fertilization & Seeds",
+    "difficulty": 1,
+    "stem": "Development of seedless fruit without fertilization.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.W019",
+    "kind": "one_word",
+    "topic": "Fertilization & Seeds",
+    "difficulty": 1,
+    "stem": "Germination with cotyledons staying below the soil.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.W020",
+    "kind": "one_word",
+    "topic": "Fertilization & Seeds",
+    "difficulty": 1,
+    "stem": "A seed failing to germinate though conditions are right.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.W021",
+    "kind": "one_word",
+    "topic": "Human Reproduction",
+    "difficulty": 1,
+    "stem": "Attainment of sexual maturity.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.W022",
+    "kind": "one_word",
+    "topic": "Human Reproduction",
+    "difficulty": 1,
+    "stem": "Hormone for male secondary sexual characteristics.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.W023",
+    "kind": "one_word",
+    "topic": "Human Reproduction",
+    "difficulty": 1,
+    "stem": "Where sperms are produced.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.W024",
+    "kind": "one_word",
+    "topic": "Human Reproduction",
+    "difficulty": 1,
+    "stem": "Sperm + glandular fluid together.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.W025",
+    "kind": "one_word",
+    "topic": "Human Reproduction",
+    "difficulty": 1,
+    "stem": "Where ova are produced.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.W026",
+    "kind": "one_word",
+    "topic": "Human Reproduction",
+    "difficulty": 1,
+    "stem": "Approximate length of one menstrual cycle.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.W027",
+    "kind": "one_word",
+    "topic": "Human Reproduction",
+    "difficulty": 1,
+    "stem": "A fertilized ovum.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.W028",
+    "kind": "one_word",
+    "topic": "Human Reproduction",
+    "difficulty": 1,
+    "stem": "Embedding of the embryo in the uterine wall.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.W029",
+    "kind": "one_word",
+    "topic": "Human Reproduction",
+    "difficulty": 1,
+    "stem": "Birth of the baby.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.W030",
+    "kind": "one_word",
+    "topic": "Human Reproduction",
+    "difficulty": 1,
+    "stem": "STD caused by HIV.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.S001",
+    "kind": "structured",
+    "topic": "Activity 14.1 — Vegetative Propagation",
+    "difficulty": 2,
+    "section_title": "Activities & Experiments",
+    "stem": "What are you asked to do in Activity 14.1?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.S002",
+    "kind": "structured",
+    "topic": "Activity 14.2 — Ground Layering",
+    "difficulty": 2,
+    "section_title": "Activities & Experiments",
+    "stem": "Describe the steps of ground layering (Activity 14.2).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.S003",
+    "kind": "structured",
+    "topic": "Activity 14.3 — Grafting",
+    "difficulty": 2,
+    "section_title": "Activities & Experiments",
+    "stem": "In grafting, how must the stock and scion be joined for success?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.S004",
+    "kind": "structured",
+    "topic": "Activity 14.4 — Flower Dissection",
+    "difficulty": 2,
+    "section_title": "Activities & Experiments",
+    "stem": "How do you examine the parts of a shoe flower (Activity 14.4)?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.S005",
+    "kind": "structured",
+    "topic": "Activity 14.4 — Flower Dissection",
+    "difficulty": 2,
+    "section_title": "Activities & Experiments",
+    "stem": "Name the four whorls you would label in the flower diagram.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.S006",
+    "kind": "structured",
+    "topic": "Activity 14.5 — Seed Germination",
+    "difficulty": 2,
+    "section_title": "Activities & Experiments",
+    "stem": "Design an experiment to test the external factors needed for germination.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.S007",
+    "kind": "structured",
+    "topic": "Activity 14.5 — Seed Germination",
+    "difficulty": 2,
+    "section_title": "Activities & Experiments",
+    "stem": "List the four factors essential for seed germination.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.S008",
+    "kind": "structured",
+    "topic": "Interpreting",
+    "difficulty": 2,
+    "section_title": "Activities & Experiments",
+    "stem": "Give one way flowers are adapted to avoid self-pollination.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.S009",
+    "kind": "structured",
+    "topic": "Interpreting",
+    "difficulty": 2,
+    "section_title": "Activities & Experiments",
+    "stem": "List materials that pass from mother to foetus through the umbilical cord.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C14.S010",
+    "kind": "structured",
+    "topic": "Interpreting",
+    "difficulty": 2,
+    "section_title": "Activities & Experiments",
+    "stem": "State two differences between hypogeal and epigeal germination.",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "**Reproduction** keeps life going. It is **asexual** (one parent, identical offspring, no gametes) or **sexual** (two parents, gametes, mixed characteristics).",
+   "sections": [
+    {
+     "heading": "1. Asexual & Vegetative Propagation",
+     "points": [
+      "**Asexual**: one parent, **no gametes**, offspring identical. **Sexual**: gametes fuse, offspring vary.",
+      "**Natural vegetative** parts: **bulbils** (pineapple) and underground stems — **rhizome** (ginger), **corm** (habarala), **bulb** (onion), **stem tuber** (potato).",
+      "**Artificial**: stem **cuttings**, **layering** (ground/aerial), **grafting** (stock + scion, cambium — dicots only), **tissue culture** (clones from callus)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "2. The Flower",
+     "points": [
+      "Four whorls: **[[calyx]]** (green sepals, protect), **[[corolla]]** (petals, attract insects), **[[androecium]]** (stamen = filament + anther; **pollen = male**), **[[gynoecium]]** (stigma + style + ovary; **ovules = female**).",
+      "**Bisexual** = both parts; **unisexual** = staminate or pistillate.",
+      "**Monoecious** = both flowers on one plant (corn); **dioecious** = on separate plants (papaw)."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch14/rp_flower.png",
+       "caption": "Parts of a flower (LS)"
+      }
+     ]
+    },
+    {
+     "heading": "3. Pollination",
+     "points": [
+      "**[[Pollination]]** = pollen transferred to a stigma of the same species.",
+      "**Self** (same flower) vs **cross** (another plant) — cross-pollination mixes characters for a stronger generation.",
+      "Avoiding self-pollination: unisexual flowers, self-sterility, **hercogamy**, extrose stamens, **dichogamy**.",
+      "Agents: **animals** (zoophilous — colour, scent, nectar), **wind** (anemophilous — light pollen), **water** (hydrophilous)."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch14/rp_pollination.png",
+       "caption": "Self vs cross pollination"
+      }
+     ]
+    },
+    {
+     "heading": "4. Fertilization, Dispersal & Germination",
+     "points": [
+      "Pollen germinates → **pollen tube** grows down the style → male gamete fuses with ovum = **[[fertilization]]**.",
+      "Then: **ovary → fruit**, ovary wall → **pericarp**, **ovule → seed**, ovule wall → **testa**. Seedless fruit without fertilization = **parthenocarpy**.",
+      "**Dispersal** by animals, wind, water or **explosion** (less competition, new habitats).",
+      "**Germination** needs a viable seed, **water, oxygen, optimum temperature**. **Hypogeal** (cotyledon stays in soil — monocots) vs **epigeal** (cotyledon above soil — dicots). No germination though conditions suit = **dormancy**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "5. Human Reproduction",
+     "points": [
+      "**Puberty** brings secondary sexual characteristics — **testosterone** (male), **oestrogen + progesterone** (female).",
+      "**Male:** sperm made in **seminiferous tubules** of the testes (kept cool in the **scrotum**), stored in the **epididymis**; sperm + gland fluid = **semen**.",
+      "**Female:** ova made in the **ovary** (graafian follicle), carried by **fimbria** into the **fallopian tube** → **uterus**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "6. Menstrual Cycle & Pregnancy",
+     "points": [
+      "~**28 days**. Ovary: **follicular** phase (**FSH** → follicle, oestrogen) then **ovulation** (**LH**) and **luteal** phase (progesterone).",
+      "Uterus: **menstrual** (~4 d), **proliferation** (~10 d, oestrogen), **secretory** (~14 d, progesterone).",
+      "Fertilization in the **fallopian tube** → **zygote** → **morula** → **implantation** in the uterus.",
+      "**Placenta / umbilical cord** exchange nutrients, O2 and wastes — but **not whole blood**. Birth (**parturition**) ~280 days."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch14/rp_menstrual.png",
+       "caption": "Menstrual cycle (~28 days)"
+      }
+     ]
+    },
+    {
+     "heading": "7. Sexually Transmitted Diseases",
+     "points": [
+      "**Gonorrhoea** — bacterium Neisseria gonorrhoeae (curable).",
+      "**Syphilis** — bacterium Treponema pallidum.",
+      "**Herpes** — Herpes simplex virus (no permanent cure).",
+      "**AIDS** — **HIV**; fatal, no cure; spreads by sexual secretions and **blood**."
+     ],
+     "equations": [],
+     "images": []
+    }
+   ]
+  },
+  "activities": [
+   {
+    "title": "Activity 14.2 — Ground Layering",
+    "aim": "To propagate a plant by rooting a low branch while still attached to the parent.",
+    "materials": [
+     "a suitable plant with a low flexible branch (e.g. jasmine, lemon)",
+     "a knife",
+     "soil"
+    ],
+    "steps": [
+     "Make a small cut on the underside of a selected low twig.",
+     "Bend the twig down and bury the cut part under the soil.",
+     "After a few weeks, uproot the buried part and observe the new roots.",
+     "Separate the rooted twig from the parent and plant it."
+    ],
+    "observation": "New roots develop on the buried part of the twig while it is still attached to the parent.",
+    "conclusion": "Layering is an artificial vegetative method that gives new plants identical to the parent, useful for plants that do not set seed easily.",
+    "setup_image": "images/SCI/G10/ch14/setup_grafting.png"
+   },
+   {
+    "title": "Activity 14.3 — Grafting / Budding",
+    "aim": "To join a scion of a good variety onto a strong rooted stock.",
+    "materials": [
+     "a rooted stock plant (a dicot, with cambium)",
+     "a healthy scion twig or bud",
+     "a grafting (or sharp) knife",
+     "polythene strips"
+    ],
+    "steps": [
+     "Cut matching surfaces on the stock and the scion.",
+     "Place the scion on the stock so that their CAMBIUM layers are in contact.",
+     "Wrap the join firmly with polythene from bottom to top.",
+     "Remove the wrap once the scion is seen to be growing."
+    ],
+    "observation": "The two cambium layers fuse and the scion grows on the stock.",
+    "conclusion": "Grafting works only on dicots (which have cambium). It gives disease-resistant plants with a strong root system and the good qualities of the scion.",
+    "setup_image": "images/SCI/G10/ch14/setup_grafting.png"
+   },
+   {
+    "title": "Activity 14.4 — Examining the Parts of a Flower",
+    "aim": "To identify the four whorls of a flower.",
+    "materials": [
+     "fresh flowers (e.g. shoe flower / hibiscus)",
+     "a hand lens",
+     "a sharp blade"
+    ],
+    "steps": [
+     "Observe the flower with a hand lens and identify the outer whorls.",
+     "Invert a shoe flower and cut it longitudinally through the stalk.",
+     "Identify the calyx, corolla, androecium and gynoecium.",
+     "Draw a labelled longitudinal-section diagram."
+    ],
+    "observation": "From outside in: green sepals (calyx), colourful petals (corolla), stamens (androecium) and the central pistil (gynoecium).",
+    "conclusion": "A flower is the sexual structure of a plant: stamens bear pollen (male) and the pistil contains ovules (female).",
+    "setup_image": "images/SCI/G10/ch14/setup_observe.png"
+   },
+   {
+    "title": "Activity 14.5 — Factors for Seed Germination",
+    "aim": "To find out which external factors are needed for seeds to germinate.",
+    "materials": [
+     "several similar seeds (e.g. green gram / bean)",
+     "containers with cotton wool or soil",
+     "water"
+    ],
+    "steps": [
+     "Set up several containers of the same seeds.",
+     "In each, remove ONE factor at a time — no water, no air (seeds under boiled water/oil), or cold temperature — and keep one complete set as a control.",
+     "Keep all other conditions the same and wait a few days.",
+     "Record which sets germinate."
+    ],
+    "observation": "Only the control (with water, air and a warm temperature) germinates well; removing any one factor stops or slows germination.",
+    "conclusion": "Seed germination needs a viable seed, water (moisture), air (oxygen) and an optimum temperature.",
+    "setup_image": "images/SCI/G10/ch14/setup_germinate.png"
+   }
+  ],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G10.C14.Q001": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q002": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q003": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q004": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q005": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q006": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q007": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q008": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q009": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q010": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q011": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q012": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q013": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q014": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q015": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q016": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q017": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q018": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q019": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q020": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q021": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q022": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q023": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q024": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q025": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q026": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q027": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q028": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q029": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q030": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q031": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q032": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q033": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q034": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q035": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q036": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q037": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q038": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q039": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q040": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q041": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q042": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q043": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q044": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q045": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q046": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q047": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q048": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q049": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q050": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q051": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q052": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q053": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q054": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q055": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q056": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q057": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q058": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q059": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q060": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q061": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q062": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q063": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q064": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q065": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q066": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q067": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q068": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q069": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q070": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q071": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q072": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q073": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q074": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q075": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q076": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q077": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q078": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q079": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q080": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q081": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q082": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q083": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q084": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q085": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q086": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q087": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q088": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q089": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q090": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q091": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q092": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q093": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q094": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q095": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q096": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q097": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q098": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q099": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q100": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q101": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q102": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q103": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q104": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q105": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q106": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q107": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q108": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q109": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.Q110": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C14.W001": {
+   "correct_text": "Asexual reproduction"
+  },
+  "SL_OL.SCI.G10.C14.W002": {
+   "correct_text": "Rhizome"
+  },
+  "SL_OL.SCI.G10.C14.W003": {
+   "correct_text": "Stem tuber"
+  },
+  "SL_OL.SCI.G10.C14.W004": {
+   "correct_text": "Layering"
+  },
+  "SL_OL.SCI.G10.C14.W005": {
+   "correct_text": "Stock"
+  },
+  "SL_OL.SCI.G10.C14.W006": {
+   "correct_text": "Scion"
+  },
+  "SL_OL.SCI.G10.C14.W007": {
+   "correct_text": "Clone"
+  },
+  "SL_OL.SCI.G10.C14.W008": {
+   "correct_text": "Calyx (sepals)"
+  },
+  "SL_OL.SCI.G10.C14.W009": {
+   "correct_text": "Androecium (stamen)"
+  },
+  "SL_OL.SCI.G10.C14.W010": {
+   "correct_text": "Gynoecium (pistil)"
+  },
+  "SL_OL.SCI.G10.C14.W011": {
+   "correct_text": "Pollen grains"
+  },
+  "SL_OL.SCI.G10.C14.W012": {
+   "correct_text": "Dioecious"
+  },
+  "SL_OL.SCI.G10.C14.W013": {
+   "correct_text": "Pollination"
+  },
+  "SL_OL.SCI.G10.C14.W014": {
+   "correct_text": "Anemophilous (aerophilous)"
+  },
+  "SL_OL.SCI.G10.C14.W015": {
+   "correct_text": "Fertilization"
+  },
+  "SL_OL.SCI.G10.C14.W016": {
+   "correct_text": "The fruit"
+  },
+  "SL_OL.SCI.G10.C14.W017": {
+   "correct_text": "The seed"
+  },
+  "SL_OL.SCI.G10.C14.W018": {
+   "correct_text": "Parthenocarpy"
+  },
+  "SL_OL.SCI.G10.C14.W019": {
+   "correct_text": "Hypogeal germination"
+  },
+  "SL_OL.SCI.G10.C14.W020": {
+   "correct_text": "Dormancy"
+  },
+  "SL_OL.SCI.G10.C14.W021": {
+   "correct_text": "Puberty"
+  },
+  "SL_OL.SCI.G10.C14.W022": {
+   "correct_text": "Testosterone"
+  },
+  "SL_OL.SCI.G10.C14.W023": {
+   "correct_text": "Seminiferous tubules of the testes"
+  },
+  "SL_OL.SCI.G10.C14.W024": {
+   "correct_text": "Semen (seminal fluid)"
+  },
+  "SL_OL.SCI.G10.C14.W025": {
+   "correct_text": "Ovary"
+  },
+  "SL_OL.SCI.G10.C14.W026": {
+   "correct_text": "28 days"
+  },
+  "SL_OL.SCI.G10.C14.W027": {
+   "correct_text": "Zygote"
+  },
+  "SL_OL.SCI.G10.C14.W028": {
+   "correct_text": "Implantation"
+  },
+  "SL_OL.SCI.G10.C14.W029": {
+   "correct_text": "Parturition"
+  },
+  "SL_OL.SCI.G10.C14.W030": {
+   "correct_text": "AIDS"
+  },
+  "SL_OL.SCI.G10.C14.S001": {
+   "correct_text": "Observe plants in the home/school garden, identify those propagated by vegetative parts, and tabulate the plant and its method."
+  },
+  "SL_OL.SCI.G10.C14.S002": {
+   "correct_text": "Make a small cut on the underside of a low twig, bend and bury it in soil; after a few weeks it roots, then separate and plant it."
+  },
+  "SL_OL.SCI.G10.C14.S003": {
+   "correct_text": "Their cambium tissues must be in contact (so grafting works only on dicots), then wrapped with polythene until they fuse."
+  },
+  "SL_OL.SCI.G10.C14.S004": {
+   "correct_text": "Collect flowers, observe parts with a hand lens; invert a shoe flower, cut longitudinally through the stalk and draw a labelled diagram."
+  },
+  "SL_OL.SCI.G10.C14.S005": {
+   "correct_text": "Calyx (sepals), corolla (petals), androecium (stamens) and gynoecium (pistil)."
+  },
+  "SL_OL.SCI.G10.C14.S006": {
+   "correct_text": "Set up identical seeds but vary one factor at a time (water, air/oxygen, temperature) with a control, and compare which seeds germinate."
+  },
+  "SL_OL.SCI.G10.C14.S007": {
+   "correct_text": "Viability of the seed, air (oxygen), water/moisture and an optimum temperature."
+  },
+  "SL_OL.SCI.G10.C14.S008": {
+   "correct_text": "Any of: unisexual flowers, self-sterility, hercogamy, extrose stamens, or dichogamy (proterandry/protogyny)."
+  },
+  "SL_OL.SCI.G10.C14.S009": {
+   "correct_text": "Nutrients and oxygen (and sometimes disease agents) — but NOT whole blood."
+  },
+  "SL_OL.SCI.G10.C14.S010": {
+   "correct_text": "Hypogeal: cotyledons stay in soil, do not photosynthesise (monocots). Epigeal: cotyledons rise above soil and photosynthesise (dicots)."
+  }
+ }
+}
