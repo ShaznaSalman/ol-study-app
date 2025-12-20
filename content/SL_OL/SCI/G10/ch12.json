@@ -1,0 +1,2281 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G10.C12",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G10",
+  "part": "I",
+  "number": 12,
+  "title": "Equilibrium of Forces",
+  "strands": "Physics",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 12.1–12.4: equilibrium and the resultant force; equilibrium under two forces, under three coplanar parallel forces, and under three non-parallel forces; centre of gravity.",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G10.C12.Q001",
+    "kind": "mcq",
+    "topic": "Equilibrium — Basics",
+    "difficulty": 1,
+    "stem": "An object is in equilibrium when the resultant (net) force on it is,",
+    "options": [
+     "maximum",
+     "equal to its weight",
+     "zero",
+     "doubled"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q002",
+    "kind": "mcq",
+    "topic": "Equilibrium — Basics",
+    "difficulty": 1,
+    "stem": "A body in equilibrium is,",
+    "options": [
+     "always falling",
+     "always speeding up",
+     "rotating fast",
+     "at rest (or moving steadily) without turning"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q003",
+    "kind": "mcq",
+    "topic": "Equilibrium — Basics",
+    "difficulty": 1,
+    "stem": "In a tug-of-war, the rope is in equilibrium when the two teams pull with,",
+    "options": [
+     "equal and opposite forces",
+     "forces at right angles",
+     "unequal forces",
+     "no force"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q004",
+    "kind": "mcq",
+    "topic": "Equilibrium — Basics",
+    "difficulty": 1,
+    "stem": "When both teams pull equally, the sum (resultant) of the two forces is,",
+    "options": [
+     "maximum",
+     "zero",
+     "double",
+     "half"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q005",
+    "kind": "mcq",
+    "topic": "Equilibrium — Basics",
+    "difficulty": 1,
+    "stem": "Objects can remain in equilibrium under,",
+    "options": [
+     "only four forces",
+     "no forces",
+     "only one force",
+     "two, three or many forces"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q006",
+    "kind": "mcq",
+    "topic": "Types of Force",
+    "difficulty": 1,
+    "stem": "The downward force on an object due to gravity is its,",
+    "options": [
+     "reaction",
+     "thrust",
+     "tension",
+     "weight"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q007",
+    "kind": "mcq",
+    "topic": "Types of Force",
+    "difficulty": 1,
+    "stem": "The upward force exerted by a string on a hanging object is called the,",
+    "options": [
+     "reaction",
+     "weight",
+     "friction",
+     "tension"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q008",
+    "kind": "mcq",
+    "topic": "Types of Force",
+    "difficulty": 1,
+    "stem": "The upward push of a table on a book resting on it is the,",
+    "options": [
+     "weight",
+     "couple",
+     "tension",
+     "perpendicular (normal) reaction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q009",
+    "kind": "mcq",
+    "topic": "Types of Force",
+    "difficulty": 1,
+    "stem": "An object hanging from a spring balance is held up by the,",
+    "options": [
+     "air",
+     "friction",
+     "force exerted by the spring",
+     "weight"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q010",
+    "kind": "mcq",
+    "topic": "Types of Force",
+    "difficulty": 1,
+    "stem": "A sphere hangs at rest on a string because its weight is balanced by the,",
+    "options": [
+     "normal reaction",
+     "tension of the string",
+     "couple",
+     "air pressure"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q011",
+    "kind": "mcq",
+    "topic": "Two Forces — Conditions",
+    "difficulty": 1,
+    "stem": "For an object to be in equilibrium under TWO forces, the forces must be equal and,",
+    "options": [
+     "unequal",
+     "in the same direction",
+     "opposite in direction",
+     "at right angles"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q012",
+    "kind": "mcq",
+    "topic": "Two Forces — Conditions",
+    "difficulty": 1,
+    "stem": "The two balancing forces must also act along,",
+    "options": [
+     "perpendicular lines",
+     "the same line of action",
+     "curved lines",
+     "two parallel lines"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q013",
+    "kind": "mcq",
+    "topic": "Two Forces — Conditions",
+    "difficulty": 1,
+    "stem": "Which is NOT a condition for equilibrium under two forces?",
+    "options": [
+     "act at right angles",
+     "opposite directions",
+     "same line of action",
+     "equal magnitudes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q014",
+    "kind": "mcq",
+    "topic": "Two Forces — Conditions",
+    "difficulty": 1,
+    "stem": "A book lies still on a table because its weight is balanced by,",
+    "options": [
+     "friction only",
+     "the perpendicular reaction of the table",
+     "the couple",
+     "the tension of a string"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q015",
+    "kind": "mcq",
+    "topic": "Two Forces — Conditions",
+    "difficulty": 1,
+    "stem": "If two opposite forces on an object are unequal, the object,",
+    "options": [
+     "floats",
+     "moves in the direction of the larger force",
+     "rotates",
+     "stays in equilibrium"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q016",
+    "kind": "mcq",
+    "topic": "Two-Force Activities",
+    "difficulty": 1,
+    "stem": "In the ring-and-two-spring-balance activity, equilibrium occurs only when the two readings are,",
+    "options": [
+     "both zero",
+     "different",
+     "increasing",
+     "equal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q017",
+    "kind": "mcq",
+    "topic": "Two-Force Activities",
+    "difficulty": 1,
+    "stem": "When you try to balance the ring with the two forces NOT in the same line, you find it is,",
+    "options": [
+     "impossible",
+     "easy",
+     "faster",
+     "the same"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q018",
+    "kind": "mcq",
+    "topic": "Two-Force Activities",
+    "difficulty": 1,
+    "stem": "In the wooden-block activity, the block stays still only when the resultant force is,",
+    "options": [
+     "large",
+     "downward",
+     "upward",
+     "zero"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q019",
+    "kind": "mcq",
+    "topic": "Two-Force Activities",
+    "difficulty": 1,
+    "stem": "The block of wood moves whenever the two forces are,",
+    "options": [
+     "unequal (nonzero resultant)",
+     "equal",
+     "opposite",
+     "in the same line"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q020",
+    "kind": "mcq",
+    "topic": "Three Parallel Forces",
+    "difficulty": 1,
+    "stem": "A bunch of bananas on a light horizontal rod held by two strings is an example of equilibrium under,",
+    "options": [
+     "three coplanar parallel forces",
+     "a couple",
+     "one force",
+     "two forces"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q021",
+    "kind": "mcq",
+    "topic": "Three Parallel Forces",
+    "difficulty": 1,
+    "stem": "A 'light rod' means a rod whose weight is,",
+    "options": [
+     "negligibly small",
+     "exactly 1 N",
+     "very large",
+     "unknown"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q022",
+    "kind": "mcq",
+    "topic": "Three Parallel Forces",
+    "difficulty": 1,
+    "stem": "Forces that lie in the same plane are described as,",
+    "options": [
+     "perpendicular",
+     "coplanar",
+     "collinear",
+     "inclined"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q023",
+    "kind": "mcq",
+    "topic": "Three Parallel Forces",
+    "difficulty": 1,
+    "stem": "A rod resting on two supports is in equilibrium under its weight and,",
+    "options": [
+     "one reaction force",
+     "a couple",
+     "tension",
+     "two perpendicular reaction forces"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q024",
+    "kind": "mcq",
+    "topic": "Three Parallel Forces",
+    "difficulty": 1,
+    "stem": "In the metre-ruler activity, the sum of the two spring-balance readings equals the,",
+    "options": [
+     "weight of the ruler",
+     "difference of the forces",
+     "half the weight",
+     "length of the ruler"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q025",
+    "kind": "mcq",
+    "topic": "Three Parallel Forces",
+    "difficulty": 1,
+    "stem": "For equilibrium under three parallel forces, one force must be directed,",
+    "options": [
+     "opposite to the other two",
+     "through the centre",
+     "at right angles",
+     "the same way as the other two"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q026",
+    "kind": "mcq",
+    "topic": "Three Parallel Forces",
+    "difficulty": 1,
+    "stem": "For three parallel forces in equilibrium, the resultant of any two forces is,",
+    "options": [
+     "zero",
+     "equal to the third force in the same direction",
+     "double the third",
+     "equal and opposite to the third force"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q027",
+    "kind": "mcq",
+    "topic": "Three Parallel Forces",
+    "difficulty": 1,
+    "stem": "A child on a swing is in equilibrium because the two rope forces (F1 + F2) equal the,",
+    "options": [
+     "reaction",
+     "couple",
+     "tension",
+     "weight of the child"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q028",
+    "kind": "mcq",
+    "topic": "Three Parallel Forces",
+    "difficulty": 1,
+    "stem": "Which is a condition for equilibrium under three parallel forces?",
+    "options": [
+     "the forces must meet at a point",
+     "the three forces must be coplanar",
+     "there must be a couple",
+     "the forces must be unequal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q029",
+    "kind": "mcq",
+    "topic": "Three Non-Parallel Forces",
+    "difficulty": 1,
+    "stem": "A framed picture on a wall is held by two string tensions and its weight. These three forces are,",
+    "options": [
+     "coplanar but not parallel",
+     "collinear",
+     "equal",
+     "parallel"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q030",
+    "kind": "mcq",
+    "topic": "Three Non-Parallel Forces",
+    "difficulty": 1,
+    "stem": "For equilibrium under three non-parallel forces, their lines of action must,",
+    "options": [
+     "never cross",
+     "be vertical",
+     "meet at a common point",
+     "be parallel"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q031",
+    "kind": "mcq",
+    "topic": "Three Non-Parallel Forces",
+    "difficulty": 1,
+    "stem": "For three non-parallel forces in equilibrium, the resultant of any two must be,",
+    "options": [
+     "equal and opposite to the third force",
+     "zero",
+     "at right angles to the third",
+     "double the third"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q032",
+    "kind": "mcq",
+    "topic": "Three Non-Parallel Forces",
+    "difficulty": 1,
+    "stem": "The three forces on the picture frame must all lie,",
+    "options": [
+     "vertically",
+     "in the same plane (coplanar)",
+     "in different planes",
+     "along one line"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q033",
+    "kind": "mcq",
+    "topic": "Centre of Gravity",
+    "difficulty": 1,
+    "stem": "The point at which the whole weight of a body may be taken to act is the,",
+    "options": [
+     "centre of mass line",
+     "centre of gravity",
+     "pivot",
+     "axis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q034",
+    "kind": "mcq",
+    "topic": "Centre of Gravity",
+    "difficulty": 1,
+    "stem": "In the laminar (lamina) activity, the centre of gravity is found at the,",
+    "options": [
+     "point where the three vertical lines meet",
+     "heaviest corner",
+     "top of the sheet",
+     "edge of the sheet"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q035",
+    "kind": "mcq",
+    "topic": "Centre of Gravity",
+    "difficulty": 1,
+    "stem": "The weight of the lamina acts along a vertical line through its,",
+    "options": [
+     "top hole",
+     "centre of gravity",
+     "string knot",
+     "edge"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q036",
+    "kind": "mcq",
+    "topic": "Centre of Gravity",
+    "difficulty": 1,
+    "stem": "To find the centre of gravity of a lamina, it is hung freely from,",
+    "options": [
+     "its centre",
+     "one point only",
+     "three points, one at a time, marking the vertical each time",
+     "a spring balance"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q037",
+    "kind": "mcq",
+    "topic": "More Than Three Forces",
+    "difficulty": 1,
+    "stem": "A plank suspended by four strings at its corners is in equilibrium under,",
+    "options": [
+     "three forces",
+     "five forces (weight + four tensions)",
+     "two forces",
+     "one force"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q038",
+    "kind": "mcq",
+    "topic": "More Than Three Forces",
+    "difficulty": 1,
+    "stem": "This shows that equilibrium is possible under,",
+    "options": [
+     "more than three forces too",
+     "no forces",
+     "only two forces",
+     "only three forces"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q039",
+    "kind": "mcq",
+    "topic": "Reasoning & Calculations",
+    "difficulty": 1,
+    "stem": "An object is pulled with 20 N. To bring it to rest, apply an opposite force of,",
+    "options": [
+     "0 N",
+     "40 N",
+     "20 N",
+     "10 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q040",
+    "kind": "mcq",
+    "topic": "Reasoning & Calculations",
+    "difficulty": 1,
+    "stem": "If a 25 N force is applied opposite to a 20 N force, the object moves with a resultant of,",
+    "options": [
+     "5 N toward the 25 N",
+     "0 N",
+     "45 N toward the 25 N",
+     "5 N toward the 20 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q041",
+    "kind": "mcq",
+    "topic": "Reasoning & Calculations",
+    "difficulty": 1,
+    "stem": "A metre ruler weighing 1.2 N hangs from two balances. If one reads 0.5 N, the other reads,",
+    "options": [
+     "0.6 N",
+     "1.2 N",
+     "1.7 N",
+     "0.7 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q042",
+    "kind": "mcq",
+    "topic": "Reasoning & Calculations",
+    "difficulty": 1,
+    "stem": "A swing child weighs 300 N. If one rope pulls up with 150 N, the other rope pulls up with,",
+    "options": [
+     "0 N",
+     "150 N",
+     "450 N",
+     "300 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q043",
+    "kind": "mcq",
+    "topic": "Reasoning & Calculations",
+    "difficulty": 1,
+    "stem": "A picture weighs 8 N held by two strings. If the strings share the load equally (vertical), each supports about,",
+    "options": [
+     "8 N",
+     "2 N",
+     "16 N",
+     "4 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q044",
+    "kind": "mcq",
+    "topic": "Reasoning & Calculations",
+    "difficulty": 1,
+    "stem": "A book of weight 6 N rests on a table. The perpendicular reaction of the table is,",
+    "options": [
+     "3 N",
+     "12 N",
+     "0 N",
+     "6 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q045",
+    "kind": "mcq",
+    "topic": "Reasoning & Calculations",
+    "difficulty": 1,
+    "stem": "An object hangs from a spring balance reading 5 N. The weight of the object is,",
+    "options": [
+     "5 N",
+     "0 N",
+     "10 N",
+     "2.5 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q046",
+    "kind": "mcq",
+    "topic": "Reasoning & Calculations",
+    "difficulty": 1,
+    "stem": "A rod weighing 10 N rests on two supports. The two reaction forces must add up to,",
+    "options": [
+     "20 N",
+     "10 N",
+     "5 N",
+     "0 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q047",
+    "kind": "mcq",
+    "topic": "Reasoning & Calculations",
+    "difficulty": 1,
+    "stem": "Two opposite forces of 12 N each act on a ring. The ring is,",
+    "options": [
+     "in equilibrium",
+     "rotating",
+     "moving",
+     "accelerating"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q048",
+    "kind": "mcq",
+    "topic": "Reasoning & Calculations",
+    "difficulty": 1,
+    "stem": "To bring a ring pulled by resultant 4 N to rest, apply,",
+    "options": [
+     "4 N in the same direction",
+     "2 N opposite",
+     "8 N opposite",
+     "4 N in the opposite direction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q049",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Equilibrium under two forces requires the forces to be equal, opposite and,",
+    "options": [
+     "collinear (same line)",
+     "parallel",
+     "perpendicular",
+     "unequal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q050",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "A box on a table does not fall because its weight is balanced by the,",
+    "options": [
+     "couple",
+     "perpendicular reaction",
+     "tension",
+     "friction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q051",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which situation is NOT in equilibrium?",
+    "options": [
+     "a book at rest on a table",
+     "a car accelerating along a road",
+     "a hanging picture frame",
+     "a sphere hanging still on a string"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q052",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The force exerted by a string is called,",
+    "options": [
+     "tension",
+     "weight",
+     "reaction",
+     "thrust"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q053",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "In equilibrium under three forces, the resultant of two of them balances,",
+    "options": [
+     "the weight only",
+     "nothing",
+     "their sum",
+     "the third force (equal and opposite)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q054",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "A hanging flower pot held by one string is in equilibrium under,",
+    "options": [
+     "two forces (weight and tension)",
+     "three forces",
+     "one force",
+     "a couple"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q055",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The three strings holding a banana bunch on a light rod are,",
+    "options": [
+     "unequal in direction",
+     "parallel and coplanar",
+     "collinear",
+     "at right angles"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q056",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "For any body in equilibrium, the vector sum of all forces is,",
+    "options": [
+     "equal to the weight",
+     "zero",
+     "maximum",
+     "upward"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q057",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "When two unequal opposite forces act on an object on a table, the object,",
+    "options": [
+     "accelerates in the direction of the larger force",
+     "rotates only",
+     "stays at rest",
+     "rises up"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q058",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which pair of forces keeps a hanging object in equilibrium?",
+    "options": [
+     "two weights down",
+     "weight up and tension up",
+     "weight down and tension up",
+     "two tensions down"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q059",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Equilibrium under three parallel forces needs the resultant of two forces to equal the third in size and be,",
+    "options": [
+     "in the same direction",
+     "at right angles",
+     "opposite in direction",
+     "zero"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q060",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "A lamina hung freely always settles with its centre of gravity,",
+    "options": [
+     "above the point of suspension",
+     "at the edge",
+     "directly below the point of suspension",
+     "to the left"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q061",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Three coplanar non-parallel forces in equilibrium must pass through,",
+    "options": [
+     "three separate points",
+     "the centre of gravity only",
+     "the ground",
+     "a single common point"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q062",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "A system can stay in equilibrium under five forces, as with a plank held by,",
+    "options": [
+     "one string",
+     "a single support",
+     "two strings",
+     "four strings at the corners"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q063",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The condition 'equal magnitude, opposite direction, same line' applies to equilibrium under,",
+    "options": [
+     "three parallel forces",
+     "five forces",
+     "three non-parallel forces",
+     "two forces"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q064",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "If you push a book sideways on a table and it stays still, the applied force is balanced by,",
+    "options": [
+     "the normal reaction",
+     "its weight",
+     "tension",
+     "friction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q065",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Weight always acts,",
+    "options": [
+     "sideways",
+     "vertically downward",
+     "horizontally",
+     "upward"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q066",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The tension in the string supporting a still hanging object acts,",
+    "options": [
+     "in a circle",
+     "upward along the string",
+     "horizontally",
+     "downward"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q067",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "An object in equilibrium under two forces has those forces acting,",
+    "options": [
+     "in the same direction",
+     "at right angles",
+     "at different points",
+     "at the same point along one line, oppositely"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q068",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which quantity is zero for ANY object in equilibrium?",
+    "options": [
+     "resultant force",
+     "reaction",
+     "weight",
+     "tension"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q069",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The reaction of a table on a resting object is always,",
+    "options": [
+     "downward",
+     "sideways",
+     "zero",
+     "perpendicular (normal) to the surface, upward"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q070",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "For a rod on two supports, if the weight acts at the centre, the two reactions are,",
+    "options": [
+     "unequal always",
+     "equal (if symmetric), adding up to the weight",
+     "zero",
+     "larger than the weight each"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q071",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "When a hanging picture is level and symmetric, the two string tensions are,",
+    "options": [
+     "very different",
+     "downward",
+     "zero",
+     "equal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q072",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "A single force acting alone on a free object cannot produce,",
+    "options": [
+     "motion",
+     "acceleration",
+     "a push",
+     "equilibrium"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q073",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The resultant of the two support reactions on a 10 N rod equals,",
+    "options": [
+     "10 N upward (balancing the weight)",
+     "20 N",
+     "5 N",
+     "0 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q074",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Coplanar means the forces lie,",
+    "options": [
+     "along one line",
+     "in space generally",
+     "at one point",
+     "in one plane"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q075",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The best description of equilibrium is a state of,",
+    "options": [
+     "free fall",
+     "rapid rotation",
+     "constant acceleration",
+     "balance (no resultant force or turning)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q076",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "A clothes line sags under a hanging shirt; the shirt is in equilibrium under its weight and,",
+    "options": [
+     "one tension",
+     "a couple",
+     "the tensions of the line on both sides",
+     "the normal reaction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q077",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "For equilibrium under three non-parallel forces, besides being coplanar and meeting at a point, the resultant of two must,",
+    "options": [
+     "be twice the third",
+     "balance the third force",
+     "be zero",
+     "be at right angles"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q078",
+    "kind": "mcq",
+    "topic": "More Problems",
+    "difficulty": 1,
+    "stem": "A metre ruler weighs 2 N and hangs from two balances; one reads 0.8 N. The other reads,",
+    "options": [
+     "1.0 N",
+     "0.4 N",
+     "2.8 N",
+     "1.2 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q079",
+    "kind": "mcq",
+    "topic": "More Problems",
+    "difficulty": 1,
+    "stem": "A hanging lamp weighs 15 N, held by one cable. The tension in the cable is,",
+    "options": [
+     "15 N",
+     "30 N",
+     "7.5 N",
+     "0 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q080",
+    "kind": "mcq",
+    "topic": "More Problems",
+    "difficulty": 1,
+    "stem": "A swing child weighs 400 N; the two ropes share it equally. Each rope exerts,",
+    "options": [
+     "100 N",
+     "800 N",
+     "200 N",
+     "400 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q081",
+    "kind": "mcq",
+    "topic": "More Problems",
+    "difficulty": 1,
+    "stem": "A rod weighs 18 N on two supports. If one reaction is 8 N, the other is,",
+    "options": [
+     "18 N",
+     "10 N",
+     "9 N",
+     "26 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q082",
+    "kind": "mcq",
+    "topic": "More Problems",
+    "difficulty": 1,
+    "stem": "An object is pulled East with 30 N. The force to keep it at rest is,",
+    "options": [
+     "15 N West",
+     "30 N West",
+     "30 N East",
+     "60 N West"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q083",
+    "kind": "mcq",
+    "topic": "More Problems",
+    "difficulty": 1,
+    "stem": "A book weighs 9 N on a table. The normal reaction on it is,",
+    "options": [
+     "9 N",
+     "4.5 N",
+     "18 N",
+     "0 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q084",
+    "kind": "mcq",
+    "topic": "More Problems",
+    "difficulty": 1,
+    "stem": "Two ropes hold a 240 N sign equally. Each rope tension is,",
+    "options": [
+     "480 N",
+     "60 N",
+     "240 N",
+     "120 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q085",
+    "kind": "mcq",
+    "topic": "More Problems",
+    "difficulty": 1,
+    "stem": "A ring is pulled 7 N left and 7 N right. Its resultant force is,",
+    "options": [
+     "49 N",
+     "14 N",
+     "0 N",
+     "7 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q086",
+    "kind": "mcq",
+    "topic": "More Problems",
+    "difficulty": 1,
+    "stem": "A banana bunch weighs 6 N hung from one string on a light rod held by two strings. The two rod strings together support,",
+    "options": [
+     "0 N",
+     "12 N",
+     "3 N",
+     "6 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q087",
+    "kind": "mcq",
+    "topic": "More Problems",
+    "difficulty": 1,
+    "stem": "A picture weighs 20 N held by two symmetric strings sharing the vertical load. Each supports about,",
+    "options": [
+     "40 N",
+     "10 N",
+     "20 N",
+     "5 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q088",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "If the resultant force on a moving object becomes zero, the object,",
+    "options": [
+     "stops suddenly",
+     "moves at steady velocity (or stays at rest)",
+     "falls",
+     "speeds up"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q089",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "For a book on a table, the two forces in equilibrium are,",
+    "options": [
+     "two weights",
+     "weight up and reaction up",
+     "two tensions",
+     "weight down and normal reaction up"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q090",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "The tension forces on a hanging picture frame are an example of forces that are,",
+    "options": [
+     "vertical only",
+     "collinear",
+     "parallel",
+     "non-parallel but coplanar"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q091",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "When three parallel forces balance, the single force opposite to the other two equals their,",
+    "options": [
+     "sum (resultant)",
+     "average",
+     "difference",
+     "product"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q092",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "A plumb line hangs vertically because its bob is in equilibrium under,",
+    "options": [
+     "a couple",
+     "friction",
+     "two weights",
+     "weight and tension"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q093",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "Equilibrium under two forces is impossible if the forces are,",
+    "options": [
+     "both vertical",
+     "equal and opposite on the same line",
+     "not on the same line of action",
+     "both horizontal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q094",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "A lamina suspended freely from a pin comes to rest with its centre of gravity,",
+    "options": [
+     "beside the pin",
+     "vertically below the pin",
+     "far from the pin",
+     "above the pin"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q095",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "The reaction forces from two supports on a loaded beam act,",
+    "options": [
+     "sideways",
+     "upward (opposing the weight)",
+     "toward each other",
+     "downward"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q096",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "A hanging basket in equilibrium has its weight balanced exactly by,",
+    "options": [
+     "the normal reaction",
+     "a couple",
+     "the string tension",
+     "air resistance"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q097",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "Which best shows equilibrium under three coplanar parallel forces?",
+    "options": [
+     "a car turning",
+     "a child on a swing",
+     "a book on a table",
+     "a spinning top"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q098",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "If three non-parallel forces do NOT meet at a point, the body will,",
+    "options": [
+     "stay in equilibrium",
+     "float",
+     "not be in equilibrium (it turns/moves)",
+     "vanish"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q099",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "A 50 N weight hangs in equilibrium from a spring balance; the balance reads,",
+    "options": [
+     "25 N",
+     "50 N",
+     "100 N",
+     "0 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.Q100",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "Under many forces, a body is in equilibrium when the forces are arranged so their resultant is,",
+    "options": [
+     "zero",
+     "downward",
+     "large",
+     "upward"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.W001",
+    "kind": "one_word",
+    "topic": "Core Ideas",
+    "difficulty": 1,
+    "stem": "State of a body when the resultant force on it is zero.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.W002",
+    "kind": "one_word",
+    "topic": "Core Ideas",
+    "difficulty": 1,
+    "stem": "Downward force on a body due to gravity.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.W003",
+    "kind": "one_word",
+    "topic": "Core Ideas",
+    "difficulty": 1,
+    "stem": "Upward force exerted by a string on a hanging body.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.W004",
+    "kind": "one_word",
+    "topic": "Core Ideas",
+    "difficulty": 1,
+    "stem": "Upward push of a surface on an object resting on it.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.W005",
+    "kind": "one_word",
+    "topic": "Core Ideas",
+    "difficulty": 1,
+    "stem": "Forces that lie in the same plane.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.W006",
+    "kind": "one_word",
+    "topic": "Core Ideas",
+    "difficulty": 1,
+    "stem": "Forces that act along the same straight line.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.W007",
+    "kind": "one_word",
+    "topic": "Core Ideas",
+    "difficulty": 1,
+    "stem": "Point at which the whole weight of a body may be taken to act.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.W008",
+    "kind": "one_word",
+    "topic": "Conditions",
+    "difficulty": 1,
+    "stem": "Two balancing forces must be equal, opposite and ____.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.W009",
+    "kind": "one_word",
+    "topic": "Conditions",
+    "difficulty": 1,
+    "stem": "Three parallel forces must all lie in the ____.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.W010",
+    "kind": "one_word",
+    "topic": "Conditions",
+    "difficulty": 1,
+    "stem": "For three parallel forces, the resultant of two must be equal and ____ to the third.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.W011",
+    "kind": "one_word",
+    "topic": "Conditions",
+    "difficulty": 1,
+    "stem": "Three non-parallel forces in equilibrium must meet at a ____.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.W012",
+    "kind": "one_word",
+    "topic": "Examples",
+    "difficulty": 1,
+    "stem": "Equilibrium example: child seated on a ____.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.W013",
+    "kind": "one_word",
+    "topic": "Examples",
+    "difficulty": 1,
+    "stem": "Equilibrium example: a ____ hanging on a wall by two strings.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.W014",
+    "kind": "one_word",
+    "topic": "Examples",
+    "difficulty": 1,
+    "stem": "Number of forces on a plank held by four corner strings.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.W015",
+    "kind": "one_word",
+    "topic": "Examples",
+    "difficulty": 1,
+    "stem": "Two forces that keep a hanging object at rest.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.S001",
+    "kind": "structured",
+    "topic": "Two-Force Experiments",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "In the ring and two-spring-balance activity, what did you find about the two readings at equilibrium?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.S002",
+    "kind": "structured",
+    "topic": "Two-Force Experiments",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "In the wooden-block activity, when did the block stay still?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.S003",
+    "kind": "structured",
+    "topic": "Three-Force Experiments",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "In the metre-ruler activity, how are the two balance readings related to the weight of the ruler?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.S004",
+    "kind": "structured",
+    "topic": "Three-Force Experiments",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "State the three conditions for equilibrium under three parallel forces.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.S005",
+    "kind": "structured",
+    "topic": "Three-Force Experiments",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "How do you find the centre of gravity of a lamina (Activity 4)?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.S006",
+    "kind": "structured",
+    "topic": "Three-Force Experiments",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "State the conditions for equilibrium under three non-parallel forces.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.S007",
+    "kind": "structured",
+    "topic": "Problems",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "An object is pulled with 20 N on a table. What opposite force brings it to rest?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.S008",
+    "kind": "structured",
+    "topic": "Problems",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "A metre ruler weighs 1.2 N and hangs from two balances; one reads 0.5 N. What does the other read?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.S009",
+    "kind": "structured",
+    "topic": "Problems",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "A child on a swing weighs 300 N. If both ropes share the load equally, what force does each rope exert?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C12.S010",
+    "kind": "structured",
+    "topic": "Problems",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "A rod weighing 10 N rests on two supports. What is the total of the two upward reactions?",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "A body is in **equilibrium** when the **resultant force** on it is **zero** — it stays at rest. This chapter looks at equilibrium under **two**, **three parallel**, and **three non-parallel** forces.",
+   "sections": [
+    {
+     "heading": "1. What is Equilibrium?",
+     "points": [
+      "**[[Equilibrium]]** = the resultant (net) force is **zero**, so the body stays at rest.",
+      "**Weight** acts vertically **down**; **[[tension]]** (string) and **[[perpendicular reaction]]** (surface) act to balance it.",
+      "A tug-of-war rope with **equal** pulls, a book on a table, and a sphere on a string are all in equilibrium."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch12/eq_two.png",
+       "caption": "Two-force equilibrium"
+      }
+     ]
+    },
+    {
+     "heading": "2. Equilibrium Under Two Forces",
+     "points": [
+      "Shown by the **ring + two spring balances** activity: the ring rests only when both readings are **equal**.",
+      "**Three conditions:** the two forces must be (1) **equal** in size, (2) **opposite** in direction, (3) along the **same line of action**.",
+      "Example: a book on a table — weight down = perpendicular reaction up."
+     ],
+     "equations": [
+      {
+       "lhs": "At balance",
+       "rhs": "Force 1 = Force 2",
+       "trail": "(opposite, same line)"
+      }
+     ],
+     "images": []
+    },
+    {
+     "heading": "3. Three Coplanar Parallel Forces",
+     "points": [
+      "**[[Coplanar]]** = in the same plane; **parallel** = lines of action parallel.",
+      "**Metre-ruler activity:** the sum of the two balance readings equals the **weight** of the ruler.",
+      "**Conditions:** (i) the forces are coplanar, (ii) one force is opposite to the other two, (iii) the resultant of any two balances the third.",
+      "Examples: a **child on a swing** (F1 + F2 = weight), a rod on two supports, bananas on a light rod."
+     ],
+     "equations": [
+      {
+       "lhs": "On a swing",
+       "rhs": "F1 + F2 = W"
+      }
+     ],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch12/eq_parallel.png",
+       "caption": "Three parallel forces"
+      }
+     ]
+    },
+    {
+     "heading": "4. Three Non-Parallel Forces",
+     "points": [
+      "A **hanging picture frame**: two string tensions (F1, F2) and the weight W are coplanar but **not parallel**.",
+      "**Conditions:** the three forces must be **coplanar**, their lines of action must **meet at a common point**, and the resultant of any two must **balance the third**."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch12/eq_nonpar.png",
+       "caption": "Three non-parallel forces"
+      }
+     ]
+    },
+    {
+     "heading": "5. Centre of Gravity & Many Forces",
+     "points": [
+      "The **[[centre of gravity]]** is the point where the whole **weight** of a body may be taken to act.",
+      "Found by hanging a **lamina** from three points in turn — the three verticals meet at the centre of gravity.",
+      "Equilibrium is also possible under **more than three** forces — e.g. a plank held by **four strings** (five forces in all)."
+     ],
+     "equations": [],
+     "images": []
+    }
+   ]
+  },
+  "activities": [
+   {
+    "title": "Activity 01 — Equilibrium of a Ring Under Two Forces",
+    "aim": "To find the conditions for a body to stay in equilibrium under two forces.",
+    "materials": [
+     "a ring",
+     "two spring balances"
+    ],
+    "steps": [
+     "Place the ring on a table and pull it with the two balances in opposite directions.",
+     "Vary the pull but keep the ring at rest each time, and read both balances.",
+     "Now try to balance the ring with the two forces NOT in the same line."
+    ],
+    "observation": "The ring stays still only when the two readings are equal; balancing it with the forces off the same line is impossible.",
+    "conclusion": "For equilibrium under two forces they must be (1) equal in size, (2) opposite in direction and (3) along the same line of action.",
+    "setup_image": "images/SCI/G10/ch12/setup_two_pull.png"
+   },
+   {
+    "title": "Activity 02 — Pulling a Block in Two Directions",
+    "aim": "To confirm that a body is in equilibrium only when the resultant force is zero.",
+    "materials": [
+     "a cubic block of wood",
+     "two Newton balances",
+     "two rings fixed to opposite faces"
+    ],
+    "steps": [
+     "Fix a ring to the centre of two opposite faces of the block.",
+     "Attach a Newton balance to each ring and pull in opposite directions with various forces.",
+     "Note when the block moves and when it stays still."
+    ],
+    "observation": "The block moves whenever there is a non-zero resultant, and stays still only when the two opposite forces are equal.",
+    "conclusion": "A body is in equilibrium under two forces only when the forces are equal and opposite, giving zero resultant.",
+    "setup_image": "images/SCI/G10/ch12/setup_two_pull.png"
+   },
+   {
+    "title": "Activity 03 — Metre Ruler Under Three Parallel Forces",
+    "aim": "To investigate equilibrium under three coplanar parallel forces.",
+    "materials": [
+     "two spring balances",
+     "a metre ruler",
+     "two rubber bands"
+    ],
+    "steps": [
+     "Measure the weight of the metre ruler.",
+     "Suspend it at its two ends with the rubber bands and balances, keeping it horizontal and in equilibrium.",
+     "Read both balances and compare their sum with the weight of the ruler."
+    ],
+    "observation": "The sum of the two balance readings equals the weight of the ruler; equilibrium holds only while the ruler and balances are in the same plane.",
+    "conclusion": "Under three parallel forces, the body is in equilibrium when the forces are coplanar, one is opposite to the other two, and the resultant of any two balances the third.",
+    "setup_image": "images/SCI/G10/ch12/setup_ruler_three.png"
+   },
+   {
+    "title": "Activity 04 — Finding the Centre of Gravity of a Lamina",
+    "aim": "To locate the centre of gravity of a flat sheet and show three forces meeting at a point.",
+    "materials": [
+     "a thin rectangular lamina (metal sheet or cardboard)",
+     "a string",
+     "a pin/support"
+    ],
+    "steps": [
+     "Hang the lamina freely from one point and mark the vertical line of the string on it.",
+     "Repeat from two more points, marking the vertical each time.",
+     "The three lines cross at one point — the centre of gravity.",
+     "Hang the lamina by two strings and mark their lines and the vertical through the centre of gravity."
+    ],
+    "observation": "The three vertical lines all meet at a single point; when hung by two strings the lines of the forces meet at a common point.",
+    "conclusion": "The centre of gravity is where the whole weight acts. Three non-parallel forces are in equilibrium only when they are coplanar and their lines of action meet at a common point.",
+    "setup_image": "images/SCI/G10/ch12/setup_lamina_cog.png"
+   }
+  ],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G10.C12.Q001": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q002": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q003": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q004": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q005": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q006": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q007": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q008": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q009": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q010": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q011": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q012": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q013": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q014": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q015": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q016": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q017": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q018": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q019": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q020": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q021": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q022": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q023": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q024": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q025": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q026": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q027": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q028": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q029": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q030": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q031": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q032": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q033": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q034": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q035": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q036": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q037": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q038": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q039": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q040": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q041": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q042": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q043": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q044": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q045": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q046": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q047": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q048": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q049": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q050": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q051": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q052": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q053": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q054": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q055": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q056": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q057": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q058": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q059": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q060": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q061": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q062": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q063": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q064": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q065": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q066": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q067": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q068": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q069": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q070": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q071": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q072": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q073": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q074": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q075": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q076": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q077": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q078": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q079": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q080": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q081": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q082": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q083": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q084": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q085": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q086": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q087": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q088": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q089": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q090": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q091": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q092": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q093": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q094": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q095": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q096": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q097": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q098": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q099": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.Q100": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C12.W001": {
+   "correct_text": "Equilibrium"
+  },
+  "SL_OL.SCI.G10.C12.W002": {
+   "correct_text": "Weight"
+  },
+  "SL_OL.SCI.G10.C12.W003": {
+   "correct_text": "Tension"
+  },
+  "SL_OL.SCI.G10.C12.W004": {
+   "correct_text": "Perpendicular (normal) reaction"
+  },
+  "SL_OL.SCI.G10.C12.W005": {
+   "correct_text": "Coplanar forces"
+  },
+  "SL_OL.SCI.G10.C12.W006": {
+   "correct_text": "Collinear forces"
+  },
+  "SL_OL.SCI.G10.C12.W007": {
+   "correct_text": "Centre of gravity"
+  },
+  "SL_OL.SCI.G10.C12.W008": {
+   "correct_text": "Along the same line of action"
+  },
+  "SL_OL.SCI.G10.C12.W009": {
+   "correct_text": "Same plane (coplanar)"
+  },
+  "SL_OL.SCI.G10.C12.W010": {
+   "correct_text": "Opposite in direction"
+  },
+  "SL_OL.SCI.G10.C12.W011": {
+   "correct_text": "Common point"
+  },
+  "SL_OL.SCI.G10.C12.W012": {
+   "correct_text": "Swing"
+  },
+  "SL_OL.SCI.G10.C12.W013": {
+   "correct_text": "Picture frame"
+  },
+  "SL_OL.SCI.G10.C12.W014": {
+   "correct_text": "Five (weight + four tensions)"
+  },
+  "SL_OL.SCI.G10.C12.W015": {
+   "correct_text": "Weight and tension"
+  },
+  "SL_OL.SCI.G10.C12.S001": {
+   "correct_text": "The two readings were always equal — the forces are equal, opposite and in the same line."
+  },
+  "SL_OL.SCI.G10.C12.S002": {
+   "correct_text": "Only when the resultant force was zero, i.e. the two opposite forces were equal."
+  },
+  "SL_OL.SCI.G10.C12.S003": {
+   "correct_text": "Their sum equals the weight of the ruler (three parallel coplanar forces in equilibrium)."
+  },
+  "SL_OL.SCI.G10.C12.S004": {
+   "correct_text": "(i) the forces are coplanar; (ii) one force is opposite to the other two; (iii) the resultant of any two equals and opposes the third."
+  },
+  "SL_OL.SCI.G10.C12.S005": {
+   "correct_text": "Hang it from three points in turn, draw the vertical each time; the three lines meet at the centre of gravity."
+  },
+  "SL_OL.SCI.G10.C12.S006": {
+   "correct_text": "They must be coplanar, their lines of action must meet at a common point, and the resultant of any two must balance the third."
+  },
+  "SL_OL.SCI.G10.C12.S007": {
+   "correct_text": "20 N (equal and opposite) → resultant zero, equilibrium."
+  },
+  "SL_OL.SCI.G10.C12.S008": {
+   "correct_text": "1.2 − 0.5 = 0.7 N (the two add up to the weight)."
+  },
+  "SL_OL.SCI.G10.C12.S009": {
+   "correct_text": "300 ÷ 2 = 150 N each."
+  },
+  "SL_OL.SCI.G10.C12.S010": {
+   "correct_text": "10 N (they balance the weight)."
+  }
+ }
+}

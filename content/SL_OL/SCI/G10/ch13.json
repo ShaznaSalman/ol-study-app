@@ -1,0 +1,2487 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G10.C13",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G10",
+  "part": "II",
+  "number": 13,
+  "title": "Classification of Organisms",
+  "strands": "Biology",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 13.1–13.2: classification and its significance; artificial vs natural classification; the taxonomic hierarchy; the three domains; the four kingdoms; plant and animal groups; and binomial nomenclature.",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G10.C13.Q001",
+    "kind": "mcq",
+    "topic": "Classification — Basics",
+    "difficulty": 1,
+    "stem": "Grouping organisms into levels based on common characteristics is called,",
+    "options": [
+     "classification",
+     "reproduction",
+     "respiration",
+     "evolution"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q002",
+    "kind": "mcq",
+    "topic": "Classification — Basics",
+    "difficulty": 1,
+    "stem": "About how many species are living on earth today?",
+    "options": [
+     "8.7 million",
+     "870",
+     "87 billion",
+     "8,700"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q003",
+    "kind": "mcq",
+    "topic": "Classification — Basics",
+    "difficulty": 1,
+    "stem": "Who introduced the FIRST scientific classification of organisms?",
+    "options": [
+     "Woese",
+     "Whittaker",
+     "Aristotle",
+     "Linnaeus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q004",
+    "kind": "mcq",
+    "topic": "Classification — Basics",
+    "difficulty": 1,
+    "stem": "A successful classification in the 18th century was introduced by,",
+    "options": [
+     "Carolus Linnaeus",
+     "Aristotle",
+     "Robert Whittaker",
+     "Carl Woese"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q005",
+    "kind": "mcq",
+    "topic": "Classification — Basics",
+    "difficulty": 1,
+    "stem": "Which is NOT a benefit of classifying organisms?",
+    "options": [
+     "reveals relationships between groups",
+     "identifies useful organisms",
+     "changes an organism's species",
+     "easier to study them"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q006",
+    "kind": "mcq",
+    "topic": "Artificial vs Natural",
+    "difficulty": 1,
+    "stem": "A classification based on simple features like wings or habitat, not evolution, is,",
+    "options": [
+     "a taxonomic key",
+     "artificial classification",
+     "binomial naming",
+     "natural classification"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q007",
+    "kind": "mcq",
+    "topic": "Artificial vs Natural",
+    "difficulty": 1,
+    "stem": "Grouping birds and insects together just because both have wings is a weakness of,",
+    "options": [
+     "the three-domain system",
+     "binomial nomenclature",
+     "artificial classification",
+     "natural classification"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q008",
+    "kind": "mcq",
+    "topic": "Artificial vs Natural",
+    "difficulty": 1,
+    "stem": "A classification that shows the evolutionary relationships among organisms is,",
+    "options": [
+     "natural",
+     "economic",
+     "artificial",
+     "alphabetical"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q009",
+    "kind": "mcq",
+    "topic": "Artificial vs Natural",
+    "difficulty": 1,
+    "stem": "Natural classification considers morphological, physiological, cytological and ___ features.",
+    "options": [
+     "economic",
+     "molecular biological",
+     "alphabetical",
+     "geographical"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q010",
+    "kind": "mcq",
+    "topic": "Taxonomic Hierarchy",
+    "difficulty": 1,
+    "stem": "The correct order of taxonomic levels from largest to smallest is,",
+    "options": [
+     "Genus → Species → Family → Order",
+     "Kingdom → Domain → Phylum → Species",
+     "Species → Genus → Kingdom → Domain",
+     "Domain → Kingdom → Phylum → Class → Order → Family → Genus → Species"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q011",
+    "kind": "mcq",
+    "topic": "Taxonomic Hierarchy",
+    "difficulty": 1,
+    "stem": "The smallest (most specific) taxonomic level is the,",
+    "options": [
+     "genus",
+     "phylum",
+     "species",
+     "kingdom"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q012",
+    "kind": "mcq",
+    "topic": "Taxonomic Hierarchy",
+    "difficulty": 1,
+    "stem": "The broadest (highest) taxonomic level is the,",
+    "options": [
+     "kingdom",
+     "family",
+     "species",
+     "domain"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q013",
+    "kind": "mcq",
+    "topic": "Taxonomic Hierarchy",
+    "difficulty": 1,
+    "stem": "In plants, the level equivalent to 'Phylum' in animals is called the,",
+    "options": [
+     "Division",
+     "Class",
+     "Order",
+     "Family"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q014",
+    "kind": "mcq",
+    "topic": "Three Domains",
+    "difficulty": 1,
+    "stem": "The modern three-domain classification was introduced in 1990 by,",
+    "options": [
+     "Carl Woese",
+     "Robert Whittaker",
+     "Linnaeus",
+     "Aristotle"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q015",
+    "kind": "mcq",
+    "topic": "Three Domains",
+    "difficulty": 1,
+    "stem": "The five-kingdom classification (1969) was introduced by,",
+    "options": [
+     "Robert Whittaker",
+     "Woese",
+     "Aristotle",
+     "Linnaeus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q016",
+    "kind": "mcq",
+    "topic": "Three Domains",
+    "difficulty": 1,
+    "stem": "The three domains are Archaea, Bacteria and,",
+    "options": [
+     "Eukarya",
+     "Plantae",
+     "Protista",
+     "Fungi"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q017",
+    "kind": "mcq",
+    "topic": "Three Domains",
+    "difficulty": 1,
+    "stem": "Organisms WITHOUT an organized nucleus are called,",
+    "options": [
+     "vertebrates",
+     "prokaryotes",
+     "protists",
+     "eukaryotes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q018",
+    "kind": "mcq",
+    "topic": "Domain Archaea & Bacteria",
+    "difficulty": 1,
+    "stem": "Prokaryotes that live in extreme environments (hot springs, high salt) belong to domain,",
+    "options": [
+     "Bacteria",
+     "Archaea",
+     "Protista",
+     "Eukarya"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q019",
+    "kind": "mcq",
+    "topic": "Domain Archaea & Bacteria",
+    "difficulty": 1,
+    "stem": "Members of domain Archaea are,",
+    "options": [
+     "eukaryotic",
+     "destroyed by most antibiotics",
+     "always pathogenic",
+     "not sensitive to most antibiotics"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q020",
+    "kind": "mcq",
+    "topic": "Domain Archaea & Bacteria",
+    "difficulty": 1,
+    "stem": "Methanogens and halophiles are examples of domain,",
+    "options": [
+     "Eukarya",
+     "Bacteria",
+     "Archaea",
+     "Animalia"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q021",
+    "kind": "mcq",
+    "topic": "Domain Archaea & Bacteria",
+    "difficulty": 1,
+    "stem": "Which domain contains the most abundant group of organisms and is sensitive to antibiotics?",
+    "options": [
+     "Archaea",
+     "Fungi",
+     "Bacteria",
+     "Eukarya"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q022",
+    "kind": "mcq",
+    "topic": "Domain Archaea & Bacteria",
+    "difficulty": 1,
+    "stem": "Cyanobacteria belong to the domain,",
+    "options": [
+     "Bacteria",
+     "Eukarya",
+     "Archaea",
+     "Protista"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q023",
+    "kind": "mcq",
+    "topic": "Domain Archaea & Bacteria",
+    "difficulty": 1,
+    "stem": "Which is a disease caused by bacteria?",
+    "options": [
+     "amoebiosis",
+     "malaria",
+     "tuberculosis",
+     "late blight"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q024",
+    "kind": "mcq",
+    "topic": "Domain Archaea & Bacteria",
+    "difficulty": 1,
+    "stem": "Bacteria are useful for all EXCEPT,",
+    "options": [
+     "photosynthesis in plants",
+     "producing curd and yoghurt",
+     "decomposing dead matter",
+     "fixing atmospheric nitrogen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q025",
+    "kind": "mcq",
+    "topic": "Viruses",
+    "difficulty": 1,
+    "stem": "Viruses were first observed in 1892 by the scientist,",
+    "options": [
+     "Linnaeus",
+     "Woese",
+     "Whittaker",
+     "D. J. Ivanovski"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q026",
+    "kind": "mcq",
+    "topic": "Viruses",
+    "difficulty": 1,
+    "stem": "The only living feature of a virus is,",
+    "options": [
+     "respiration",
+     "movement",
+     "excretion",
+     "multiplication within a host cell"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q027",
+    "kind": "mcq",
+    "topic": "Viruses",
+    "difficulty": 1,
+    "stem": "Viruses are,",
+    "options": [
+     "possess both living and non-living features",
+     "fully living",
+     "fully non-living",
+     "prokaryotes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q028",
+    "kind": "mcq",
+    "topic": "Domain Eukarya — Kingdoms",
+    "difficulty": 1,
+    "stem": "How many kingdoms belong to domain Eukarya?",
+    "options": [
+     "4",
+     "3",
+     "5",
+     "2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q029",
+    "kind": "mcq",
+    "topic": "Domain Eukarya — Kingdoms",
+    "difficulty": 1,
+    "stem": "The four kingdoms of domain Eukarya are Protista, Fungi, Plantae and,",
+    "options": [
+     "Bacteria",
+     "Archaea",
+     "Animalia",
+     "Monera"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q030",
+    "kind": "mcq",
+    "topic": "Domain Eukarya — Kingdoms",
+    "difficulty": 1,
+    "stem": "Algae and protozoans belong to kingdom,",
+    "options": [
+     "Plantae",
+     "Protista",
+     "Animalia",
+     "Fungi"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q031",
+    "kind": "mcq",
+    "topic": "Domain Eukarya — Kingdoms",
+    "difficulty": 1,
+    "stem": "Organisms of kingdom Protista are,",
+    "options": [
+     "all multicellular with tissues",
+     "unicellular or multicellular WITHOUT specialized tissues",
+     "prokaryotic",
+     "all photosynthetic only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q032",
+    "kind": "mcq",
+    "topic": "Domain Eukarya — Kingdoms",
+    "difficulty": 1,
+    "stem": "Agar, used to grow bacteria, is extracted from,",
+    "options": [
+     "animals",
+     "algae (protists)",
+     "bacteria",
+     "fungi"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q033",
+    "kind": "mcq",
+    "topic": "Domain Eukarya — Kingdoms",
+    "difficulty": 1,
+    "stem": "Malaria and sleeping sickness are caused by,",
+    "options": [
+     "fungi",
+     "viruses",
+     "some protozoans",
+     "bacteria"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q034",
+    "kind": "mcq",
+    "topic": "Kingdom Fungi",
+    "difficulty": 1,
+    "stem": "Fungi have cell walls made of,",
+    "options": [
+     "cellulose",
+     "protein",
+     "CaCO3",
+     "chitin"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q035",
+    "kind": "mcq",
+    "topic": "Kingdom Fungi",
+    "difficulty": 1,
+    "stem": "The main ecological role of fungi is,",
+    "options": [
+     "decomposing organic matter",
+     "nitrogen fixation",
+     "photosynthesis",
+     "producing oxygen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q036",
+    "kind": "mcq",
+    "topic": "Kingdom Fungi",
+    "difficulty": 1,
+    "stem": "Which is used to produce the antibiotic penicillin?",
+    "options": [
+     "Agaricus",
+     "Mucor",
+     "Yeast",
+     "Penicillium"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q037",
+    "kind": "mcq",
+    "topic": "Kingdom Fungi",
+    "difficulty": 1,
+    "stem": "Yeast is a fungus used in,",
+    "options": [
+     "bread and alcohol fermentation",
+     "photosynthesis",
+     "making agar",
+     "nitrogen fixation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q038",
+    "kind": "mcq",
+    "topic": "Kingdom Fungi",
+    "difficulty": 1,
+    "stem": "A mushroom (Agaricus) is valued as a source of,",
+    "options": [
+     "sunlight",
+     "minerals only",
+     "protein",
+     "fat"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q039",
+    "kind": "mcq",
+    "topic": "Kingdom Plantae",
+    "difficulty": 1,
+    "stem": "Plant cells have cell walls made of,",
+    "options": [
+     "cellulose",
+     "chitin",
+     "CaCO3",
+     "protein"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q040",
+    "kind": "mcq",
+    "topic": "Kingdom Plantae",
+    "difficulty": 1,
+    "stem": "Plants appear green and make food because they contain,",
+    "options": [
+     "melanin",
+     "haemoglobin",
+     "chlorophyll",
+     "chitin"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q041",
+    "kind": "mcq",
+    "topic": "Kingdom Plantae",
+    "difficulty": 1,
+    "stem": "Kingdom Plantae is first divided into,",
+    "options": [
+     "algae and fungi",
+     "monocots and dicots",
+     "vertebrates and invertebrates",
+     "flowering and non-flowering plants"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q042",
+    "kind": "mcq",
+    "topic": "Kingdom Plantae",
+    "difficulty": 1,
+    "stem": "Non-flowering plants are divided by whether they produce,",
+    "options": [
+     "seeds",
+     "roots",
+     "chlorophyll",
+     "flowers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q043",
+    "kind": "mcq",
+    "topic": "Kingdom Plantae",
+    "difficulty": 1,
+    "stem": "A plant body with no true stem, leaves or roots is called a,",
+    "options": [
+     "thallus",
+     "mycelium",
+     "coelom",
+     "tagma"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q044",
+    "kind": "mcq",
+    "topic": "Kingdom Plantae",
+    "difficulty": 1,
+    "stem": "Marchantia, Selaginella and ferns are examples of,",
+    "options": [
+     "angiosperms",
+     "non-flowering seedless plants",
+     "gymnosperms",
+     "flowering plants"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q045",
+    "kind": "mcq",
+    "topic": "Gymnosperms & Angiosperms",
+    "difficulty": 1,
+    "stem": "Plants with NAKED (uncovered) seeds are called,",
+    "options": [
+     "gymnosperms",
+     "angiosperms",
+     "monocots",
+     "bryophytes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q046",
+    "kind": "mcq",
+    "topic": "Gymnosperms & Angiosperms",
+    "difficulty": 1,
+    "stem": "Cycas and Pinus are examples of,",
+    "options": [
+     "angiosperms",
+     "ferns",
+     "algae",
+     "gymnosperms"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q047",
+    "kind": "mcq",
+    "topic": "Gymnosperms & Angiosperms",
+    "difficulty": 1,
+    "stem": "Flowering plants whose seeds are covered by a fruit are called,",
+    "options": [
+     "angiosperms",
+     "gymnosperms",
+     "pteridophytes",
+     "thallophytes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q048",
+    "kind": "mcq",
+    "topic": "Gymnosperms & Angiosperms",
+    "difficulty": 1,
+    "stem": "Flowering plants are divided according to the number of,",
+    "options": [
+     "leaves",
+     "roots",
+     "cotyledons in the seed",
+     "flowers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q049",
+    "kind": "mcq",
+    "topic": "Monocots vs Dicots",
+    "difficulty": 1,
+    "stem": "A monocot seed has how many cotyledons?",
+    "options": [
+     "two",
+     "three",
+     "one",
+     "none"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q050",
+    "kind": "mcq",
+    "topic": "Monocots vs Dicots",
+    "difficulty": 1,
+    "stem": "A dicot seed has how many cotyledons?",
+    "options": [
+     "three",
+     "two",
+     "four",
+     "one"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q051",
+    "kind": "mcq",
+    "topic": "Monocots vs Dicots",
+    "difficulty": 1,
+    "stem": "Parallel leaf venation is a feature of,",
+    "options": [
+     "monocots",
+     "ferns",
+     "dicots",
+     "gymnosperms"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q052",
+    "kind": "mcq",
+    "topic": "Monocots vs Dicots",
+    "difficulty": 1,
+    "stem": "Reticulate (net-like) venation is a feature of,",
+    "options": [
+     "fungi",
+     "algae",
+     "monocots",
+     "dicots"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q053",
+    "kind": "mcq",
+    "topic": "Monocots vs Dicots",
+    "difficulty": 1,
+    "stem": "A fibrous root system (no tap root) is typical of,",
+    "options": [
+     "monocots",
+     "dicots",
+     "all plants",
+     "gymnosperms"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q054",
+    "kind": "mcq",
+    "topic": "Monocots vs Dicots",
+    "difficulty": 1,
+    "stem": "A tap-root system with lateral roots is typical of,",
+    "options": [
+     "monocots",
+     "dicots",
+     "mosses",
+     "ferns"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q055",
+    "kind": "mcq",
+    "topic": "Monocots vs Dicots",
+    "difficulty": 1,
+    "stem": "Which pair are monocots?",
+    "options": [
+     "mango and jak",
+     "paddy and coconut",
+     "chilli and lotus",
+     "Cycas and Pinus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q056",
+    "kind": "mcq",
+    "topic": "Monocots vs Dicots",
+    "difficulty": 1,
+    "stem": "Secondary growth (thickening of the stem) occurs in,",
+    "options": [
+     "neither",
+     "dicots",
+     "ferns only",
+     "monocots"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q057",
+    "kind": "mcq",
+    "topic": "Kingdom Animalia",
+    "difficulty": 1,
+    "stem": "Animals are multicellular and obtain food by being,",
+    "options": [
+     "chemosynthetic",
+     "photosynthetic",
+     "heterotrophic",
+     "autotrophic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q058",
+    "kind": "mcq",
+    "topic": "Kingdom Animalia",
+    "difficulty": 1,
+    "stem": "Animals are divided into two groups based on the presence or absence of a,",
+    "options": [
+     "shell",
+     "tail",
+     "vertebral column",
+     "cell wall"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q059",
+    "kind": "mcq",
+    "topic": "Kingdom Animalia",
+    "difficulty": 1,
+    "stem": "An animal WITHOUT a vertebral column is a(n),",
+    "options": [
+     "invertebrate",
+     "mammal",
+     "chordate",
+     "vertebrate"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q060",
+    "kind": "mcq",
+    "topic": "Kingdom Animalia",
+    "difficulty": 1,
+    "stem": "Which is NOT one of the five main invertebrate phyla listed?",
+    "options": [
+     "Cnidaria",
+     "Arthropoda",
+     "Chordata",
+     "Annelida"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q061",
+    "kind": "mcq",
+    "topic": "Invertebrate Phyla",
+    "difficulty": 1,
+    "stem": "Hydra, sea anemone and jellyfish belong to phylum,",
+    "options": [
+     "Annelida",
+     "Cnidaria",
+     "Mollusca",
+     "Arthropoda"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q062",
+    "kind": "mcq",
+    "topic": "Invertebrate Phyla",
+    "difficulty": 1,
+    "stem": "Cnidarians have which type of symmetry?",
+    "options": [
+     "radial",
+     "bilateral",
+     "none",
+     "penta-radial"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q063",
+    "kind": "mcq",
+    "topic": "Invertebrate Phyla",
+    "difficulty": 1,
+    "stem": "Cnidarians are 'diploblastic', meaning their body has,",
+    "options": [
+     "no layers",
+     "one germ layer",
+     "two germ layers",
+     "three germ layers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q064",
+    "kind": "mcq",
+    "topic": "Invertebrate Phyla",
+    "difficulty": 1,
+    "stem": "Segmented worms such as earthworm and leech belong to phylum,",
+    "options": [
+     "Echinodermata",
+     "Annelida",
+     "Cnidaria",
+     "Mollusca"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q065",
+    "kind": "mcq",
+    "topic": "Invertebrate Phyla",
+    "difficulty": 1,
+    "stem": "The first animals to evolve a true body cavity (coelom) are the,",
+    "options": [
+     "annelids",
+     "cnidarians",
+     "molluscs",
+     "arthropods"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q066",
+    "kind": "mcq",
+    "topic": "Invertebrate Phyla",
+    "difficulty": 1,
+    "stem": "Soft-bodied animals with head, muscular foot and visceral mass belong to phylum,",
+    "options": [
+     "Annelida",
+     "Cnidaria",
+     "Mollusca",
+     "Arthropoda"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q067",
+    "kind": "mcq",
+    "topic": "Invertebrate Phyla",
+    "difficulty": 1,
+    "stem": "Mollusc shells are made of,",
+    "options": [
+     "cellulose",
+     "silica",
+     "chitin",
+     "CaCO3"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q068",
+    "kind": "mcq",
+    "topic": "Invertebrate Phyla",
+    "difficulty": 1,
+    "stem": "Which phylum contains the HIGHEST number of animal species (about 75%)?",
+    "options": [
+     "Mollusca",
+     "Arthropoda",
+     "Cnidaria",
+     "Annelida"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q069",
+    "kind": "mcq",
+    "topic": "Invertebrate Phyla",
+    "difficulty": 1,
+    "stem": "Animals with jointed limbs and a chitinous exoskeleton are,",
+    "options": [
+     "annelids",
+     "cnidarians",
+     "molluscs",
+     "arthropods"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q070",
+    "kind": "mcq",
+    "topic": "Invertebrate Phyla",
+    "difficulty": 1,
+    "stem": "The body segments of an arthropod are grouped into functional units called,",
+    "options": [
+     "tagma",
+     "thalli",
+     "coeloms",
+     "tentacles"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q071",
+    "kind": "mcq",
+    "topic": "Invertebrate Phyla",
+    "difficulty": 1,
+    "stem": "Starfish, sea urchin and sea cucumber belong to phylum,",
+    "options": [
+     "Mollusca",
+     "Cnidaria",
+     "Echinodermata",
+     "Annelida"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q072",
+    "kind": "mcq",
+    "topic": "Invertebrate Phyla",
+    "difficulty": 1,
+    "stem": "Echinoderms move using,",
+    "options": [
+     "cilia",
+     "fins",
+     "jointed limbs",
+     "tube feet"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q073",
+    "kind": "mcq",
+    "topic": "Invertebrate Phyla",
+    "difficulty": 1,
+    "stem": "Echinoderms show which symmetry?",
+    "options": [
+     "none",
+     "penta-radial",
+     "spiral",
+     "bilateral"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q074",
+    "kind": "mcq",
+    "topic": "Vertebrates — Five Classes",
+    "difficulty": 1,
+    "stem": "The five vertebrate groups are Pisces, Amphibia, Reptilia, Aves and,",
+    "options": [
+     "Protista",
+     "Insecta",
+     "Mollusca",
+     "Mammalia"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q075",
+    "kind": "mcq",
+    "topic": "Vertebrates — Five Classes",
+    "difficulty": 1,
+    "stem": "Fish (Pisces) breathe using,",
+    "options": [
+     "tracheae",
+     "skin",
+     "lungs",
+     "gills"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q076",
+    "kind": "mcq",
+    "topic": "Vertebrates — Five Classes",
+    "difficulty": 1,
+    "stem": "A fish heart has how many chambers?",
+    "options": [
+     "one",
+     "two",
+     "three",
+     "four"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q077",
+    "kind": "mcq",
+    "topic": "Vertebrates — Five Classes",
+    "difficulty": 1,
+    "stem": "Fish with a skeleton made of cartilage belong to class,",
+    "options": [
+     "Amphibia",
+     "Aves",
+     "Osteichthyes",
+     "Chondrichthyes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q078",
+    "kind": "mcq",
+    "topic": "Vertebrates — Five Classes",
+    "difficulty": 1,
+    "stem": "Bony fish belong to class,",
+    "options": [
+     "Chondrichthyes",
+     "Pisces",
+     "Osteichthyes",
+     "Reptilia"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q079",
+    "kind": "mcq",
+    "topic": "Vertebrates — Five Classes",
+    "difficulty": 1,
+    "stem": "Animals that need water to complete their life cycle and undergo metamorphosis are,",
+    "options": [
+     "amphibians",
+     "mammals",
+     "reptiles",
+     "birds"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q080",
+    "kind": "mcq",
+    "topic": "Vertebrates — Five Classes",
+    "difficulty": 1,
+    "stem": "Amphibians have a heart with how many chambers?",
+    "options": [
+     "two",
+     "four",
+     "one",
+     "three"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q081",
+    "kind": "mcq",
+    "topic": "Vertebrates — Five Classes",
+    "difficulty": 1,
+    "stem": "Reptiles have skin that is,",
+    "options": [
+     "covered with feathers",
+     "dry with scales",
+     "moist with glands",
+     "covered with hair"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q082",
+    "kind": "mcq",
+    "topic": "Vertebrates — Five Classes",
+    "difficulty": 1,
+    "stem": "Which group has a four-chambered heart and feathers?",
+    "options": [
+     "Amphibia",
+     "Aves",
+     "Pisces",
+     "Reptilia"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q083",
+    "kind": "mcq",
+    "topic": "Vertebrates — Five Classes",
+    "difficulty": 1,
+    "stem": "Birds have no teeth but possess a,",
+    "options": [
+     "snout",
+     "shell",
+     "beak",
+     "proboscis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q084",
+    "kind": "mcq",
+    "topic": "Vertebrates — Five Classes",
+    "difficulty": 1,
+    "stem": "Warm-blooded (homoiothermic) animals include,",
+    "options": [
+     "fish and amphibians",
+     "reptiles only",
+     "all invertebrates",
+     "birds and mammals"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q085",
+    "kind": "mcq",
+    "topic": "Vertebrates — Five Classes",
+    "difficulty": 1,
+    "stem": "Animals that nourish their young with milk belong to class,",
+    "options": [
+     "Mammalia",
+     "Aves",
+     "Amphibia",
+     "Reptilia"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q086",
+    "kind": "mcq",
+    "topic": "Vertebrates — Five Classes",
+    "difficulty": 1,
+    "stem": "Which is a feature of mammals?",
+    "options": [
+     "gills",
+     "feathers",
+     "hair and mammary glands",
+     "scales"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q087",
+    "kind": "mcq",
+    "topic": "Vertebrates — Five Classes",
+    "difficulty": 1,
+    "stem": "Mammalian red blood cells are biconcave and,",
+    "options": [
+     "lack a nucleus",
+     "have a large nucleus",
+     "are square",
+     "are green"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q088",
+    "kind": "mcq",
+    "topic": "Vertebrates — Five Classes",
+    "difficulty": 1,
+    "stem": "Cold-blooded animals whose body temperature changes with the environment are,",
+    "options": [
+     "birds",
+     "fish, amphibians and reptiles",
+     "mammals",
+     "all warm-blooded"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q089",
+    "kind": "mcq",
+    "topic": "Binomial Nomenclature",
+    "difficulty": 1,
+    "stem": "The two-name scientific naming system was introduced in 1753 by,",
+    "options": [
+     "Ivanovski",
+     "Woese",
+     "Aristotle",
+     "Carolus Linnaeus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q090",
+    "kind": "mcq",
+    "topic": "Binomial Nomenclature",
+    "difficulty": 1,
+    "stem": "A scientific name is made of how many parts (epithets)?",
+    "options": [
+     "four",
+     "one",
+     "two",
+     "three"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q091",
+    "kind": "mcq",
+    "topic": "Binomial Nomenclature",
+    "difficulty": 1,
+    "stem": "In a scientific name, the first epithet is the ___ name.",
+    "options": [
+     "generic (genus)",
+     "family",
+     "order",
+     "specific"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q092",
+    "kind": "mcq",
+    "topic": "Binomial Nomenclature",
+    "difficulty": 1,
+    "stem": "Scientific names are written in,",
+    "options": [
+     "Sinhala",
+     "Latin or Greek",
+     "any language",
+     "English"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q093",
+    "kind": "mcq",
+    "topic": "Binomial Nomenclature",
+    "difficulty": 1,
+    "stem": "In a scientific name, the first letter of the genus is,",
+    "options": [
+     "underlined only",
+     "a capital letter",
+     "lower case",
+     "omitted"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q094",
+    "kind": "mcq",
+    "topic": "Binomial Nomenclature",
+    "difficulty": 1,
+    "stem": "When printed, a scientific name should be,",
+    "options": [
+     "in bold",
+     "italicized",
+     "underlined",
+     "in capitals"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q095",
+    "kind": "mcq",
+    "topic": "Binomial Nomenclature",
+    "difficulty": 1,
+    "stem": "The scientific name of modern human is,",
+    "options": [
+     "Homo erectus",
+     "Cocos nucifera",
+     "Homo sapiens",
+     "Mangifera indica"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q096",
+    "kind": "mcq",
+    "topic": "Binomial Nomenclature",
+    "difficulty": 1,
+    "stem": "The scientific name of the coconut is,",
+    "options": [
+     "Cocos nucifera",
+     "Mangifera indica",
+     "Elephas maximus",
+     "Nymphaea stellata"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q097",
+    "kind": "mcq",
+    "topic": "Binomial Nomenclature",
+    "difficulty": 1,
+    "stem": "Mangifera indica is the scientific name of the,",
+    "options": [
+     "mango",
+     "lotus",
+     "jungle fowl",
+     "coconut"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q098",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Prokaryotic organisms belong to domains,",
+    "options": [
+     "Fungi and Protista",
+     "Archaea and Bacteria",
+     "Plantae and Animalia",
+     "Eukarya only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q099",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which kingdom has organisms with cellulose cell walls and chlorophyll?",
+    "options": [
+     "Protista",
+     "Plantae",
+     "Fungi",
+     "Animalia"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q100",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Coral reefs are built by polyps belonging to phylum,",
+    "options": [
+     "Mollusca",
+     "Annelida",
+     "Arthropoda",
+     "Cnidaria"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q101",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which rule body regulates the naming of animals?",
+    "options": [
+     "WHO",
+     "ICBN",
+     "ICZN",
+     "IUCN"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q102",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "A 'species' is best described as the,",
+    "options": [
+     "a type of domain",
+     "largest group",
+     "most specific group of similar organisms",
+     "same as a kingdom"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.Q103",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Reptiles, like fish and amphibians, are,",
+    "options": [
+     "feathered",
+     "cold-blooded (poikilothermic)",
+     "milk-producing",
+     "warm-blooded"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.W001",
+    "kind": "one_word",
+    "topic": "Classification",
+    "difficulty": 1,
+    "stem": "Grouping organisms by common characteristics.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.W002",
+    "kind": "one_word",
+    "topic": "Classification",
+    "difficulty": 1,
+    "stem": "Classification based on evolutionary relationships.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.W003",
+    "kind": "one_word",
+    "topic": "Classification",
+    "difficulty": 1,
+    "stem": "Classification based on simple features like wings/habitat.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.W004",
+    "kind": "one_word",
+    "topic": "Classification",
+    "difficulty": 1,
+    "stem": "Scientist who gave the five-kingdom system (1969).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.W005",
+    "kind": "one_word",
+    "topic": "Classification",
+    "difficulty": 1,
+    "stem": "Scientist who gave the three-domain system (1990).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.W006",
+    "kind": "one_word",
+    "topic": "Domains & Kingdoms",
+    "difficulty": 1,
+    "stem": "The three domains of life.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.W007",
+    "kind": "one_word",
+    "topic": "Domains & Kingdoms",
+    "difficulty": 1,
+    "stem": "Organisms without an organized nucleus.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.W008",
+    "kind": "one_word",
+    "topic": "Domains & Kingdoms",
+    "difficulty": 1,
+    "stem": "Domain whose members live in extreme environments.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.W009",
+    "kind": "one_word",
+    "topic": "Domains & Kingdoms",
+    "difficulty": 1,
+    "stem": "The four kingdoms of domain Eukarya.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.W010",
+    "kind": "one_word",
+    "topic": "Domains & Kingdoms",
+    "difficulty": 1,
+    "stem": "Kingdom with chitinous cell walls that decomposes matter.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.W011",
+    "kind": "one_word",
+    "topic": "Domains & Kingdoms",
+    "difficulty": 1,
+    "stem": "Kingdom of algae and protozoans.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.W012",
+    "kind": "one_word",
+    "topic": "Plants",
+    "difficulty": 1,
+    "stem": "Plants with naked seeds.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.W013",
+    "kind": "one_word",
+    "topic": "Plants",
+    "difficulty": 1,
+    "stem": "Flowering plants with seeds covered by a fruit.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.W014",
+    "kind": "one_word",
+    "topic": "Plants",
+    "difficulty": 1,
+    "stem": "Plant body with no true root, stem or leaves.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.W015",
+    "kind": "one_word",
+    "topic": "Plants",
+    "difficulty": 1,
+    "stem": "Number of cotyledons in a monocot seed.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.W016",
+    "kind": "one_word",
+    "topic": "Plants",
+    "difficulty": 1,
+    "stem": "Venation type of dicot leaves.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.W017",
+    "kind": "one_word",
+    "topic": "Animals",
+    "difficulty": 1,
+    "stem": "Animals without a vertebral column.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.W018",
+    "kind": "one_word",
+    "topic": "Animals",
+    "difficulty": 1,
+    "stem": "Invertebrate phylum with the most species (jointed limbs).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.W019",
+    "kind": "one_word",
+    "topic": "Animals",
+    "difficulty": 1,
+    "stem": "Phylum of soft-bodied animals with head, foot and visceral mass.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.W020",
+    "kind": "one_word",
+    "topic": "Animals",
+    "difficulty": 1,
+    "stem": "Symmetry shown by echinoderms.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.W021",
+    "kind": "one_word",
+    "topic": "Animals",
+    "difficulty": 1,
+    "stem": "The five vertebrate classes.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.W022",
+    "kind": "one_word",
+    "topic": "Animals",
+    "difficulty": 1,
+    "stem": "Fish class with a cartilage skeleton.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.W023",
+    "kind": "one_word",
+    "topic": "Animals",
+    "difficulty": 1,
+    "stem": "Animals that nourish young with milk.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.W024",
+    "kind": "one_word",
+    "topic": "Animals",
+    "difficulty": 1,
+    "stem": "Warm-blooded vertebrate classes.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.W025",
+    "kind": "one_word",
+    "topic": "Naming",
+    "difficulty": 1,
+    "stem": "The two-name scientific naming system.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.W026",
+    "kind": "one_word",
+    "topic": "Naming",
+    "difficulty": 1,
+    "stem": "Scientist who introduced binomial nomenclature (1753).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.W027",
+    "kind": "one_word",
+    "topic": "Naming",
+    "difficulty": 1,
+    "stem": "The first epithet of a scientific name.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.W028",
+    "kind": "one_word",
+    "topic": "Naming",
+    "difficulty": 1,
+    "stem": "Scientific name of modern human.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.S001",
+    "kind": "structured",
+    "topic": "Activity 13.1 — Grouping Organisms",
+    "difficulty": 2,
+    "section_title": "Activities & Experiments",
+    "stem": "In Activity 13.1 you group 15 species. What is the aim of this activity?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.S002",
+    "kind": "structured",
+    "topic": "Activity 13.2 — Observing Mucor (Fungi)",
+    "difficulty": 2,
+    "section_title": "Activities & Experiments",
+    "stem": "How do you grow Mucor on bread for Activity 13.2?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.S003",
+    "kind": "structured",
+    "topic": "Activity 13.2 — Observing Mucor (Fungi)",
+    "difficulty": 2,
+    "section_title": "Activities & Experiments",
+    "stem": "How do you observe the Mucor mycelium?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.S004",
+    "kind": "structured",
+    "topic": "Activity 13.3 — Root Systems",
+    "difficulty": 2,
+    "section_title": "Activities & Experiments",
+    "stem": "In Activity 13.3 you uproot paddy/grass and a Kuppameni plant. What difference do you see in their roots?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.S005",
+    "kind": "structured",
+    "topic": "Activity 13.3 — Root Systems",
+    "difficulty": 2,
+    "section_title": "Activities & Experiments",
+    "stem": "Which other features separate the monocot from the dicot in this activity?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.S006",
+    "kind": "structured",
+    "topic": "Assignments",
+    "difficulty": 2,
+    "section_title": "Activities & Experiments",
+    "stem": "Describe the collection you would make for Assignment 13.1.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.S007",
+    "kind": "structured",
+    "topic": "Assignments",
+    "difficulty": 2,
+    "section_title": "Activities & Experiments",
+    "stem": "What is prepared in Assignment 13.2?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.S008",
+    "kind": "structured",
+    "topic": "Assignments",
+    "difficulty": 2,
+    "section_title": "Activities & Experiments",
+    "stem": "What is done in Activity 13.4 / Assignment 13.3?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.S009",
+    "kind": "structured",
+    "topic": "Interpreting",
+    "difficulty": 2,
+    "section_title": "Activities & Experiments",
+    "stem": "Give one example of each: a prokaryote and a eukaryote.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C13.S010",
+    "kind": "structured",
+    "topic": "Interpreting",
+    "difficulty": 2,
+    "section_title": "Activities & Experiments",
+    "stem": "Classify the mammals bat, whale and monkey by one shared feature.",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "**Classification** groups organisms by shared characteristics so they are easier to study. Modern classification uses **three domains** and a **hierarchy** from Domain down to Species.",
+   "sections": [
+    {
+     "heading": "1. Classification Basics",
+     "points": [
+      "**[[Classification]]** = grouping organisms by common characteristics (easier study, shows relationships).",
+      "**Artificial** classification uses simple features (wings, habitat); **[[natural classification]]** shows **evolutionary** relationships.",
+      "History: **Aristotle** (first), **Linnaeus** (18th C.), **Whittaker** (5 kingdoms, 1969), **Woese** (3 domains, 1990)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "2. The Taxonomic Hierarchy",
+     "points": [
+      "Levels run **Domain → Kingdom → Phylum/Division → Class → Order → Family → Genus → Species**.",
+      "**Domain** is the broadest; **species** is the most specific.",
+      "In plants, 'Division' replaces 'Phylum'."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch13/cl_hierarchy.png",
+       "caption": "Taxonomic hierarchy"
+      }
+     ]
+    },
+    {
+     "heading": "3. The Three Domains",
+     "points": [
+      "**Archaea:** prokaryotes of extreme places (hot springs, salt); **not** sensitive to most antibiotics (methanogens, halophiles).",
+      "**Bacteria:** prokaryotes, sensitive to antibiotics, often pathogenic; includes **bacteria & cyanobacteria**.",
+      "**Eukarya:** eukaryotes — four kingdoms: **Protista, Fungi, Plantae, Animalia**.",
+      "A **virus** is not truly living — its only living feature is **reproduction inside a host cell**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "4. Protista & Fungi",
+     "points": [
+      "**Protista:** eukaryotic, uni/multicellular **without tissues** (algae, protozoa). Uses: **agar**, alginic acid, lichens; diseases: **malaria**.",
+      "**Fungi:** **chitin** cell walls, eukaryotic, grow as a **mycelium**, **decompose** matter; uses: mushrooms (protein), **yeast** (fermentation), **Penicillium** (antibiotics)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "5. Kingdom Plantae",
+     "points": [
+      "Multicellular, **cellulose** cell walls, **chlorophyll**, photosynthetic.",
+      "**Non-flowering:** seedless (ferns, Selaginella — a **thallus**) and **gymnosperms** (naked seeds: Cycas, Pinus).",
+      "**Flowering (angiosperms):** seeds covered by a fruit — split into **monocots** and **dicots**.",
+      "**Monocot:** 1 cotyledon, fibrous roots, parallel venation. **Dicot:** 2 cotyledons, tap root, reticulate venation, secondary growth."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch13/cl_plants.png",
+       "caption": "Plant classification"
+      }
+     ]
+    },
+    {
+     "heading": "6. Kingdom Animalia",
+     "points": [
+      "Multicellular, **heterotrophic**; split by the **vertebral column** into invertebrates and vertebrates.",
+      "**Invertebrate phyla:** Cnidaria (radial, diploblastic), Annelida (segmented, coelom), Mollusca (soft body + CaCO3 shell), **Arthropoda** (jointed limbs, most species), Echinodermata (penta-radial, tube feet).",
+      "**Vertebrate classes:** Pisces (gills, 2-chamber heart), Amphibia (metamorphosis, 3-chamber), Reptilia (dry scales), Aves (feathers, 4-chamber, warm), Mammalia (hair, milk, 4-chamber, warm)."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch13/cl_animals.png",
+       "caption": "Animal classification"
+      }
+     ]
+    },
+    {
+     "heading": "7. Binomial Nomenclature",
+     "points": [
+      "**[[Binomial nomenclature]]** = two-name scientific naming, introduced by **Linnaeus (1753)**.",
+      "Two epithets: **generic (genus)** + **specific**; written in **Latin/Greek**.",
+      "Genus starts with a **capital**; names are **italicized** (printed) or **underlined** (written). e.g. Homo sapiens, Mangifera indica.",
+      "Rules set by **ICBN** (plants) and **ICZN** (animals)."
+     ],
+     "equations": [],
+     "images": []
+    }
+   ]
+  },
+  "activities": [
+   {
+    "title": "Activity 13.1 — Grouping Organisms",
+    "aim": "To show that organisms can be grouped (classified) by their shared characteristics.",
+    "materials": [
+     "pictures of fifteen different species of organisms",
+     "paper to record groups"
+    ],
+    "steps": [
+     "Identify each species in the set of pictures.",
+     "Group the organisms using suitable criteria (e.g. habitat, body features, feeding).",
+     "Compare your grouping with those of other students and discuss the criteria used."
+    ],
+    "observation": "Different students group the same organisms in different ways, depending on the criteria chosen.",
+    "conclusion": "Grouping organisms by common characteristics is classification; a natural classification uses evolutionary relationships rather than simple features.",
+    "setup_image": "images/SCI/G10/ch13/setup_observe.png"
+   },
+   {
+    "title": "Activity 13.2 — Observing Mucor (Fungi) on Bread",
+    "aim": "To grow and observe a fungal mycelium under the microscope.",
+    "materials": [
+     "a slice of bread",
+     "water",
+     "a glass rod",
+     "a glass slide and coverslip",
+     "a microscope"
+    ],
+    "steps": [
+     "Add a few drops of water to a slice of bread and leave it for about two days.",
+     "A white/grey fungal mycelium (Mucor) grows on the bread.",
+     "Pick up a little mycelium with a glass rod and place it on a slide.",
+     "Cover with a coverslip and observe under the microscope."
+    ],
+    "observation": "A branching thread-like mycelium with round reproductive structures is seen.",
+    "conclusion": "Fungi (kingdom Fungi) are eukaryotic, grow as a mycelium, feed on organic matter and reproduce by spores.",
+    "setup_image": "images/SCI/G10/ch13/setup_microscope.png"
+   },
+   {
+    "title": "Activity 13.3 — Comparing Monocot and Dicot Roots",
+    "aim": "To compare the root systems and features of a monocot and a dicot.",
+    "materials": [
+     "a paddy or grass plant (monocot)",
+     "a Kuppameni / Kuppamenia plant (dicot)",
+     "water to wash the roots"
+    ],
+    "steps": [
+     "Carefully uproot a paddy/grass plant and a Kuppameni plant.",
+     "Wash each root system gently in water.",
+     "Compare the roots, stems, leaf venation and flowers of the two plants."
+    ],
+    "observation": "The paddy has a fibrous root system (no tap root) with parallel-veined leaves; the Kuppameni has a tap root with lateral roots and net (reticulate) venation.",
+    "conclusion": "Monocots (1 cotyledon) have fibrous roots and parallel venation; dicots (2 cotyledons) have a tap root, reticulate venation and secondary growth.",
+    "setup_image": "images/SCI/G10/ch13/setup_roots_compare.png"
+   }
+  ],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G10.C13.Q001": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q002": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q003": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q004": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q005": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q006": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q007": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q008": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q009": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q010": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q011": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q012": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q013": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q014": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q015": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q016": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q017": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q018": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q019": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q020": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q021": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q022": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q023": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q024": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q025": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q026": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q027": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q028": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q029": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q030": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q031": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q032": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q033": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q034": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q035": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q036": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q037": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q038": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q039": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q040": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q041": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q042": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q043": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q044": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q045": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q046": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q047": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q048": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q049": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q050": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q051": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q052": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q053": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q054": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q055": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q056": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q057": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q058": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q059": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q060": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q061": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q062": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q063": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q064": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q065": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q066": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q067": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q068": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q069": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q070": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q071": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q072": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q073": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q074": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q075": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q076": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q077": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q078": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q079": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q080": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q081": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q082": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q083": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q084": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q085": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q086": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q087": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q088": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q089": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q090": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q091": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q092": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q093": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q094": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q095": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q096": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q097": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q098": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q099": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q100": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q101": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q102": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.Q103": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C13.W001": {
+   "correct_text": "Classification"
+  },
+  "SL_OL.SCI.G10.C13.W002": {
+   "correct_text": "Natural classification"
+  },
+  "SL_OL.SCI.G10.C13.W003": {
+   "correct_text": "Artificial classification"
+  },
+  "SL_OL.SCI.G10.C13.W004": {
+   "correct_text": "Robert Whittaker"
+  },
+  "SL_OL.SCI.G10.C13.W005": {
+   "correct_text": "Carl Woese"
+  },
+  "SL_OL.SCI.G10.C13.W006": {
+   "correct_text": "Archaea, Bacteria, Eukarya"
+  },
+  "SL_OL.SCI.G10.C13.W007": {
+   "correct_text": "Prokaryotes"
+  },
+  "SL_OL.SCI.G10.C13.W008": {
+   "correct_text": "Archaea"
+  },
+  "SL_OL.SCI.G10.C13.W009": {
+   "correct_text": "Protista, Fungi, Plantae, Animalia"
+  },
+  "SL_OL.SCI.G10.C13.W010": {
+   "correct_text": "Fungi"
+  },
+  "SL_OL.SCI.G10.C13.W011": {
+   "correct_text": "Protista"
+  },
+  "SL_OL.SCI.G10.C13.W012": {
+   "correct_text": "Gymnosperms"
+  },
+  "SL_OL.SCI.G10.C13.W013": {
+   "correct_text": "Angiosperms"
+  },
+  "SL_OL.SCI.G10.C13.W014": {
+   "correct_text": "Thallus"
+  },
+  "SL_OL.SCI.G10.C13.W015": {
+   "correct_text": "One"
+  },
+  "SL_OL.SCI.G10.C13.W016": {
+   "correct_text": "Reticulate (net-like)"
+  },
+  "SL_OL.SCI.G10.C13.W017": {
+   "correct_text": "Invertebrates"
+  },
+  "SL_OL.SCI.G10.C13.W018": {
+   "correct_text": "Arthropoda"
+  },
+  "SL_OL.SCI.G10.C13.W019": {
+   "correct_text": "Mollusca"
+  },
+  "SL_OL.SCI.G10.C13.W020": {
+   "correct_text": "Penta-radial symmetry"
+  },
+  "SL_OL.SCI.G10.C13.W021": {
+   "correct_text": "Pisces, Amphibia, Reptilia, Aves, Mammalia"
+  },
+  "SL_OL.SCI.G10.C13.W022": {
+   "correct_text": "Chondrichthyes"
+  },
+  "SL_OL.SCI.G10.C13.W023": {
+   "correct_text": "Mammals (Mammalia)"
+  },
+  "SL_OL.SCI.G10.C13.W024": {
+   "correct_text": "Aves and Mammalia"
+  },
+  "SL_OL.SCI.G10.C13.W025": {
+   "correct_text": "Binomial nomenclature"
+  },
+  "SL_OL.SCI.G10.C13.W026": {
+   "correct_text": "Carolus Linnaeus"
+  },
+  "SL_OL.SCI.G10.C13.W027": {
+   "correct_text": "Generic (genus) name"
+  },
+  "SL_OL.SCI.G10.C13.W028": {
+   "correct_text": "Homo sapiens"
+  },
+  "SL_OL.SCI.G10.C13.S001": {
+   "correct_text": "To group organisms using suitable criteria — showing that organisms can be classified by their common characteristics."
+  },
+  "SL_OL.SCI.G10.C13.S002": {
+   "correct_text": "Add a few drops of water to a slice of bread and leave it for 2 days; a fungal mycelium grows on it."
+  },
+  "SL_OL.SCI.G10.C13.S003": {
+   "correct_text": "Take a little mycelium with a glass rod, place it on a slide, cover with a coverslip, and observe under the microscope."
+  },
+  "SL_OL.SCI.G10.C13.S004": {
+   "correct_text": "Paddy/grass (monocot) has a fibrous root system; Kuppameni (dicot) has a tap-root system with lateral roots."
+  },
+  "SL_OL.SCI.G10.C13.S005": {
+   "correct_text": "Monocot: one cotyledon, parallel venation, unbranched stem. Dicot: two cotyledons, reticulate venation, branched stem."
+  },
+  "SL_OL.SCI.G10.C13.S006": {
+   "correct_text": "A collection of dried plant parts belonging to flowering and non-flowering plants."
+  },
+  "SL_OL.SCI.G10.C13.S007": {
+   "correct_text": "An insect box using dead insects found at home (arthropods)."
+  },
+  "SL_OL.SCI.G10.C13.S008": {
+   "correct_text": "Finding and writing the scientific (binomial) names of several plants and animals."
+  },
+  "SL_OL.SCI.G10.C13.S009": {
+   "correct_text": "Prokaryote — a bacterium (or cyanobacterium); eukaryote — any protist, fungus, plant or animal."
+  },
+  "SL_OL.SCI.G10.C13.S010": {
+   "correct_text": "All are mammals — warm-blooded, have hair and mammary glands and nourish young with milk."
+  }
+ }
+}
