@@ -1,0 +1,2483 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G10.C10",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G10",
+  "part": "I",
+  "number": 10,
+  "title": "Chemical Bonds",
+  "strands": "Chemistry",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 10.1–10.5: ionic bonds, covalent bonds, dot-and-cross/Lewis diagrams, polarity, intermolecular bonds and the properties of ionic & covalent compounds.",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G10.C10.Q001",
+    "kind": "mcq",
+    "topic": "Noble Gases & Stability",
+    "difficulty": 1,
+    "stem": "Elements that occur as single atoms and rarely form compounds are the,",
+    "options": [
+     "alkali metals",
+     "noble gases",
+     "halogens",
+     "transition metals"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q002",
+    "kind": "mcq",
+    "topic": "Noble Gases & Stability",
+    "difficulty": 1,
+    "stem": "Which of these is a noble gas?",
+    "options": [
+     "chlorine",
+     "argon",
+     "oxygen",
+     "sodium"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q003",
+    "kind": "mcq",
+    "topic": "Noble Gases & Stability",
+    "difficulty": 1,
+    "stem": "The electronic configuration of neon is,",
+    "options": [
+     "2, 8, 8",
+     "2, 8, 1",
+     "2, 7",
+     "2, 8"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q004",
+    "kind": "mcq",
+    "topic": "Noble Gases & Stability",
+    "difficulty": 1,
+    "stem": "The electronic configuration of argon is,",
+    "options": [
+     "2, 8, 7",
+     "2, 8, 2",
+     "2, 8, 8",
+     "2, 8"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q005",
+    "kind": "mcq",
+    "topic": "Noble Gases & Stability",
+    "difficulty": 1,
+    "stem": "Noble gases are very unreactive because their valence shell is,",
+    "options": [
+     "stable (a complete octet)",
+     "empty",
+     "half full",
+     "negatively charged"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q006",
+    "kind": "mcq",
+    "topic": "Noble Gases & Stability",
+    "difficulty": 1,
+    "stem": "A complete, stable outer shell (except hydrogen/helium) usually contains,",
+    "options": [
+     "4 electrons",
+     "6 electrons",
+     "8 electrons (an octet)",
+     "2 electrons"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q007",
+    "kind": "mcq",
+    "topic": "Valence Shell & Configuration",
+    "difficulty": 1,
+    "stem": "The outermost shell of an atom that carries electrons is called the,",
+    "options": [
+     "nucleus",
+     "valence shell",
+     "ionic shell",
+     "energy core"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q008",
+    "kind": "mcq",
+    "topic": "Valence Shell & Configuration",
+    "difficulty": 1,
+    "stem": "The electronic configuration of a sodium atom is,",
+    "options": [
+     "2, 8",
+     "2, 1",
+     "2, 8, 7",
+     "2, 8, 1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q009",
+    "kind": "mcq",
+    "topic": "Valence Shell & Configuration",
+    "difficulty": 1,
+    "stem": "The electronic configuration of a chlorine atom is,",
+    "options": [
+     "2, 7",
+     "2, 8, 7",
+     "2, 8, 1",
+     "2, 8, 8"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q010",
+    "kind": "mcq",
+    "topic": "Valence Shell & Configuration",
+    "difficulty": 1,
+    "stem": "To reach a stable configuration, a sodium atom most easily,",
+    "options": [
+     "gains 7 electrons",
+     "loses 1 electron",
+     "loses 8 electrons",
+     "gains 1 electron"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q011",
+    "kind": "mcq",
+    "topic": "Valence Shell & Configuration",
+    "difficulty": 1,
+    "stem": "To reach a stable configuration, a chlorine atom most easily,",
+    "options": [
+     "gains 7 electrons",
+     "loses 1 electron",
+     "gains 1 electron",
+     "loses 7 electrons"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q012",
+    "kind": "mcq",
+    "topic": "Chemical Bonds — General",
+    "difficulty": 1,
+    "stem": "The attractive forces that bind atoms or ions together after rearranging valence electrons are called,",
+    "options": [
+     "frictional forces",
+     "nuclear forces",
+     "gravitational forces",
+     "chemical bonds"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q013",
+    "kind": "mcq",
+    "topic": "Chemical Bonds — General",
+    "difficulty": 1,
+    "stem": "Chemical bonds form mainly by the loss, gain or sharing of,",
+    "options": [
+     "valence electrons",
+     "neutrons",
+     "nuclei",
+     "protons"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q014",
+    "kind": "mcq",
+    "topic": "Chemical Bonds — General",
+    "difficulty": 1,
+    "stem": "The two main types of chemical bond discussed are,",
+    "options": [
+     "single and double",
+     "polar and hydrogen",
+     "ionic and covalent",
+     "metallic and ionic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q015",
+    "kind": "mcq",
+    "topic": "Ion Formation",
+    "difficulty": 1,
+    "stem": "An atom or group of atoms carrying an electrical charge is called a(n),",
+    "options": [
+     "radical",
+     "ion",
+     "molecule",
+     "isotope"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q016",
+    "kind": "mcq",
+    "topic": "Ion Formation",
+    "difficulty": 1,
+    "stem": "A positively charged ion is called a,",
+    "options": [
+     "cation",
+     "molecule",
+     "anion",
+     "lattice"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q017",
+    "kind": "mcq",
+    "topic": "Ion Formation",
+    "difficulty": 1,
+    "stem": "A negatively charged ion is called a(n),",
+    "options": [
+     "anion",
+     "isotope",
+     "cation",
+     "atom"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q018",
+    "kind": "mcq",
+    "topic": "Ion Formation",
+    "difficulty": 1,
+    "stem": "When a sodium atom loses one electron it becomes,",
+    "options": [
+     "Na2−",
+     "Na+",
+     "Na−",
+     "Na2+"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q019",
+    "kind": "mcq",
+    "topic": "Ion Formation",
+    "difficulty": 1,
+    "stem": "The Na+ ion has how many electrons?",
+    "options": [
+     "11",
+     "8",
+     "12",
+     "10"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q020",
+    "kind": "mcq",
+    "topic": "Ion Formation",
+    "difficulty": 1,
+    "stem": "The number of protons in a Na+ ion is,",
+    "options": [
+     "12",
+     "1",
+     "11",
+     "10"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q021",
+    "kind": "mcq",
+    "topic": "Ion Formation",
+    "difficulty": 1,
+    "stem": "The electronic configuration of the Na+ ion is,",
+    "options": [
+     "2, 8, 8",
+     "2, 7",
+     "2, 8, 1",
+     "2, 8"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q022",
+    "kind": "mcq",
+    "topic": "Ion Formation",
+    "difficulty": 1,
+    "stem": "When a chlorine atom gains one electron it becomes the,",
+    "options": [
+     "chloride ion Cl−",
+     "Cl2− ion",
+     "chlorine cation Cl+",
+     "Cl2 molecule"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q023",
+    "kind": "mcq",
+    "topic": "Ion Formation",
+    "difficulty": 1,
+    "stem": "The chloride ion (Cl−) has how many electrons?",
+    "options": [
+     "18",
+     "8",
+     "17",
+     "16"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q024",
+    "kind": "mcq",
+    "topic": "Ion Formation",
+    "difficulty": 1,
+    "stem": "The electronic configuration of the chloride ion is,",
+    "options": [
+     "2, 8",
+     "2, 8, 7",
+     "2, 7",
+     "2, 8, 8"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q025",
+    "kind": "mcq",
+    "topic": "Ion Formation",
+    "difficulty": 1,
+    "stem": "Neutral atoms form POSITIVE ions by,",
+    "options": [
+     "gaining electrons",
+     "losing electrons",
+     "gaining protons",
+     "losing protons"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q026",
+    "kind": "mcq",
+    "topic": "Ion Formation",
+    "difficulty": 1,
+    "stem": "Neutral atoms form NEGATIVE ions by,",
+    "options": [
+     "losing protons",
+     "gaining electrons",
+     "gaining neutrons",
+     "losing electrons"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q027",
+    "kind": "mcq",
+    "topic": "Ion Formation",
+    "difficulty": 1,
+    "stem": "Which of these is a polyatomic (group) ion?",
+    "options": [
+     "Cl−",
+     "SO4 2−",
+     "O2−",
+     "Na+"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q028",
+    "kind": "mcq",
+    "topic": "Ion Formation",
+    "difficulty": 1,
+    "stem": "The ammonium ion is written as,",
+    "options": [
+     "NH4−",
+     "NO3−",
+     "NH3",
+     "NH4+"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q029",
+    "kind": "mcq",
+    "topic": "Ionic Bonds & Compounds",
+    "difficulty": 1,
+    "stem": "An ionic bond is the strong electrostatic attraction between,",
+    "options": [
+     "neutral atoms",
+     "two shared electrons",
+     "two nuclei",
+     "positive and negative ions"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q030",
+    "kind": "mcq",
+    "topic": "Ionic Bonds & Compounds",
+    "difficulty": 1,
+    "stem": "Another name for an ionic bond is a(n),",
+    "options": [
+     "hydrogen bond",
+     "metallic bond",
+     "covalent bond",
+     "electrovalent bond"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q031",
+    "kind": "mcq",
+    "topic": "Ionic Bonds & Compounds",
+    "difficulty": 1,
+    "stem": "Ionic bonds usually form between atoms of,",
+    "options": [
+     "the same element",
+     "similar electronegativity",
+     "equal size",
+     "low and high electronegativity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q032",
+    "kind": "mcq",
+    "topic": "Ionic Bonds & Compounds",
+    "difficulty": 1,
+    "stem": "Which compound is ionic?",
+    "options": [
+     "methane",
+     "sodium chloride",
+     "water",
+     "ammonia"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q033",
+    "kind": "mcq",
+    "topic": "Ionic Bonds & Compounds",
+    "difficulty": 1,
+    "stem": "The formula of calcium chloride is,",
+    "options": [
+     "CaCl2",
+     "CaCl3",
+     "Ca2Cl",
+     "CaCl"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q034",
+    "kind": "mcq",
+    "topic": "Ionic Bonds & Compounds",
+    "difficulty": 1,
+    "stem": "The formula of lithium oxide is,",
+    "options": [
+     "Li2O",
+     "LiO2",
+     "LiO",
+     "Li3O"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q035",
+    "kind": "mcq",
+    "topic": "Ionic Bonds & Compounds",
+    "difficulty": 1,
+    "stem": "Which is an ionic compound containing a polyatomic ion?",
+    "options": [
+     "HCl",
+     "CuSO4",
+     "CH4",
+     "O2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q036",
+    "kind": "mcq",
+    "topic": "Ionic Bonds & Compounds",
+    "difficulty": 1,
+    "stem": "Magnesium sulphide has the formula,",
+    "options": [
+     "MgS2",
+     "Mg2S3",
+     "Mg2S",
+     "MgS"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q037",
+    "kind": "mcq",
+    "topic": "Ionic Lattice",
+    "difficulty": 1,
+    "stem": "In solid sodium chloride the ions are arranged in a,",
+    "options": [
+     "long chain",
+     "random cluster",
+     "regular three-dimensional lattice",
+     "single pair"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q038",
+    "kind": "mcq",
+    "topic": "Ionic Lattice",
+    "difficulty": 1,
+    "stem": "In the NaCl lattice, each Cl− ion is surrounded by how many Na+ ions?",
+    "options": [
+     "6",
+     "4",
+     "2",
+     "8"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q039",
+    "kind": "mcq",
+    "topic": "Ionic Lattice",
+    "difficulty": 1,
+    "stem": "The ordered arrangement of ions in an ionic solid is called a(n),",
+    "options": [
+     "atomic lattice",
+     "molecule",
+     "dot diagram",
+     "ionic (crystal) lattice"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q040",
+    "kind": "mcq",
+    "topic": "Covalent Bonds — General",
+    "difficulty": 1,
+    "stem": "A covalent bond is formed by,",
+    "options": [
+     "loss of protons",
+     "sharing of a pair of electrons",
+     "transfer of electrons",
+     "attraction of ions"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q041",
+    "kind": "mcq",
+    "topic": "Covalent Bonds — General",
+    "difficulty": 1,
+    "stem": "A molecule made of atoms of the SAME element (e.g. O2) is,",
+    "options": [
+     "homoatomic",
+     "polyatomic",
+     "ionic",
+     "heteroatomic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q042",
+    "kind": "mcq",
+    "topic": "Covalent Bonds — General",
+    "difficulty": 1,
+    "stem": "Which is a heteroatomic molecule?",
+    "options": [
+     "H2O",
+     "O2",
+     "H2",
+     "N2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q043",
+    "kind": "mcq",
+    "topic": "Covalent Bonds — General",
+    "difficulty": 1,
+    "stem": "Which is a homoatomic molecule?",
+    "options": [
+     "N2",
+     "NH3",
+     "CH4",
+     "HCl"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q044",
+    "kind": "mcq",
+    "topic": "Covalent Bonds — General",
+    "difficulty": 1,
+    "stem": "By sharing electrons, bonded atoms achieve the stable configuration of a,",
+    "options": [
+     "cation",
+     "noble gas",
+     "metal",
+     "halogen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q045",
+    "kind": "mcq",
+    "topic": "Specific Covalent Molecules",
+    "difficulty": 1,
+    "stem": "In a hydrogen molecule (H2), the two atoms are joined by a,",
+    "options": [
+     "single bond",
+     "ionic bond",
+     "triple bond",
+     "double bond"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q046",
+    "kind": "mcq",
+    "topic": "Specific Covalent Molecules",
+    "difficulty": 1,
+    "stem": "Two fluorine atoms (2,7) form F2 by sharing,",
+    "options": [
+     "two pairs",
+     "three pairs",
+     "no electrons",
+     "one pair of electrons"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q047",
+    "kind": "mcq",
+    "topic": "Specific Covalent Molecules",
+    "difficulty": 1,
+    "stem": "In an oxygen molecule (O2), the atoms share two pairs of electrons, forming a,",
+    "options": [
+     "double bond",
+     "triple bond",
+     "ionic bond",
+     "single bond"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q048",
+    "kind": "mcq",
+    "topic": "Specific Covalent Molecules",
+    "difficulty": 1,
+    "stem": "In a nitrogen molecule (N2), the atoms share three pairs, forming a,",
+    "options": [
+     "polar bond",
+     "double bond",
+     "single bond",
+     "triple bond"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q049",
+    "kind": "mcq",
+    "topic": "Specific Covalent Molecules",
+    "difficulty": 1,
+    "stem": "In a water molecule, the oxygen atom forms how many single covalent bonds?",
+    "options": [
+     "3",
+     "4",
+     "1",
+     "2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q050",
+    "kind": "mcq",
+    "topic": "Specific Covalent Molecules",
+    "difficulty": 1,
+    "stem": "In an ammonia molecule (NH3), nitrogen forms how many single bonds with hydrogen?",
+    "options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q051",
+    "kind": "mcq",
+    "topic": "Specific Covalent Molecules",
+    "difficulty": 1,
+    "stem": "In a methane molecule (CH4), carbon forms how many single bonds?",
+    "options": [
+     "4",
+     "3",
+     "2",
+     "1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q052",
+    "kind": "mcq",
+    "topic": "Specific Covalent Molecules",
+    "difficulty": 1,
+    "stem": "Hydrogen chloride (HCl) is formed by sharing,",
+    "options": [
+     "one pair of electrons",
+     "two pairs",
+     "no electrons",
+     "three pairs"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q053",
+    "kind": "mcq",
+    "topic": "Specific Covalent Molecules",
+    "difficulty": 1,
+    "stem": "In carbon tetrachloride (CCl4), carbon shares electrons with how many chlorine atoms?",
+    "options": [
+     "2",
+     "5",
+     "3",
+     "4"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q054",
+    "kind": "mcq",
+    "topic": "Specific Covalent Molecules",
+    "difficulty": 1,
+    "stem": "The electronic configuration of the carbon atom is,",
+    "options": [
+     "2, 8",
+     "2, 4",
+     "2, 2",
+     "2, 6"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q055",
+    "kind": "mcq",
+    "topic": "Specific Covalent Molecules",
+    "difficulty": 1,
+    "stem": "The electronic configuration of the oxygen atom is,",
+    "options": [
+     "2, 8",
+     "2, 5",
+     "2, 6",
+     "2, 4"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q056",
+    "kind": "mcq",
+    "topic": "Specific Covalent Molecules",
+    "difficulty": 1,
+    "stem": "The electronic configuration of the nitrogen atom is,",
+    "options": [
+     "2, 3",
+     "2, 8",
+     "2, 7",
+     "2, 5"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q057",
+    "kind": "mcq",
+    "topic": "Dot-and-Cross / Lewis",
+    "difficulty": 1,
+    "stem": "In a dot-and-cross diagram, the electrons of the two atoms are shown as,",
+    "options": [
+     "dots for one atom and crosses for the other",
+     "arrows",
+     "only crosses",
+     "only dots"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q058",
+    "kind": "mcq",
+    "topic": "Dot-and-Cross / Lewis",
+    "difficulty": 1,
+    "stem": "A Lewis structure shows a bonding electron pair as a,",
+    "options": [
+     "dot",
+     "cross",
+     "short line",
+     "circle"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q059",
+    "kind": "mcq",
+    "topic": "Dot-and-Cross / Lewis",
+    "difficulty": 1,
+    "stem": "Valence electron pairs NOT involved in bonding are called,",
+    "options": [
+     "ion pairs",
+     "shared pairs",
+     "bond pairs",
+     "lone pairs"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q060",
+    "kind": "mcq",
+    "topic": "Dot-and-Cross / Lewis",
+    "difficulty": 1,
+    "stem": "Electron pairs shown by lines between atoms are called,",
+    "options": [
+     "free pairs",
+     "lone pairs",
+     "ion pairs",
+     "bond pairs"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q061",
+    "kind": "mcq",
+    "topic": "Dot-and-Cross / Lewis",
+    "difficulty": 1,
+    "stem": "In an ammonia molecule there are three bond pairs and,",
+    "options": [
+     "one lone pair",
+     "two lone pairs",
+     "three lone pairs",
+     "no lone pairs"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q062",
+    "kind": "mcq",
+    "topic": "Dot-and-Cross / Lewis",
+    "difficulty": 1,
+    "stem": "Only which electrons take part in forming covalent bonds?",
+    "options": [
+     "nuclear protons",
+     "valence-shell electrons",
+     "inner-shell electrons",
+     "all electrons"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q063",
+    "kind": "mcq",
+    "topic": "Octet & Exceptions",
+    "difficulty": 1,
+    "stem": "Most covalent molecules obey the octet rule, meaning each atom ends with,",
+    "options": [
+     "4 valence electrons",
+     "8 valence electrons",
+     "2 valence electrons",
+     "12 valence electrons"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q064",
+    "kind": "mcq",
+    "topic": "Octet & Exceptions",
+    "difficulty": 1,
+    "stem": "In aluminium chloride (AlCl3) the aluminium atom has only how many valence electrons (incomplete octet)?",
+    "options": [
+     "6",
+     "10",
+     "8",
+     "4"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q065",
+    "kind": "mcq",
+    "topic": "Octet & Exceptions",
+    "difficulty": 1,
+    "stem": "In phosphorus pentachloride (PCl5) the phosphorus atom is surrounded by how many electrons (expanded octet)?",
+    "options": [
+     "10",
+     "8",
+     "12",
+     "6"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q066",
+    "kind": "mcq",
+    "topic": "Octet & Exceptions",
+    "difficulty": 1,
+    "stem": "AlCl3 and PCl5 are examples of molecules that,",
+    "options": [
+     "contain no bonds",
+     "are ionic",
+     "always obey the octet rule",
+     "are exceptions to the octet rule"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q067",
+    "kind": "mcq",
+    "topic": "Atomic Lattices",
+    "difficulty": 1,
+    "stem": "Graphite and diamond are both forms of which element?",
+    "options": [
+     "silicon",
+     "sulphur",
+     "sodium",
+     "carbon"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q068",
+    "kind": "mcq",
+    "topic": "Atomic Lattices",
+    "difficulty": 1,
+    "stem": "Different forms of the same element, such as graphite and diamond, are called,",
+    "options": [
+     "isomers",
+     "allotropes",
+     "isotopes",
+     "ions"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q069",
+    "kind": "mcq",
+    "topic": "Atomic Lattices",
+    "difficulty": 1,
+    "stem": "In graphite, each carbon atom is bonded to how many other carbon atoms?",
+    "options": [
+     "6",
+     "4",
+     "3",
+     "2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q070",
+    "kind": "mcq",
+    "topic": "Atomic Lattices",
+    "difficulty": 1,
+    "stem": "Graphite acts as a lubricant because,",
+    "options": [
+     "its atoms are ionic",
+     "it is very hard",
+     "its layers can slide over each other",
+     "it conducts heat"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q071",
+    "kind": "mcq",
+    "topic": "Atomic Lattices",
+    "difficulty": 1,
+    "stem": "In diamond, each carbon atom is bonded to how many other carbon atoms?",
+    "options": [
+     "6",
+     "2",
+     "4",
+     "3"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q072",
+    "kind": "mcq",
+    "topic": "Atomic Lattices",
+    "difficulty": 1,
+    "stem": "Diamond is described as,",
+    "options": [
+     "a soft lubricant",
+     "the hardest natural substance",
+     "an ionic compound",
+     "a gas at room temperature"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q073",
+    "kind": "mcq",
+    "topic": "Atomic Lattices",
+    "difficulty": 1,
+    "stem": "Diamond and graphite have unusually HIGH melting points because they have,",
+    "options": [
+     "weak molecules",
+     "no bonds",
+     "an atomic (giant) lattice structure",
+     "ionic bonds"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q074",
+    "kind": "mcq",
+    "topic": "Polarity & Electronegativity",
+    "difficulty": 1,
+    "stem": "The tendency of an atom to attract the electrons of a bond towards itself is called,",
+    "options": [
+     "valency",
+     "polarity",
+     "electronegativity",
+     "ionisation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q075",
+    "kind": "mcq",
+    "topic": "Polarity & Electronegativity",
+    "difficulty": 1,
+    "stem": "A covalent bond between two atoms of EQUAL electronegativity (e.g. H2) is,",
+    "options": [
+     "metallic",
+     "ionic",
+     "non-polar",
+     "polar"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q076",
+    "kind": "mcq",
+    "topic": "Polarity & Electronegativity",
+    "difficulty": 1,
+    "stem": "A covalent bond between atoms of UNEQUAL electronegativity (e.g. HF) is,",
+    "options": [
+     "non-polar",
+     "polar covalent",
+     "metallic",
+     "ionic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q077",
+    "kind": "mcq",
+    "topic": "Polarity & Electronegativity",
+    "difficulty": 1,
+    "stem": "In hydrogen fluoride, the bonding electrons are pulled more towards the,",
+    "options": [
+     "hydrogen atom",
+     "fluorine atom",
+     "nucleus",
+     "middle equally"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q078",
+    "kind": "mcq",
+    "topic": "Polarity & Electronegativity",
+    "difficulty": 1,
+    "stem": "In a polar bond, the more electronegative atom gains a,",
+    "options": [
+     "full positive charge",
+     "no charge",
+     "full negative charge",
+     "partial negative charge"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q079",
+    "kind": "mcq",
+    "topic": "Polarity & Electronegativity",
+    "difficulty": 1,
+    "stem": "The water molecule has a shape that is,",
+    "options": [
+     "angular (bent)",
+     "circular",
+     "square",
+     "straight (linear)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q080",
+    "kind": "mcq",
+    "topic": "Polarity & Electronegativity",
+    "difficulty": 1,
+    "stem": "Water is described as a compound with,",
+    "options": [
+     "polar covalent bonds",
+     "non-polar bonds",
+     "metallic bonds",
+     "ionic bonds"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q081",
+    "kind": "mcq",
+    "topic": "Intermolecular Bonds & Water",
+    "difficulty": 1,
+    "stem": "Weak attractions between neighbouring molecules are called,",
+    "options": [
+     "nuclear forces",
+     "ionic bonds",
+     "covalent bonds",
+     "intermolecular forces (bonds)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q082",
+    "kind": "mcq",
+    "topic": "Intermolecular Bonds & Water",
+    "difficulty": 1,
+    "stem": "Compared with the covalent bonds inside a water molecule, intermolecular forces are,",
+    "options": [
+     "much stronger",
+     "about equal",
+     "the same thing",
+     "weaker"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q083",
+    "kind": "mcq",
+    "topic": "Intermolecular Bonds & Water",
+    "difficulty": 1,
+    "stem": "Water is a liquid (not a gas) at room temperature because of,",
+    "options": [
+     "its high density",
+     "its low mass",
+     "its ionic bonds",
+     "intermolecular forces between molecules"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q084",
+    "kind": "mcq",
+    "topic": "Intermolecular Bonds & Water",
+    "difficulty": 1,
+    "stem": "Which is NOT a special property of water caused by intermolecular forces?",
+    "options": [
+     "high specific heat capacity",
+     "high boiling point",
+     "higher density than its own ice",
+     "ice denser than liquid water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q085",
+    "kind": "mcq",
+    "topic": "Intermolecular Bonds & Water",
+    "difficulty": 1,
+    "stem": "Ice floats on water because,",
+    "options": [
+     "ice is denser than water",
+     "ice has no mass",
+     "water is denser than ice",
+     "they have equal density"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q086",
+    "kind": "mcq",
+    "topic": "Properties & Conductivity",
+    "difficulty": 1,
+    "stem": "In the conductivity experiment, the bulb lights when the solution is,",
+    "options": [
+     "alcohol",
+     "sugar solution",
+     "distilled water",
+     "common salt solution"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q087",
+    "kind": "mcq",
+    "topic": "Properties & Conductivity",
+    "difficulty": 1,
+    "stem": "Which solution does NOT conduct electricity?",
+    "options": [
+     "copper sulphate solution",
+     "salt water",
+     "common salt solution",
+     "sugar solution"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q088",
+    "kind": "mcq",
+    "topic": "Properties & Conductivity",
+    "difficulty": 1,
+    "stem": "Ionic compounds conduct electricity when they are,",
+    "options": [
+     "dry crystals",
+     "frozen",
+     "solid",
+     "in aqueous solution or molten"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q089",
+    "kind": "mcq",
+    "topic": "Properties & Conductivity",
+    "difficulty": 1,
+    "stem": "Do ionic compounds conduct electricity in the SOLID state?",
+    "options": [
+     "only in sunlight",
+     "no",
+     "yes, always",
+     "only when hot and solid"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q090",
+    "kind": "mcq",
+    "topic": "Properties & Conductivity",
+    "difficulty": 1,
+    "stem": "Aqueous solutions of covalent compounds such as sugar,",
+    "options": [
+     "do not conduct electricity",
+     "conduct only when hot",
+     "are always ionic",
+     "conduct electricity well"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q091",
+    "kind": "mcq",
+    "topic": "Properties & Conductivity",
+    "difficulty": 1,
+    "stem": "Compared with covalent compounds, ionic compounds generally have,",
+    "options": [
+     "lower melting and boiling points",
+     "no melting point",
+     "equal melting points",
+     "higher melting and boiling points"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q092",
+    "kind": "mcq",
+    "topic": "Properties & Conductivity",
+    "difficulty": 1,
+    "stem": "At room temperature, most ionic compounds exist as,",
+    "options": [
+     "plasma",
+     "liquids",
+     "crystalline solids",
+     "gases"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q093",
+    "kind": "mcq",
+    "topic": "Properties & Conductivity",
+    "difficulty": 1,
+    "stem": "At room temperature, most covalent compounds exist as,",
+    "options": [
+     "only metals",
+     "liquids or gases",
+     "crystals",
+     "only solids"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q094",
+    "kind": "mcq",
+    "topic": "Properties & Conductivity",
+    "difficulty": 1,
+    "stem": "From the data table, sodium chloride melts at about,",
+    "options": [
+     "-78 °C",
+     "0 °C",
+     "100 °C",
+     "801 °C"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q095",
+    "kind": "mcq",
+    "topic": "Properties & Conductivity",
+    "difficulty": 1,
+    "stem": "Which property is typical of an IONIC compound?",
+    "options": [
+     "exists as a gas",
+     "does not dissolve in water",
+     "low boiling point",
+     "conducts when molten or dissolved"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q096",
+    "kind": "mcq",
+    "topic": "Properties & Conductivity",
+    "difficulty": 1,
+    "stem": "Which property is typical of a COVALENT compound?",
+    "options": [
+     "very high melting point always",
+     "made of ions",
+     "conducts electricity in solution",
+     "generally low melting and boiling points"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q097",
+    "kind": "mcq",
+    "topic": "Properties & Conductivity",
+    "difficulty": 1,
+    "stem": "Most ionic compounds are,",
+    "options": [
+     "soluble in water",
+     "insoluble in water",
+     "gases",
+     "non-crystalline"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q098",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Sodium chloride is formed when a sodium atom and a chlorine atom exchange,",
+    "options": [
+     "a nucleus",
+     "a neutron",
+     "a proton",
+     "an electron"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q099",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "A double bond involves sharing how many pairs of electrons?",
+    "options": [
+     "four pairs",
+     "two pairs",
+     "one pair",
+     "three pairs"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q100",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "A triple bond involves sharing how many pairs of electrons?",
+    "options": [
+     "four pairs",
+     "one pair",
+     "two pairs",
+     "three pairs"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q101",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The chemical properties of an ion compared with its neutral atom are,",
+    "options": [
+     "always identical",
+     "exactly the same",
+     "different",
+     "unchanged"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.Q102",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which pair are both covalent compounds?",
+    "options": [
+     "CaCl2 and Li2O",
+     "NaCl and CaO",
+     "NaCl and KF",
+     "water and methane"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.W001",
+    "kind": "one_word",
+    "topic": "Ions & Ionic Bonding",
+    "difficulty": 1,
+    "stem": "Outermost electron-carrying shell of an atom.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.W002",
+    "kind": "one_word",
+    "topic": "Ions & Ionic Bonding",
+    "difficulty": 1,
+    "stem": "Unreactive elements with a stable full outer shell.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.W003",
+    "kind": "one_word",
+    "topic": "Ions & Ionic Bonding",
+    "difficulty": 1,
+    "stem": "An atom or group of atoms carrying a charge.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.W004",
+    "kind": "one_word",
+    "topic": "Ions & Ionic Bonding",
+    "difficulty": 1,
+    "stem": "A positively charged ion.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.W005",
+    "kind": "one_word",
+    "topic": "Ions & Ionic Bonding",
+    "difficulty": 1,
+    "stem": "A negatively charged ion.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.W006",
+    "kind": "one_word",
+    "topic": "Ions & Ionic Bonding",
+    "difficulty": 1,
+    "stem": "Ion formed when a sodium atom loses one electron.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.W007",
+    "kind": "one_word",
+    "topic": "Ions & Ionic Bonding",
+    "difficulty": 1,
+    "stem": "Ion formed when a chlorine atom gains one electron.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.W008",
+    "kind": "one_word",
+    "topic": "Ions & Ionic Bonding",
+    "difficulty": 1,
+    "stem": "Electrostatic attraction between + and − ions.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.W009",
+    "kind": "one_word",
+    "topic": "Ions & Ionic Bonding",
+    "difficulty": 1,
+    "stem": "Regular 3-D arrangement of ions in a solid.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.W010",
+    "kind": "one_word",
+    "topic": "Ions & Ionic Bonding",
+    "difficulty": 1,
+    "stem": "Number of Na+ ions around each Cl− in the NaCl lattice.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.W011",
+    "kind": "one_word",
+    "topic": "Covalent Bonding",
+    "difficulty": 1,
+    "stem": "Bond formed by sharing a pair of electrons.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.W012",
+    "kind": "one_word",
+    "topic": "Covalent Bonding",
+    "difficulty": 1,
+    "stem": "Molecule made of atoms of the same element.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.W013",
+    "kind": "one_word",
+    "topic": "Covalent Bonding",
+    "difficulty": 1,
+    "stem": "Molecule made of atoms of different elements.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.W014",
+    "kind": "one_word",
+    "topic": "Covalent Bonding",
+    "difficulty": 1,
+    "stem": "Bond type in an oxygen (O2) molecule.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.W015",
+    "kind": "one_word",
+    "topic": "Covalent Bonding",
+    "difficulty": 1,
+    "stem": "Bond type in a nitrogen (N2) molecule.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.W016",
+    "kind": "one_word",
+    "topic": "Covalent Bonding",
+    "difficulty": 1,
+    "stem": "A valence electron pair not used in bonding.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.W017",
+    "kind": "one_word",
+    "topic": "Covalent Bonding",
+    "difficulty": 1,
+    "stem": "A shared electron pair shown as a line.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.W018",
+    "kind": "one_word",
+    "topic": "Covalent Bonding",
+    "difficulty": 1,
+    "stem": "Diagram using dots and crosses to show shared electrons.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.W019",
+    "kind": "one_word",
+    "topic": "Covalent Bonding",
+    "difficulty": 1,
+    "stem": "Number of valence electrons in a completed octet.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.W020",
+    "kind": "one_word",
+    "topic": "Lattices, Polarity & Properties",
+    "difficulty": 1,
+    "stem": "Two allotropes of carbon with atomic lattices.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.W021",
+    "kind": "one_word",
+    "topic": "Lattices, Polarity & Properties",
+    "difficulty": 1,
+    "stem": "Carbon allotrope that acts as a lubricant.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.W022",
+    "kind": "one_word",
+    "topic": "Lattices, Polarity & Properties",
+    "difficulty": 1,
+    "stem": "Hardest natural substance (carbon lattice).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.W023",
+    "kind": "one_word",
+    "topic": "Lattices, Polarity & Properties",
+    "difficulty": 1,
+    "stem": "Tendency of an atom to attract bonding electrons.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.W024",
+    "kind": "one_word",
+    "topic": "Lattices, Polarity & Properties",
+    "difficulty": 1,
+    "stem": "Covalent bond with unequal sharing of electrons.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.W025",
+    "kind": "one_word",
+    "topic": "Lattices, Polarity & Properties",
+    "difficulty": 1,
+    "stem": "Shape of the water molecule.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.W026",
+    "kind": "one_word",
+    "topic": "Lattices, Polarity & Properties",
+    "difficulty": 1,
+    "stem": "Weak attractions between neighbouring molecules.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.W027",
+    "kind": "one_word",
+    "topic": "Lattices, Polarity & Properties",
+    "difficulty": 1,
+    "stem": "State(s) in which ionic compounds conduct electricity.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.W028",
+    "kind": "one_word",
+    "topic": "Lattices, Polarity & Properties",
+    "difficulty": 1,
+    "stem": "Type of compound with generally high melting/boiling points.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.S001",
+    "kind": "structured",
+    "topic": "Electrical Conductivity (Activity 3)",
+    "difficulty": 2,
+    "section_title": "Experiments & Activities",
+    "stem": "What apparatus is used to test whether a solution conducts electricity?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.S002",
+    "kind": "structured",
+    "topic": "Electrical Conductivity (Activity 3)",
+    "difficulty": 2,
+    "section_title": "Experiments & Activities",
+    "stem": "Which solutions make the bulb light, and which do not?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.S003",
+    "kind": "structured",
+    "topic": "Electrical Conductivity (Activity 3)",
+    "difficulty": 2,
+    "section_title": "Experiments & Activities",
+    "stem": "What does this experiment tell us about ionic and covalent compounds?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.S004",
+    "kind": "structured",
+    "topic": "Electrical Conductivity (Activity 3)",
+    "difficulty": 2,
+    "section_title": "Experiments & Activities",
+    "stem": "Why must the carbon rods be washed before testing the next solution?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.S005",
+    "kind": "structured",
+    "topic": "Electrical Conductivity (Activity 3)",
+    "difficulty": 2,
+    "section_title": "Experiments & Activities",
+    "stem": "In which states does common salt conduct electricity?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.S006",
+    "kind": "structured",
+    "topic": "Model & Diagram Activities",
+    "difficulty": 2,
+    "section_title": "Experiments & Activities",
+    "stem": "Describe the model you would build for Assignment 10-1.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.S007",
+    "kind": "structured",
+    "topic": "Model & Diagram Activities",
+    "difficulty": 2,
+    "section_title": "Experiments & Activities",
+    "stem": "How are covalent bonds displayed in the bead activity (Activity 01)?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.S008",
+    "kind": "structured",
+    "topic": "Interpreting the Data",
+    "difficulty": 2,
+    "section_title": "Experiments & Activities",
+    "stem": "From the melting-point table, how can you tell sodium chloride is ionic but water is covalent?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.S009",
+    "kind": "structured",
+    "topic": "Interpreting the Data",
+    "difficulty": 2,
+    "section_title": "Experiments & Activities",
+    "stem": "Explain why common salt dissolves readily in water.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C10.S010",
+    "kind": "structured",
+    "topic": "Interpreting the Data",
+    "difficulty": 2,
+    "section_title": "Experiments & Activities",
+    "stem": "Why does water have a boiling point of 100 °C even though it is covalent?",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "Atoms bond to reach the **stable octet** of a noble gas. They do this by **transferring** electrons (**ionic bonds**) or by **sharing** electrons (**covalent bonds**).",
+   "sections": [
+    {
+     "heading": "1. Why Atoms Bond",
+     "points": [
+      "The **[[valence shell]]** is the outermost shell carrying electrons.",
+      "**Noble gases** (Ne 2,8; Ar 2,8,8) have a full, stable outer shell — so they rarely react.",
+      "Other atoms **lose, gain or share** electrons to reach the stable **[[octet of 8 electrons]]**.",
+      "The forces holding the rearranged atoms/ions together are **chemical bonds**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "2. Ionic Bonds",
+     "points": [
+      "Formed by **transfer** of electrons from a metal (low electronegativity) to a non-metal (high).",
+      "A **[[cation (+)]]** forms by LOSING electrons (Na → Na+); an **[[anion (–)]]** forms by GAINING electrons (Cl → Cl-).",
+      "An **[[ionic bond]]** is the strong electrostatic attraction between + and – ions (also called an electrovalent bond).",
+      "Ions pack into a regular 3-D **ionic lattice** — six Na+ around each Cl- and vice-versa."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch10/ion_transfer.png",
+       "caption": "Ionic bond — electron transfer"
+      }
+     ]
+    },
+    {
+     "heading": "3. Covalent Bonds",
+     "points": [
+      "A **[[covalent bond]]** forms by **sharing** a pair of electrons so each atom gains a noble-gas configuration.",
+      "**Homoatomic** molecules: same element (H2, O2, N2). **Heteroatomic**: different elements (H2O, NH3, CH4).",
+      "Shared pairs: **single** (H2, Cl2), **double** (O2 — 2 pairs), **triple** (N2 — 3 pairs)."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch10/covalent_share.png",
+       "caption": "Covalent bond — sharing"
+      }
+     ]
+    },
+    {
+     "heading": "4. Lewis Diagrams & Octet",
+     "points": [
+      "**Dot-and-cross** diagrams show one atom's electrons as **dots** and the other's as **crosses**.",
+      "In a **Lewis structure** a **bond pair** = a line; a **[[lone pair]]** = dots not used in bonding.",
+      "Most atoms complete an **octet**; exceptions: **AlCl3** (Al has only 6) and **PCl5** (P has 10)."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch10/bond_types.png",
+       "caption": "Single, double & triple bonds"
+      }
+     ]
+    },
+    {
+     "heading": "5. Atomic Lattices (Carbon)",
+     "points": [
+      "**Graphite** and **diamond** are **[[allotropes]]** of carbon with giant atomic lattices (high m.p./b.p.).",
+      "**Graphite**: each C bonded to 3 others in sliding layers → acts as a **lubricant**.",
+      "**Diamond**: each C bonded to 4 others in 3-D → the **hardest** natural substance."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "6. Polarity & Intermolecular Bonds",
+     "points": [
+      "**[[Electronegativity]]** = an atom's pull on bonding electrons.",
+      "Equal pull → **non-polar** bond (H2). Unequal pull → **polar covalent** bond (HF, H2O).",
+      "Water is **angular** and polar: O is **δ–**, H is **δ+**.",
+      "**Intermolecular forces** (weaker than covalent bonds) make water a liquid and give it a high boiling point, high specific heat, and ice less dense than water."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch10/water_polar.png",
+       "caption": "Polar water molecule"
+      }
+     ]
+    },
+    {
+     "heading": "7. Ionic vs Covalent Properties",
+     "points": [
+      "**Ionic**: crystalline solids, **high** m.p./b.p., **conduct when molten or dissolved** (not solid), mostly water-soluble.",
+      "**Covalent**: usually liquids/gases, **low** m.p./b.p., solutions **do not conduct**, some water-soluble.",
+      "**Conductivity test**: salt & copper sulphate light the bulb (ionic); sugar & distilled water do not (covalent)."
+     ],
+     "equations": [],
+     "images": []
+    }
+   ]
+  },
+  "activities": [
+   {
+    "title": "Activity 03 — Electrical Conductivity of Solutions",
+    "aim": "To find out whether solutions of ionic and covalent compounds conduct electricity.",
+    "materials": [
+     "four equal beakers (A, B, C, D)",
+     "two carbon rods (electrodes)",
+     "two bulbs",
+     "two batteries (six dry cells)",
+     "connecting wires",
+     "common-salt solution",
+     "copper sulphate solution",
+     "sugar solution",
+     "distilled water"
+    ],
+    "steps": [
+     "Label four beakers A, B, C, D and add salt solution to A, copper sulphate to B, sugar solution to C and distilled water to D.",
+     "Dip two carbon rods into a solution and complete the circuit with the bulb and battery.",
+     "Note whether the bulb lights for each solution.",
+     "Wash the carbon rods well before moving to the next solution."
+    ],
+    "observation": "The bulb lights for the salt and copper sulphate solutions, but NOT for the sugar solution or distilled water.",
+    "conclusion": "Ionic compounds (salt, copper sulphate) conduct electricity in solution; covalent compounds (sugar, water) do not. Ionic compounds also conduct when molten, but not as solids.",
+    "setup_image": "images/SCI/G10/ch10/setup_conductivity.png"
+   },
+   {
+    "title": "Assignment 10-1 — Model of the Sodium Chloride Lattice",
+    "aim": "To build a model showing how Na+ and Cl− ions are packed in an ionic lattice.",
+    "materials": [
+     "coloured clay, or plastic balls of two colours",
+     "short sticks or wire to join them",
+     "(one colour = Na+, the other = Cl−)"
+    ],
+    "steps": [
+     "Choose one colour for the sodium ions (Na+) and another for the chloride ions (Cl−).",
+     "Join the balls in a regular three-dimensional arrangement so that each ion is surrounded by ions of the opposite charge.",
+     "Check that six ions of opposite charge surround every ion.",
+     "Display the completed lattice model in class."
+    ],
+    "observation": "The ions form a neat, repeating 3-D pattern (a crystal lattice).",
+    "conclusion": "In sodium chloride a huge number of oppositely charged ions pack into a regular ionic lattice — that is why it is a hard, high-melting crystalline solid.",
+    "setup_image": "images/SCI/G10/ch10/setup_lattice.png"
+   },
+   {
+    "title": "Activity 01 — Displaying Covalent Bonds",
+    "aim": "To show how electrons are shared in covalent molecules.",
+    "materials": [
+     "a styrofoam sheet",
+     "beads of different colours (for electrons)",
+     "markers",
+     "glue"
+    ],
+    "steps": [
+     "On the styrofoam, draw the molecules studied: H2, F2, O2, N2, H2O, NH3, CH4, HCl and CCl4.",
+     "Use beads of one colour for one atom's electrons and another colour for the other atom's electrons.",
+     "Glue the beads in shared pairs between the atoms to show each covalent bond (single, double or triple).",
+     "Display your creative model in class."
+    ],
+    "observation": "Each bond appears as a shared pair (or pairs) of beads between two atoms.",
+    "conclusion": "In a covalent bond atoms SHARE electron pairs — one shared pair = single bond, two pairs = double bond (O2), three pairs = triple bond (N2).",
+    "setup_image": null
+   }
+  ],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G10.C10.Q001": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q002": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q003": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q004": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q005": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q006": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q007": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q008": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q009": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q010": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q011": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q012": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q013": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q014": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q015": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q016": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q017": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q018": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q019": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q020": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q021": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q022": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q023": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q024": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q025": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q026": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q027": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q028": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q029": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q030": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q031": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q032": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q033": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q034": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q035": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q036": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q037": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q038": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q039": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q040": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q041": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q042": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q043": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q044": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q045": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q046": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q047": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q048": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q049": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q050": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q051": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q052": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q053": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q054": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q055": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q056": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q057": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q058": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q059": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q060": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q061": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q062": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q063": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q064": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q065": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q066": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q067": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q068": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q069": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q070": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q071": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q072": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q073": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q074": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q075": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q076": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q077": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q078": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q079": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q080": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q081": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q082": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q083": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q084": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q085": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q086": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q087": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q088": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q089": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q090": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q091": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q092": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q093": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q094": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q095": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q096": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q097": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q098": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q099": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q100": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q101": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.Q102": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C10.W001": {
+   "correct_text": "Valence shell"
+  },
+  "SL_OL.SCI.G10.C10.W002": {
+   "correct_text": "Noble gases"
+  },
+  "SL_OL.SCI.G10.C10.W003": {
+   "correct_text": "Ion"
+  },
+  "SL_OL.SCI.G10.C10.W004": {
+   "correct_text": "Cation"
+  },
+  "SL_OL.SCI.G10.C10.W005": {
+   "correct_text": "Anion"
+  },
+  "SL_OL.SCI.G10.C10.W006": {
+   "correct_text": "Na+ (sodium ion)"
+  },
+  "SL_OL.SCI.G10.C10.W007": {
+   "correct_text": "Cl− (chloride ion)"
+  },
+  "SL_OL.SCI.G10.C10.W008": {
+   "correct_text": "Ionic (electrovalent) bond"
+  },
+  "SL_OL.SCI.G10.C10.W009": {
+   "correct_text": "Ionic (crystal) lattice"
+  },
+  "SL_OL.SCI.G10.C10.W010": {
+   "correct_text": "Six"
+  },
+  "SL_OL.SCI.G10.C10.W011": {
+   "correct_text": "Covalent bond"
+  },
+  "SL_OL.SCI.G10.C10.W012": {
+   "correct_text": "Homoatomic molecule"
+  },
+  "SL_OL.SCI.G10.C10.W013": {
+   "correct_text": "Heteroatomic molecule"
+  },
+  "SL_OL.SCI.G10.C10.W014": {
+   "correct_text": "Double bond"
+  },
+  "SL_OL.SCI.G10.C10.W015": {
+   "correct_text": "Triple bond"
+  },
+  "SL_OL.SCI.G10.C10.W016": {
+   "correct_text": "Lone pair"
+  },
+  "SL_OL.SCI.G10.C10.W017": {
+   "correct_text": "Bond pair"
+  },
+  "SL_OL.SCI.G10.C10.W018": {
+   "correct_text": "Dot-and-cross (Lewis) diagram"
+  },
+  "SL_OL.SCI.G10.C10.W019": {
+   "correct_text": "Eight"
+  },
+  "SL_OL.SCI.G10.C10.W020": {
+   "correct_text": "Graphite and diamond"
+  },
+  "SL_OL.SCI.G10.C10.W021": {
+   "correct_text": "Graphite"
+  },
+  "SL_OL.SCI.G10.C10.W022": {
+   "correct_text": "Diamond"
+  },
+  "SL_OL.SCI.G10.C10.W023": {
+   "correct_text": "Electronegativity"
+  },
+  "SL_OL.SCI.G10.C10.W024": {
+   "correct_text": "Polar covalent bond"
+  },
+  "SL_OL.SCI.G10.C10.W025": {
+   "correct_text": "Angular (bent)"
+  },
+  "SL_OL.SCI.G10.C10.W026": {
+   "correct_text": "Intermolecular forces (bonds)"
+  },
+  "SL_OL.SCI.G10.C10.W027": {
+   "correct_text": "Molten (fused) and aqueous solution"
+  },
+  "SL_OL.SCI.G10.C10.W028": {
+   "correct_text": "Ionic compound"
+  },
+  "SL_OL.SCI.G10.C10.S001": {
+   "correct_text": "Two carbon rods (electrodes), a bulb, a battery and connecting wires dipped in the solution in a beaker."
+  },
+  "SL_OL.SCI.G10.C10.S002": {
+   "correct_text": "Salt solution and copper sulphate solution light the bulb; sugar solution and distilled water do not."
+  },
+  "SL_OL.SCI.G10.C10.S003": {
+   "correct_text": "Ionic compounds (salt, copper sulphate) conduct in solution; covalent compounds (sugar, water) do not."
+  },
+  "SL_OL.SCI.G10.C10.S004": {
+   "correct_text": "To avoid carrying over the previous solution, which would give a wrong result."
+  },
+  "SL_OL.SCI.G10.C10.S005": {
+   "correct_text": "In aqueous solution and in the molten (fused) state — but NOT as a solid."
+  },
+  "SL_OL.SCI.G10.C10.S006": {
+   "correct_text": "A sodium chloride ionic lattice using coloured clay or plastic balls to represent the Na+ and Cl− ions in a 3-D array."
+  },
+  "SL_OL.SCI.G10.C10.S007": {
+   "correct_text": "Molecules (H2, F2, O2, N2, H2O, NH3, CH4, HCl, CCl4) are drawn on styrofoam and beads represent the shared electrons."
+  },
+  "SL_OL.SCI.G10.C10.S008": {
+   "correct_text": "NaCl has very high melting/boiling points (801/1413 °C — ionic); water is low (0/100 °C — covalent)."
+  },
+  "SL_OL.SCI.G10.C10.S009": {
+   "correct_text": "Water is polar; its partial charges attract and separate the Na+ and Cl− ions, so the salt dissolves."
+  },
+  "SL_OL.SCI.G10.C10.S010": {
+   "correct_text": "Intermolecular (hydrogen) bonds between water molecules must be broken, which needs extra energy."
+  }
+ }
+}

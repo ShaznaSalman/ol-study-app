@@ -1,0 +1,2318 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G10.C11",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G10",
+  "part": "I",
+  "number": 11,
+  "title": "Turning Effect of a Force",
+  "strands": "Physics",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 11.1–11.2: the moment of a force, the factors it depends on, clockwise/anticlockwise moments, equilibrium (principle of moments) and the couple of forces.",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G10.C11.Q001",
+    "kind": "mcq",
+    "topic": "Moment — Basics",
+    "difficulty": 1,
+    "stem": "The turning effect of a force about an axis is called the,",
+    "options": [
+     "friction",
+     "momentum",
+     "moment of the force",
+     "velocity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q002",
+    "kind": "mcq",
+    "topic": "Moment — Basics",
+    "difficulty": 1,
+    "stem": "The moment of a force is the product of the force and the,",
+    "options": [
+     "speed",
+     "time",
+     "perpendicular distance from the axis to the line of action",
+     "mass of the object"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q003",
+    "kind": "mcq",
+    "topic": "Moment — Basics",
+    "difficulty": 1,
+    "stem": "The SI unit of the moment of a force is,",
+    "options": [
+     "N m",
+     "kg",
+     "N",
+     "m/s"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q004",
+    "kind": "mcq",
+    "topic": "Moment — Basics",
+    "difficulty": 1,
+    "stem": "To make an object rotate about a fixed axis, we need a,",
+    "options": [
+     "high speed",
+     "large mass",
+     "moment (turning effect)",
+     "straight-line force only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q005",
+    "kind": "mcq",
+    "topic": "Moment — Basics",
+    "difficulty": 1,
+    "stem": "The line through the hinges of a door, about which it turns, is the,",
+    "options": [
+     "couple",
+     "line of action",
+     "moment arm",
+     "axis of rotation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q006",
+    "kind": "mcq",
+    "topic": "Moment — Basics",
+    "difficulty": 1,
+    "stem": "A moment can act in which two senses?",
+    "options": [
+     "left or right only",
+     "up or down",
+     "clockwise or anticlockwise",
+     "north or south"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q007",
+    "kind": "mcq",
+    "topic": "Moment — Basics",
+    "difficulty": 1,
+    "stem": "The formula for the moment of a force is,",
+    "options": [
+     "moment = force + distance",
+     "moment = force × perpendicular distance",
+     "moment = mass × acceleration",
+     "moment = force ÷ distance"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q008",
+    "kind": "mcq",
+    "topic": "Moment — Basics",
+    "difficulty": 1,
+    "stem": "The distance used in the moment is measured,",
+    "options": [
+     "perpendicular to the line of action, from the axis",
+     "to the nearest wall",
+     "along the force",
+     "from the ground"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q009",
+    "kind": "mcq",
+    "topic": "The Door Activity",
+    "difficulty": 1,
+    "stem": "In the door experiment, where is it EASIEST to push the door open?",
+    "options": [
+     "far from the hinge (near the handle)",
+     "at the hinge itself",
+     "in the middle only",
+     "close to the hinge"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q010",
+    "kind": "mcq",
+    "topic": "The Door Activity",
+    "difficulty": 1,
+    "stem": "The force needed to open a door is largest when you push,",
+    "options": [
+     "far from the hinge",
+     "at the handle",
+     "at the top",
+     "close to the hinge"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q011",
+    "kind": "mcq",
+    "topic": "The Door Activity",
+    "difficulty": 1,
+    "stem": "Door handles are placed far from the hinges so that,",
+    "options": [
+     "the door is heavier",
+     "a small force gives a large moment",
+     "the moment is reduced",
+     "the door looks better"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q012",
+    "kind": "mcq",
+    "topic": "The Door Activity",
+    "difficulty": 1,
+    "stem": "As the perpendicular distance to the force increases, the force needed to turn the door,",
+    "options": [
+     "decreases",
+     "increases",
+     "becomes zero",
+     "stays the same"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q013",
+    "kind": "mcq",
+    "topic": "The Door Activity",
+    "difficulty": 1,
+    "stem": "In Activity 1 the quantity 'force × perpendicular distance' was found to be,",
+    "options": [
+     "always zero",
+     "equal to the weight",
+     "different at every point",
+     "roughly the same for each point"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q014",
+    "kind": "mcq",
+    "topic": "Factors Affecting the Moment",
+    "difficulty": 1,
+    "stem": "In Activity 2, when the distance is kept constant and the force increased, the moment,",
+    "options": [
+     "decreases",
+     "becomes zero",
+     "stays constant",
+     "increases"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q015",
+    "kind": "mcq",
+    "topic": "Factors Affecting the Moment",
+    "difficulty": 1,
+    "stem": "In Activity 3, when the force is kept constant, a larger moment needs a larger,",
+    "options": [
+     "perpendicular distance",
+     "speed",
+     "time",
+     "mass"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q016",
+    "kind": "mcq",
+    "topic": "Factors Affecting the Moment",
+    "difficulty": 1,
+    "stem": "The moment of a force depends on,",
+    "options": [
+     "only the distance",
+     "both the force and the perpendicular distance",
+     "neither",
+     "only the force"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q017",
+    "kind": "mcq",
+    "topic": "Factors Affecting the Moment",
+    "difficulty": 1,
+    "stem": "If the force is doubled and the distance kept the same, the moment is,",
+    "options": [
+     "four times",
+     "doubled",
+     "halved",
+     "unchanged"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q018",
+    "kind": "mcq",
+    "topic": "Factors Affecting the Moment",
+    "difficulty": 1,
+    "stem": "If the perpendicular distance is doubled and the force kept the same, the moment is,",
+    "options": [
+     "doubled",
+     "zero",
+     "unchanged",
+     "halved"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q019",
+    "kind": "mcq",
+    "topic": "Calculating Moments",
+    "difficulty": 1,
+    "stem": "A force of 10 N acts 0.5 m from the axis. The moment is,",
+    "options": [
+     "5 N m",
+     "10.5 N m",
+     "20 N m",
+     "0.5 N m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q020",
+    "kind": "mcq",
+    "topic": "Calculating Moments",
+    "difficulty": 1,
+    "stem": "A force of 4 N acts at a perpendicular distance of 0.5 m. The moment is,",
+    "options": [
+     "8 N m",
+     "2 N m",
+     "4.5 N m",
+     "0.5 N m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q021",
+    "kind": "mcq",
+    "topic": "Calculating Moments",
+    "difficulty": 1,
+    "stem": "A force of 20 N acts 0.3 m from the pivot. The moment is,",
+    "options": [
+     "60 N m",
+     "20.3 N m",
+     "6 N m",
+     "0.3 N m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q022",
+    "kind": "mcq",
+    "topic": "Calculating Moments",
+    "difficulty": 1,
+    "stem": "A spanner 0.25 m long has a 40 N force applied at its end. The moment is,",
+    "options": [
+     "160 N m",
+     "10 N m",
+     "40.25 N m",
+     "16 N m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q023",
+    "kind": "mcq",
+    "topic": "Calculating Moments",
+    "difficulty": 1,
+    "stem": "A moment of 12 N m is produced by a force at 0.4 m. The force is,",
+    "options": [
+     "30 N",
+     "4.8 N",
+     "12.4 N",
+     "48 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q024",
+    "kind": "mcq",
+    "topic": "Calculating Moments",
+    "difficulty": 1,
+    "stem": "A moment of 6 N m is produced by a 15 N force. The perpendicular distance is,",
+    "options": [
+     "90 m",
+     "0.4 m",
+     "2.5 m",
+     "0.09 m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q025",
+    "kind": "mcq",
+    "topic": "Calculating Moments",
+    "difficulty": 1,
+    "stem": "A force of 8 N acts 0.75 m from the axis. The moment is,",
+    "options": [
+     "10.67 N m",
+     "6 N m",
+     "8.75 N m",
+     "0.75 N m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q026",
+    "kind": "mcq",
+    "topic": "Calculating Moments",
+    "difficulty": 1,
+    "stem": "A force of 50 N acts 2 m from the pivot. The moment is,",
+    "options": [
+     "48 N m",
+     "52 N m",
+     "25 N m",
+     "100 N m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q027",
+    "kind": "mcq",
+    "topic": "Calculating Moments",
+    "difficulty": 1,
+    "stem": "A force of 6 N acts 1.5 m from the axis. The moment is,",
+    "options": [
+     "1.5 N m",
+     "9 N m",
+     "7.5 N m",
+     "4 N m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q028",
+    "kind": "mcq",
+    "topic": "Clockwise & Anticlockwise",
+    "difficulty": 1,
+    "stem": "If the clockwise moment is taken as positive, the anticlockwise moment is,",
+    "options": [
+     "undefined",
+     "zero",
+     "also positive",
+     "negative"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q029",
+    "kind": "mcq",
+    "topic": "Clockwise & Anticlockwise",
+    "difficulty": 1,
+    "stem": "For two forces on a clamped stick, the resultant moment is,",
+    "options": [
+     "F1 + F2",
+     "F1×d1 − F2×d2",
+     "d1 − d2",
+     "F1×d1 + F2×d2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q030",
+    "kind": "mcq",
+    "topic": "Clockwise & Anticlockwise",
+    "difficulty": 1,
+    "stem": "A clockwise moment of 8 N m and an anticlockwise moment of 3 N m give a resultant of,",
+    "options": [
+     "24 N m",
+     "11 N m anticlockwise",
+     "5 N m clockwise",
+     "5 N m anticlockwise"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q031",
+    "kind": "mcq",
+    "topic": "Clockwise & Anticlockwise",
+    "difficulty": 1,
+    "stem": "A clockwise moment of 6 N m and an anticlockwise moment of 6 N m give a resultant of,",
+    "options": [
+     "12 N m",
+     "6 N m",
+     "36 N m",
+     "0 N m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q032",
+    "kind": "mcq",
+    "topic": "Clockwise & Anticlockwise",
+    "difficulty": 1,
+    "stem": "A clockwise moment of 4 N m and anticlockwise moment of 10 N m give a resultant of,",
+    "options": [
+     "14 N m",
+     "6 N m clockwise",
+     "40 N m",
+     "6 N m anticlockwise"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q033",
+    "kind": "mcq",
+    "topic": "Equilibrium — Principle of Moments",
+    "difficulty": 1,
+    "stem": "An object does not rotate when the clockwise moment is,",
+    "options": [
+     "less than the anticlockwise moment",
+     "greater than the anticlockwise moment",
+     "equal to the anticlockwise moment",
+     "zero only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q034",
+    "kind": "mcq",
+    "topic": "Equilibrium — Principle of Moments",
+    "difficulty": 1,
+    "stem": "When the opposite moments are equal, the object is in,",
+    "options": [
+     "rotation",
+     "equilibrium",
+     "free fall",
+     "motion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q035",
+    "kind": "mcq",
+    "topic": "Equilibrium — Principle of Moments",
+    "difficulty": 1,
+    "stem": "The condition for balance (principle of moments) is,",
+    "options": [
+     "F1 × d1 = F2 × d2",
+     "F1 = F2",
+     "d1 = d2",
+     "F1 + d1 = F2 + d2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q036",
+    "kind": "mcq",
+    "topic": "Equilibrium — Principle of Moments",
+    "difficulty": 1,
+    "stem": "A uniform rod balanced at its centre has 4 N at 0.5 m on one side. The clockwise moment is,",
+    "options": [
+     "2 N m",
+     "0.5 N m",
+     "8 N m",
+     "4.5 N m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q037",
+    "kind": "mcq",
+    "topic": "Equilibrium — Principle of Moments",
+    "difficulty": 1,
+    "stem": "To balance a 4 N weight at 0.5 m, a weight at 0.4 m on the other side must be,",
+    "options": [
+     "5 N",
+     "8 N",
+     "3.2 N",
+     "2 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q038",
+    "kind": "mcq",
+    "topic": "Equilibrium — Principle of Moments",
+    "difficulty": 1,
+    "stem": "A see-saw balances when a child of larger weight sits,",
+    "options": [
+     "closer to the pivot",
+     "farther from the pivot",
+     "off the see-saw",
+     "at the pivot"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q039",
+    "kind": "mcq",
+    "topic": "Equilibrium — Principle of Moments",
+    "difficulty": 1,
+    "stem": "A 2 N weight is 0.4 m from the pivot. A 4 N weight balances it at a distance of,",
+    "options": [
+     "0.8 m",
+     "0.4 m",
+     "0.2 m",
+     "1.6 m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q040",
+    "kind": "mcq",
+    "topic": "Equilibrium — Principle of Moments",
+    "difficulty": 1,
+    "stem": "A 10 N weight at 0.6 m is balanced by a force at 0.3 m equal to,",
+    "options": [
+     "30 N",
+     "5 N",
+     "10 N",
+     "20 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q041",
+    "kind": "mcq",
+    "topic": "Equilibrium — Principle of Moments",
+    "difficulty": 1,
+    "stem": "A 6 N weight at 0.5 m is balanced by a 10 N weight at a distance of,",
+    "options": [
+     "0.3 m",
+     "0.8 m",
+     "3 m",
+     "0.5 m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q042",
+    "kind": "mcq",
+    "topic": "Equilibrium — Principle of Moments",
+    "difficulty": 1,
+    "stem": "On a balanced metre rule, 5 N hangs at 20 cm from the pivot. A 2 N weight balances it at,",
+    "options": [
+     "10 cm",
+     "40 cm",
+     "50 cm",
+     "8 cm"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q043",
+    "kind": "mcq",
+    "topic": "Everyday Uses of Moments",
+    "difficulty": 1,
+    "stem": "A long spanner loosens a tight nut more easily because it gives a,",
+    "options": [
+     "smaller moment",
+     "smaller force",
+     "larger moment for the same force",
+     "larger weight"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q044",
+    "kind": "mcq",
+    "topic": "Everyday Uses of Moments",
+    "difficulty": 1,
+    "stem": "Pressing the pedal of a bicycle produces a,",
+    "options": [
+     "couple only",
+     "zero moment",
+     "moment that turns the crank",
+     "linear motion only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q045",
+    "kind": "mcq",
+    "topic": "Everyday Uses of Moments",
+    "difficulty": 1,
+    "stem": "A wheelbarrow makes lifting easier by using the,",
+    "options": [
+     "principle of moments about the wheel axle",
+     "law of friction",
+     "couple of forces",
+     "law of inertia"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q046",
+    "kind": "mcq",
+    "topic": "Everyday Uses of Moments",
+    "difficulty": 1,
+    "stem": "Which of these works by the turning effect (moment) of a force?",
+    "options": [
+     "pressing a bicycle pedal",
+     "using a spanner",
+     "opening a door",
+     "all of these"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q047",
+    "kind": "mcq",
+    "topic": "Couple of Forces",
+    "difficulty": 1,
+    "stem": "A couple of forces is a pair of forces that are,",
+    "options": [
+     "equal, parallel and in opposite directions",
+     "equal and in the same direction",
+     "unequal and opposite",
+     "at right angles"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q048",
+    "kind": "mcq",
+    "topic": "Couple of Forces",
+    "difficulty": 1,
+    "stem": "The resultant (net) force of a couple is,",
+    "options": [
+     "equal to one force",
+     "double one force",
+     "half one force",
+     "zero"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q049",
+    "kind": "mcq",
+    "topic": "Couple of Forces",
+    "difficulty": 1,
+    "stem": "Because the resultant force of a couple is zero, a couple causes,",
+    "options": [
+     "no effect at all",
+     "linear motion only",
+     "rotation without linear displacement",
+     "acceleration in a line"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q050",
+    "kind": "mcq",
+    "topic": "Couple of Forces",
+    "difficulty": 1,
+    "stem": "The two forces of a couple must lie,",
+    "options": [
+     "perpendicular to each other",
+     "along the same line",
+     "on the same plane (coplanar), along different lines",
+     "at the same point"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q051",
+    "kind": "mcq",
+    "topic": "Couple of Forces",
+    "difficulty": 1,
+    "stem": "The moment of a couple = one force ×,",
+    "options": [
+     "the sum of the forces",
+     "the perpendicular distance between the two lines of action",
+     "the mass",
+     "the distance from the axis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q052",
+    "kind": "mcq",
+    "topic": "Couple of Forces",
+    "difficulty": 1,
+    "stem": "The unit of the moment of a couple is,",
+    "options": [
+     "N m",
+     "m",
+     "kg",
+     "N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q053",
+    "kind": "mcq",
+    "topic": "Couple of Forces",
+    "difficulty": 1,
+    "stem": "If one force alone needs F to turn a pivoted rod, a couple at the two ends each needs about,",
+    "options": [
+     "F/2",
+     "2F",
+     "F",
+     "zero"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q054",
+    "kind": "mcq",
+    "topic": "Couple of Forces",
+    "difficulty": 1,
+    "stem": "A couple can rotate an object that is,",
+    "options": [
+     "even free (not pivoted)",
+     "at rest forever",
+     "only pivoted",
+     "very heavy only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q055",
+    "kind": "mcq",
+    "topic": "Couple of Forces",
+    "difficulty": 1,
+    "stem": "The object under a couple rotates about,",
+    "options": [
+     "a point between the two forces",
+     "the heavier force",
+     "one end",
+     "the ground"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q056",
+    "kind": "mcq",
+    "topic": "Couple — Applications & Calculations",
+    "difficulty": 1,
+    "stem": "Turning a tap on or off uses a,",
+    "options": [
+     "frictional force",
+     "moment about the ground",
+     "couple of forces",
+     "single force"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q057",
+    "kind": "mcq",
+    "topic": "Couple — Applications & Calculations",
+    "difficulty": 1,
+    "stem": "Using a screwdriver to unscrew a screw applies a,",
+    "options": [
+     "couple on the handle",
+     "linear push",
+     "single force only",
+     "weight"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q058",
+    "kind": "mcq",
+    "topic": "Couple — Applications & Calculations",
+    "difficulty": 1,
+    "stem": "A steering wheel is turned most easily by using,",
+    "options": [
+     "its weight",
+     "a couple with both hands",
+     "one hand (single force)",
+     "a push forward"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q059",
+    "kind": "mcq",
+    "topic": "Couple — Applications & Calculations",
+    "difficulty": 1,
+    "stem": "Two forces of 10 N each act in opposite directions, 0.7 m apart. The moment of the couple is,",
+    "options": [
+     "7 N m",
+     "0.7 N m",
+     "20 N m",
+     "70 N m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q060",
+    "kind": "mcq",
+    "topic": "Couple — Applications & Calculations",
+    "difficulty": 1,
+    "stem": "Two forces of 10 N each, 0.3 m apart, form a couple of moment,",
+    "options": [
+     "3 N m",
+     "0.3 N m",
+     "10.3 N m",
+     "30 N m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q061",
+    "kind": "mcq",
+    "topic": "Couple — Applications & Calculations",
+    "difficulty": 1,
+    "stem": "A couple of two 6 N forces 0.5 m apart has a moment of,",
+    "options": [
+     "12 N m",
+     "3 N m",
+     "6.5 N m",
+     "0.5 N m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q062",
+    "kind": "mcq",
+    "topic": "Couple — Applications & Calculations",
+    "difficulty": 1,
+    "stem": "A couple of moment 8 N m is formed by two forces 0.4 m apart. Each force is,",
+    "options": [
+     "2 N",
+     "8.4 N",
+     "3.2 N",
+     "20 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q063",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Why is it difficult to push a door open right next to its hinge?",
+    "options": [
+     "the perpendicular distance (and moment) is very small",
+     "there is more friction",
+     "the force is larger",
+     "the door is heavier there"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q064",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "A moment and a couple are both measured in,",
+    "options": [
+     "metres",
+     "kilograms",
+     "newton metres (N m)",
+     "newtons"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q065",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which gives the SAME moment as 20 N at 0.3 m?",
+    "options": [
+     "20 N at 0.1 m",
+     "10 N at 0.6 m",
+     "5 N at 0.3 m",
+     "30 N at 0.3 m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q066",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "A balanced rod has equal and opposite moments; its resultant moment is,",
+    "options": [
+     "maximum",
+     "double",
+     "negative",
+     "zero"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q067",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "A force applied THROUGH the axis of rotation produces a moment of,",
+    "options": [
+     "zero (no perpendicular distance)",
+     "medium",
+     "maximum",
+     "negative"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q068",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Doubling both the force and the distance changes the moment to,",
+    "options": [
+     "four times",
+     "twice",
+     "the same",
+     "half"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q069",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "A force of 12 N at 0.25 m and a force of 6 N at 0.5 m produce moments that are,",
+    "options": [
+     "both zero",
+     "impossible to compare",
+     "different",
+     "equal (3 N m each)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q070",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which change does NOT affect the moment of a force?",
+    "options": [
+     "increasing the perpendicular distance",
+     "increasing the force",
+     "decreasing the distance",
+     "changing the colour of the object"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q071",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The tendency of a couple is purely to,",
+    "options": [
+     "move the body in a line",
+     "heat the body",
+     "rotate the body",
+     "stop the body"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q072",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "For a rod balanced at its centre, its own weight produces,",
+    "options": [
+     "an upward moment",
+     "a large anticlockwise moment",
+     "a large clockwise moment",
+     "no net moment about the centre"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q073",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "A 4 N weight at 0.4 m and 2 N weight at 0.4 m on opposite sides give a resultant moment of,",
+    "options": [
+     "0.8 N m",
+     "0 N m",
+     "2.4 N m",
+     "6 N m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q074",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Scissors and pliers work using the principle of,",
+    "options": [
+     "floating",
+     "couples only",
+     "inertia",
+     "moments (turning about a pivot)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q075",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "A see-saw is an everyday example of the,",
+    "options": [
+     "principle of moments",
+     "law of inertia",
+     "couple of forces",
+     "law of friction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q076",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "To get the greatest turning effect from a given force, apply it,",
+    "options": [
+     "parallel to the arm",
+     "as far from the axis as possible (perpendicular)",
+     "as close to the axis as possible",
+     "through the axis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q077",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The force × perpendicular distance product being constant for a balanced rod illustrates,",
+    "options": [
+     "Hooke's law",
+     "the law of friction",
+     "Newton's first law",
+     "the principle of moments"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q078",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "If a 9 N force just turns a tightened stick at fixed distance where 2 N turned it when loose, this shows the moment depends on,",
+    "options": [
+     "distance only",
+     "the force (tightness changes the needed moment)",
+     "colour",
+     "temperature"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q079",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "A couple does NOT produce,",
+    "options": [
+     "a turning moment",
+     "a net (resultant) force",
+     "rotation",
+     "an N m moment"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q080",
+    "kind": "mcq",
+    "topic": "More Moment Calculations",
+    "difficulty": 1,
+    "stem": "A force of 15 N acts 0.2 m from the axis. The moment is,",
+    "options": [
+     "75 N m",
+     "3 N m",
+     "15.2 N m",
+     "0.2 N m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q081",
+    "kind": "mcq",
+    "topic": "More Moment Calculations",
+    "difficulty": 1,
+    "stem": "A force of 30 N acts 0.5 m from the pivot. The moment is,",
+    "options": [
+     "30.5 N m",
+     "15 N m",
+     "0.5 N m",
+     "60 N m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q082",
+    "kind": "mcq",
+    "topic": "More Moment Calculations",
+    "difficulty": 1,
+    "stem": "A force of 12 N acts 0.5 m from the axis. The moment is,",
+    "options": [
+     "6 N m",
+     "24 N m",
+     "12.5 N m",
+     "0.5 N m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q083",
+    "kind": "mcq",
+    "topic": "More Moment Calculations",
+    "difficulty": 1,
+    "stem": "A moment of 20 N m is produced by a force at 0.5 m. The force is,",
+    "options": [
+     "10 N m",
+     "40 N",
+     "20.5 N",
+     "4 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q084",
+    "kind": "mcq",
+    "topic": "More Moment Calculations",
+    "difficulty": 1,
+    "stem": "A moment of 4.5 N m is produced by a 9 N force. The distance is,",
+    "options": [
+     "2 m",
+     "13.5 m",
+     "40.5 m",
+     "0.5 m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q085",
+    "kind": "mcq",
+    "topic": "More Moment Calculations",
+    "difficulty": 1,
+    "stem": "A 100 N force acts 0.6 m from the axle. The moment is,",
+    "options": [
+     "100.6 N m",
+     "60 N m",
+     "0.6 N m",
+     "166 N m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q086",
+    "kind": "mcq",
+    "topic": "More Moment Calculations",
+    "difficulty": 1,
+    "stem": "A spanner 0.3 m long with a 50 N force gives a moment of,",
+    "options": [
+     "1.5 N m",
+     "15 N m",
+     "50.3 N m",
+     "150 N m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q087",
+    "kind": "mcq",
+    "topic": "More Balancing Problems",
+    "difficulty": 1,
+    "stem": "On a balanced rod, 8 N hangs 0.3 m from the pivot. A 6 N weight balances it at,",
+    "options": [
+     "2.4 m",
+     "0.2 m",
+     "0.4 m",
+     "0.3 m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q088",
+    "kind": "mcq",
+    "topic": "More Balancing Problems",
+    "difficulty": 1,
+    "stem": "A 5 N weight at 0.6 m is balanced by a 15 N weight at,",
+    "options": [
+     "1.8 m",
+     "0.6 m",
+     "3 m",
+     "0.2 m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q089",
+    "kind": "mcq",
+    "topic": "More Balancing Problems",
+    "difficulty": 1,
+    "stem": "A 12 N weight at 0.25 m is balanced by a force at 0.5 m of,",
+    "options": [
+     "24 N",
+     "12 N",
+     "3 N",
+     "6 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q090",
+    "kind": "mcq",
+    "topic": "More Balancing Problems",
+    "difficulty": 1,
+    "stem": "On a see-saw, a 300 N child sits 1 m from the pivot. A 200 N child balances at,",
+    "options": [
+     "1 m",
+     "1.5 m",
+     "2 m",
+     "0.67 m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q091",
+    "kind": "mcq",
+    "topic": "More Balancing Problems",
+    "difficulty": 1,
+    "stem": "A metre rule balanced at the centre has 4 N at 25 cm from the pivot. A 2 N weight balances it at,",
+    "options": [
+     "25 cm",
+     "100 cm",
+     "12.5 cm",
+     "50 cm"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q092",
+    "kind": "mcq",
+    "topic": "More Couples",
+    "difficulty": 1,
+    "stem": "Two forces of 20 N each act in opposite directions 0.5 m apart. The couple's moment is,",
+    "options": [
+     "20.5 N m",
+     "0.5 N m",
+     "40 N m",
+     "10 N m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q093",
+    "kind": "mcq",
+    "topic": "More Couples",
+    "difficulty": 1,
+    "stem": "A couple of two 8 N forces 0.25 m apart has a moment of,",
+    "options": [
+     "8.25 N m",
+     "16 N m",
+     "2 N m",
+     "0.25 N m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q094",
+    "kind": "mcq",
+    "topic": "More Couples",
+    "difficulty": 1,
+    "stem": "A couple of moment 6 N m is formed by forces 0.3 m apart. Each force is,",
+    "options": [
+     "1.8 N",
+     "6.3 N",
+     "2 N",
+     "20 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q095",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "Compared with pushing near the hinge, pushing at the handle needs,",
+    "options": [
+     "the same force",
+     "less force",
+     "more force",
+     "no force"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q096",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "When the line of action of a force passes through the axis, the perpendicular distance is,",
+    "options": [
+     "infinite",
+     "maximum",
+     "zero",
+     "negative"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q097",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "A bottle-opener and a crowbar both use the,",
+    "options": [
+     "law of friction",
+     "couple of forces",
+     "turning effect (moment) about a pivot",
+     "law of inertia"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q098",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "To keep a loaded beam in equilibrium, the total clockwise moment must equal the total,",
+    "options": [
+     "weight",
+     "anticlockwise moment",
+     "force",
+     "distance"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q099",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "A couple is sometimes called a 'turning pair' because it produces only,",
+    "options": [
+     "friction",
+     "weight",
+     "straight-line motion",
+     "turning (rotation)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.Q100",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "Which quantity has the unit newton metre (N m)?",
+    "options": [
+     "mass",
+     "speed",
+     "the moment of a force",
+     "force"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.W001",
+    "kind": "one_word",
+    "topic": "Moments",
+    "difficulty": 1,
+    "stem": "Turning effect of a force about an axis.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.W002",
+    "kind": "one_word",
+    "topic": "Moments",
+    "difficulty": 1,
+    "stem": "Formula for the moment of a force.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.W003",
+    "kind": "one_word",
+    "topic": "Moments",
+    "difficulty": 1,
+    "stem": "SI unit of a moment.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.W004",
+    "kind": "one_word",
+    "topic": "Moments",
+    "difficulty": 1,
+    "stem": "Line about which a door turns.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.W005",
+    "kind": "one_word",
+    "topic": "Moments",
+    "difficulty": 1,
+    "stem": "Two possible senses of a moment.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.W006",
+    "kind": "one_word",
+    "topic": "Moments",
+    "difficulty": 1,
+    "stem": "Instrument used to measure the force in the activities.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.W007",
+    "kind": "one_word",
+    "topic": "Equilibrium",
+    "difficulty": 1,
+    "stem": "State when clockwise moment = anticlockwise moment.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.W008",
+    "kind": "one_word",
+    "topic": "Equilibrium",
+    "difficulty": 1,
+    "stem": "Rule: clockwise moment = anticlockwise moment for balance.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.W009",
+    "kind": "one_word",
+    "topic": "Equilibrium",
+    "difficulty": 1,
+    "stem": "Resultant moment of two equal opposite moments.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.W010",
+    "kind": "one_word",
+    "topic": "Equilibrium",
+    "difficulty": 1,
+    "stem": "Everyday balancing device that uses moments.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.W011",
+    "kind": "one_word",
+    "topic": "Couples",
+    "difficulty": 1,
+    "stem": "Two equal, opposite, parallel coplanar forces on different lines.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.W012",
+    "kind": "one_word",
+    "topic": "Couples",
+    "difficulty": 1,
+    "stem": "Resultant force of a couple.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.W013",
+    "kind": "one_word",
+    "topic": "Couples",
+    "difficulty": 1,
+    "stem": "Effect a couple has on a body.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.W014",
+    "kind": "one_word",
+    "topic": "Couples",
+    "difficulty": 1,
+    "stem": "Moment of a couple = force × ____.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.W015",
+    "kind": "one_word",
+    "topic": "Couples",
+    "difficulty": 1,
+    "stem": "Everyday tool turned by a couple using both hands.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.W016",
+    "kind": "one_word",
+    "topic": "Couples",
+    "difficulty": 1,
+    "stem": "Household item (water control) turned by a couple.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.S001",
+    "kind": "structured",
+    "topic": "Numerical — Moments",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "A force of 10 N acts 0.5 m from the axis. Find the moment.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.S002",
+    "kind": "structured",
+    "topic": "Numerical — Moments",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "A force of 25 N acts 0.4 m from the pivot. Find the moment.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.S003",
+    "kind": "structured",
+    "topic": "Numerical — Moments",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "A moment of 9 N m is produced at 0.3 m. Find the force.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.S004",
+    "kind": "structured",
+    "topic": "Numerical — Principle of Moments",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "A uniform rod balances at its centre; 4 N hangs 0.5 m from the centre. What weight at 0.4 m on the other side re-balances it?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.S005",
+    "kind": "structured",
+    "topic": "Numerical — Principle of Moments",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "A 2 N weight is 0.4 m from the pivot. At what distance must a 4 N weight hang to balance it?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.S006",
+    "kind": "structured",
+    "topic": "Numerical — Principle of Moments",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "A 10 N weight at end A is 0.6 m from the centre. What force at 0.3 m on the other side balances it?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.S007",
+    "kind": "structured",
+    "topic": "Numerical — Couples",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "Two forces of 10 N act in opposite directions 0.7 m apart. Find the moment of the couple.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.S008",
+    "kind": "structured",
+    "topic": "Numerical — Couples",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "A couple of two 10 N forces is 0.3 m apart. Find its moment.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.S009",
+    "kind": "structured",
+    "topic": "Experiments",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "In the door activity, at which labelled point (near hinge or near handle) is the force a minimum, and why?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C11.S010",
+    "kind": "structured",
+    "topic": "Experiments",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "In the couple demonstration, if one Newton balance needs force F to rotate the pivoted rod, what force is needed at EACH end when two balances pull in opposite directions?",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "A force can also **rotate** an object about an axis. This turning effect is the **moment** of the force, and it depends on both the **force** and its **perpendicular distance** from the axis.",
+   "sections": [
+    {
+     "heading": "1. Moment of a Force",
+     "points": [
+      "The **[[turning effect of a force]]** about an axis is called its **moment**.",
+      "The line about which a body turns is the **[[axis of rotation]]** (e.g. a door's hinges).",
+      "A moment acts **clockwise** or **anticlockwise**; its unit is the **newton metre (N m)**."
+     ],
+     "equations": [
+      {
+       "lhs": "Moment",
+       "rhs": "Force × perpendicular distance",
+       "trail": "(N m)"
+      },
+      {
+       "lhs": "Moment",
+       "rhs": "F × d"
+      }
+     ],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch11/mo_moment.png",
+       "caption": "Moment = F × d"
+      }
+     ]
+    },
+    {
+     "heading": "2. What the Moment Depends On",
+     "points": [
+      "A moment is **larger** when the **force** is larger (Activity 2).",
+      "A moment is **larger** when the **perpendicular distance** is larger (Activity 3).",
+      "This is why a **door handle** is far from the hinge and a **long spanner** loosens a tight nut easily.",
+      "A force acting **through** the axis has zero distance → **zero moment**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "3. Equilibrium — Principle of Moments",
+     "points": [
+      "Taking clockwise as positive: **resultant moment = (F1 × d1) − (F2 × d2)**.",
+      "A body does **not rotate** (is in **[[equilibrium]]**) when the moments balance.",
+      "**[[Principle of moments]]:** clockwise moment = anticlockwise moment (**F1 × d1 = F2 × d2**).",
+      "Everyday example: a **see-saw** — a heavier child sits closer to the pivot to balance."
+     ],
+     "equations": [
+      {
+       "lhs": "For balance",
+       "rhs": "F1 × d1 = F2 × d2"
+      }
+     ],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch11/mo_balance.png",
+       "caption": "Principle of moments"
+      }
+     ]
+    },
+    {
+     "heading": "4. Worked Example",
+     "points": [
+      "A uniform rod is balanced at its centre; a **4 N** weight hangs **0.5 m** from the centre.",
+      "Clockwise moment = 4 × 0.5 = **2 N m**.",
+      "To balance with a weight x at **0.4 m**: x × 0.4 = 4 × 0.5, so **x = 5 N**."
+     ],
+     "equations": [
+      {
+       "lhs": "x",
+       "num": "4 × 0.5",
+       "den": "0.4",
+       "trail": "= 5 N"
+      }
+     ],
+     "images": []
+    },
+    {
+     "heading": "5. The Couple of Forces",
+     "points": [
+      "A **[[couple]]** is two **equal, parallel, opposite** coplanar forces on **different** lines of action.",
+      "Its **resultant force is zero**, so it causes **rotation but no linear motion**.",
+      "**Moment of a couple = one force × perpendicular distance between the two lines** (N m).",
+      "Uses: turning a **tap**, a **screwdriver**, and a **steering wheel** (both hands)."
+     ],
+     "equations": [
+      {
+       "lhs": "Moment of couple",
+       "rhs": "F × d"
+      }
+     ],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch11/mo_couple.png",
+       "caption": "A couple of forces"
+      }
+     ]
+    }
+   ]
+  },
+  "activities": [
+   {
+    "title": "Activity 01 — Force Needed to Open a Door",
+    "aim": "To show that the force needed to turn a door depends on the perpendicular distance from the hinge.",
+    "materials": [
+     "a hinged door",
+     "a Newton balance",
+     "a rubber-sucker clamp",
+     "four marked points A, B, C, D at the same height"
+    ],
+    "steps": [
+     "Mark four points A, B, C, D along the door at the same height.",
+     "Attach the Newton balance to point A with the rubber-sucker clamp and pull perpendicular to the door until it just moves; record the force.",
+     "Repeat at B, C and D and record each force.",
+     "Work out force × perpendicular distance for each point."
+    ],
+    "observation": "The nearer the point is to the hinge, the LARGER the force needed; far from the hinge the force is small. The product force × distance is about the same each time.",
+    "conclusion": "The turning effect (moment) depends on the perpendicular distance from the axis — that is why handles are placed far from the hinges.",
+    "setup_image": "images/SCI/G10/ch11/setup_door_moment.png"
+   },
+   {
+    "title": "Activity 02 — Moment Depends on the Force",
+    "aim": "To show that, for a fixed distance, a larger moment needs a larger force.",
+    "materials": [
+     "a long calibrated strip of wood (holes O, A, B, C, D 15 cm apart)",
+     "two rubber washers",
+     "a screw nail",
+     "a drill",
+     "a Newton balance",
+     "a table or plank"
+    ],
+    "steps": [
+     "Clamp the strip to the table at O with the washers and screw.",
+     "Hook the Newton balance at D and pull perpendicular to the strip; record the force that just moves it.",
+     "Tighten the screw half a turn and again record the force needed.",
+     "Tighten it a full turn and record the force again (distance kept the same)."
+    ],
+    "observation": "As the screw is tightened the force needed rises (e.g. 2 N → 5 N → 9 N), while the distance stays constant.",
+    "conclusion": "When the distance is fixed, a larger moment requires a larger force — the moment depends on the magnitude of the force.",
+    "setup_image": "images/SCI/G10/ch11/setup_pivot_stick.png"
+   },
+   {
+    "title": "Activity 03 — Moment Depends on the Distance",
+    "aim": "To show that, for a fixed force, a larger moment needs a larger perpendicular distance.",
+    "materials": [
+     "the clamped strip of wood from Activity 2",
+     "a Newton balance",
+     "a thread loop"
+    ],
+    "steps": [
+     "Loop the balance near A and find the force F1 that just turns the strip.",
+     "Tighten the screw a quarter turn; keeping the SAME force F1, slide the loop towards D until the strip just turns; measure the distance from O.",
+     "Tighten another quarter turn and repeat, measuring the new distance for the same force F1.",
+     "Tabulate force and distance."
+    ],
+    "observation": "To keep turning the tightened strip with the same force, the balance had to be moved farther from O (e.g. 15 cm → 32 cm → 55 cm).",
+    "conclusion": "When the force is fixed, a larger moment requires a larger perpendicular distance — the moment depends on the distance from the axis.",
+    "setup_image": "images/SCI/G10/ch11/setup_pivot_stick.png"
+   },
+   {
+    "title": "Activity 04 — Demonstrating a Couple of Forces",
+    "aim": "To show that two equal opposite forces (a couple) turn an object more easily.",
+    "materials": [
+     "a strip of wood pierced at its centre and screwed to a table",
+     "two Newton balances"
+    ],
+    "steps": [
+     "Screw the strip to the table through its centre so it can rotate.",
+     "Attach ONE balance and measure the force F that just rotates the strip.",
+     "Now attach a balance at EACH end (A and B) pulling in opposite directions, and measure the force needed at each."
+    ],
+    "observation": "With two opposite forces, the force needed at each end is only about F/2.",
+    "conclusion": "A couple (two equal opposite coplanar forces) rotates a body without any linear motion, and turns it more easily than a single force — as when turning a tap, screwdriver or steering wheel.",
+    "setup_image": "images/SCI/G10/ch11/setup_couple_bar.png"
+   }
+  ],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G10.C11.Q001": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q002": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q003": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q004": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q005": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q006": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q007": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q008": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q009": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q010": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q011": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q012": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q013": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q014": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q015": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q016": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q017": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q018": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q019": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q020": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q021": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q022": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q023": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q024": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q025": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q026": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q027": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q028": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q029": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q030": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q031": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q032": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q033": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q034": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q035": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q036": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q037": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q038": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q039": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q040": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q041": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q042": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q043": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q044": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q045": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q046": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q047": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q048": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q049": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q050": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q051": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q052": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q053": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q054": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q055": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q056": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q057": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q058": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q059": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q060": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q061": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q062": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q063": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q064": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q065": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q066": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q067": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q068": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q069": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q070": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q071": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q072": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q073": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q074": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q075": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q076": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q077": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q078": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q079": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q080": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q081": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q082": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q083": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q084": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q085": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q086": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q087": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q088": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q089": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q090": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q091": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q092": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q093": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q094": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q095": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q096": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q097": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q098": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q099": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.Q100": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C11.W001": {
+   "correct_text": "Moment of the force"
+  },
+  "SL_OL.SCI.G10.C11.W002": {
+   "correct_text": "Force × perpendicular distance"
+  },
+  "SL_OL.SCI.G10.C11.W003": {
+   "correct_text": "Newton metre (N m)"
+  },
+  "SL_OL.SCI.G10.C11.W004": {
+   "correct_text": "Axis of rotation"
+  },
+  "SL_OL.SCI.G10.C11.W005": {
+   "correct_text": "Clockwise and anticlockwise"
+  },
+  "SL_OL.SCI.G10.C11.W006": {
+   "correct_text": "Newton balance"
+  },
+  "SL_OL.SCI.G10.C11.W007": {
+   "correct_text": "Equilibrium (balanced)"
+  },
+  "SL_OL.SCI.G10.C11.W008": {
+   "correct_text": "Principle of moments"
+  },
+  "SL_OL.SCI.G10.C11.W009": {
+   "correct_text": "Zero"
+  },
+  "SL_OL.SCI.G10.C11.W010": {
+   "correct_text": "See-saw (or balance)"
+  },
+  "SL_OL.SCI.G10.C11.W011": {
+   "correct_text": "A couple of forces"
+  },
+  "SL_OL.SCI.G10.C11.W012": {
+   "correct_text": "Zero"
+  },
+  "SL_OL.SCI.G10.C11.W013": {
+   "correct_text": "Rotation (no linear motion)"
+  },
+  "SL_OL.SCI.G10.C11.W014": {
+   "correct_text": "Perpendicular distance between the two lines of action"
+  },
+  "SL_OL.SCI.G10.C11.W015": {
+   "correct_text": "Steering wheel"
+  },
+  "SL_OL.SCI.G10.C11.W016": {
+   "correct_text": "A tap"
+  },
+  "SL_OL.SCI.G10.C11.S001": {
+   "correct_text": "10 × 0.5 = 5 N m"
+  },
+  "SL_OL.SCI.G10.C11.S002": {
+   "correct_text": "25 × 0.4 = 10 N m"
+  },
+  "SL_OL.SCI.G10.C11.S003": {
+   "correct_text": "9 ÷ 0.3 = 30 N"
+  },
+  "SL_OL.SCI.G10.C11.S004": {
+   "correct_text": "x × 0.4 = 4 × 0.5 → x = 2.0 ÷ 0.4 = 5 N"
+  },
+  "SL_OL.SCI.G10.C11.S005": {
+   "correct_text": "4 × d = 2 × 0.4 → d = 0.8 ÷ 4 = 0.2 m"
+  },
+  "SL_OL.SCI.G10.C11.S006": {
+   "correct_text": "F × 0.3 = 10 × 0.6 → F = 6.0 ÷ 0.3 = 20 N"
+  },
+  "SL_OL.SCI.G10.C11.S007": {
+   "correct_text": "10 × 0.7 = 7 N m"
+  },
+  "SL_OL.SCI.G10.C11.S008": {
+   "correct_text": "10 × 0.3 = 3 N m"
+  },
+  "SL_OL.SCI.G10.C11.S009": {
+   "correct_text": "Near the handle (farthest point) — the larger perpendicular distance means a smaller force gives the needed moment."
+  },
+  "SL_OL.SCI.G10.C11.S010": {
+   "correct_text": "About F/2 at each end — a couple rotates the rod more easily."
+  }
+ }
+}
