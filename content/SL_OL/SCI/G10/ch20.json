@@ -1,0 +1,2402 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G10.C20",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G10",
+  "part": "II",
+  "number": 20,
+  "title": "Inheritance",
+  "strands": "Biology",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 20.1–20.7: diversity & inherited characters; Mendel's experiments and the monohybrid cross; genes, DNA, genotype & phenotype; heredity & chromosome numbers; sex determination; human inherited disorders; and genetic engineering.",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G10.C20.Q001",
+    "kind": "mcq",
+    "topic": "Diversity & Inherited Characters",
+    "difficulty": 1,
+    "stem": "Features that are transmitted from generation to generation are,",
+    "options": [
+     "learned skills",
+     "mutations only",
+     "acquired characters",
+     "inherited characters"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q002",
+    "kind": "mcq",
+    "topic": "Diversity & Inherited Characters",
+    "difficulty": 1,
+    "stem": "Members of the same species are,",
+    "options": [
+     "exactly identical",
+     "totally different",
+     "similar but show variations",
+     "never related"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q003",
+    "kind": "mcq",
+    "topic": "Diversity & Inherited Characters",
+    "difficulty": 1,
+    "stem": "Which is a COMMON inherited human characteristic?",
+    "options": [
+     "a scar from an injury",
+     "the ability to fold the tongue",
+     "muscles from exercise",
+     "a suntan"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q004",
+    "kind": "mcq",
+    "topic": "Diversity & Inherited Characters",
+    "difficulty": 1,
+    "stem": "Which is a RARE inherited human characteristic?",
+    "options": [
+     "dark skin",
+     "free earlobes",
+     "a widow's peak on the forehead",
+     "straight hair"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q005",
+    "kind": "mcq",
+    "topic": "Diversity & Inherited Characters",
+    "difficulty": 1,
+    "stem": "Fused or free earlobes are an example of a(n),",
+    "options": [
+     "disease",
+     "inherited trait",
+     "mutation only",
+     "acquired trait"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q006",
+    "kind": "mcq",
+    "topic": "Diversity & Inherited Characters",
+    "difficulty": 1,
+    "stem": "The person honoured as the 'father of genetics' is,",
+    "options": [
+     "Morgan",
+     "Charles Darwin",
+     "Gregor Mendel",
+     "Watson"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q007",
+    "kind": "mcq",
+    "topic": "Mendel's Experiments",
+    "difficulty": 1,
+    "stem": "Mendel carried out his famous experiments using the,",
+    "options": [
+     "garden pea (Pisum sativum)",
+     "tomato",
+     "maize",
+     "rose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q008",
+    "kind": "mcq",
+    "topic": "Mendel's Experiments",
+    "difficulty": 1,
+    "stem": "Mendel chose the pea plant because it,",
+    "options": [
+     "has no flowers",
+     "grows slowly",
+     "cannot be cross-pollinated",
+     "has clear contrasting characters and is pure-breeding"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q009",
+    "kind": "mcq",
+    "topic": "Mendel's Experiments",
+    "difficulty": 1,
+    "stem": "How many pairs of contrasting characters did Mendel study?",
+    "options": [
+     "10",
+     "5",
+     "3",
+     "7"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q010",
+    "kind": "mcq",
+    "topic": "Mendel's Experiments",
+    "difficulty": 1,
+    "stem": "Mendel tested how many characters at a time in a monohybrid cross?",
+    "options": [
+     "one",
+     "three",
+     "two",
+     "all seven"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q011",
+    "kind": "mcq",
+    "topic": "Mendel's Experiments",
+    "difficulty": 1,
+    "stem": "The pure-breeding parent plants are called the ___ generation.",
+    "options": [
+     "F3",
+     "F1",
+     "P (parental)",
+     "F2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q012",
+    "kind": "mcq",
+    "topic": "Mendel's Experiments",
+    "difficulty": 1,
+    "stem": "When tall and short pure plants are crossed, the F1 generation is,",
+    "options": [
+     "intermediate height",
+     "half tall, half short",
+     "all tall",
+     "all short"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q013",
+    "kind": "mcq",
+    "topic": "Mendel's Experiments",
+    "difficulty": 1,
+    "stem": "In Mendel's monohybrid cross, the F2 ratio of dominant to recessive is,",
+    "options": [
+     "2 : 1",
+     "1 : 1",
+     "9 : 3",
+     "3 : 1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q014",
+    "kind": "mcq",
+    "topic": "Mendel's Experiments",
+    "difficulty": 1,
+    "stem": "A cross involving a SINGLE pair of contrasting characters is a,",
+    "options": [
+     "monohybrid cross",
+     "test cross",
+     "dihybrid cross",
+     "back cross"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q015",
+    "kind": "mcq",
+    "topic": "Dominant & Recessive",
+    "difficulty": 1,
+    "stem": "The character that appears in the F1 generation is the,",
+    "options": [
+     "hidden character",
+     "dominant character",
+     "recessive character",
+     "mutant character"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q016",
+    "kind": "mcq",
+    "topic": "Dominant & Recessive",
+    "difficulty": 1,
+    "stem": "The character that disappears in F1 and reappears in F2 is the,",
+    "options": [
+     "dominant",
+     "linked",
+     "recessive",
+     "mutant"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q017",
+    "kind": "mcq",
+    "topic": "Dominant & Recessive",
+    "difficulty": 1,
+    "stem": "By convention, a dominant factor is written with a,",
+    "options": [
+     "number",
+     "symbol",
+     "small letter",
+     "capital letter"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q018",
+    "kind": "mcq",
+    "topic": "Dominant & Recessive",
+    "difficulty": 1,
+    "stem": "The tall factor is written T; the short factor is written,",
+    "options": [
+     "d",
+     "S",
+     "t",
+     "T2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q019",
+    "kind": "mcq",
+    "topic": "Dominant & Recessive",
+    "difficulty": 1,
+    "stem": "How many factors (genes) determine a single character?",
+    "options": [
+     "three",
+     "one",
+     "two",
+     "four"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q020",
+    "kind": "mcq",
+    "topic": "Genotype & Homozygous/Heterozygous",
+    "difficulty": 1,
+    "stem": "A pure-breeding tall pea plant has the genotype,",
+    "options": [
+     "Tt",
+     "tt",
+     "TT",
+     "T"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q021",
+    "kind": "mcq",
+    "topic": "Genotype & Homozygous/Heterozygous",
+    "difficulty": 1,
+    "stem": "A pure-breeding short pea plant has the genotype,",
+    "options": [
+     "Tt",
+     "TT",
+     "tt",
+     "t"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q022",
+    "kind": "mcq",
+    "topic": "Genotype & Homozygous/Heterozygous",
+    "difficulty": 1,
+    "stem": "When the two factors are the SAME (TT or tt), the organism is,",
+    "options": [
+     "homozygous",
+     "hybrid",
+     "recessive",
+     "heterozygous"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q023",
+    "kind": "mcq",
+    "topic": "Genotype & Homozygous/Heterozygous",
+    "difficulty": 1,
+    "stem": "When the two factors are DIFFERENT (Tt), the organism is,",
+    "options": [
+     "homozygous",
+     "recessive",
+     "pure-breeding",
+     "heterozygous"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q024",
+    "kind": "mcq",
+    "topic": "Genotype & Homozygous/Heterozygous",
+    "difficulty": 1,
+    "stem": "The externally visible feature of an organism is its,",
+    "options": [
+     "gene",
+     "phenotype",
+     "genotype",
+     "allele"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q025",
+    "kind": "mcq",
+    "topic": "Genotype & Homozygous/Heterozygous",
+    "difficulty": 1,
+    "stem": "The genetic make-up (combination of genes) is the,",
+    "options": [
+     "phenotype",
+     "trait",
+     "character",
+     "genotype"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q026",
+    "kind": "mcq",
+    "topic": "Genotype & Homozygous/Heterozygous",
+    "difficulty": 1,
+    "stem": "A heterozygous round-seed plant (Rr) has the phenotype,",
+    "options": [
+     "no seed",
+     "wrinkled",
+     "round",
+     "half round"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q027",
+    "kind": "mcq",
+    "topic": "Genotype & Homozygous/Heterozygous",
+    "difficulty": 1,
+    "stem": "The F2 GENOTYPE ratio of a monohybrid cross (TT : Tt : tt) is,",
+    "options": [
+     "1 : 1",
+     "9 : 3 : 3 : 1",
+     "1 : 2 : 1",
+     "3 : 1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q028",
+    "kind": "mcq",
+    "topic": "Genotype & Homozygous/Heterozygous",
+    "difficulty": 1,
+    "stem": "A diagram used to predict offspring genotypes is the,",
+    "options": [
+     "food web",
+     "bar chart",
+     "pedigree only",
+     "Punnett square"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q029",
+    "kind": "mcq",
+    "topic": "Genotype & Homozygous/Heterozygous",
+    "difficulty": 1,
+    "stem": "The probability of getting heads when tossing a coin is,",
+    "options": [
+     "1/4",
+     "1/3",
+     "1",
+     "1/2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q030",
+    "kind": "mcq",
+    "topic": "Genes & DNA",
+    "difficulty": 1,
+    "stem": "The genetic material that carries features from parent to offspring is,",
+    "options": [
+     "protein",
+     "glucose",
+     "RNA only",
+     "DNA"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q031",
+    "kind": "mcq",
+    "topic": "Genes & DNA",
+    "difficulty": 1,
+    "stem": "The double-helix structure of DNA was discovered (1953) by,",
+    "options": [
+     "Punnett",
+     "Watson and Crick",
+     "Mendel and Morgan",
+     "Darwin and Wallace"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q032",
+    "kind": "mcq",
+    "topic": "Genes & DNA",
+    "difficulty": 1,
+    "stem": "A gene is best described as a,",
+    "options": [
+     "specific segment (base sequence) of DNA for a character",
+     "a cell",
+     "type of protein",
+     "whole chromosome"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q033",
+    "kind": "mcq",
+    "topic": "Genes & DNA",
+    "difficulty": 1,
+    "stem": "Genes are located on,",
+    "options": [
+     "chromosomes",
+     "the cell wall",
+     "mitochondria",
+     "ribosomes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q034",
+    "kind": "mcq",
+    "topic": "Genes & DNA",
+    "difficulty": 1,
+    "stem": "In DNA, Adenine (A) always pairs with,",
+    "options": [
+     "Guanine",
+     "Adenine",
+     "Cytosine",
+     "Thymine"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q035",
+    "kind": "mcq",
+    "topic": "Genes & DNA",
+    "difficulty": 1,
+    "stem": "In DNA, Cytosine (C) always pairs with,",
+    "options": [
+     "Adenine",
+     "Guanine",
+     "Cytosine",
+     "Thymine"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q036",
+    "kind": "mcq",
+    "topic": "Genes & DNA",
+    "difficulty": 1,
+    "stem": "Chromosomes received one from each parent, with the same gene sequence, are,",
+    "options": [
+     "homologous chromosomes",
+     "sex chromosomes",
+     "autosomes only",
+     "linked genes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q037",
+    "kind": "mcq",
+    "topic": "Genes & DNA",
+    "difficulty": 1,
+    "stem": "Genes on the same chromosome that do not segregate independently are,",
+    "options": [
+     "linked genes",
+     "alleles",
+     "recessive genes",
+     "dominant genes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q038",
+    "kind": "mcq",
+    "topic": "Genes & DNA",
+    "difficulty": 1,
+    "stem": "Gene linkage was discovered by the scientist,",
+    "options": [
+     "Watson",
+     "Crick",
+     "Mendel",
+     "Morgan"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q039",
+    "kind": "mcq",
+    "topic": "Heredity & Chromosome Number",
+    "difficulty": 1,
+    "stem": "The transmission of characters to the next generation is called,",
+    "options": [
+     "mutation",
+     "heredity",
+     "inheritance",
+     "variation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q040",
+    "kind": "mcq",
+    "topic": "Heredity & Chromosome Number",
+    "difficulty": 1,
+    "stem": "The number of chromosomes in a human body cell is,",
+    "options": [
+     "23",
+     "48",
+     "46",
+     "44"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q041",
+    "kind": "mcq",
+    "topic": "Heredity & Chromosome Number",
+    "difficulty": 1,
+    "stem": "The chromosome number of a species is,",
+    "options": [
+     "unknown",
+     "always changing",
+     "constant for that species",
+     "the same for all species"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q042",
+    "kind": "mcq",
+    "topic": "Heredity & Chromosome Number",
+    "difficulty": 1,
+    "stem": "How many chromosomes does the garden pea have?",
+    "options": [
+     "24",
+     "14",
+     "20",
+     "46"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q043",
+    "kind": "mcq",
+    "topic": "Heredity & Chromosome Number",
+    "difficulty": 1,
+    "stem": "Which organism has 48 chromosomes?",
+    "options": [
+     "tomato",
+     "human",
+     "chimpanzee",
+     "mouse"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q044",
+    "kind": "mcq",
+    "topic": "Sex Determination",
+    "difficulty": 1,
+    "stem": "Human sex is determined by the ___ pair of chromosomes.",
+    "options": [
+     "largest",
+     "first",
+     "sex (23rd)",
+     "autosomal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q045",
+    "kind": "mcq",
+    "topic": "Sex Determination",
+    "difficulty": 1,
+    "stem": "Of the 23 pairs of human chromosomes, how many pairs are autosomes?",
+    "options": [
+     "22",
+     "23",
+     "20",
+     "21"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q046",
+    "kind": "mcq",
+    "topic": "Sex Determination",
+    "difficulty": 1,
+    "stem": "The sex chromosomes of a female are,",
+    "options": [
+     "XX",
+     "XO",
+     "YY",
+     "XY"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q047",
+    "kind": "mcq",
+    "topic": "Sex Determination",
+    "difficulty": 1,
+    "stem": "The sex chromosomes of a male are,",
+    "options": [
+     "XX",
+     "YY",
+     "XY",
+     "XXY"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q048",
+    "kind": "mcq",
+    "topic": "Sex Determination",
+    "difficulty": 1,
+    "stem": "An egg (ovum) always carries which sex chromosome?",
+    "options": [
+     "X",
+     "X or Y",
+     "Y",
+     "neither"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q049",
+    "kind": "mcq",
+    "topic": "Sex Determination",
+    "difficulty": 1,
+    "stem": "A sperm may carry which sex chromosome?",
+    "options": [
+     "only Y",
+     "X or Y",
+     "only X",
+     "neither"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q050",
+    "kind": "mcq",
+    "topic": "Sex Determination",
+    "difficulty": 1,
+    "stem": "A zygote with XY chromosomes develops into a,",
+    "options": [
+     "girl",
+     "boy",
+     "either",
+     "neither"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q051",
+    "kind": "mcq",
+    "topic": "Sex Determination",
+    "difficulty": 1,
+    "stem": "The sex of a child is determined by the chromosome from the,",
+    "options": [
+     "mother",
+     "grandparent",
+     "father",
+     "both equally"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q052",
+    "kind": "mcq",
+    "topic": "Sex Determination",
+    "difficulty": 1,
+    "stem": "The probability of a baby being a boy or a girl is,",
+    "options": [
+     "75%",
+     "25%",
+     "50%",
+     "100%"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q053",
+    "kind": "mcq",
+    "topic": "Inherited Disorders",
+    "difficulty": 1,
+    "stem": "Disorders carried on the sex chromosomes are called,",
+    "options": [
+     "nutritional disorders",
+     "autosomal disorders",
+     "acquired disorders",
+     "sex-linked disorders"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q054",
+    "kind": "mcq",
+    "topic": "Inherited Disorders",
+    "difficulty": 1,
+    "stem": "Haemophilia is a disorder in which the blood,",
+    "options": [
+     "is green",
+     "does not clot properly",
+     "is too thick",
+     "carries no oxygen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q055",
+    "kind": "mcq",
+    "topic": "Inherited Disorders",
+    "difficulty": 1,
+    "stem": "Haemophilia is caused by an X-linked ___ gene.",
+    "options": [
+     "recessive",
+     "autosomal",
+     "dominant",
+     "mutant Y"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q056",
+    "kind": "mcq",
+    "topic": "Inherited Disorders",
+    "difficulty": 1,
+    "stem": "In haemophilia, females usually act as,",
+    "options": [
+     "unaffected always",
+     "immune",
+     "carriers",
+     "sufferers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q057",
+    "kind": "mcq",
+    "topic": "Inherited Disorders",
+    "difficulty": 1,
+    "stem": "Red-green colour blindness is,",
+    "options": [
+     "an autosomal dominant disease",
+     "an X-linked recessive disease",
+     "caused by bacteria",
+     "a nutritional disease"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q058",
+    "kind": "mcq",
+    "topic": "Inherited Disorders",
+    "difficulty": 1,
+    "stem": "A colour-blind person cannot distinguish,",
+    "options": [
+     "red from green",
+     "blue from yellow",
+     "light from dark",
+     "black from white"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q059",
+    "kind": "mcq",
+    "topic": "Inherited Disorders",
+    "difficulty": 1,
+    "stem": "Which disorders are more common in males because of X-linked recessive genes?",
+    "options": [
+     "haemophilia and colour blindness",
+     "none",
+     "only albinism",
+     "albinism and thalassemia"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q060",
+    "kind": "mcq",
+    "topic": "Inherited Disorders",
+    "difficulty": 1,
+    "stem": "A sudden change in the DNA of a gene is called a,",
+    "options": [
+     "mitosis",
+     "mutation",
+     "mutation-free change",
+     "meiosis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q061",
+    "kind": "mcq",
+    "topic": "Inherited Disorders",
+    "difficulty": 1,
+    "stem": "Which can cause gene mutations?",
+    "options": [
+     "radiation and chemicals",
+     "sunlight only",
+     "good diet",
+     "exercise"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q062",
+    "kind": "mcq",
+    "topic": "Inherited Disorders",
+    "difficulty": 1,
+    "stem": "Albinism (no melanin, white skin/hair) is caused by a mutated ___ gene.",
+    "options": [
+     "Y-linked",
+     "dominant autosomal",
+     "X-linked dominant",
+     "autosomal recessive"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q063",
+    "kind": "mcq",
+    "topic": "Inherited Disorders",
+    "difficulty": 1,
+    "stem": "Thalassemia results from a mutation in the gene for,",
+    "options": [
+     "insulin",
+     "collagen",
+     "haemoglobin",
+     "melanin"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q064",
+    "kind": "mcq",
+    "topic": "Inherited Disorders",
+    "difficulty": 1,
+    "stem": "The main symptom of thalassemia is,",
+    "options": [
+     "colour blindness",
+     "albinism",
+     "anaemia",
+     "deafness"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q065",
+    "kind": "mcq",
+    "topic": "Inherited Disorders",
+    "difficulty": 1,
+    "stem": "Why is thalassemia more common where blood relatives marry?",
+    "options": [
+     "recessive carrier genes are more likely to pair up",
+     "it is contagious",
+     "of poor diet",
+     "of radiation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q066",
+    "kind": "mcq",
+    "topic": "Genetic Engineering & Applications",
+    "difficulty": 1,
+    "stem": "Producing better varieties by choosing good-quality parents is,",
+    "options": [
+     "mutation",
+     "selective breeding",
+     "gene therapy",
+     "cloning"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q067",
+    "kind": "mcq",
+    "topic": "Genetic Engineering & Applications",
+    "difficulty": 1,
+    "stem": "Technology that makes recombinant DNA (joining DNA from different sources) is,",
+    "options": [
+     "pollination",
+     "selective breeding",
+     "genetic engineering",
+     "fermentation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q068",
+    "kind": "mcq",
+    "topic": "Genetic Engineering & Applications",
+    "difficulty": 1,
+    "stem": "Rice enriched with vitamin A produced by gene technology is called,",
+    "options": [
+     "golden rice",
+     "basmati rice",
+     "wild rice",
+     "brown rice"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q069",
+    "kind": "mcq",
+    "topic": "Genetic Engineering & Applications",
+    "difficulty": 1,
+    "stem": "Human insulin is now produced by inserting the insulin gene into,",
+    "options": [
+     "a virus",
+     "yeast only",
+     "E. coli bacteria",
+     "a plant"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q070",
+    "kind": "mcq",
+    "topic": "Genetic Engineering & Applications",
+    "difficulty": 1,
+    "stem": "Replacing a faulty gene with a healthy one is called,",
+    "options": [
+     "vaccination",
+     "cloning",
+     "gene therapy",
+     "selective breeding"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q071",
+    "kind": "mcq",
+    "topic": "Genetic Engineering & Applications",
+    "difficulty": 1,
+    "stem": "DNA technology used to identify a criminal from blood or hair is,",
+    "options": [
+     "gene therapy",
+     "vaccination",
+     "selective breeding",
+     "forensic (DNA) identification"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q072",
+    "kind": "mcq",
+    "topic": "Genetic Engineering & Applications",
+    "difficulty": 1,
+    "stem": "Which is an application of gene technology in agriculture?",
+    "options": [
+     "making insulin",
+     "gene therapy",
+     "pest-resistant crops",
+     "DNA fingerprinting"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q073",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Mendel's recessive character reappeared in which generation?",
+    "options": [
+     "P",
+     "never",
+     "F2",
+     "F1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q074",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The phenotype of genotype tt (short pea) is,",
+    "options": [
+     "no plant",
+     "tall",
+     "medium",
+     "short"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q075",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "A capital letter in genetics shows a ___ gene.",
+    "options": [
+     "recessive",
+     "mutant",
+     "dominant",
+     "linked"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q076",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "In humans, XX produces a ___ and XY produces a ___.",
+    "options": [
+     "girl, boy",
+     "girl, girl",
+     "boy, boy",
+     "boy, girl"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q077",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which base pairs are correct in DNA?",
+    "options": [
+     "A–T and C–G",
+     "A–G and C–T",
+     "A–A and C–C",
+     "A–C and G–T"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q078",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Genotype and phenotype differ because genotype is the ___ and phenotype is the ___.",
+    "options": [
+     "gene make-up, visible feature",
+     "neither",
+     "visible feature, gene make-up",
+     "both the same"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q079",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The F2 phenotype ratio in a monohybrid cross is 3 : 1; the genotype ratio is,",
+    "options": [
+     "1 : 1",
+     "1 : 2 : 1",
+     "2 : 2",
+     "3 : 1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q080",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Variation within a species is useful because it,",
+    "options": [
+     "allows some to survive changing conditions",
+     "makes all organisms identical",
+     "stops reproduction",
+     "removes genes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q081",
+    "kind": "mcq",
+    "topic": "More on Crosses",
+    "difficulty": 1,
+    "stem": "If a pure tall (TT) is crossed with a pure short (tt), the F1 are,",
+    "options": [
+     "all short",
+     "all tall (Tt)",
+     "half and half",
+     "intermediate"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q082",
+    "kind": "mcq",
+    "topic": "More on Crosses",
+    "difficulty": 1,
+    "stem": "A Tt × tt cross gives offspring in the ratio,",
+    "options": [
+     "1 tall : 1 short",
+     "all short",
+     "all tall",
+     "3 tall : 1 short"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q083",
+    "kind": "mcq",
+    "topic": "More on Crosses",
+    "difficulty": 1,
+    "stem": "How many factors does a gamete carry for each character?",
+    "options": [
+     "one",
+     "two",
+     "none",
+     "three"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q084",
+    "kind": "mcq",
+    "topic": "More on Crosses",
+    "difficulty": 1,
+    "stem": "In Mendel's crosses, no pea plants showed ___ characters.",
+    "options": [
+     "intermediate (blended)",
+     "coloured",
+     "short",
+     "tall"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q085",
+    "kind": "mcq",
+    "topic": "More on Crosses",
+    "difficulty": 1,
+    "stem": "Purple flower colour was dominant over ___ in Mendel's pea.",
+    "options": [
+     "red",
+     "white",
+     "blue",
+     "yellow"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q086",
+    "kind": "mcq",
+    "topic": "More on Crosses",
+    "difficulty": 1,
+    "stem": "Round seed shape was dominant over ___ seed shape.",
+    "options": [
+     "long",
+     "square",
+     "wrinkled",
+     "oval"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q087",
+    "kind": "mcq",
+    "topic": "More on DNA & Chromosomes",
+    "difficulty": 1,
+    "stem": "The two strands of a DNA molecule are joined by,",
+    "options": [
+     "nitrogenous base pairs",
+     "phosphates",
+     "proteins",
+     "sugars"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q088",
+    "kind": "mcq",
+    "topic": "More on DNA & Chromosomes",
+    "difficulty": 1,
+    "stem": "The four DNA bases are Adenine, Thymine, Cytosine and,",
+    "options": [
+     "Glucose",
+     "Galactose",
+     "Guanine",
+     "Glycine"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q089",
+    "kind": "mcq",
+    "topic": "More on DNA & Chromosomes",
+    "difficulty": 1,
+    "stem": "Different genetic information is stored by the ___ of bases in DNA.",
+    "options": [
+     "colour",
+     "sequence",
+     "weight",
+     "number only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q090",
+    "kind": "mcq",
+    "topic": "More on DNA & Chromosomes",
+    "difficulty": 1,
+    "stem": "Each gene has a particular ___ on a chromosome.",
+    "options": [
+     "charge",
+     "mass",
+     "location",
+     "colour"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q091",
+    "kind": "mcq",
+    "topic": "More on DNA & Chromosomes",
+    "difficulty": 1,
+    "stem": "A mouse has 40 chromosomes; a human has,",
+    "options": [
+     "23",
+     "48",
+     "40",
+     "46"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q092",
+    "kind": "mcq",
+    "topic": "More on Disorders & Engineering",
+    "difficulty": 1,
+    "stem": "A carrier of a recessive disorder,",
+    "options": [
+     "always shows the disease",
+     "cannot pass it on",
+     "carries the gene but is healthy",
+     "is immune"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q093",
+    "kind": "mcq",
+    "topic": "More on Disorders & Engineering",
+    "difficulty": 1,
+    "stem": "Haemophilia patients may die because they,",
+    "options": [
+     "cannot breathe",
+     "have no melanin",
+     "cannot see colours",
+     "bleed excessively (blood won't clot)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q094",
+    "kind": "mcq",
+    "topic": "More on Disorders & Engineering",
+    "difficulty": 1,
+    "stem": "Albino animals and humans lack the pigment,",
+    "options": [
+     "chlorophyll",
+     "haemoglobin",
+     "melanin",
+     "insulin"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q095",
+    "kind": "mcq",
+    "topic": "More on Disorders & Engineering",
+    "difficulty": 1,
+    "stem": "A cold-resistant tomato was made by inserting a gene from a,",
+    "options": [
+     "bacterium",
+     "fish from cold mud",
+     "carrot",
+     "bird"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q096",
+    "kind": "mcq",
+    "topic": "More on Disorders & Engineering",
+    "difficulty": 1,
+    "stem": "Amylase and some amino acids (MSG) are produced industrially using,",
+    "options": [
+     "gene therapy",
+     "genetically engineered bacteria",
+     "selective breeding",
+     "forensic DNA"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q097",
+    "kind": "mcq",
+    "topic": "More on Disorders & Engineering",
+    "difficulty": 1,
+    "stem": "Pest-resistant crops are made using a gene from a,",
+    "options": [
+     "soil bacterium",
+     "fish",
+     "fungus",
+     "virus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q098",
+    "kind": "mcq",
+    "topic": "More on Disorders & Engineering",
+    "difficulty": 1,
+    "stem": "Growth hormones and insulin can be produced by inserting a human gene into a,",
+    "options": [
+     "virus",
+     "fish",
+     "bacterium",
+     "plant"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q099",
+    "kind": "mcq",
+    "topic": "More on Disorders & Engineering",
+    "difficulty": 1,
+    "stem": "Heredity and inheritance both describe the passing of ___ to offspring.",
+    "options": [
+     "wealth",
+     "diseases only",
+     "inherited characters",
+     "habits"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.Q100",
+    "kind": "mcq",
+    "topic": "More on Disorders & Engineering",
+    "difficulty": 1,
+    "stem": "The gene for a dominant feature masks the ___ gene in a heterozygote.",
+    "options": [
+     "linked",
+     "mutant",
+     "recessive",
+     "dominant"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.W001",
+    "kind": "one_word",
+    "topic": "Diversity & Mendel",
+    "difficulty": 1,
+    "stem": "Features passed from generation to generation.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.W002",
+    "kind": "one_word",
+    "topic": "Diversity & Mendel",
+    "difficulty": 1,
+    "stem": "The 'father of genetics'.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.W003",
+    "kind": "one_word",
+    "topic": "Diversity & Mendel",
+    "difficulty": 1,
+    "stem": "Plant Mendel used for his experiments.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.W004",
+    "kind": "one_word",
+    "topic": "Diversity & Mendel",
+    "difficulty": 1,
+    "stem": "A cross using a single pair of contrasting characters.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.W005",
+    "kind": "one_word",
+    "topic": "Diversity & Mendel",
+    "difficulty": 1,
+    "stem": "F2 ratio of dominant to recessive in a monohybrid cross.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.W006",
+    "kind": "one_word",
+    "topic": "Genes & Genotype",
+    "difficulty": 1,
+    "stem": "Character that appears in the F1 generation.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.W007",
+    "kind": "one_word",
+    "topic": "Genes & Genotype",
+    "difficulty": 1,
+    "stem": "Character hidden in F1 and reappearing in F2.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.W008",
+    "kind": "one_word",
+    "topic": "Genes & Genotype",
+    "difficulty": 1,
+    "stem": "Organism with two identical genes (TT or tt).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.W009",
+    "kind": "one_word",
+    "topic": "Genes & Genotype",
+    "difficulty": 1,
+    "stem": "Organism with two different genes (Tt).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.W010",
+    "kind": "one_word",
+    "topic": "Genes & Genotype",
+    "difficulty": 1,
+    "stem": "The externally visible feature.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.W011",
+    "kind": "one_word",
+    "topic": "Genes & Genotype",
+    "difficulty": 1,
+    "stem": "The gene composition for a feature.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.W012",
+    "kind": "one_word",
+    "topic": "Genes & Genotype",
+    "difficulty": 1,
+    "stem": "Diagram used to predict offspring genotypes.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.W013",
+    "kind": "one_word",
+    "topic": "DNA & Chromosomes",
+    "difficulty": 1,
+    "stem": "The genetic material of a cell.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.W014",
+    "kind": "one_word",
+    "topic": "DNA & Chromosomes",
+    "difficulty": 1,
+    "stem": "Scientists who found DNA's double helix (1953).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.W015",
+    "kind": "one_word",
+    "topic": "DNA & Chromosomes",
+    "difficulty": 1,
+    "stem": "DNA base that pairs with Adenine.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.W016",
+    "kind": "one_word",
+    "topic": "DNA & Chromosomes",
+    "difficulty": 1,
+    "stem": "DNA base that pairs with Cytosine.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.W017",
+    "kind": "one_word",
+    "topic": "DNA & Chromosomes",
+    "difficulty": 1,
+    "stem": "Number of chromosomes in a human cell.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.W018",
+    "kind": "one_word",
+    "topic": "Sex & Disorders",
+    "difficulty": 1,
+    "stem": "Sex chromosomes of a human female.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.W019",
+    "kind": "one_word",
+    "topic": "Sex & Disorders",
+    "difficulty": 1,
+    "stem": "Sex chromosomes of a human male.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.W020",
+    "kind": "one_word",
+    "topic": "Sex & Disorders",
+    "difficulty": 1,
+    "stem": "Parent whose chromosome decides the baby's sex.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.W021",
+    "kind": "one_word",
+    "topic": "Sex & Disorders",
+    "difficulty": 1,
+    "stem": "X-linked disorder in which blood does not clot.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.W022",
+    "kind": "one_word",
+    "topic": "Sex & Disorders",
+    "difficulty": 1,
+    "stem": "X-linked disorder: cannot tell red from green.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.W023",
+    "kind": "one_word",
+    "topic": "Sex & Disorders",
+    "difficulty": 1,
+    "stem": "Autosomal recessive disorder: no melanin.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.W024",
+    "kind": "one_word",
+    "topic": "Sex & Disorders",
+    "difficulty": 1,
+    "stem": "Disorder from a faulty haemoglobin gene (anaemia).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.W025",
+    "kind": "one_word",
+    "topic": "Genetic Engineering",
+    "difficulty": 1,
+    "stem": "Technology of joining DNA from different sources.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.W026",
+    "kind": "one_word",
+    "topic": "Genetic Engineering",
+    "difficulty": 1,
+    "stem": "Bacterium used to produce human insulin.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.W027",
+    "kind": "one_word",
+    "topic": "Genetic Engineering",
+    "difficulty": 1,
+    "stem": "Vitamin-A-rich genetically engineered rice.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.W028",
+    "kind": "one_word",
+    "topic": "Genetic Engineering",
+    "difficulty": 1,
+    "stem": "Replacing a faulty gene with a healthy one.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.S001",
+    "kind": "structured",
+    "topic": "Monohybrid Cross",
+    "difficulty": 2,
+    "section_title": "Crosses & Activities",
+    "stem": "In a cross TT × tt, what are the genotype and phenotype of the F1 generation?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.S002",
+    "kind": "structured",
+    "topic": "Monohybrid Cross",
+    "difficulty": 2,
+    "section_title": "Crosses & Activities",
+    "stem": "When the F1 (Tt) self-pollinate, give the F2 genotype and phenotype ratios.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.S003",
+    "kind": "structured",
+    "topic": "Monohybrid Cross",
+    "difficulty": 2,
+    "section_title": "Crosses & Activities",
+    "stem": "Using a Punnett square for Tt × Tt, list the four offspring genotypes.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.S004",
+    "kind": "structured",
+    "topic": "Monohybrid Cross",
+    "difficulty": 2,
+    "section_title": "Crosses & Activities",
+    "stem": "A round-seed (Rr) pea is crossed with a wrinkled (rr) pea. Give the offspring ratio.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.S005",
+    "kind": "structured",
+    "topic": "Sex Determination",
+    "difficulty": 2,
+    "section_title": "Crosses & Activities",
+    "stem": "Draw/explain how a boy or a girl is produced from the parents' sex chromosomes.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.S006",
+    "kind": "structured",
+    "topic": "Activity 20.1 — Family Traits",
+    "difficulty": 2,
+    "section_title": "Crosses & Activities",
+    "stem": "What do you do and find out in Activity 20.1?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.S007",
+    "kind": "structured",
+    "topic": "Activity 20.2 — Bead Experiment",
+    "difficulty": 2,
+    "section_title": "Crosses & Activities",
+    "stem": "How does the bead experiment model Mendel's cross?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.S008",
+    "kind": "structured",
+    "topic": "Activity 20.2 — Bead Experiment",
+    "difficulty": 2,
+    "section_title": "Crosses & Activities",
+    "stem": "What probability ratio does the bead experiment give, and what does it match?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.S009",
+    "kind": "structured",
+    "topic": "Interpreting",
+    "difficulty": 2,
+    "section_title": "Crosses & Activities",
+    "stem": "Why are sex-linked recessive disorders more common in males?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C20.S010",
+    "kind": "structured",
+    "topic": "Interpreting",
+    "difficulty": 2,
+    "section_title": "Crosses & Activities",
+    "stem": "Give two examples each of genetic engineering in agriculture and in medicine.",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "**Inherited characters** pass from parents to offspring through **genes** on chromosomes. **Mendel** worked out the rules using the garden pea.",
+   "sections": [
+    {
+     "heading": "1. Diversity & Inheritance",
+     "points": [
+      "**Inherited characters** transmit from generation to generation; members of a species still show **variation**.",
+      "Common human traits: **tongue-folding, earlobes, dimples, hair type**; rare: **widow's peak, albinism, polydactyly**.",
+      "**Gregor Mendel** is the **father of genetics**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "2. Mendel's Monohybrid Cross",
+     "points": [
+      "Mendel used the **garden pea** (clear contrasting characters, pure-breeding, self-pollinating).",
+      "Pure **tall (TT) × short (tt)** → **F1 all tall (Tt)**; the F1 self-cross gives **F2 = 3 tall : 1 short**.",
+      "The character seen in F1 is **[[dominant]]** (T); the hidden one is **[[recessive]]** (t), reappearing in F2."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch20/ge_punnett.png",
+       "caption": "Monohybrid Punnett square"
+      }
+     ]
+    },
+    {
+     "heading": "3. Genes, Genotype & Phenotype",
+     "points": [
+      "A **[[gene]]** is a segment of DNA for a character; the **dominant** gene is a capital, the **recessive** a small letter.",
+      "**Homozygous** = two same genes (TT, tt); **heterozygous** = two different (Tt).",
+      "**[[Phenotype]]** = the visible feature; **[[genotype]]** = the gene make-up. F2 genotype ratio = **1 TT : 2 Tt : 1 tt**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "4. DNA & Chromosomes",
+     "points": [
+      "The genetic material is **DNA**; its **double helix** was found by **Watson & Crick (1953)**.",
+      "DNA bases pair **A–T** and **C–G**; the base **sequence** stores the genetic information.",
+      "Genes sit at fixed places on **chromosomes**; a species has a **constant** chromosome number (human **46**, pea **14**)."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch20/ge_dna.png",
+       "caption": "DNA double helix"
+      }
+     ]
+    },
+    {
+     "heading": "5. Sex Determination",
+     "points": [
+      "Humans have **23 pairs** of chromosomes: **22 autosome pairs + 1 sex pair**.",
+      "**Female = XX**, **Male = XY** (Y is smaller). Eggs carry **X**; sperm carry **X or Y**.",
+      "**XX → girl**, **XY → boy** — the **father** decides the sex; 50% chance each."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch20/ge_sex.png",
+       "caption": "Sex determination"
+      }
+     ]
+    },
+    {
+     "heading": "6. Inherited Disorders & Genetic Engineering",
+     "points": [
+      "**Sex-linked recessive** (more common in males): **haemophilia** (blood won't clot) and **colour blindness**.",
+      "**Mutations**: **albinism** (no melanin, autosomal recessive) and **thalassemia** (faulty haemoglobin → anaemia).",
+      "**Genetic engineering** (recombinant DNA): **golden rice**, pest-resistant crops; **insulin** from E. coli; **gene therapy**; forensic DNA."
+     ],
+     "equations": [],
+     "images": []
+    }
+   ]
+  },
+  "activities": [
+   {
+    "title": "Activity 20.1 — Family Inherited Characteristics",
+    "aim": "To show that characteristics are inherited from one generation to the next.",
+    "materials": [
+     "a table of inherited traits (earlobes, tongue-folding, dimples, hair type, thumb position)",
+     "information from relatives on both sides"
+    ],
+    "steps": [
+     "List the common inherited traits in a table.",
+     "Record the trait for your mother's and father's relatives.",
+     "Mark your own trait for each one.",
+     "Look for traits that passed to you and any that seem to skip a generation."
+    ],
+    "observation": "Most of the parents' traits appear in the next generation; a few traits may be absent in you but present in earlier generations.",
+    "conclusion": "Characteristics are inherited and passed from generation to generation — and a trait can 'skip' a generation (recessive), reappearing later.",
+    "setup_image": "images/SCI/G10/ch20/setup_observe.png"
+   },
+   {
+    "title": "Activity 20.2 — The Bead (Probability) Experiment",
+    "aim": "To model how gametes combine randomly and obtain the 1 : 2 : 1 ratio.",
+    "materials": [
+     "two vessels, each with 50 white (W) and 50 red (R) beads",
+     "a tally sheet"
+    ],
+    "steps": [
+     "Take one bead from EACH vessel at the same time and note the colour pair (RR, RW, WR, WW) with a tally mark.",
+     "Return the beads to the SAME vessels and mix.",
+     "Repeat 50 times and tabulate the tallies.",
+     "Count each pair and work out the probabilities."
+    ],
+    "observation": "RR ≈ 1/4, WW ≈ 1/4, and RW + WR ≈ 2/4 — giving a ratio close to 1 : 2 : 1.",
+    "conclusion": "Random pairing of gametes gives the 1 : 2 : 1 ratio, matching the F2 genotype ratio (TT : Tt : tt) of Mendel's monohybrid cross.",
+    "setup_image": null
+   }
+  ],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G10.C20.Q001": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q002": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q003": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q004": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q005": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q006": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q007": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q008": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q009": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q010": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q011": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q012": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q013": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q014": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q015": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q016": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q017": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q018": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q019": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q020": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q021": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q022": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q023": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q024": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q025": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q026": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q027": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q028": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q029": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q030": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q031": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q032": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q033": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q034": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q035": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q036": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q037": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q038": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q039": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q040": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q041": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q042": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q043": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q044": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q045": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q046": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q047": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q048": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q049": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q050": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q051": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q052": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q053": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q054": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q055": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q056": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q057": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q058": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q059": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q060": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q061": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q062": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q063": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q064": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q065": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q066": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q067": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q068": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q069": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q070": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q071": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q072": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q073": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q074": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q075": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q076": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q077": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q078": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q079": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q080": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q081": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q082": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q083": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q084": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q085": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q086": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q087": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q088": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q089": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q090": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q091": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q092": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q093": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q094": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q095": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q096": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q097": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q098": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q099": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.Q100": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C20.W001": {
+   "correct_text": "Inherited characters"
+  },
+  "SL_OL.SCI.G10.C20.W002": {
+   "correct_text": "Gregor Mendel"
+  },
+  "SL_OL.SCI.G10.C20.W003": {
+   "correct_text": "Garden pea (Pisum sativum)"
+  },
+  "SL_OL.SCI.G10.C20.W004": {
+   "correct_text": "Monohybrid cross"
+  },
+  "SL_OL.SCI.G10.C20.W005": {
+   "correct_text": "3 : 1"
+  },
+  "SL_OL.SCI.G10.C20.W006": {
+   "correct_text": "Dominant character"
+  },
+  "SL_OL.SCI.G10.C20.W007": {
+   "correct_text": "Recessive character"
+  },
+  "SL_OL.SCI.G10.C20.W008": {
+   "correct_text": "Homozygous"
+  },
+  "SL_OL.SCI.G10.C20.W009": {
+   "correct_text": "Heterozygous"
+  },
+  "SL_OL.SCI.G10.C20.W010": {
+   "correct_text": "Phenotype"
+  },
+  "SL_OL.SCI.G10.C20.W011": {
+   "correct_text": "Genotype"
+  },
+  "SL_OL.SCI.G10.C20.W012": {
+   "correct_text": "Punnett square"
+  },
+  "SL_OL.SCI.G10.C20.W013": {
+   "correct_text": "DNA"
+  },
+  "SL_OL.SCI.G10.C20.W014": {
+   "correct_text": "Watson and Crick"
+  },
+  "SL_OL.SCI.G10.C20.W015": {
+   "correct_text": "Thymine"
+  },
+  "SL_OL.SCI.G10.C20.W016": {
+   "correct_text": "Guanine"
+  },
+  "SL_OL.SCI.G10.C20.W017": {
+   "correct_text": "46 (23 pairs)"
+  },
+  "SL_OL.SCI.G10.C20.W018": {
+   "correct_text": "XX"
+  },
+  "SL_OL.SCI.G10.C20.W019": {
+   "correct_text": "XY"
+  },
+  "SL_OL.SCI.G10.C20.W020": {
+   "correct_text": "The father"
+  },
+  "SL_OL.SCI.G10.C20.W021": {
+   "correct_text": "Haemophilia"
+  },
+  "SL_OL.SCI.G10.C20.W022": {
+   "correct_text": "Colour blindness"
+  },
+  "SL_OL.SCI.G10.C20.W023": {
+   "correct_text": "Albinism"
+  },
+  "SL_OL.SCI.G10.C20.W024": {
+   "correct_text": "Thalassemia"
+  },
+  "SL_OL.SCI.G10.C20.W025": {
+   "correct_text": "Genetic engineering (recombinant DNA)"
+  },
+  "SL_OL.SCI.G10.C20.W026": {
+   "correct_text": "E. coli"
+  },
+  "SL_OL.SCI.G10.C20.W027": {
+   "correct_text": "Golden rice"
+  },
+  "SL_OL.SCI.G10.C20.W028": {
+   "correct_text": "Gene therapy"
+  },
+  "SL_OL.SCI.G10.C20.S001": {
+   "correct_text": "All F1 are Tt (heterozygous) and tall — the dominant phenotype."
+  },
+  "SL_OL.SCI.G10.C20.S002": {
+   "correct_text": "Genotypes TT : Tt : tt = 1 : 2 : 1; phenotypes tall : short = 3 : 1."
+  },
+  "SL_OL.SCI.G10.C20.S003": {
+   "correct_text": "TT, Tt, Tt, tt."
+  },
+  "SL_OL.SCI.G10.C20.S004": {
+   "correct_text": "Rr : rr = 1 : 1 (half round, half wrinkled)."
+  },
+  "SL_OL.SCI.G10.C20.S005": {
+   "correct_text": "Mother (XX) gives X; father (XY) gives X or Y. X + X = girl (XX); X + Y = boy (XY). Each has a 50% chance."
+  },
+  "SL_OL.SCI.G10.C20.S006": {
+   "correct_text": "Tabulate inherited traits of the mother's and father's relatives; most traits pass to the next generation, and some may skip a generation."
+  },
+  "SL_OL.SCI.G10.C20.S007": {
+   "correct_text": "Drawing one coloured bead from each of two mixed vessels (50 R + 50 W) models random gamete pairing; the RR : (RW+WR) : WW ratio comes out about 1 : 2 : 1."
+  },
+  "SL_OL.SCI.G10.C20.S008": {
+   "correct_text": "About 1 : 2 : 1, matching the F2 genotype ratio TT : Tt : tt of a monohybrid cross."
+  },
+  "SL_OL.SCI.G10.C20.S009": {
+   "correct_text": "Males have only one X; a single recessive gene on it is expressed because the shorter Y has no matching gene to mask it."
+  },
+  "SL_OL.SCI.G10.C20.S010": {
+   "correct_text": "Agriculture: pest-resistant crops, golden rice. Medicine: insulin production, gene therapy (or forensic DNA, antibiotics)."
+  }
+ }
+}
