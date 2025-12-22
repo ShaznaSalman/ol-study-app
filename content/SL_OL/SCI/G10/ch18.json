@@ -1,0 +1,2295 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G10.C18",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G10",
+  "part": "II",
+  "number": 18,
+  "title": "Work, Energy and Power",
+  "strands": "Physics",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 18.1–18.3: work (W = F × d); energy and its forms; kinetic energy (½mv²) and gravitational potential energy (mgh); energy transformations; and power (work ÷ time).",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G10.C18.Q001",
+    "kind": "mcq",
+    "topic": "Work — Basics",
+    "difficulty": 1,
+    "stem": "Work is done by a force when it moves an object,",
+    "options": [
+     "without any displacement",
+     "in a circle",
+     "at right angles only",
+     "in the direction of the force"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q002",
+    "kind": "mcq",
+    "topic": "Work — Basics",
+    "difficulty": 1,
+    "stem": "The work done by a force equals the force ×,",
+    "options": [
+     "distance moved in the direction of the force",
+     "time",
+     "velocity",
+     "mass"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q003",
+    "kind": "mcq",
+    "topic": "Work — Basics",
+    "difficulty": 1,
+    "stem": "The SI unit of work is the,",
+    "options": [
+     "pascal",
+     "watt",
+     "newton",
+     "joule (J)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q004",
+    "kind": "mcq",
+    "topic": "Work — Basics",
+    "difficulty": 1,
+    "stem": "One joule is the work done when a force of 1 N moves an object,",
+    "options": [
+     "1 m upward only",
+     "1 s",
+     "1 m in the direction of the force",
+     "1 kg"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q005",
+    "kind": "mcq",
+    "topic": "Work — Basics",
+    "difficulty": 1,
+    "stem": "The formula for work done is,",
+    "options": [
+     "W = F + d",
+     "W = F / d",
+     "W = F × d",
+     "W = d / F"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q006",
+    "kind": "mcq",
+    "topic": "Work — Basics",
+    "difficulty": 1,
+    "stem": "If an object does not move, the work done by a force on it is,",
+    "options": [
+     "negative",
+     "maximum",
+     "equal to the force",
+     "zero"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q007",
+    "kind": "mcq",
+    "topic": "Work — Calculations",
+    "difficulty": 1,
+    "stem": "A force of 7.5 N moves an object 8 m. The work done is,",
+    "options": [
+     "0.94 J",
+     "40 J",
+     "60 J",
+     "15.5 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q008",
+    "kind": "mcq",
+    "topic": "Work — Calculations",
+    "difficulty": 1,
+    "stem": "Lifting a 40 N object a vertical height of 2 m needs work of,",
+    "options": [
+     "160 J",
+     "80 J",
+     "20 J",
+     "42 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q009",
+    "kind": "mcq",
+    "topic": "Work — Calculations",
+    "difficulty": 1,
+    "stem": "A 5 kg mass is lifted 3 m (g = 10). The work done is,",
+    "options": [
+     "15 J",
+     "150 J",
+     "1.5 J",
+     "50 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q010",
+    "kind": "mcq",
+    "topic": "Work — Calculations",
+    "difficulty": 1,
+    "stem": "A force of 20 N moves an object 2 m. The work done is,",
+    "options": [
+     "10 J",
+     "40 J",
+     "22 J",
+     "80 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q011",
+    "kind": "mcq",
+    "topic": "Work — Calculations",
+    "difficulty": 1,
+    "stem": "24 J of work moves an object 80 cm (0.8 m). The force used is,",
+    "options": [
+     "192 N",
+     "19.2 N",
+     "3 N",
+     "30 N"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q012",
+    "kind": "mcq",
+    "topic": "Work — Calculations",
+    "difficulty": 1,
+    "stem": "A 15 N force does 22.5 J of work. The distance moved is,",
+    "options": [
+     "337.5 m",
+     "1.5 m",
+     "0.67 m",
+     "7.5 m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q013",
+    "kind": "mcq",
+    "topic": "Work — Calculations",
+    "difficulty": 1,
+    "stem": "A force of 0.75 N moves an object 8 m. The work done is,",
+    "options": [
+     "6 J",
+     "8.75 J",
+     "0.09 J",
+     "10.67 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q014",
+    "kind": "mcq",
+    "topic": "Work — Calculations",
+    "difficulty": 1,
+    "stem": "A 4 kg bag is lifted 1.5 m (g = 10). The work done is,",
+    "options": [
+     "60 J",
+     "15 J",
+     "40 J",
+     "6 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q015",
+    "kind": "mcq",
+    "topic": "Energy — Basics",
+    "difficulty": 1,
+    "stem": "Energy is defined as the ability to,",
+    "options": [
+     "store mass",
+     "move fast",
+     "exert a force",
+     "do work"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q016",
+    "kind": "mcq",
+    "topic": "Energy — Basics",
+    "difficulty": 1,
+    "stem": "The unit used to measure energy is the,",
+    "options": [
+     "watt",
+     "joule",
+     "newton",
+     "pascal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q017",
+    "kind": "mcq",
+    "topic": "Energy — Basics",
+    "difficulty": 1,
+    "stem": "Which is NOT a form of energy?",
+    "options": [
+     "heat energy",
+     "sound energy",
+     "light energy",
+     "mass energy of position only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q018",
+    "kind": "mcq",
+    "topic": "Energy — Basics",
+    "difficulty": 1,
+    "stem": "The two forms of mechanical energy are kinetic energy and,",
+    "options": [
+     "sound energy",
+     "heat energy",
+     "potential energy",
+     "light energy"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q019",
+    "kind": "mcq",
+    "topic": "Kinetic Energy",
+    "difficulty": 1,
+    "stem": "The energy an object has because of its motion is,",
+    "options": [
+     "elastic energy",
+     "kinetic energy",
+     "heat energy",
+     "potential energy"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q020",
+    "kind": "mcq",
+    "topic": "Kinetic Energy",
+    "difficulty": 1,
+    "stem": "Kinetic energy depends on an object's mass and its,",
+    "options": [
+     "shape",
+     "colour",
+     "velocity",
+     "height"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q021",
+    "kind": "mcq",
+    "topic": "Kinetic Energy",
+    "difficulty": 1,
+    "stem": "The formula for kinetic energy is,",
+    "options": [
+     "mgh",
+     "mv",
+     "½mv²",
+     "F × d"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q022",
+    "kind": "mcq",
+    "topic": "Kinetic Energy",
+    "difficulty": 1,
+    "stem": "A 6 kg object moving at 4 m/s has a kinetic energy of,",
+    "options": [
+     "96 J",
+     "24 J",
+     "12 J",
+     "48 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q023",
+    "kind": "mcq",
+    "topic": "Kinetic Energy",
+    "difficulty": 1,
+    "stem": "A 4 kg object moving at 2 m/s has a kinetic energy of,",
+    "options": [
+     "16 J",
+     "4 J",
+     "32 J",
+     "8 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q024",
+    "kind": "mcq",
+    "topic": "Kinetic Energy",
+    "difficulty": 1,
+    "stem": "If the velocity of an object doubles (mass constant), its kinetic energy becomes,",
+    "options": [
+     "four times",
+     "half",
+     "the same",
+     "double"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q025",
+    "kind": "mcq",
+    "topic": "Kinetic Energy",
+    "difficulty": 1,
+    "stem": "A 2 kg object moving at 3 m/s has kinetic energy,",
+    "options": [
+     "3 J",
+     "18 J",
+     "6 J",
+     "9 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q026",
+    "kind": "mcq",
+    "topic": "Kinetic Energy",
+    "difficulty": 1,
+    "stem": "A 10 kg dog has 20 J of kinetic energy. Its speed is,",
+    "options": [
+     "2 m/s",
+     "20 m/s",
+     "4 m/s",
+     "1 m/s"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q027",
+    "kind": "mcq",
+    "topic": "Kinetic Energy",
+    "difficulty": 1,
+    "stem": "Which has MORE kinetic energy: both at 5 m/s?",
+    "options": [
+     "both equal",
+     "a 2 kg ball",
+     "the lighter one",
+     "a 5 kg ball"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q028",
+    "kind": "mcq",
+    "topic": "Potential Energy",
+    "difficulty": 1,
+    "stem": "Energy stored due to position or a change of shape is,",
+    "options": [
+     "kinetic energy",
+     "heat energy",
+     "sound energy",
+     "potential energy"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q029",
+    "kind": "mcq",
+    "topic": "Potential Energy",
+    "difficulty": 1,
+    "stem": "Energy stored by doing work against gravity is ___ potential energy.",
+    "options": [
+     "elastic",
+     "nuclear",
+     "gravitational",
+     "chemical"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q030",
+    "kind": "mcq",
+    "topic": "Potential Energy",
+    "difficulty": 1,
+    "stem": "The formula for gravitational potential energy is,",
+    "options": [
+     "mv",
+     "F × d",
+     "mgh",
+     "½mv²"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q031",
+    "kind": "mcq",
+    "topic": "Potential Energy",
+    "difficulty": 1,
+    "stem": "Gravitational potential energy depends on mass, height and,",
+    "options": [
+     "colour",
+     "time",
+     "gravitational acceleration (g)",
+     "velocity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q032",
+    "kind": "mcq",
+    "topic": "Potential Energy",
+    "difficulty": 1,
+    "stem": "A 7.5 kg object at a height of 4 m (g = 10) has a PE of,",
+    "options": [
+     "75 J",
+     "30 J",
+     "3000 J",
+     "300 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q033",
+    "kind": "mcq",
+    "topic": "Potential Energy",
+    "difficulty": 1,
+    "stem": "A 3 kg object lifted 2 m (g = 10) stores a PE of,",
+    "options": [
+     "6 J",
+     "30 J",
+     "600 J",
+     "60 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q034",
+    "kind": "mcq",
+    "topic": "Potential Energy",
+    "difficulty": 1,
+    "stem": "A 200 g fruit at a height of 4 m (g = 10) has a PE of,",
+    "options": [
+     "0.8 J",
+     "80 J",
+     "8 J",
+     "800 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q035",
+    "kind": "mcq",
+    "topic": "Potential Energy",
+    "difficulty": 1,
+    "stem": "Energy stored in a stretched spring or rubber band is,",
+    "options": [
+     "heat",
+     "gravitational PE",
+     "kinetic energy",
+     "elastic potential energy"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q036",
+    "kind": "mcq",
+    "topic": "Potential Energy",
+    "difficulty": 1,
+    "stem": "In Activity 18.1, a weight dropped from a GREATER height makes a,",
+    "options": [
+     "the same dent",
+     "deeper dent in clay",
+     "no dent",
+     "shallower dent in clay"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q037",
+    "kind": "mcq",
+    "topic": "Potential Energy",
+    "difficulty": 1,
+    "stem": "Activity 18.1 shows that potential energy increases with,",
+    "options": [
+     "nothing",
+     "colour",
+     "height",
+     "time"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q038",
+    "kind": "mcq",
+    "topic": "Potential Energy",
+    "difficulty": 1,
+    "stem": "Activity 18.2 (bottle with more sand) shows PE increases with,",
+    "options": [
+     "the mass of the object",
+     "velocity",
+     "height only",
+     "volume of air"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q039",
+    "kind": "mcq",
+    "topic": "Energy Transformation",
+    "difficulty": 1,
+    "stem": "When a ball is thrown upward, its kinetic energy changes into,",
+    "options": [
+     "heat",
+     "potential energy",
+     "sound",
+     "light"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q040",
+    "kind": "mcq",
+    "topic": "Energy Transformation",
+    "difficulty": 1,
+    "stem": "As a swing rises from the lowest point to the highest point, its kinetic energy,",
+    "options": [
+     "stays constant",
+     "increases",
+     "decreases",
+     "becomes heat"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q041",
+    "kind": "mcq",
+    "topic": "Energy Transformation",
+    "difficulty": 1,
+    "stem": "At the highest point of a swing, the velocity is zero and the energy is all,",
+    "options": [
+     "potential",
+     "kinetic",
+     "sound",
+     "heat"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q042",
+    "kind": "mcq",
+    "topic": "Energy Transformation",
+    "difficulty": 1,
+    "stem": "A bicycle freewheeling DOWN a hill gains kinetic energy from its,",
+    "options": [
+     "potential energy",
+     "chemical energy",
+     "sound energy",
+     "heat energy"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q043",
+    "kind": "mcq",
+    "topic": "Energy Transformation",
+    "difficulty": 1,
+    "stem": "In a hydroelectric station, the potential energy of stored water becomes ___ to turn turbines.",
+    "options": [
+     "kinetic energy",
+     "light energy",
+     "heat energy",
+     "sound energy"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q044",
+    "kind": "mcq",
+    "topic": "Energy Transformation",
+    "difficulty": 1,
+    "stem": "A pile driver works by converting the raised pile's ___ into kinetic energy.",
+    "options": [
+     "elastic energy",
+     "heat",
+     "potential energy",
+     "sound"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q045",
+    "kind": "mcq",
+    "topic": "Energy Transformation",
+    "difficulty": 1,
+    "stem": "A sledgehammer cutting wood transfers its ___ to the wedge.",
+    "options": [
+     "kinetic energy",
+     "sound energy",
+     "potential energy only",
+     "light energy"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q046",
+    "kind": "mcq",
+    "topic": "Power",
+    "difficulty": 1,
+    "stem": "Power is the rate of doing work, that is work done per,",
+    "options": [
+     "newton",
+     "metre",
+     "unit time",
+     "kilogram"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q047",
+    "kind": "mcq",
+    "topic": "Power",
+    "difficulty": 1,
+    "stem": "The formula for power is,",
+    "options": [
+     "work × time",
+     "force × distance",
+     "work ÷ time",
+     "time ÷ work"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q048",
+    "kind": "mcq",
+    "topic": "Power",
+    "difficulty": 1,
+    "stem": "The SI unit of power is the,",
+    "options": [
+     "pascal",
+     "newton",
+     "joule",
+     "watt (W)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q049",
+    "kind": "mcq",
+    "topic": "Power",
+    "difficulty": 1,
+    "stem": "One watt is equal to,",
+    "options": [
+     "1 J/s",
+     "1 J",
+     "1 N",
+     "1 J × s"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q050",
+    "kind": "mcq",
+    "topic": "Power",
+    "difficulty": 1,
+    "stem": "If 600 J of work is done in 10 s, the power is,",
+    "options": [
+     "610 W",
+     "6000 W",
+     "60 W",
+     "6 W"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q051",
+    "kind": "mcq",
+    "topic": "Power",
+    "difficulty": 1,
+    "stem": "A 5 kg mass is lifted 8 m in 10 s (g = 10). The power is,",
+    "options": [
+     "4 W",
+     "50 W",
+     "400 W",
+     "40 W"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q052",
+    "kind": "mcq",
+    "topic": "Power",
+    "difficulty": 1,
+    "stem": "A 100 W machine does how much work in 1 minute?",
+    "options": [
+     "60 J",
+     "100 J",
+     "6000 J",
+     "1.67 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q053",
+    "kind": "mcq",
+    "topic": "Power",
+    "difficulty": 1,
+    "stem": "A child does 1200 J of work in 4 s. The power is,",
+    "options": [
+     "300 W",
+     "4800 W",
+     "0.003 W",
+     "1204 W"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q054",
+    "kind": "mcq",
+    "topic": "Power",
+    "difficulty": 1,
+    "stem": "A 60 W bulb uses how much energy in 2 s?",
+    "options": [
+     "3600 J",
+     "120 J",
+     "30 J",
+     "62 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q055",
+    "kind": "mcq",
+    "topic": "Power",
+    "difficulty": 1,
+    "stem": "If the SAME work is done in LESS time, the power is,",
+    "options": [
+     "zero",
+     "unchanged",
+     "higher",
+     "lower"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q056",
+    "kind": "mcq",
+    "topic": "Review & Mixed",
+    "difficulty": 1,
+    "stem": "Work and energy are both measured in,",
+    "options": [
+     "metres",
+     "watts",
+     "newtons",
+     "joules"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q057",
+    "kind": "mcq",
+    "topic": "Review & Mixed",
+    "difficulty": 1,
+    "stem": "If there is no energy loss, the work done equals the,",
+    "options": [
+     "energy expended",
+     "force",
+     "time",
+     "power"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q058",
+    "kind": "mcq",
+    "topic": "Review & Mixed",
+    "difficulty": 1,
+    "stem": "Doubling the height of an object (same mass) ___ its gravitational PE.",
+    "options": [
+     "halves",
+     "doubles",
+     "keeps the same",
+     "removes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q059",
+    "kind": "mcq",
+    "topic": "Review & Mixed",
+    "difficulty": 1,
+    "stem": "A 4 kg object at height 5 m (g = 10) has potential energy,",
+    "options": [
+     "2000 J",
+     "200 J",
+     "40 J",
+     "20 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q060",
+    "kind": "mcq",
+    "topic": "Review & Mixed",
+    "difficulty": 1,
+    "stem": "A 2 kg ball moving at 10 m/s has kinetic energy,",
+    "options": [
+     "20 J",
+     "10 J",
+     "100 J",
+     "200 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q061",
+    "kind": "mcq",
+    "topic": "Review & Mixed",
+    "difficulty": 1,
+    "stem": "A crane lifts a 100 N load by 5 m. The work done is,",
+    "options": [
+     "20 J",
+     "2000 J",
+     "500 J",
+     "105 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q062",
+    "kind": "mcq",
+    "topic": "Review & Mixed",
+    "difficulty": 1,
+    "stem": "A machine of power 200 W runs for 5 s. The work done is,",
+    "options": [
+     "205 J",
+     "0.025 J",
+     "1000 J",
+     "40 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q063",
+    "kind": "mcq",
+    "topic": "Review & Mixed",
+    "difficulty": 1,
+    "stem": "A 35 kg child climbs stairs to a height of 4 m (g = 10). The work done is,",
+    "options": [
+     "140 J",
+     "350 J",
+     "39 J",
+     "1400 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q064",
+    "kind": "mcq",
+    "topic": "Review & Mixed",
+    "difficulty": 1,
+    "stem": "If that child takes 1 minute (60 s), the power is,",
+    "options": [
+     "84000 W",
+     "1400 W",
+     "0.04 W",
+     "about 23 W"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q065",
+    "kind": "mcq",
+    "topic": "Review & Mixed",
+    "difficulty": 1,
+    "stem": "When an object falls freely, its potential energy changes to,",
+    "options": [
+     "heat",
+     "sound",
+     "kinetic energy",
+     "light"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q066",
+    "kind": "mcq",
+    "topic": "Review & Mixed",
+    "difficulty": 1,
+    "stem": "Which quantity is a measure of how FAST work is done?",
+    "options": [
+     "energy",
+     "work",
+     "force",
+     "power"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q067",
+    "kind": "mcq",
+    "topic": "Review & Mixed",
+    "difficulty": 1,
+    "stem": "A 0.5 kg ball has 9 J of kinetic energy. Its speed (from ½mv²) is,",
+    "options": [
+     "9 m/s",
+     "18 m/s",
+     "6 m/s",
+     "3 m/s"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q068",
+    "kind": "mcq",
+    "topic": "Review & Mixed",
+    "difficulty": 1,
+    "stem": "Lifting a heavier object to the same height needs ___ work.",
+    "options": [
+     "more",
+     "less",
+     "the same",
+     "no"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q069",
+    "kind": "mcq",
+    "topic": "Review & Mixed",
+    "difficulty": 1,
+    "stem": "The gravitational PE of an object at ground level (h = 0) is,",
+    "options": [
+     "negative",
+     "maximum",
+     "zero",
+     "equal to its weight"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q070",
+    "kind": "mcq",
+    "topic": "Review & Mixed",
+    "difficulty": 1,
+    "stem": "Two machines do the same work; the one that takes longer has ___ power.",
+    "options": [
+     "more",
+     "the same",
+     "less",
+     "infinite"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q071",
+    "kind": "mcq",
+    "topic": "Review & Mixed",
+    "difficulty": 1,
+    "stem": "Kinetic energy is greatest for a swing at its,",
+    "options": [
+     "lowest point",
+     "highest point",
+     "mid-point only",
+     "rest"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q072",
+    "kind": "mcq",
+    "topic": "Review & Mixed",
+    "difficulty": 1,
+    "stem": "Potential energy is greatest for a swing at its,",
+    "options": [
+     "lowest point",
+     "highest point",
+     "mid-swing",
+     "rest at the bottom"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q073",
+    "kind": "mcq",
+    "topic": "Review & Mixed",
+    "difficulty": 1,
+    "stem": "Doubling the mass of a moving object (same speed) ___ its kinetic energy.",
+    "options": [
+     "halves",
+     "doubles",
+     "keeps the same",
+     "quadruples"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q074",
+    "kind": "mcq",
+    "topic": "Review & Mixed",
+    "difficulty": 1,
+    "stem": "A 10 N force pushes a box 4 m along the floor. The work done is,",
+    "options": [
+     "2.5 J",
+     "14 J",
+     "0.4 J",
+     "40 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q075",
+    "kind": "mcq",
+    "topic": "Review & Mixed",
+    "difficulty": 1,
+    "stem": "Power = 300 W means 300 joules of work each,",
+    "options": [
+     "minute",
+     "hour",
+     "metre",
+     "second"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q076",
+    "kind": "mcq",
+    "topic": "Review & Mixed",
+    "difficulty": 1,
+    "stem": "The energy used to stretch a bow before releasing an arrow is stored as,",
+    "options": [
+     "heat",
+     "gravitational PE",
+     "sound",
+     "elastic potential energy"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q077",
+    "kind": "mcq",
+    "topic": "Review & Mixed",
+    "difficulty": 1,
+    "stem": "A 50 kg person runs up stairs of height 3 m in 5 s (g = 10). Their power is,",
+    "options": [
+     "300 W",
+     "30 W",
+     "1500 W",
+     "150 W"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q078",
+    "kind": "mcq",
+    "topic": "Review & Mixed",
+    "difficulty": 1,
+    "stem": "When kinetic energy is transferred to another object, the first object,",
+    "options": [
+     "gains mass",
+     "speeds up",
+     "slows down (loses energy)",
+     "heats up only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q079",
+    "kind": "mcq",
+    "topic": "Review & Mixed",
+    "difficulty": 1,
+    "stem": "If a force acts but the object moves at right angles to it, the work done is,",
+    "options": [
+     "equal to the force",
+     "zero",
+     "negative",
+     "maximum"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q080",
+    "kind": "mcq",
+    "topic": "More Work Problems",
+    "difficulty": 1,
+    "stem": "A 25 N force moves an object 4 m. The work done is,",
+    "options": [
+     "100 J",
+     "50 J",
+     "6.25 J",
+     "29 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q081",
+    "kind": "mcq",
+    "topic": "More Work Problems",
+    "difficulty": 1,
+    "stem": "Lifting a 60 N load 2.5 m does work of,",
+    "options": [
+     "300 J",
+     "150 J",
+     "24 J",
+     "62.5 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q082",
+    "kind": "mcq",
+    "topic": "More Work Problems",
+    "difficulty": 1,
+    "stem": "A 2 kg object is lifted 10 m (g = 10). The work done is,",
+    "options": [
+     "50 J",
+     "200 J",
+     "2000 J",
+     "20 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q083",
+    "kind": "mcq",
+    "topic": "More Work Problems",
+    "difficulty": 1,
+    "stem": "36 J of work moves an object with a 9 N force a distance of,",
+    "options": [
+     "0.25 m",
+     "4 m",
+     "324 m",
+     "45 m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q084",
+    "kind": "mcq",
+    "topic": "More Kinetic Energy",
+    "difficulty": 1,
+    "stem": "A 3 kg object moving at 2 m/s has kinetic energy,",
+    "options": [
+     "6 J",
+     "3 J",
+     "12 J",
+     "9 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q085",
+    "kind": "mcq",
+    "topic": "More Kinetic Energy",
+    "difficulty": 1,
+    "stem": "A 1 kg ball moving at 6 m/s has kinetic energy,",
+    "options": [
+     "36 J",
+     "6 J",
+     "18 J",
+     "3 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q086",
+    "kind": "mcq",
+    "topic": "More Kinetic Energy",
+    "difficulty": 1,
+    "stem": "A 2 kg object has 25 J of kinetic energy. Its speed is,",
+    "options": [
+     "25 m/s",
+     "2.5 m/s",
+     "5 m/s",
+     "12.5 m/s"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q087",
+    "kind": "mcq",
+    "topic": "More Kinetic Energy",
+    "difficulty": 1,
+    "stem": "A 0.8 kg object moving at 20 m/s has kinetic energy,",
+    "options": [
+     "320 J",
+     "16 J",
+     "160 J",
+     "8 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q088",
+    "kind": "mcq",
+    "topic": "More Potential Energy",
+    "difficulty": 1,
+    "stem": "A 10 kg object at height 5 m (g = 10) has PE,",
+    "options": [
+     "5000 J",
+     "500 J",
+     "100 J",
+     "50 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q089",
+    "kind": "mcq",
+    "topic": "More Potential Energy",
+    "difficulty": 1,
+    "stem": "A 0.5 kg object at height 2 m (g = 10) has PE,",
+    "options": [
+     "5 J",
+     "100 J",
+     "1 J",
+     "10 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q090",
+    "kind": "mcq",
+    "topic": "More Potential Energy",
+    "difficulty": 1,
+    "stem": "A 6 kg object raised 0.5 m (g = 10) gains PE,",
+    "options": [
+     "30 J",
+     "0.3 J",
+     "300 J",
+     "3 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q091",
+    "kind": "mcq",
+    "topic": "More Potential Energy",
+    "difficulty": 1,
+    "stem": "Water in a high reservoir has a large amount of ___ energy.",
+    "options": [
+     "potential",
+     "elastic",
+     "kinetic",
+     "sound"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q092",
+    "kind": "mcq",
+    "topic": "More Power",
+    "difficulty": 1,
+    "stem": "A machine does 900 J of work in 3 s. Its power is,",
+    "options": [
+     "0.003 W",
+     "2700 W",
+     "300 W",
+     "903 W"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q093",
+    "kind": "mcq",
+    "topic": "More Power",
+    "difficulty": 1,
+    "stem": "A 40 W device runs for 10 s. The work done is,",
+    "options": [
+     "4 J",
+     "0.25 J",
+     "50 J",
+     "400 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q094",
+    "kind": "mcq",
+    "topic": "More Power",
+    "difficulty": 1,
+    "stem": "A crane does 8000 J of work in 20 s. Its power is,",
+    "options": [
+     "0.0025 W",
+     "8020 W",
+     "400 W",
+     "160000 W"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q095",
+    "kind": "mcq",
+    "topic": "More Power",
+    "difficulty": 1,
+    "stem": "A 4 kg bag lifted 1.5 m in 3 s (g = 10) uses power of,",
+    "options": [
+     "60 W",
+     "20 W",
+     "180 W",
+     "2 W"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q096",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "A fast lorry has more kinetic energy than a slow car mainly because of its greater,",
+    "options": [
+     "height",
+     "colour",
+     "shape",
+     "mass and speed"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q097",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "Winding up a toy stores ___ energy in its spring.",
+    "options": [
+     "kinetic",
+     "heat",
+     "gravitational",
+     "elastic potential"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q098",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "As a falling stone speeds up, its potential energy,",
+    "options": [
+     "decreases (changes to kinetic)",
+     "increases",
+     "stays the same",
+     "becomes sound"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q099",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "Two children of the same mass climb the same stairs; the faster one develops,",
+    "options": [
+     "the same work only",
+     "no power",
+     "more power",
+     "less power"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.Q100",
+    "kind": "mcq",
+    "topic": "More Concepts",
+    "difficulty": 1,
+    "stem": "The joule and the watt are related by,",
+    "options": [
+     "1 W = 1 J/s",
+     "1 W = 1 J × s",
+     "1 J = 1 W/s",
+     "1 W = 1 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.W001",
+    "kind": "one_word",
+    "topic": "Work & Energy",
+    "difficulty": 1,
+    "stem": "Force × distance moved in the force's direction.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.W002",
+    "kind": "one_word",
+    "topic": "Work & Energy",
+    "difficulty": 1,
+    "stem": "SI unit of work and energy.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.W003",
+    "kind": "one_word",
+    "topic": "Work & Energy",
+    "difficulty": 1,
+    "stem": "The ability to do work.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.W004",
+    "kind": "one_word",
+    "topic": "Work & Energy",
+    "difficulty": 1,
+    "stem": "Two forms of mechanical energy.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.W005",
+    "kind": "one_word",
+    "topic": "Kinetic & Potential",
+    "difficulty": 1,
+    "stem": "Energy due to motion.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.W006",
+    "kind": "one_word",
+    "topic": "Kinetic & Potential",
+    "difficulty": 1,
+    "stem": "Formula for kinetic energy.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.W007",
+    "kind": "one_word",
+    "topic": "Kinetic & Potential",
+    "difficulty": 1,
+    "stem": "Two factors that decide kinetic energy.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.W008",
+    "kind": "one_word",
+    "topic": "Kinetic & Potential",
+    "difficulty": 1,
+    "stem": "Energy stored due to position/shape.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.W009",
+    "kind": "one_word",
+    "topic": "Kinetic & Potential",
+    "difficulty": 1,
+    "stem": "Formula for gravitational potential energy.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.W010",
+    "kind": "one_word",
+    "topic": "Kinetic & Potential",
+    "difficulty": 1,
+    "stem": "Three factors deciding gravitational PE.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.W011",
+    "kind": "one_word",
+    "topic": "Kinetic & Potential",
+    "difficulty": 1,
+    "stem": "Energy stored in a stretched spring.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.W012",
+    "kind": "one_word",
+    "topic": "Transformation & Power",
+    "difficulty": 1,
+    "stem": "Energy change as a swing rises.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.W013",
+    "kind": "one_word",
+    "topic": "Transformation & Power",
+    "difficulty": 1,
+    "stem": "Energy of stored water used in a hydro plant.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.W014",
+    "kind": "one_word",
+    "topic": "Transformation & Power",
+    "difficulty": 1,
+    "stem": "Rate of doing work.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.W015",
+    "kind": "one_word",
+    "topic": "Transformation & Power",
+    "difficulty": 1,
+    "stem": "Formula for power.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.W016",
+    "kind": "one_word",
+    "topic": "Transformation & Power",
+    "difficulty": 1,
+    "stem": "SI unit of power.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.S001",
+    "kind": "structured",
+    "topic": "Numerical — Work",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "Find the work done when a 7.5 N force moves an object 8 m.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.S002",
+    "kind": "structured",
+    "topic": "Numerical — Work",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "Find the work done lifting a 5 kg mass 3 m (g = 10).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.S003",
+    "kind": "structured",
+    "topic": "Numerical — Kinetic Energy",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "Find the kinetic energy of a 6 kg object moving at 4 m/s.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.S004",
+    "kind": "structured",
+    "topic": "Numerical — Kinetic Energy",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "A 0.5 kg object has 9 J of kinetic energy. Find its speed.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.S005",
+    "kind": "structured",
+    "topic": "Numerical — Potential Energy",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "Find the PE of a 7.5 kg object at a height of 4 m (g = 10).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.S006",
+    "kind": "structured",
+    "topic": "Numerical — Potential Energy",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "Find the PE of a 200 g fruit 4 m above the ground (g = 10).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.S007",
+    "kind": "structured",
+    "topic": "Numerical — Power",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "A 5 kg mass is lifted 8 m in 10 s (g = 10). Find the power.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.S008",
+    "kind": "structured",
+    "topic": "Numerical — Power",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "How much work does a 100 W machine do in 1 minute?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.S009",
+    "kind": "structured",
+    "topic": "Experiments",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "In Activity 18.1, how does the dent in the clay change as the drop height increases, and what does it show?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C18.S010",
+    "kind": "structured",
+    "topic": "Experiments",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "In Activity 18.2, how does the dent change as more sand (mass) is added, and what does it show?",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "**Work** is done when a force moves an object. **Energy** is the ability to do work, and **power** is how fast work is done. All three are closely linked.",
+   "sections": [
+    {
+     "heading": "1. Work",
+     "points": [
+      "**[[Work]]** is done when a force moves an object in the direction of the force.",
+      "**1 joule (J)** = work done by a **1 N** force moving an object **1 m**.",
+      "Lifting work = weight × height = **mgh**."
+     ],
+     "equations": [
+      {
+       "lhs": "Work (W)",
+       "rhs": "Force × distance",
+       "trail": "(in the force's direction)"
+      },
+      {
+       "lhs": "W",
+       "rhs": "F × d",
+       "trail": "(unit: J)"
+      }
+     ],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch18/en_work.png",
+       "caption": "Work = force × distance"
+      }
+     ]
+    },
+    {
+     "heading": "2. Energy & its Forms",
+     "points": [
+      "**[[Energy]]** = the ability to do work; also measured in **joules**.",
+      "Forms: **heat, electric, magnetic, mechanical, light, sound**.",
+      "**Mechanical energy** = **kinetic** + **potential** energy."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "3. Kinetic Energy",
+     "points": [
+      "**[[Kinetic energy]]** = energy due to **motion**; depends on **mass** and **velocity**.",
+      "Doubling the speed makes KE **four times** larger (v is squared)."
+     ],
+     "equations": [
+      {
+       "lhs": "Kinetic energy",
+       "rhs": "½ m v²"
+      },
+      {
+       "lhs": "KE",
+       "rhs": "½ × 6 × 4² = 48 J",
+       "trail": "(6 kg at 4 m/s)"
+      }
+     ],
+     "images": []
+    },
+    {
+     "heading": "4. Potential Energy",
+     "points": [
+      "**[[Potential energy]]** = energy stored due to **position** or **shape**.",
+      "**Gravitational PE = mgh** (mass × g × height). Activities 18.1/18.2: deeper dent in clay with greater **height** and **mass**.",
+      "A stretched spring/rubber band stores **elastic potential energy**."
+     ],
+     "equations": [
+      {
+       "lhs": "Potential energy",
+       "rhs": "m g h"
+      },
+      {
+       "lhs": "PE",
+       "rhs": "7.5 × 10 × 4 = 300 J",
+       "trail": "(7.5 kg at 4 m)"
+      }
+     ],
+     "images": []
+    },
+    {
+     "heading": "5. Energy Transformation",
+     "points": [
+      "Energy is not lost — it **changes form**. On a **swing** or hill, **KE ↔ PE**.",
+      "Going up: KE → PE (slows, rises). Coming down: PE → KE (speeds, falls).",
+      "Uses: **hydro-electricity** (water's PE → KE → electricity), **pile driver**, **sledgehammer**."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch18/en_swing.png",
+       "caption": "Kinetic ↔ potential energy"
+      }
+     ]
+    },
+    {
+     "heading": "6. Power",
+     "points": [
+      "**[[Power]]** = the **rate of doing work** (work done per unit time).",
+      "**Power = work ÷ time**. Unit: **watt (W) = 1 J/s**.",
+      "The **same** work done in **less time** means **more power**."
+     ],
+     "equations": [
+      {
+       "lhs": "Power",
+       "num": "Work done",
+       "den": "Time taken"
+      },
+      {
+       "lhs": "Power",
+       "rhs": "400 ÷ 10 = 40 W",
+       "trail": "(400 J in 10 s)"
+      }
+     ],
+     "images": []
+    }
+   ]
+  },
+  "activities": [
+   {
+    "title": "Activity 18.1 — Potential Energy & Height",
+    "aim": "To show that the potential energy of an object increases with its height.",
+    "materials": [
+     "a layer of clay (≈3 cm thick) on the floor",
+     "a fairly heavy weight",
+     "a measuring scale"
+    ],
+    "steps": [
+     "Spread clay about 3 cm thick on the floor.",
+     "Release the weight from a height of about 0.5 m onto the clay and note the depth of the dent.",
+     "Repeat from several different heights, letting the same part of the weight hit the clay.",
+     "Compare the depth of the dent each time."
+    ],
+    "observation": "The dent in the clay gets DEEPER as the release height increases.",
+    "conclusion": "A higher object does more work on the clay, so the potential energy of an object increases with its height (PE = mgh).",
+    "setup_image": "images/SCI/G10/ch18/setup_germinate.png"
+   },
+   {
+    "title": "Activity 18.2 — Potential Energy & Mass",
+    "aim": "To show that the potential energy of an object increases with its mass.",
+    "materials": [
+     "a plastic bottle",
+     "sand",
+     "a clay surface"
+    ],
+    "steps": [
+     "Partly fill the bottle with sand and drop it from about 1 m onto the clay; note the dent.",
+     "Half-fill the bottle with sand and drop it from the same height; note the dent.",
+     "Completely fill the bottle with sand and drop it from the same height; note the dent."
+    ],
+    "observation": "The dent gets DEEPER as more sand (mass) is added, for the same drop height.",
+    "conclusion": "The potential energy of an object increases with its mass (PE = mgh) — both mass and height raise the stored energy.",
+    "setup_image": "images/SCI/G10/ch18/setup_germinate.png"
+   }
+  ],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G10.C18.Q001": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q002": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q003": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q004": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q005": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q006": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q007": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q008": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q009": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q010": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q011": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q012": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q013": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q014": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q015": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q016": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q017": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q018": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q019": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q020": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q021": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q022": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q023": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q024": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q025": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q026": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q027": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q028": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q029": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q030": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q031": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q032": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q033": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q034": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q035": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q036": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q037": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q038": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q039": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q040": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q041": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q042": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q043": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q044": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q045": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q046": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q047": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q048": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q049": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q050": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q051": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q052": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q053": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q054": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q055": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q056": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q057": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q058": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q059": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q060": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q061": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q062": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q063": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q064": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q065": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q066": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q067": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q068": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q069": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q070": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q071": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q072": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q073": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q074": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q075": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q076": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q077": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q078": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q079": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q080": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q081": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q082": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q083": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q084": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q085": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q086": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q087": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q088": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q089": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q090": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q091": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q092": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q093": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q094": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q095": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q096": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q097": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q098": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q099": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.Q100": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C18.W001": {
+   "correct_text": "Work done"
+  },
+  "SL_OL.SCI.G10.C18.W002": {
+   "correct_text": "Joule (J)"
+  },
+  "SL_OL.SCI.G10.C18.W003": {
+   "correct_text": "Energy"
+  },
+  "SL_OL.SCI.G10.C18.W004": {
+   "correct_text": "Kinetic and potential energy"
+  },
+  "SL_OL.SCI.G10.C18.W005": {
+   "correct_text": "Kinetic energy"
+  },
+  "SL_OL.SCI.G10.C18.W006": {
+   "correct_text": "½ m v²"
+  },
+  "SL_OL.SCI.G10.C18.W007": {
+   "correct_text": "Mass and velocity"
+  },
+  "SL_OL.SCI.G10.C18.W008": {
+   "correct_text": "Potential energy"
+  },
+  "SL_OL.SCI.G10.C18.W009": {
+   "correct_text": "m g h"
+  },
+  "SL_OL.SCI.G10.C18.W010": {
+   "correct_text": "Mass, g and height"
+  },
+  "SL_OL.SCI.G10.C18.W011": {
+   "correct_text": "Elastic potential energy"
+  },
+  "SL_OL.SCI.G10.C18.W012": {
+   "correct_text": "Kinetic → potential"
+  },
+  "SL_OL.SCI.G10.C18.W013": {
+   "correct_text": "Potential energy (→ kinetic)"
+  },
+  "SL_OL.SCI.G10.C18.W014": {
+   "correct_text": "Power"
+  },
+  "SL_OL.SCI.G10.C18.W015": {
+   "correct_text": "Work ÷ time"
+  },
+  "SL_OL.SCI.G10.C18.W016": {
+   "correct_text": "Watt (W) = 1 J/s"
+  },
+  "SL_OL.SCI.G10.C18.S001": {
+   "correct_text": "W = F × d = 7.5 × 8 = 60 J"
+  },
+  "SL_OL.SCI.G10.C18.S002": {
+   "correct_text": "Weight = 50 N; W = 50 × 3 = 150 J"
+  },
+  "SL_OL.SCI.G10.C18.S003": {
+   "correct_text": "KE = ½ m v² = ½ × 6 × 16 = 48 J"
+  },
+  "SL_OL.SCI.G10.C18.S004": {
+   "correct_text": "9 = ½ × 0.5 × v² → v² = 36 → v = 6 m/s"
+  },
+  "SL_OL.SCI.G10.C18.S005": {
+   "correct_text": "PE = mgh = 7.5 × 10 × 4 = 300 J"
+  },
+  "SL_OL.SCI.G10.C18.S006": {
+   "correct_text": "PE = 0.2 × 10 × 4 = 8 J"
+  },
+  "SL_OL.SCI.G10.C18.S007": {
+   "correct_text": "Work = 50 × 8 = 400 J; Power = 400 ÷ 10 = 40 W"
+  },
+  "SL_OL.SCI.G10.C18.S008": {
+   "correct_text": "Work = power × time = 100 × 60 = 6000 J"
+  },
+  "SL_OL.SCI.G10.C18.S009": {
+   "correct_text": "The dent gets deeper — showing the potential energy of the weight increases with height."
+  },
+  "SL_OL.SCI.G10.C18.S010": {
+   "correct_text": "The dent gets deeper — showing the potential energy increases with mass."
+  }
+ }
+}

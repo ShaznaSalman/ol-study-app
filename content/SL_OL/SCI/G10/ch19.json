@@ -1,0 +1,2383 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G10.C19",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G10",
+  "part": "II",
+  "number": 19,
+  "title": "Current Electricity",
+  "strands": "Physics",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 19.1–19.7: static vs current electricity; conductors & electron flow; potential difference and EMF; Ohm's law (V = IR); factors affecting resistance; resistors & the colour code; and series and parallel combinations of resistors.",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G10.C19.Q001",
+    "kind": "mcq",
+    "topic": "Static Electricity",
+    "difficulty": 1,
+    "stem": "Static electricity consists of charges that are,",
+    "options": [
+     "flowing through metals",
+     "only in wires",
+     "inside the nucleus",
+     "deposited on insulators and not flowing"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q002",
+    "kind": "mcq",
+    "topic": "Static Electricity",
+    "difficulty": 1,
+    "stem": "A straw rubbed with a cotton cloth attracts tiny bits of paper because it is,",
+    "options": [
+     "electrostatically charged",
+     "hot",
+     "wet",
+     "magnetic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q003",
+    "kind": "mcq",
+    "topic": "Static Electricity",
+    "difficulty": 1,
+    "stem": "Which subatomic particle carries a NEGATIVE charge?",
+    "options": [
+     "proton",
+     "neutron",
+     "electron",
+     "nucleus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q004",
+    "kind": "mcq",
+    "topic": "Static Electricity",
+    "difficulty": 1,
+    "stem": "Protons carry a ___ charge.",
+    "options": [
+     "variable",
+     "neutral",
+     "positive",
+     "negative"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q005",
+    "kind": "mcq",
+    "topic": "Static Electricity",
+    "difficulty": 1,
+    "stem": "Neutrons have,",
+    "options": [
+     "two charges",
+     "a negative charge",
+     "a positive charge",
+     "no charge"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q006",
+    "kind": "mcq",
+    "topic": "Static Electricity",
+    "difficulty": 1,
+    "stem": "Protons and neutrons are found in the,",
+    "options": [
+     "wire",
+     "outer shell",
+     "electron cloud",
+     "nucleus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q007",
+    "kind": "mcq",
+    "topic": "Static Electricity",
+    "difficulty": 1,
+    "stem": "Which particles can be removed from an atom easily?",
+    "options": [
+     "the nucleus",
+     "neutrons",
+     "electrons",
+     "protons"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q008",
+    "kind": "mcq",
+    "topic": "Static Electricity",
+    "difficulty": 1,
+    "stem": "If an object LOSES electrons when rubbed, it becomes,",
+    "options": [
+     "magnetic",
+     "negatively charged",
+     "positively charged",
+     "neutral"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q009",
+    "kind": "mcq",
+    "topic": "Static Electricity",
+    "difficulty": 1,
+    "stem": "If an object GAINS electrons when rubbed, it becomes,",
+    "options": [
+     "negatively charged",
+     "neutral",
+     "heavier only",
+     "positively charged"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q010",
+    "kind": "mcq",
+    "topic": "Static Electricity",
+    "difficulty": 1,
+    "stem": "When stationary electrostatic charges begin to MOVE, they produce,",
+    "options": [
+     "heat only",
+     "an electric current",
+     "light only",
+     "magnetism only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q011",
+    "kind": "mcq",
+    "topic": "Electric Current",
+    "difficulty": 1,
+    "stem": "A flow of electric charge through a conductor is called,",
+    "options": [
+     "resistance",
+     "power",
+     "voltage",
+     "an electric current"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q012",
+    "kind": "mcq",
+    "topic": "Electric Current",
+    "difficulty": 1,
+    "stem": "Materials that allow current to pass easily are,",
+    "options": [
+     "charges",
+     "insulators",
+     "conductors",
+     "dielectrics"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q013",
+    "kind": "mcq",
+    "topic": "Electric Current",
+    "difficulty": 1,
+    "stem": "Metals conduct electricity because they contain,",
+    "options": [
+     "neutrons",
+     "free protons",
+     "ions only",
+     "free electrons"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q014",
+    "kind": "mcq",
+    "topic": "Electric Current",
+    "difficulty": 1,
+    "stem": "Which is a good electrical conductor?",
+    "options": [
+     "copper",
+     "glass",
+     "rubber",
+     "plastic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q015",
+    "kind": "mcq",
+    "topic": "Electric Current",
+    "difficulty": 1,
+    "stem": "When a cell is connected, electrons flow from the ___ terminal.",
+    "options": [
+     "top to bottom",
+     "positive to negative",
+     "nucleus",
+     "negative to positive"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q016",
+    "kind": "mcq",
+    "topic": "Electric Current",
+    "difficulty": 1,
+    "stem": "The CONVENTIONAL current direction is taken as,",
+    "options": [
+     "random",
+     "the same as electron flow",
+     "positive to negative",
+     "negative to positive"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q017",
+    "kind": "mcq",
+    "topic": "Electric Current",
+    "difficulty": 1,
+    "stem": "The SI unit of electric current is the,",
+    "options": [
+     "volt",
+     "watt",
+     "ampere (A)",
+     "ohm"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q018",
+    "kind": "mcq",
+    "topic": "Electric Current",
+    "difficulty": 1,
+    "stem": "The instrument used to measure electric current is the,",
+    "options": [
+     "ammeter",
+     "voltmeter",
+     "thermometer",
+     "ohm meter"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q019",
+    "kind": "mcq",
+    "topic": "Electric Current",
+    "difficulty": 1,
+    "stem": "An ammeter must be connected so that,",
+    "options": [
+     "no current passes through it",
+     "it is in parallel",
+     "it is across the component",
+     "the whole current passes through it (in series)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q020",
+    "kind": "mcq",
+    "topic": "Potential Difference & EMF",
+    "difficulty": 1,
+    "stem": "The electric 'pressure difference' that drives current is the,",
+    "options": [
+     "current",
+     "resistance",
+     "power",
+     "potential difference"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q021",
+    "kind": "mcq",
+    "topic": "Potential Difference & EMF",
+    "difficulty": 1,
+    "stem": "The unit of potential difference is the,",
+    "options": [
+     "ohm",
+     "volt (V)",
+     "ampere",
+     "watt"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q022",
+    "kind": "mcq",
+    "topic": "Potential Difference & EMF",
+    "difficulty": 1,
+    "stem": "Potential difference is also called,",
+    "options": [
+     "current",
+     "voltage",
+     "resistance",
+     "charge"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q023",
+    "kind": "mcq",
+    "topic": "Potential Difference & EMF",
+    "difficulty": 1,
+    "stem": "The instrument used to measure voltage is the,",
+    "options": [
+     "ammeter",
+     "ohm meter",
+     "galvanometer",
+     "voltmeter"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q024",
+    "kind": "mcq",
+    "topic": "Potential Difference & EMF",
+    "difficulty": 1,
+    "stem": "A voltmeter is connected ___ the component.",
+    "options": [
+     "in series with",
+     "behind",
+     "across (in parallel with)",
+     "instead of"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q025",
+    "kind": "mcq",
+    "topic": "Potential Difference & EMF",
+    "difficulty": 1,
+    "stem": "The force by which a cell's negative terminal pushes electrons into the circuit is the,",
+    "options": [
+     "potential difference",
+     "electromotive force (EMF)",
+     "resistance",
+     "current"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q026",
+    "kind": "mcq",
+    "topic": "Potential Difference & EMF",
+    "difficulty": 1,
+    "stem": "The EMF of a cell equals the terminal potential difference when,",
+    "options": [
+     "the cell is hot",
+     "no current is drawn",
+     "it is short-circuited",
+     "a large current flows"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q027",
+    "kind": "mcq",
+    "topic": "Potential Difference & EMF",
+    "difficulty": 1,
+    "stem": "In Activity 19.2, a current flows through the bulb only when,",
+    "options": [
+     "a positive and a negative terminal are joined across it",
+     "two positive terminals are joined to it",
+     "the cells are removed",
+     "two negative terminals are joined to it"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q028",
+    "kind": "mcq",
+    "topic": "Potential Difference & EMF",
+    "difficulty": 1,
+    "stem": "For a current to flow through a conductor there must be a ___ across it.",
+    "options": [
+     "switch",
+     "magnet",
+     "potential difference",
+     "resistance"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q029",
+    "kind": "mcq",
+    "topic": "Ohm's Law",
+    "difficulty": 1,
+    "stem": "Ohm's law states that (at constant temperature) the current is ___ to the potential difference.",
+    "options": [
+     "directly proportional",
+     "unrelated",
+     "equal",
+     "inversely proportional"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q030",
+    "kind": "mcq",
+    "topic": "Ohm's Law",
+    "difficulty": 1,
+    "stem": "Ohm's law is written as,",
+    "options": [
+     "V = R / I",
+     "V = I R",
+     "V = I / R",
+     "I = V R"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q031",
+    "kind": "mcq",
+    "topic": "Ohm's Law",
+    "difficulty": 1,
+    "stem": "The ratio V / I (at constant temperature) gives the,",
+    "options": [
+     "charge",
+     "resistance",
+     "power",
+     "current"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q032",
+    "kind": "mcq",
+    "topic": "Ohm's Law",
+    "difficulty": 1,
+    "stem": "The unit of resistance is the,",
+    "options": [
+     "ohm (Ω)",
+     "volt",
+     "ampere",
+     "watt"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q033",
+    "kind": "mcq",
+    "topic": "Ohm's Law",
+    "difficulty": 1,
+    "stem": "Ohm's law was discovered by,",
+    "options": [
+     "Volta",
+     "Pascal",
+     "George Simon Ohm",
+     "Newton"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q034",
+    "kind": "mcq",
+    "topic": "Ohm's Law",
+    "difficulty": 1,
+    "stem": "A V–I graph for a conductor at constant temperature is a,",
+    "options": [
+     "curve",
+     "straight line through the origin",
+     "horizontal line",
+     "circle"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q035",
+    "kind": "mcq",
+    "topic": "Ohm's Law",
+    "difficulty": 1,
+    "stem": "In Activity 19.3, the switch is turned off quickly to keep the ___ constant.",
+    "options": [
+     "current",
+     "temperature of the coil",
+     "voltage",
+     "resistance of the wire only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q036",
+    "kind": "mcq",
+    "topic": "Ohm's Law",
+    "difficulty": 1,
+    "stem": "The instrument used to measure resistance is the,",
+    "options": [
+     "voltmeter",
+     "ammeter",
+     "barometer",
+     "ohm meter"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q037",
+    "kind": "mcq",
+    "topic": "Ohm's Law — Calculations",
+    "difficulty": 1,
+    "stem": "A 1.5 A current flows through a 6 Ω bulb. The potential difference is,",
+    "options": [
+     "7.5 V",
+     "4 V",
+     "0.25 V",
+     "9 V"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q038",
+    "kind": "mcq",
+    "topic": "Ohm's Law — Calculations",
+    "difficulty": 1,
+    "stem": "A bulb on a 12 V supply carries 0.5 A. Its resistance is,",
+    "options": [
+     "0.04 Ω",
+     "12.5 Ω",
+     "6 Ω",
+     "24 Ω"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q039",
+    "kind": "mcq",
+    "topic": "Ohm's Law — Calculations",
+    "difficulty": 1,
+    "stem": "A 10 Ω coil carries 0.6 A. The potential difference is,",
+    "options": [
+     "0.06 V",
+     "6 V",
+     "16.6 V",
+     "60 V"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q040",
+    "kind": "mcq",
+    "topic": "Ohm's Law — Calculations",
+    "difficulty": 1,
+    "stem": "A 6 Ω coil is connected to 3 V. The current is,",
+    "options": [
+     "0.5 A",
+     "18 A",
+     "2 A",
+     "9 A"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q041",
+    "kind": "mcq",
+    "topic": "Ohm's Law — Calculations",
+    "difficulty": 1,
+    "stem": "A current of 2 A flows through a 5 Ω resistor. The voltage is,",
+    "options": [
+     "10 V",
+     "0.4 V",
+     "2.5 V",
+     "7 V"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q042",
+    "kind": "mcq",
+    "topic": "Ohm's Law — Calculations",
+    "difficulty": 1,
+    "stem": "A 24 V supply drives 3 A through a resistor. Its resistance is,",
+    "options": [
+     "72 Ω",
+     "8 Ω",
+     "0.125 Ω",
+     "27 Ω"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q043",
+    "kind": "mcq",
+    "topic": "Ohm's Law — Calculations",
+    "difficulty": 1,
+    "stem": "A 9 V supply gives a current of 3 A. The resistance is,",
+    "options": [
+     "6 Ω",
+     "3 Ω",
+     "27 Ω",
+     "12 Ω"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q044",
+    "kind": "mcq",
+    "topic": "Factors Affecting Resistance",
+    "difficulty": 1,
+    "stem": "The resistance of a wire does NOT depend on its,",
+    "options": [
+     "cross-sectional area",
+     "colour",
+     "length",
+     "material"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q045",
+    "kind": "mcq",
+    "topic": "Factors Affecting Resistance",
+    "difficulty": 1,
+    "stem": "As the cross-sectional area of a wire increases, its resistance,",
+    "options": [
+     "increases",
+     "stays the same",
+     "becomes zero",
+     "decreases"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q046",
+    "kind": "mcq",
+    "topic": "Factors Affecting Resistance",
+    "difficulty": 1,
+    "stem": "As the length of a wire increases, its resistance,",
+    "options": [
+     "decreases",
+     "stays the same",
+     "becomes zero",
+     "increases"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q047",
+    "kind": "mcq",
+    "topic": "Factors Affecting Resistance",
+    "difficulty": 1,
+    "stem": "Two wires of the same size but different metals have different resistances because of their,",
+    "options": [
+     "colour",
+     "length",
+     "resistivity (material)",
+     "temperature"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q048",
+    "kind": "mcq",
+    "topic": "Factors Affecting Resistance",
+    "difficulty": 1,
+    "stem": "A thick wire has ___ resistance than a thin wire of the same length and material.",
+    "options": [
+     "less",
+     "more",
+     "the same",
+     "no"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q049",
+    "kind": "mcq",
+    "topic": "Resistors",
+    "difficulty": 1,
+    "stem": "A component used to control the current in a circuit is a,",
+    "options": [
+     "cell",
+     "switch",
+     "wire",
+     "resistor"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q050",
+    "kind": "mcq",
+    "topic": "Resistors",
+    "difficulty": 1,
+    "stem": "In Activity 19.5, as the resistor value increases, the bulb gets,",
+    "options": [
+     "brighter",
+     "dimmer",
+     "hotter",
+     "the same"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q051",
+    "kind": "mcq",
+    "topic": "Resistors",
+    "difficulty": 1,
+    "stem": "Increasing the resistance in a circuit makes the current,",
+    "options": [
+     "stay the same",
+     "decrease",
+     "increase",
+     "reverse"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q052",
+    "kind": "mcq",
+    "topic": "Resistors",
+    "difficulty": 1,
+    "stem": "A resistor whose value CANNOT be changed is a,",
+    "options": [
+     "LDR",
+     "variable resistor",
+     "rheostat",
+     "fixed-value resistor"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q053",
+    "kind": "mcq",
+    "topic": "Resistors",
+    "difficulty": 1,
+    "stem": "A rheostat is an example of a,",
+    "options": [
+     "variable resistor",
+     "cell",
+     "light-dependent resistor",
+     "fixed resistor"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q054",
+    "kind": "mcq",
+    "topic": "Resistors",
+    "difficulty": 1,
+    "stem": "A Light Dependent Resistor (LDR) is made from,",
+    "options": [
+     "cadmium sulphide",
+     "nichrome",
+     "carbon only",
+     "copper"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q055",
+    "kind": "mcq",
+    "topic": "Resistors",
+    "difficulty": 1,
+    "stem": "In the dark, the resistance of an LDR is,",
+    "options": [
+     "low",
+     "zero",
+     "negative",
+     "high"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q056",
+    "kind": "mcq",
+    "topic": "Resistors",
+    "difficulty": 1,
+    "stem": "In bright light, the resistance of an LDR,",
+    "options": [
+     "increases",
+     "stays the same",
+     "becomes infinite",
+     "decreases"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q057",
+    "kind": "mcq",
+    "topic": "Resistor Colour Code",
+    "difficulty": 1,
+    "stem": "In a four-band resistor, the first two bands give the,",
+    "options": [
+     "tolerance",
+     "first two digits",
+     "multiplier",
+     "material"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q058",
+    "kind": "mcq",
+    "topic": "Resistor Colour Code",
+    "difficulty": 1,
+    "stem": "The third band of a four-band resistor gives the,",
+    "options": [
+     "first digit",
+     "temperature",
+     "power of ten (multiplier)",
+     "tolerance"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q059",
+    "kind": "mcq",
+    "topic": "Resistor Colour Code",
+    "difficulty": 1,
+    "stem": "The fourth band (set apart) gives the,",
+    "options": [
+     "multiplier",
+     "second digit",
+     "tolerance",
+     "first digit"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q060",
+    "kind": "mcq",
+    "topic": "Resistor Colour Code",
+    "difficulty": 1,
+    "stem": "In the colour code, the value for Black is,",
+    "options": [
+     "0",
+     "1",
+     "2",
+     "5"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q061",
+    "kind": "mcq",
+    "topic": "Resistor Colour Code",
+    "difficulty": 1,
+    "stem": "In the colour code, the value for Red is,",
+    "options": [
+     "3",
+     "1",
+     "2",
+     "0"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q062",
+    "kind": "mcq",
+    "topic": "Resistor Colour Code",
+    "difficulty": 1,
+    "stem": "A resistor with bands brown, black, red has a value of,",
+    "options": [
+     "100 Ω",
+     "1000 Ω",
+     "10 Ω",
+     "12 Ω"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q063",
+    "kind": "mcq",
+    "topic": "Resistor Colour Code",
+    "difficulty": 1,
+    "stem": "A silver tolerance band means,",
+    "options": [
+     "±10%",
+     "±2%",
+     "±5%",
+     "±1%"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q064",
+    "kind": "mcq",
+    "topic": "Resistor Colour Code",
+    "difficulty": 1,
+    "stem": "A gold tolerance band means,",
+    "options": [
+     "±5%",
+     "±20%",
+     "±2%",
+     "±1%"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q065",
+    "kind": "mcq",
+    "topic": "Resistor Colour Code",
+    "difficulty": 1,
+    "stem": "A 1000 Ω resistor with ±10% tolerance has a true range of,",
+    "options": [
+     "800–1200 Ω",
+     "990–1010 Ω",
+     "950–1050 Ω",
+     "900–1100 Ω"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q066",
+    "kind": "mcq",
+    "topic": "Series Combination",
+    "difficulty": 1,
+    "stem": "In a series combination, the same ___ flows through each resistor.",
+    "options": [
+     "resistance",
+     "charge",
+     "current",
+     "voltage"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q067",
+    "kind": "mcq",
+    "topic": "Series Combination",
+    "difficulty": 1,
+    "stem": "For resistors in series, the equivalent resistance is,",
+    "options": [
+     "R1 + R2 + R3",
+     "the smallest R",
+     "1/R1 + 1/R2",
+     "R1 × R2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q068",
+    "kind": "mcq",
+    "topic": "Series Combination",
+    "difficulty": 1,
+    "stem": "A 10 Ω and a 2 Ω resistor in series give an equivalent resistance of,",
+    "options": [
+     "12 Ω",
+     "8 Ω",
+     "5 Ω",
+     "1.7 Ω"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q069",
+    "kind": "mcq",
+    "topic": "Series Combination",
+    "difficulty": 1,
+    "stem": "With that 12 Ω on a 6 V supply, the current is,",
+    "options": [
+     "72 A",
+     "2 A",
+     "0.5 A",
+     "6 A"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q070",
+    "kind": "mcq",
+    "topic": "Series Combination",
+    "difficulty": 1,
+    "stem": "Three 2 Ω resistors in series give,",
+    "options": [
+     "2 Ω",
+     "6 Ω",
+     "8 Ω",
+     "0.67 Ω"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q071",
+    "kind": "mcq",
+    "topic": "Series Combination",
+    "difficulty": 1,
+    "stem": "In a series circuit, the supply voltage equals the ___ of the voltages across the resistors.",
+    "options": [
+     "sum",
+     "product",
+     "average",
+     "difference"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q072",
+    "kind": "mcq",
+    "topic": "Series Combination",
+    "difficulty": 1,
+    "stem": "A 5 Ω and a 15 Ω resistor in series give,",
+    "options": [
+     "10 Ω",
+     "75 Ω",
+     "20 Ω",
+     "3.75 Ω"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q073",
+    "kind": "mcq",
+    "topic": "Parallel Combination",
+    "difficulty": 1,
+    "stem": "In a parallel combination, the total current is ___ among the resistors.",
+    "options": [
+     "squared",
+     "divided",
+     "unchanged",
+     "multiplied"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q074",
+    "kind": "mcq",
+    "topic": "Parallel Combination",
+    "difficulty": 1,
+    "stem": "For resistors in parallel, which relation is correct?",
+    "options": [
+     "R = R1 + R2",
+     "R = R1 − R2",
+     "R = R1 × R2",
+     "1/R = 1/R1 + 1/R2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q075",
+    "kind": "mcq",
+    "topic": "Parallel Combination",
+    "difficulty": 1,
+    "stem": "A 12 Ω and a 6 Ω resistor in parallel give an equivalent resistance of,",
+    "options": [
+     "4 Ω",
+     "18 Ω",
+     "2 Ω",
+     "9 Ω"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q076",
+    "kind": "mcq",
+    "topic": "Parallel Combination",
+    "difficulty": 1,
+    "stem": "With that 4 Ω parallel pair on 6 V, the total current is,",
+    "options": [
+     "10 A",
+     "1.5 A",
+     "0.67 A",
+     "24 A"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q077",
+    "kind": "mcq",
+    "topic": "Parallel Combination",
+    "difficulty": 1,
+    "stem": "Two 6 Ω resistors in parallel give an equivalent resistance of,",
+    "options": [
+     "0.33 Ω",
+     "12 Ω",
+     "3 Ω",
+     "6 Ω"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q078",
+    "kind": "mcq",
+    "topic": "Parallel Combination",
+    "difficulty": 1,
+    "stem": "The equivalent resistance of a parallel combination is always ___ the smallest resistor.",
+    "options": [
+     "smaller than",
+     "larger than",
+     "equal to",
+     "double"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q079",
+    "kind": "mcq",
+    "topic": "Parallel Combination",
+    "difficulty": 1,
+    "stem": "In the parallel example, the current through the 6 Ω resistor (6 V across it) is,",
+    "options": [
+     "0.5 A",
+     "36 A",
+     "1 A",
+     "6 A"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q080",
+    "kind": "mcq",
+    "topic": "Safety & Review",
+    "difficulty": 1,
+    "stem": "For an electric shock, the body must be part of a ___ with a voltage difference.",
+    "options": [
+     "complete circuit",
+     "resistor",
+     "capacitor",
+     "magnet"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q081",
+    "kind": "mcq",
+    "topic": "Safety & Review",
+    "difficulty": 1,
+    "stem": "A bird can perch safely on a single high-voltage wire because,",
+    "options": [
+     "both its feet are at the same voltage",
+     "birds do not conduct",
+     "the wire is insulated",
+     "it is light"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q082",
+    "kind": "mcq",
+    "topic": "Safety & Review",
+    "difficulty": 1,
+    "stem": "A person touching a live wire while standing on the ground is at risk because they,",
+    "options": [
+     "are insulated",
+     "complete a circuit between the wire and earth",
+     "have the same voltage",
+     "are light"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q083",
+    "kind": "mcq",
+    "topic": "Safety & Review",
+    "difficulty": 1,
+    "stem": "Electron flow and conventional current flow in,",
+    "options": [
+     "the same direction",
+     "opposite directions",
+     "random directions",
+     "at right angles"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q084",
+    "kind": "mcq",
+    "topic": "Safety & Review",
+    "difficulty": 1,
+    "stem": "Which quantity is measured in volts?",
+    "options": [
+     "power",
+     "resistance",
+     "current",
+     "potential difference"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q085",
+    "kind": "mcq",
+    "topic": "Safety & Review",
+    "difficulty": 1,
+    "stem": "Which quantity is measured in ohms?",
+    "options": [
+     "charge",
+     "resistance",
+     "current",
+     "voltage"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q086",
+    "kind": "mcq",
+    "topic": "Safety & Review",
+    "difficulty": 1,
+    "stem": "Doubling the voltage across a fixed resistor (constant temp) ___ the current.",
+    "options": [
+     "halves",
+     "doubles",
+     "stops",
+     "keeps the same"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q087",
+    "kind": "mcq",
+    "topic": "Safety & Review",
+    "difficulty": 1,
+    "stem": "A rheostat in Activity 19.3 is used to,",
+    "options": [
+     "vary the current and voltage",
+     "measure resistance",
+     "measure current",
+     "store charge"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q088",
+    "kind": "mcq",
+    "topic": "Safety & Review",
+    "difficulty": 1,
+    "stem": "Which combination gives a LARGER total resistance?",
+    "options": [
+     "neither",
+     "series",
+     "parallel",
+     "both equal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q089",
+    "kind": "mcq",
+    "topic": "Safety & Review",
+    "difficulty": 1,
+    "stem": "Which combination lets more total current flow (same resistors, same supply)?",
+    "options": [
+     "both equal",
+     "parallel",
+     "series",
+     "neither"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q090",
+    "kind": "mcq",
+    "topic": "Safety & Review",
+    "difficulty": 1,
+    "stem": "A 20 Ω and a 20 Ω resistor in parallel give,",
+    "options": [
+     "40 Ω",
+     "20 Ω",
+     "0.1 Ω",
+     "10 Ω"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q091",
+    "kind": "mcq",
+    "topic": "Safety & Review",
+    "difficulty": 1,
+    "stem": "In series, if one bulb burns out, the others,",
+    "options": [
+     "glow brighter",
+     "glow dimmer",
+     "go off (circuit broken)",
+     "stay the same"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q092",
+    "kind": "mcq",
+    "topic": "Safety & Review",
+    "difficulty": 1,
+    "stem": "A 4 Ω and an 8 Ω resistor in series give,",
+    "options": [
+     "32 Ω",
+     "4 Ω",
+     "12 Ω",
+     "2.7 Ω"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q093",
+    "kind": "mcq",
+    "topic": "Safety & Review",
+    "difficulty": 1,
+    "stem": "A current of 0.2 A flows through a 50 Ω resistor. The voltage across it is,",
+    "options": [
+     "10 V",
+     "0.004 V",
+     "250 V",
+     "50.2 V"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q094",
+    "kind": "mcq",
+    "topic": "Safety & Review",
+    "difficulty": 1,
+    "stem": "A 240 V supply drives 2 A through a heater. Its resistance is,",
+    "options": [
+     "0.008 Ω",
+     "480 Ω",
+     "242 Ω",
+     "120 Ω"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q095",
+    "kind": "mcq",
+    "topic": "Safety & Review",
+    "difficulty": 1,
+    "stem": "In a parallel circuit, each resistor has the same ___ across it.",
+    "options": [
+     "resistance",
+     "current",
+     "voltage",
+     "charge"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q096",
+    "kind": "mcq",
+    "topic": "Safety & Review",
+    "difficulty": 1,
+    "stem": "Two 10 Ω resistors in series then compared with in parallel give,",
+    "options": [
+     "20 Ω and 20 Ω",
+     "10 Ω and 10 Ω",
+     "5 Ω and 20 Ω",
+     "20 Ω and 5 Ω"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q097",
+    "kind": "mcq",
+    "topic": "Safety & Review",
+    "difficulty": 1,
+    "stem": "The resistor colour for the digit 5 is,",
+    "options": [
+     "green",
+     "blue",
+     "red",
+     "white"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q098",
+    "kind": "mcq",
+    "topic": "Safety & Review",
+    "difficulty": 1,
+    "stem": "Charging by rubbing transfers ___ between the two objects.",
+    "options": [
+     "nuclei",
+     "neutrons",
+     "electrons",
+     "protons"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q099",
+    "kind": "mcq",
+    "topic": "Safety & Review",
+    "difficulty": 1,
+    "stem": "A material that does NOT conduct electricity easily is a(n),",
+    "options": [
+     "metal",
+     "electrolyte",
+     "conductor",
+     "insulator"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q100",
+    "kind": "mcq",
+    "topic": "Safety & Review",
+    "difficulty": 1,
+    "stem": "A graph of V against I for a metal at constant temperature has a constant,",
+    "options": [
+     "curve",
+     "area",
+     "intercept only",
+     "gradient (= resistance)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.Q101",
+    "kind": "mcq",
+    "topic": "Safety & Review",
+    "difficulty": 1,
+    "stem": "If the length of a wire is doubled (same area/material), its resistance,",
+    "options": [
+     "becomes zero",
+     "halves",
+     "doubles",
+     "stays the same"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.W001",
+    "kind": "one_word",
+    "topic": "Charges & Current",
+    "difficulty": 1,
+    "stem": "Charges that stay on an insulator and do not flow.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.W002",
+    "kind": "one_word",
+    "topic": "Charges & Current",
+    "difficulty": 1,
+    "stem": "Negatively charged subatomic particle.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.W003",
+    "kind": "one_word",
+    "topic": "Charges & Current",
+    "difficulty": 1,
+    "stem": "Positively charged subatomic particle.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.W004",
+    "kind": "one_word",
+    "topic": "Charges & Current",
+    "difficulty": 1,
+    "stem": "A flow of charge through a conductor.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.W005",
+    "kind": "one_word",
+    "topic": "Charges & Current",
+    "difficulty": 1,
+    "stem": "Material that conducts current easily.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.W006",
+    "kind": "one_word",
+    "topic": "Charges & Current",
+    "difficulty": 1,
+    "stem": "Loosely held electrons that let metals conduct.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.W007",
+    "kind": "one_word",
+    "topic": "Charges & Current",
+    "difficulty": 1,
+    "stem": "SI unit of electric current.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.W008",
+    "kind": "one_word",
+    "topic": "Charges & Current",
+    "difficulty": 1,
+    "stem": "Instrument to measure current (connected in series).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.W009",
+    "kind": "one_word",
+    "topic": "Voltage & Resistance",
+    "difficulty": 1,
+    "stem": "The electric 'pressure difference' driving current.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.W010",
+    "kind": "one_word",
+    "topic": "Voltage & Resistance",
+    "difficulty": 1,
+    "stem": "Unit of potential difference.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.W011",
+    "kind": "one_word",
+    "topic": "Voltage & Resistance",
+    "difficulty": 1,
+    "stem": "Instrument to measure voltage (connected across).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.W012",
+    "kind": "one_word",
+    "topic": "Voltage & Resistance",
+    "difficulty": 1,
+    "stem": "Force by which a cell pushes electrons into a circuit.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.W013",
+    "kind": "one_word",
+    "topic": "Voltage & Resistance",
+    "difficulty": 1,
+    "stem": "Law: V/I = constant at constant temperature.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.W014",
+    "kind": "one_word",
+    "topic": "Voltage & Resistance",
+    "difficulty": 1,
+    "stem": "The constant V/I of a conductor.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.W015",
+    "kind": "one_word",
+    "topic": "Voltage & Resistance",
+    "difficulty": 1,
+    "stem": "Unit of resistance.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.W016",
+    "kind": "one_word",
+    "topic": "Resistors",
+    "difficulty": 1,
+    "stem": "Three factors that affect a wire's resistance.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.W017",
+    "kind": "one_word",
+    "topic": "Resistors",
+    "difficulty": 1,
+    "stem": "Component used to control current in a circuit.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.W018",
+    "kind": "one_word",
+    "topic": "Resistors",
+    "difficulty": 1,
+    "stem": "Resistor whose value changes with light.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.W019",
+    "kind": "one_word",
+    "topic": "Resistors",
+    "difficulty": 1,
+    "stem": "Equivalent resistance of resistors in series.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.W020",
+    "kind": "one_word",
+    "topic": "Resistors",
+    "difficulty": 1,
+    "stem": "Relation for resistors in parallel.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.S001",
+    "kind": "structured",
+    "topic": "Numerical — Ohm's Law",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "A 1.5 A current flows through a 6 Ω bulb. Find the potential difference.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.S002",
+    "kind": "structured",
+    "topic": "Numerical — Ohm's Law",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "A bulb on a 12 V supply carries 0.5 A. Find its resistance.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.S003",
+    "kind": "structured",
+    "topic": "Numerical — Ohm's Law",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "A 6 Ω coil is connected to 3 V. Find the current.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.S004",
+    "kind": "structured",
+    "topic": "Numerical — Series",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "Find the equivalent resistance of a 10 Ω and a 2 Ω resistor in series, and the current on a 6 V supply.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.S005",
+    "kind": "structured",
+    "topic": "Numerical — Parallel",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "Find the equivalent resistance of a 12 Ω and a 6 Ω resistor in parallel.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.S006",
+    "kind": "structured",
+    "topic": "Numerical — Parallel",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "For that pair on 6 V, find the total current and the current in each resistor.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.S007",
+    "kind": "structured",
+    "topic": "Colour Code",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "A resistor has bands brown, black, red, silver. Find its value, tolerance and range.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.S008",
+    "kind": "structured",
+    "topic": "Experiments",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "In Activity 19.3, what did you find about V/I for the nichrome coil at constant temperature?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.S009",
+    "kind": "structured",
+    "topic": "Experiments",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "State the three factors that affect the resistance of a conductor (Activity 19.4).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G10.C19.S010",
+    "kind": "structured",
+    "topic": "Experiments",
+    "difficulty": 2,
+    "section_title": "Problems & Experiments",
+    "stem": "In Activity 19.5, how does the bulb's brightness change as the resistor value increases?",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "**Current** is a flow of charge. A **potential difference** drives it, **resistance** opposes it, and **Ohm's law (V = IR)** ties them together.",
+   "sections": [
+    {
+     "heading": "1. Static & Current Electricity",
+     "points": [
+      "**Static charges** sit on insulators and do not flow (rub a straw/comb to pick up paper).",
+      "Atoms have **protons (+)**, **electrons (−)** and **neutrons (0)**; only **electrons** move easily.",
+      "Losing electrons → **positive**; gaining them → **negative**. Moving charges make an **[[electric current]]**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "2. Current in Conductors",
+     "points": [
+      "**Conductors** (metals) have **free electrons** that carry the current.",
+      "Electrons flow from the **− to the + terminal**; **conventional current** is the opposite (+ to −).",
+      "Current is measured in **amperes (A)** with an **ammeter** connected **in series**."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch19/ce_circuit.png",
+       "caption": "A simple circuit"
+      }
+     ]
+    },
+    {
+     "heading": "3. Potential Difference & EMF",
+     "points": [
+      "**[[Potential difference]]** (voltage) is the electric 'pressure' that drives current; unit **volt (V)**.",
+      "Measured by a **voltmeter** connected **across** (in parallel with) the component.",
+      "**EMF** = the push a cell gives electrons; equals the terminal PD when **no current** is drawn.",
+      "A current flows only when there is a **potential difference** across the conductor (Activity 19.2)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "4. Ohm's Law",
+     "points": [
+      "**[[Ohm's law]]:** at constant temperature, current is **proportional** to voltage (I ∝ V).",
+      "So **V / I = constant = resistance (R)**; unit **ohm (Ω)**. A V–I graph is a **straight line**.",
+      "**Ohm-meter** measures resistance."
+     ],
+     "equations": [
+      {
+       "lhs": "Ohm's law",
+       "rhs": "V = I R"
+      },
+      {
+       "lhs": "R",
+       "num": "V",
+       "den": "I",
+       "trail": "(unit: Ω)"
+      }
+     ],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch19/ce_ohmgraph.png",
+       "caption": "Ohm's law graph"
+      }
+     ]
+    },
+    {
+     "heading": "5. Resistance & Resistors",
+     "points": [
+      "Resistance depends on **length** (↑ length → ↑ R), **cross-section** (↑ area → ↓ R) and the **material** (resistivity).",
+      "A **[[resistor]]** controls current — bigger R gives a smaller current (dimmer bulb).",
+      "Types: **fixed**, **variable** (rheostat), and **LDR** (low R in light, high R in dark).",
+      "**Colour code** (4 bands): first two = digits, third = × power of ten, fourth = tolerance."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "6. Combining Resistors",
+     "points": [
+      "**Series:** same current; **R = R1 + R2 + R3** (e.g. 10 + 2 = 12 Ω).",
+      "**Parallel:** current divides; **1/R = 1/R1 + 1/R2 + 1/R3** (e.g. 12 Ω ∥ 6 Ω = 4 Ω).",
+      "The parallel equivalent is always **smaller** than the smallest resistor.",
+      "Safety: a shock needs a **complete circuit** and a **voltage difference** between two contact points."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G10/ch19/ce_series_parallel.png",
+       "caption": "Series & parallel"
+      }
+     ]
+    }
+   ]
+  },
+  "activities": [
+   {
+    "title": "Activity 19.1 — Current from Static Charge",
+    "aim": "To show that moving electrostatic charges make an electric current.",
+    "materials": [
+     "a PVC rod",
+     "a piece of polythene",
+     "a neon bulb",
+     "connecting wires",
+     "a stand"
+    ],
+    "steps": [
+     "Connect the neon bulb with wires; earth one terminal.",
+     "Charge the PVC rod by rubbing it with polythene.",
+     "Touch the bulb's terminal with the charged rod.",
+     "Repeat several times and watch the bulb."
+    ],
+    "observation": "The neon bulb flashes/lights as the stored charges flow through it.",
+    "conclusion": "When stored electrostatic charges begin to flow through a conductor, they form an electric current.",
+    "setup_image": null
+   },
+   {
+    "title": "Activity 19.2 — A Potential Difference is Needed",
+    "aim": "To show that a current flows only when there is a potential difference.",
+    "materials": [
+     "two dry cells",
+     "connecting wires",
+     "a voltmeter",
+     "an ammeter",
+     "a bulb"
+    ],
+    "steps": [
+     "Connect the cells to the bulb in three ways: (1) both + terminals to the bulb, (2) both − terminals, (3) one + and one −.",
+     "For each, read the voltmeter (across the bulb) and the ammeter (current).",
+     "Note whether the bulb lights."
+    ],
+    "observation": "The bulb lights only in connection 3 — the only case with a potential difference across it.",
+    "conclusion": "A current flows through a conductor only when there is a potential difference across it.",
+    "setup_image": null
+   },
+   {
+    "title": "Activity 19.3 — Ohm's Law",
+    "aim": "To show that V/I is constant for a conductor at constant temperature.",
+    "materials": [
+     "a nichrome wire coil",
+     "a voltmeter",
+     "an ammeter",
+     "a rheostat",
+     "two dry cells",
+     "a switch",
+     "connecting wires"
+    ],
+    "steps": [
+     "Connect the coil with the ammeter in series and the voltmeter across it; use the rheostat to vary the current.",
+     "Close the switch briefly, read V and I, then open it quickly (to keep the temperature constant).",
+     "Adjust the rheostat and take at least five sets of readings.",
+     "Work out V/I for each set."
+    ],
+    "observation": "The ratio V/I is the same for every reading (at constant temperature).",
+    "conclusion": "At constant temperature the current is proportional to the voltage (Ohm's law); the constant V/I is the resistance R, so V = IR.",
+    "setup_image": null
+   },
+   {
+    "title": "Activity 19.4/19.5 — Resistance Factors & Resistors",
+    "aim": "To find what the resistance of a wire depends on, and how a resistor controls current.",
+    "materials": [
+     "nichrome wires of different thickness and length",
+     "copper and iron wires",
+     "dry cells, ammeter, switch",
+     "a bulb and resistors of 5, 10 and 20 Ω"
+    ],
+    "steps": [
+     "Pass current through nichrome wires of different cross-section, then different length, then through copper and iron of the same size; compare the currents.",
+     "Then connect resistors of 5 Ω, 10 Ω and 20 Ω in turn in series with the bulb.",
+     "Observe the brightness of the bulb for each resistor."
+    ],
+    "observation": "Current changes with cross-section, length and material; the bulb grows dimmer as the resistor value increases.",
+    "conclusion": "Resistance depends on length, cross-sectional area and material. A larger resistance gives a smaller current (dimmer bulb).",
+    "setup_image": null
+   }
+  ],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G10.C19.Q001": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q002": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q003": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q004": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q005": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q006": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q007": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q008": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q009": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q010": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q011": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q012": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q013": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q014": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q015": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q016": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q017": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q018": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q019": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q020": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q021": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q022": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q023": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q024": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q025": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q026": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q027": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q028": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q029": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q030": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q031": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q032": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q033": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q034": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q035": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q036": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q037": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q038": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q039": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q040": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q041": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q042": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q043": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q044": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q045": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q046": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q047": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q048": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q049": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q050": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q051": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q052": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q053": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q054": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q055": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q056": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q057": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q058": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q059": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q060": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q061": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q062": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q063": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q064": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q065": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q066": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q067": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q068": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q069": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q070": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q071": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q072": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q073": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q074": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q075": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q076": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q077": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q078": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q079": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q080": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q081": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q082": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q083": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q084": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q085": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q086": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q087": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q088": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q089": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q090": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q091": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q092": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q093": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q094": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q095": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q096": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q097": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q098": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q099": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q100": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.Q101": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G10.C19.W001": {
+   "correct_text": "Static (electrostatic) charges"
+  },
+  "SL_OL.SCI.G10.C19.W002": {
+   "correct_text": "Electron"
+  },
+  "SL_OL.SCI.G10.C19.W003": {
+   "correct_text": "Proton"
+  },
+  "SL_OL.SCI.G10.C19.W004": {
+   "correct_text": "Electric current"
+  },
+  "SL_OL.SCI.G10.C19.W005": {
+   "correct_text": "Conductor"
+  },
+  "SL_OL.SCI.G10.C19.W006": {
+   "correct_text": "Free electrons"
+  },
+  "SL_OL.SCI.G10.C19.W007": {
+   "correct_text": "Ampere (A)"
+  },
+  "SL_OL.SCI.G10.C19.W008": {
+   "correct_text": "Ammeter"
+  },
+  "SL_OL.SCI.G10.C19.W009": {
+   "correct_text": "Potential difference (voltage)"
+  },
+  "SL_OL.SCI.G10.C19.W010": {
+   "correct_text": "Volt (V)"
+  },
+  "SL_OL.SCI.G10.C19.W011": {
+   "correct_text": "Voltmeter"
+  },
+  "SL_OL.SCI.G10.C19.W012": {
+   "correct_text": "Electromotive force (EMF)"
+  },
+  "SL_OL.SCI.G10.C19.W013": {
+   "correct_text": "Ohm's law"
+  },
+  "SL_OL.SCI.G10.C19.W014": {
+   "correct_text": "Resistance (R)"
+  },
+  "SL_OL.SCI.G10.C19.W015": {
+   "correct_text": "Ohm (Ω)"
+  },
+  "SL_OL.SCI.G10.C19.W016": {
+   "correct_text": "Length, cross-sectional area, material"
+  },
+  "SL_OL.SCI.G10.C19.W017": {
+   "correct_text": "Resistor"
+  },
+  "SL_OL.SCI.G10.C19.W018": {
+   "correct_text": "Light Dependent Resistor (LDR)"
+  },
+  "SL_OL.SCI.G10.C19.W019": {
+   "correct_text": "R = R1 + R2 + R3"
+  },
+  "SL_OL.SCI.G10.C19.W020": {
+   "correct_text": "1/R = 1/R1 + 1/R2 + 1/R3"
+  },
+  "SL_OL.SCI.G10.C19.S001": {
+   "correct_text": "V = IR = 1.5 × 6 = 9 V"
+  },
+  "SL_OL.SCI.G10.C19.S002": {
+   "correct_text": "R = V/I = 12 ÷ 0.5 = 24 Ω"
+  },
+  "SL_OL.SCI.G10.C19.S003": {
+   "correct_text": "I = V/R = 3 ÷ 6 = 0.5 A"
+  },
+  "SL_OL.SCI.G10.C19.S004": {
+   "correct_text": "R = 10 + 2 = 12 Ω; I = 6 ÷ 12 = 0.5 A"
+  },
+  "SL_OL.SCI.G10.C19.S005": {
+   "correct_text": "1/R = 1/12 + 1/6 = 3/12 → R = 4 Ω"
+  },
+  "SL_OL.SCI.G10.C19.S006": {
+   "correct_text": "Total I = 6/4 = 1.5 A; 12 Ω: 6/12 = 0.5 A; 6 Ω: 6/6 = 1 A."
+  },
+  "SL_OL.SCI.G10.C19.S007": {
+   "correct_text": "Value = 10 × 10² = 1000 Ω; tolerance ±10%; range 900–1100 Ω."
+  },
+  "SL_OL.SCI.G10.C19.S008": {
+   "correct_text": "The ratio V/I is constant — this constant is the resistance (Ohm's law)."
+  },
+  "SL_OL.SCI.G10.C19.S009": {
+   "correct_text": "The length, the cross-sectional area and the material (resistivity) of the conductor."
+  },
+  "SL_OL.SCI.G10.C19.S010": {
+   "correct_text": "The brightness decreases — a larger resistance means a smaller current."
+  }
+ }
+}
