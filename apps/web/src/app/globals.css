@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens. Light and dark follow the system setting. Every text colour keeps at least 4.5:1
+ * contrast on its background (WCAG AA). Base size 16 px; buttons and inputs are at least 44 px tall.
+ */
+:root {
+  --c-surface: #ffffff;
+  --c-surface-muted: #f1f4f8;
+  --c-page: #f7f9fc;
+  --c-ink: #14202e;
+  --c-muted: #4a5868;
+  --c-line: #cfd8e3;
+  --c-brand: #1f5f99;
+  --c-brand-strong: #184c7b;
+  --c-brand-text: #1a5287;
+  --c-danger: #b42318;
+  --c-success: #1e7a3c;
+  --c-chart: #1f5f99;
+  --c-mark-bg: #fff1a8;
+  --c-mark-ink: #14202e;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --c-surface: #131c27;
+    --c-surface-muted: #1c2734;
+    --c-page: #0c131c;
+    --c-ink: #eef2f7;
+    --c-muted: #a9b6c6;
+    --c-line: #2f3d4e;
+    --c-brand: #1f66a6;
+    --c-brand-strong: #2a76bb;
+    --c-brand-text: #8fc3f2;
+    --c-danger: #c4342a;
+    --c-success: #23874a;
+    --c-chart: #4f9ee0;
+    --c-mark-bg: #5a4a00;
+    --c-mark-ink: #fff6cc;
+    color-scheme: dark;
+  }
+}
+
+@theme inline {
+  --color-surface: var(--c-surface);
+  --color-surface-muted: var(--c-surface-muted);
+  --color-page: var(--c-page);
+  --color-ink: var(--c-ink);
+  --color-muted: var(--c-muted);
+  --color-line: var(--c-line);
+  --color-brand: var(--c-brand);
+  --color-chart: var(--c-chart);
+  --color-brand-strong: var(--c-brand-strong);
+  --color-brand-text: var(--c-brand-text);
+  --color-danger: var(--c-danger);
+  --color-success: var(--c-success);
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "OL Sinhala", "OL Tamil", "Noto Sans Sinhala", "Noto Sans Tamil", sans-serif;
+  /* Type scale readable on a 360 px screen */
+  --text-base: 1rem;
+  --text-base--line-height: 1.6;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+}
+
+html {
+  font-size: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--c-page);
+  color: var(--c-ink);
+  font-family: var(--font-sans);
+}
+
+/* Sinhala and Tamil scripts need more line height to avoid clipped vowel signs (stage 17). */
+:lang(si), :lang(ta) {
+  line-height: 1.7;
+}
+
+a {
+  color: var(--c-brand-text);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* Notes, activities and practicals: 16 px base, 1.5 line height; highlights keep AA contrast in both themes. */
+.prose-notes { font-size: 1rem; line-height: 1.5; }
+.prose-notes mark, mark { background: var(--c-mark-bg); color: var(--c-mark-ink); border-radius: 0.2em; padding: 0 0.15em; }
+.prose-notes sub, .prose-notes sup { line-height: 0; }
+
+/* Stage 17: self-hosted Sinhala and Tamil fonts (SIL OFL, public/fonts). unicode-range means a phone
+   downloads them only when a page actually contains Sinhala or Tamil text. */
+@font-face { font-family: "OL Sinhala"; src: url("/fonts/NotoSansSinhala-Regular.ttf") format("truetype");
+  font-weight: 400; font-display: swap; unicode-range: U+0D80-0DFF, U+200C-200D; }
+@font-face { font-family: "OL Sinhala"; src: url("/fonts/NotoSansSinhala-Bold.ttf") format("truetype");
+  font-weight: 600 700; font-display: swap; unicode-range: U+0D80-0DFF, U+200C-200D; }
+@font-face { font-family: "OL Tamil"; src: url("/fonts/NotoSansTamil-Regular.ttf") format("truetype");
+  font-weight: 400; font-display: swap; unicode-range: U+0B80-0BFF, U+200C-200D; }
+@font-face { font-family: "OL Tamil"; src: url("/fonts/NotoSansTamil-Bold.ttf") format("truetype");
+  font-weight: 600 700; font-display: swap; unicode-range: U+0B80-0BFF, U+200C-200D; }
+
+/* Taller lines for Sinhala and Tamil so vowel signs above and below are never clipped. */
+:lang(si), :lang(ta) { line-height: 1.7; }
+:lang(si) .prose-notes, :lang(ta) .prose-notes { line-height: 1.7; }
