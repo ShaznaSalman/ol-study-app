@@ -1,0 +1,65 @@
+# -*- coding: utf-8 -*-
+import sys, os
+sys.path.insert(0, os.path.dirname(__file__))
+from build_study import build_activities_rich
+
+meta = {"book": "Grade 11 Science — Part I", "chapter": "Chapter 5: Geometrical Optics", "strands": "Physics"}
+
+activities = [
+ {"title": "Activity 5.1 — Focal Length of a Concave Mirror",
+  "aim": "To find the approximate focal length of a concave mirror.",
+  "materials": ["a concave mirror", "a white screen or paper", "a metre rule", "an open window"],
+  "steps": ["Turn the concave mirror towards a distant scene through the window.",
+            "Hold the screen in front of the mirror and move it until a sharp image of the scene forms.",
+            "Measure the distance from the mirror to the screen."],
+  "observation": "A small, sharp, upside-down image of the distant scene forms on the screen.",
+  "conclusion": "Rays from a distant object are almost parallel and meet at the focus, so the measured distance is about the focal length. The image is real.",
+  "setup": "mirror_screen"},
+ {"title": "Activity 5.2 — Images Formed by a Concave Mirror",
+  "aim": "To study how the image changes as an object moves towards a concave mirror.",
+  "materials": ["concave mirror on a stand", "lighted candle", "white screen", "metre rule"],
+  "steps": ["Find the focal length as in Activity 5.1.",
+            "Place the candle about five focal lengths from the mirror and move the screen to get a sharp image.",
+            "Move the candle closer step by step, finding the image each time.",
+            "Try to get an image when the candle is closer than the focal point."],
+  "observation": "Far away: small inverted image near F. At C: same-size inverted image. Between F and C: larger inverted image beyond C. Closer than F: no image on the screen, but an enlarged upright image is seen in the mirror.",
+  "conclusion": "The nature, size and position of the image depend on the object distance; inside F the image is virtual, upright and enlarged.",
+  "setup": "mirror_screen"},
+ {"title": "Activity 5.3 — Images Formed by a Convex Mirror",
+  "aim": "To show that a convex mirror does not form real images.",
+  "materials": ["convex mirror", "lighted candle", "white screen"],
+  "steps": ["Repeat Activity 5.2 with a convex mirror.", "Look into the mirror at the candle from different distances."],
+  "observation": "No image forms on the screen at any distance; looking into the mirror shows a small upright image.",
+  "conclusion": "A convex mirror always forms a virtual, upright, diminished image.",
+  "setup": "mirror_screen"},
+ {"title": "Activity 5.4 — Refraction through a Glass Block",
+  "aim": "To trace the path of a ray through a rectangular glass block.",
+  "materials": ["rectangular glass block", "white paper on a drawing board", "four pins", "protractor", "pencil and ruler"],
+  "steps": ["Place the block on the paper and draw its outline PQRS.",
+            "Fix pin A some distance from face PQ and pin B touching PQ.",
+            "Looking through face SR, fix pin C touching SR and pin D further away so that A, B, C and D appear in a line.",
+            "Remove the block, join AB, BC and CD, and draw the normals at B and C. Measure i, r and e."],
+  "observation": "The ray bends towards the normal entering the glass and away from the normal leaving it; CD is parallel to AB, so the angle of emergence equals the angle of incidence.",
+  "conclusion": "Light travelling from a rarer to a denser medium bends towards the normal and from denser to rarer bends away from the normal.",
+  "setup": "glass_block_pins"},
+ {"title": "Activities 5.5 and 5.6 — Focal Length of a Convex Lens",
+  "aim": "To show that a convex lens converges parallel light and to measure its focal length.",
+  "materials": ["convex lens", "white paper or screen", "metre rule"],
+  "steps": ["Hold the lens in bright sunlight and move the paper until the smallest, brightest spot forms.",
+            "Form a sharp image of a distant scene through a window on a screen.",
+            "Measure the distance from the lens to the screen."],
+  "observation": "Sunlight converges to a tiny bright spot; a sharp, inverted image of the distant scene forms on the screen.",
+  "conclusion": "Parallel rays converge at the principal focus; the measured distance is the focal length. The image is real.",
+  "setup": "candle_lens"},
+ {"title": "Activity 5.7 — Images Formed by a Concave Lens",
+  "aim": "To find the kind of image formed by a concave lens.",
+  "materials": ["concave lens", "lighted candle", "screen"],
+  "steps": ["Place the candle in front of the lens and try to form an image on a screen on the other side at different distances.",
+            "Look at the candle through the lens."],
+  "observation": "No image forms on the screen; looking through the lens shows a smaller upright image.",
+  "conclusion": "A concave lens always forms a virtual, upright, diminished image.",
+  "setup": "candle_lens"},
+]
+
+if __name__ == "__main__":
+    build_activities_rich(meta, activities, sys.argv[1])
