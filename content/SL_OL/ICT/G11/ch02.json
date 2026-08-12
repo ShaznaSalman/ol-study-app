@@ -1,0 +1,2511 @@
+{
+ "chapter": {
+  "id": "SL_OL.ICT.G11.C02",
+  "curriculum": "SL_OL",
+  "subject": "ICT",
+  "grade": "G11",
+  "part": null,
+  "number": 2,
+  "title": "Information Systems",
+  "strands": "ICT",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 2.1–2.2: systems and their components; manual and computer based information systems; the System Development Life Cycle (requirements, design, coding, testing, deployment, maintenance); requirement-gathering methods; testing and deployment types; waterfall and iterative incremental models.",
+  "questions": [
+   {
+    "id": "SL_OL.ICT.G11.C02.Q001",
+    "kind": "mcq",
+    "topic": "Systems",
+    "difficulty": 1,
+    "stem": "A collection of components that interact to achieve a specific goal is a,",
+    "options": [
+     "program",
+     "database",
+     "network only",
+     "system"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q002",
+    "kind": "mcq",
+    "topic": "Systems",
+    "difficulty": 1,
+    "stem": "The three basic components of a system are,",
+    "options": [
+     "design, coding and testing",
+     "data, information and knowledge",
+     "input, process and output",
+     "hardware, software and people"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q003",
+    "kind": "mcq",
+    "topic": "Systems",
+    "difficulty": 1,
+    "stem": "A road-construction machine whose parts are not connected,",
+    "options": [
+     "does not work as a system",
+     "works better",
+     "is a computer system",
+     "is an information system"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q004",
+    "kind": "mcq",
+    "topic": "Systems",
+    "difficulty": 1,
+    "stem": "In a school as a system, the children admitted are the,",
+    "options": [
+     "output",
+     "process",
+     "input",
+     "goal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q005",
+    "kind": "mcq",
+    "topic": "Systems",
+    "difficulty": 1,
+    "stem": "In a school as a system, teaching and learning is the,",
+    "options": [
+     "feedback only",
+     "input",
+     "output",
+     "process"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q006",
+    "kind": "mcq",
+    "topic": "Systems",
+    "difficulty": 1,
+    "stem": "In a school as a system, responsible citizens produced are the,",
+    "options": [
+     "output",
+     "storage",
+     "input",
+     "process"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q007",
+    "kind": "mcq",
+    "topic": "Systems",
+    "difficulty": 1,
+    "stem": "In a weather-forecasting system, atmospheric pressure and humidity are,",
+    "options": [
+     "outputs",
+     "inputs",
+     "processes",
+     "goals"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q008",
+    "kind": "mcq",
+    "topic": "Systems",
+    "difficulty": 1,
+    "stem": "In a weather-forecasting system, tomorrow's weather is the,",
+    "options": [
+     "input",
+     "output",
+     "hardware",
+     "process"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q009",
+    "kind": "mcq",
+    "topic": "Systems",
+    "difficulty": 1,
+    "stem": "In a blood bank system, the blood donated is the,",
+    "options": [
+     "input",
+     "output",
+     "goal",
+     "user"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q010",
+    "kind": "mcq",
+    "topic": "Systems",
+    "difficulty": 1,
+    "stem": "For a system to work, its components must be,",
+    "options": [
+     "interconnected",
+     "manual",
+     "separate",
+     "identical"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q011",
+    "kind": "mcq",
+    "topic": "Information Systems",
+    "difficulty": 1,
+    "stem": "A system that converts data into information is an,",
+    "options": [
+     "operating system",
+     "information system",
+     "input device",
+     "assembler"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q012",
+    "kind": "mcq",
+    "topic": "Information Systems",
+    "difficulty": 1,
+    "stem": "The two main types of information systems in the lesson are,",
+    "options": [
+     "manual and computer based",
+     "public and private",
+     "small and large",
+     "online and offline"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q013",
+    "kind": "mcq",
+    "topic": "Information Systems",
+    "difficulty": 1,
+    "stem": "In a manual information system,",
+    "options": [
+     "all processes are done by hand",
+     "only the internet is used",
+     "no data is used",
+     "a computer does all the work"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q014",
+    "kind": "mcq",
+    "topic": "Information Systems",
+    "difficulty": 1,
+    "stem": "Keeping student details in paper files is an example of a,",
+    "options": [
+     "control system",
+     "computer based information system",
+     "network system",
+     "manual information system"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q015",
+    "kind": "mcq",
+    "topic": "Information Systems",
+    "difficulty": 1,
+    "stem": "A system that converts data into information using a computer is a,",
+    "options": [
+     "mechanical system",
+     "computer based information system",
+     "biological system",
+     "manual system"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q016",
+    "kind": "mcq",
+    "topic": "Information Systems",
+    "difficulty": 1,
+    "stem": "In the manual student system, the first step to produce a progress report is to,",
+    "options": [
+     "type the data",
+     "back up the file",
+     "print the report",
+     "find the student's index number"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q017",
+    "kind": "mcq",
+    "topic": "Information Systems",
+    "difficulty": 1,
+    "stem": "The input for a student progress report in the lesson is,",
+    "options": [
+     "the student's name and the relevant year",
+     "the principal's signature",
+     "the printed report",
+     "the school logo"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q018",
+    "kind": "mcq",
+    "topic": "Information Systems",
+    "difficulty": 1,
+    "stem": "Which is a benefit of a computer based library system?",
+    "options": [
+     "automatic calculation of fines",
+     "no need for books",
+     "slower searching",
+     "more paper registers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q019",
+    "kind": "mcq",
+    "topic": "Information Systems",
+    "difficulty": 1,
+    "stem": "A library system uses bar codes mainly to,",
+    "options": [
+     "print e-books",
+     "colour the books",
+     "repair books",
+     "issue and receive books quickly"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q020",
+    "kind": "mcq",
+    "topic": "Information Systems",
+    "difficulty": 1,
+    "stem": "Online reservation of books in a library system is possible because it is,",
+    "options": [
+     "computer based and networked",
+     "offline only",
+     "paper based",
+     "manual"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q021",
+    "kind": "mcq",
+    "topic": "Information Systems",
+    "difficulty": 1,
+    "stem": "A library system linked to the school office helps when issuing,",
+    "options": [
+     "leaving certificates",
+     "salaries",
+     "bus passes",
+     "exam papers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q022",
+    "kind": "mcq",
+    "topic": "Information Systems",
+    "difficulty": 1,
+    "stem": "Listing members who failed to return books on time is easy in a,",
+    "options": [
+     "manual card system",
+     "notice board",
+     "computer based library system",
+     "telephone directory"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q023",
+    "kind": "mcq",
+    "topic": "Information Systems",
+    "difficulty": 1,
+    "stem": "Data are,",
+    "options": [
+     "raw facts",
+     "reports only",
+     "processed facts",
+     "decisions"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q024",
+    "kind": "mcq",
+    "topic": "Information Systems",
+    "difficulty": 1,
+    "stem": "Information is,",
+    "options": [
+     "processed data that is meaningful",
+     "raw facts",
+     "a program",
+     "hardware"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q025",
+    "kind": "mcq",
+    "topic": "Manual vs Computer Based Systems",
+    "difficulty": 1,
+    "stem": "Compared with a manual system, a computer based system is usually,",
+    "options": [
+     "slower",
+     "less accurate",
+     "faster and more accurate",
+     "larger in storage space"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q026",
+    "kind": "mcq",
+    "topic": "Manual vs Computer Based Systems",
+    "difficulty": 1,
+    "stem": "A manual system needs,",
+    "options": [
+     "passwords",
+     "no space",
+     "a server",
+     "a large physical space for records"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q027",
+    "kind": "mcq",
+    "topic": "Manual vs Computer Based Systems",
+    "difficulty": 1,
+    "stem": "Security in a computer based system can be improved by,",
+    "options": [
+     "passwords and backups",
+     "keeping files open",
+     "removing the network",
+     "more paper"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q028",
+    "kind": "mcq",
+    "topic": "Manual vs Computer Based Systems",
+    "difficulty": 1,
+    "stem": "Records in a manual system are at risk from,",
+    "options": [
+     "fire, water and loss",
+     "viruses only",
+     "power failures only",
+     "hacking only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q029",
+    "kind": "mcq",
+    "topic": "Manual vs Computer Based Systems",
+    "difficulty": 1,
+    "stem": "Searching and sorting records is easier in a,",
+    "options": [
+     "notebook",
+     "computer based system",
+     "filing cabinet",
+     "manual system"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q030",
+    "kind": "mcq",
+    "topic": "Manual vs Computer Based Systems",
+    "difficulty": 1,
+    "stem": "A disadvantage of a computer based system is,",
+    "options": [
+     "it is slower",
+     "it needs large rooms of files",
+     "the cost of equipment and need for trained staff",
+     "it cannot be backed up"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q031",
+    "kind": "mcq",
+    "topic": "Manual vs Computer Based Systems",
+    "difficulty": 1,
+    "stem": "Making copies of records is easiest in a,",
+    "options": [
+     "handwritten register",
+     "manual system",
+     "computer based system",
+     "paper card system"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q032",
+    "kind": "mcq",
+    "topic": "System Development Life Cycle",
+    "difficulty": 1,
+    "stem": "SDLC stands for,",
+    "options": [
+     "System Development Life Cycle",
+     "System Design Logic Chart",
+     "Software Data Link Control",
+     "Standard Development Language Code"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q033",
+    "kind": "mcq",
+    "topic": "System Development Life Cycle",
+    "difficulty": 1,
+    "stem": "The first phase of the SDLC is,",
+    "options": [
+     "identification of requirements",
+     "deployment",
+     "testing",
+     "coding"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q034",
+    "kind": "mcq",
+    "topic": "System Development Life Cycle",
+    "difficulty": 1,
+    "stem": "The last phase of the SDLC is,",
+    "options": [
+     "design",
+     "maintenance",
+     "coding",
+     "requirement identification"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q035",
+    "kind": "mcq",
+    "topic": "System Development Life Cycle",
+    "difficulty": 1,
+    "stem": "The correct order of the SDLC is,",
+    "options": [
+     "requirements, design, coding, testing, deployment, maintenance",
+     "design, requirements, testing, coding, maintenance, deployment",
+     "testing, coding, design, deployment, requirements, maintenance",
+     "coding, testing, design, requirements, deployment, maintenance"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q036",
+    "kind": "mcq",
+    "topic": "System Development Life Cycle",
+    "difficulty": 1,
+    "stem": "The SDLC phase that comes after design is,",
+    "options": [
+     "coding",
+     "testing",
+     "deployment",
+     "maintenance"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q037",
+    "kind": "mcq",
+    "topic": "System Development Life Cycle",
+    "difficulty": 1,
+    "stem": "The SDLC phase that comes after testing and debugging is,",
+    "options": [
+     "design",
+     "deployment",
+     "coding",
+     "requirement gathering"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q038",
+    "kind": "mcq",
+    "topic": "System Development Life Cycle",
+    "difficulty": 1,
+    "stem": "The SDLC can go back to the first step when,",
+    "options": [
+     "testing is complete",
+     "coding begins",
+     "new requirements arise",
+     "the system is switched off"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q039",
+    "kind": "mcq",
+    "topic": "System Development Life Cycle",
+    "difficulty": 1,
+    "stem": "The person who studies the existing system to find new requirements is the,",
+    "options": [
+     "system analyst",
+     "data entry operator",
+     "librarian",
+     "network cable installer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q040",
+    "kind": "mcq",
+    "topic": "Requirement Gathering",
+    "difficulty": 1,
+    "stem": "Watching how books are issued at a library counter is,",
+    "options": [
+     "questionnaire",
+     "prototyping",
+     "observation",
+     "interview"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q041",
+    "kind": "mcq",
+    "topic": "Requirement Gathering",
+    "difficulty": 1,
+    "stem": "Meeting the librarian to discuss needs is an,",
+    "options": [
+     "questionnaire",
+     "interview",
+     "observation",
+     "acceptance test"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q042",
+    "kind": "mcq",
+    "topic": "Requirement Gathering",
+    "difficulty": 1,
+    "stem": "Interviews are especially useful to identify,",
+    "options": [
+     "personal requirements and attitudes",
+     "hardware faults",
+     "syntax errors",
+     "network speed"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q043",
+    "kind": "mcq",
+    "topic": "Requirement Gathering",
+    "difficulty": 1,
+    "stem": "A written set of questions given to users is a,",
+    "options": [
+     "prototype",
+     "unit test",
+     "pilot",
+     "questionnaire"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q044",
+    "kind": "mcq",
+    "topic": "Requirement Gathering",
+    "difficulty": 1,
+    "stem": "The best method to collect views from hundreds of users is a,",
+    "options": [
+     "direct deployment",
+     "interview with each one",
+     "questionnaire",
+     "observation of each one"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q045",
+    "kind": "mcq",
+    "topic": "Requirement Gathering",
+    "difficulty": 1,
+    "stem": "Examining reports and library cards used in an organisation is,",
+    "options": [
+     "prototyping",
+     "document sample collection",
+     "observation",
+     "integration testing"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q046",
+    "kind": "mcq",
+    "topic": "Requirement Gathering",
+    "difficulty": 1,
+    "stem": "A working model of the proposed system shown to users for feedback is a,",
+    "options": [
+     "questionnaire",
+     "backup",
+     "prototype",
+     "manual"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q047",
+    "kind": "mcq",
+    "topic": "Requirement Gathering",
+    "difficulty": 1,
+    "stem": "Showing screenshots and sample records to users is part of,",
+    "options": [
+     "maintenance",
+     "coding",
+     "direct deployment",
+     "prototyping"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q048",
+    "kind": "mcq",
+    "topic": "Design and Coding",
+    "difficulty": 1,
+    "stem": "Deciding what the user sees on the screen is part of,",
+    "options": [
+     "testing",
+     "designing the user interface",
+     "maintenance",
+     "deployment"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q049",
+    "kind": "mcq",
+    "topic": "Design and Coding",
+    "difficulty": 1,
+    "stem": "Deciding the hardware and software needed to run the system takes place in the,",
+    "options": [
+     "maintenance phase",
+     "design phase",
+     "testing phase",
+     "requirement phase only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q050",
+    "kind": "mcq",
+    "topic": "Design and Coding",
+    "difficulty": 1,
+    "stem": "Writing the program in a suitable computer language is the,",
+    "options": [
+     "deployment phase",
+     "testing phase",
+     "coding phase",
+     "design phase"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q051",
+    "kind": "mcq",
+    "topic": "Design and Coding",
+    "difficulty": 1,
+    "stem": "Well-written, simple code,",
+    "options": [
+     "needs more testing time always",
+     "increases errors",
+     "cannot be read",
+     "reduces maintenance cost"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q052",
+    "kind": "mcq",
+    "topic": "Design and Coding",
+    "difficulty": 1,
+    "stem": "Designing databases and software infrastructure happens in the,",
+    "options": [
+     "deployment phase",
+     "observation stage",
+     "coding phase",
+     "design phase"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q053",
+    "kind": "mcq",
+    "topic": "Testing",
+    "difficulty": 1,
+    "stem": "The main objective of the testing phase is to,",
+    "options": [
+     "train users",
+     "write the code",
+     "collect requirements",
+     "find and correct errors"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q054",
+    "kind": "mcq",
+    "topic": "Testing",
+    "difficulty": 1,
+    "stem": "Testing each part of the system separately is,",
+    "options": [
+     "system testing",
+     "unit testing",
+     "acceptance testing",
+     "integration testing"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q055",
+    "kind": "mcq",
+    "topic": "Testing",
+    "difficulty": 1,
+    "stem": "Testing combined units that have already been tested is,",
+    "options": [
+     "integration testing",
+     "observation",
+     "acceptance testing",
+     "unit testing"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q056",
+    "kind": "mcq",
+    "topic": "Testing",
+    "difficulty": 1,
+    "stem": "Testing the complete system with given inputs for expected outputs is,",
+    "options": [
+     "unit testing",
+     "pilot testing",
+     "prototyping",
+     "system testing"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q057",
+    "kind": "mcq",
+    "topic": "Testing",
+    "difficulty": 1,
+    "stem": "Testing carried out with the users, who approve or request changes, is,",
+    "options": [
+     "integration testing",
+     "document sampling",
+     "acceptance testing",
+     "unit testing"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q058",
+    "kind": "mcq",
+    "topic": "Testing",
+    "difficulty": 1,
+    "stem": "Testing the Accounts and Establishment branch units independently is,",
+    "options": [
+     "acceptance testing",
+     "unit testing",
+     "system testing",
+     "integration testing"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q059",
+    "kind": "mcq",
+    "topic": "Testing",
+    "difficulty": 1,
+    "stem": "The correct order of testing is,",
+    "options": [
+     "system, unit, acceptance, integration",
+     "integration, acceptance, unit, system",
+     "acceptance, system, unit, integration",
+     "unit, integration, system, acceptance"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q060",
+    "kind": "mcq",
+    "topic": "Testing",
+    "difficulty": 1,
+    "stem": "Acceptance testing is usually done,",
+    "options": [
+     "near the end of testing",
+     "during design",
+     "before requirements are gathered",
+     "before coding"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q061",
+    "kind": "mcq",
+    "topic": "Testing",
+    "difficulty": 1,
+    "stem": "Removing errors found during testing is,",
+    "options": [
+     "debugging",
+     "deploying",
+     "prototyping",
+     "interviewing"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q062",
+    "kind": "mcq",
+    "topic": "Deployment",
+    "difficulty": 1,
+    "stem": "Installing and starting to use the tested system is,",
+    "options": [
+     "design",
+     "deployment",
+     "requirement gathering",
+     "coding"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q063",
+    "kind": "mcq",
+    "topic": "Deployment",
+    "difficulty": 1,
+    "stem": "Stopping the old system completely and starting the new system at once is,",
+    "options": [
+     "phased deployment",
+     "direct deployment",
+     "parallel deployment",
+     "pilot deployment"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q064",
+    "kind": "mcq",
+    "topic": "Deployment",
+    "difficulty": 1,
+    "stem": "Running the old and new systems together for a period is,",
+    "options": [
+     "pilot deployment",
+     "phased deployment",
+     "direct deployment",
+     "parallel deployment"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q065",
+    "kind": "mcq",
+    "topic": "Deployment",
+    "difficulty": 1,
+    "stem": "Using the new system first in one selected area is,",
+    "options": [
+     "phased deployment",
+     "parallel deployment",
+     "pilot deployment",
+     "direct deployment"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q066",
+    "kind": "mcq",
+    "topic": "Deployment",
+    "difficulty": 1,
+    "stem": "Introducing the new system in stages is,",
+    "options": [
+     "pilot deployment",
+     "phased deployment",
+     "parallel deployment",
+     "direct deployment"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q067",
+    "kind": "mcq",
+    "topic": "Deployment",
+    "difficulty": 1,
+    "stem": "A national system first installed in one district is an example of,",
+    "options": [
+     "direct deployment",
+     "parallel deployment",
+     "unit testing",
+     "pilot deployment"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q068",
+    "kind": "mcq",
+    "topic": "Deployment",
+    "difficulty": 1,
+    "stem": "Computerising dictionaries first, then course books, then fiction is,",
+    "options": [
+     "parallel deployment",
+     "phased deployment",
+     "direct deployment",
+     "pilot deployment"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q069",
+    "kind": "mcq",
+    "topic": "Deployment",
+    "difficulty": 1,
+    "stem": "The riskiest deployment method if the new system fails is,",
+    "options": [
+     "phased deployment",
+     "direct deployment",
+     "pilot deployment",
+     "parallel deployment"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q070",
+    "kind": "mcq",
+    "topic": "Deployment",
+    "difficulty": 1,
+    "stem": "The most costly deployment method because work is done twice is,",
+    "options": [
+     "pilot deployment",
+     "direct deployment",
+     "phased deployment",
+     "parallel deployment"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q071",
+    "kind": "mcq",
+    "topic": "Deployment",
+    "difficulty": 1,
+    "stem": "An advantage of parallel deployment is that,",
+    "options": [
+     "the old system is available if the new one fails",
+     "it is the cheapest",
+     "no training is needed",
+     "it is the fastest"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q072",
+    "kind": "mcq",
+    "topic": "Deployment",
+    "difficulty": 1,
+    "stem": "An advantage of direct deployment is that it is,",
+    "options": [
+     "very safe",
+     "quick and low cost",
+     "tested in one area",
+     "done in stages"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q073",
+    "kind": "mcq",
+    "topic": "Maintenance and SDLC Models",
+    "difficulty": 1,
+    "stem": "Keeping a system working well after installation is,",
+    "options": [
+     "deployment",
+     "maintenance",
+     "coding",
+     "prototyping"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q074",
+    "kind": "mcq",
+    "topic": "Maintenance and SDLC Models",
+    "difficulty": 1,
+    "stem": "A reason for maintenance is,",
+    "options": [
+     "new user requirements",
+     "writing the first code",
+     "starting the requirement study",
+     "choosing the analyst"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q075",
+    "kind": "mcq",
+    "topic": "Maintenance and SDLC Models",
+    "difficulty": 1,
+    "stem": "Adding new technology to improve efficiency happens during,",
+    "options": [
+     "maintenance",
+     "unit testing",
+     "requirement gathering",
+     "prototyping"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q076",
+    "kind": "mcq",
+    "topic": "Maintenance and SDLC Models",
+    "difficulty": 1,
+    "stem": "A model in which each stage must be finished before the next begins is the,",
+    "options": [
+     "iterative incremental model",
+     "prototype model only",
+     "waterfall model",
+     "spiral of data"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q077",
+    "kind": "mcq",
+    "topic": "Maintenance and SDLC Models",
+    "difficulty": 1,
+    "stem": "A limitation of the waterfall model is that,",
+    "options": [
+     "it has no stages",
+     "the user sees the system only at the end",
+     "it needs no requirements",
+     "it never ends"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q078",
+    "kind": "mcq",
+    "topic": "Maintenance and SDLC Models",
+    "difficulty": 1,
+    "stem": "A model that develops the system in repeated cycles and small portions is the,",
+    "options": [
+     "manual model",
+     "iterative incremental model",
+     "direct model",
+     "waterfall model"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q079",
+    "kind": "mcq",
+    "topic": "Maintenance and SDLC Models",
+    "difficulty": 1,
+    "stem": "In the iterative incremental model, each cycle,",
+    "options": [
+     "skips testing",
+     "removes features",
+     "starts from nothing",
+     "adds functions and improves the design"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q080",
+    "kind": "mcq",
+    "topic": "Maintenance and SDLC Models",
+    "difficulty": 1,
+    "stem": "'Iterative' means,",
+    "options": [
+     "one stage only",
+     "repeated cycles",
+     "manual",
+     "unplanned"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q081",
+    "kind": "mcq",
+    "topic": "Maintenance and SDLC Models",
+    "difficulty": 1,
+    "stem": "'Incremental' means,",
+    "options": [
+     "doing everything at once",
+     "removing parts",
+     "stopping development",
+     "adding small portions at a time"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q082",
+    "kind": "mcq",
+    "topic": "Maintenance and SDLC Models",
+    "difficulty": 1,
+    "stem": "Developers learn from earlier versions in the,",
+    "options": [
+     "direct deployment",
+     "manual system",
+     "waterfall model",
+     "iterative incremental model"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q083",
+    "kind": "mcq",
+    "topic": "Applying the Concepts",
+    "difficulty": 1,
+    "stem": "A shop installs barcode scanners and billing software. The bill printed is the,",
+    "options": [
+     "process",
+     "goal",
+     "input",
+     "output"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q084",
+    "kind": "mcq",
+    "topic": "Applying the Concepts",
+    "difficulty": 1,
+    "stem": "In an online exam-results system, entering index numbers is,",
+    "options": [
+     "process",
+     "maintenance",
+     "input",
+     "output"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q085",
+    "kind": "mcq",
+    "topic": "Applying the Concepts",
+    "difficulty": 1,
+    "stem": "Calculating total marks and grades in a results system is,",
+    "options": [
+     "process",
+     "input",
+     "output",
+     "deployment"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q086",
+    "kind": "mcq",
+    "topic": "Applying the Concepts",
+    "difficulty": 1,
+    "stem": "A school wants to know the problems teachers face with the old system. Fewer than five people are involved. The best method is,",
+    "options": [
+     "pilot deployment",
+     "unit testing",
+     "a questionnaire to the whole country",
+     "interviews"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q087",
+    "kind": "mcq",
+    "topic": "Applying the Concepts",
+    "difficulty": 1,
+    "stem": "After the system is used for a year, users want a new report. This is handled in,",
+    "options": [
+     "maintenance",
+     "unit testing",
+     "direct deployment",
+     "requirement gathering of the first cycle"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q088",
+    "kind": "mcq",
+    "topic": "Applying the Concepts",
+    "difficulty": 1,
+    "stem": "A bank cannot afford any failure in a new system. The best deployment is,",
+    "options": [
+     "direct",
+     "parallel",
+     "phased only in one day",
+     "none"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q089",
+    "kind": "mcq",
+    "topic": "Applying the Concepts",
+    "difficulty": 1,
+    "stem": "A new system's screens are shown to users before full coding to get feedback. This is,",
+    "options": [
+     "acceptance testing",
+     "maintenance",
+     "prototyping",
+     "direct deployment"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q090",
+    "kind": "mcq",
+    "topic": "Applying the Concepts",
+    "difficulty": 1,
+    "stem": "A team writes the program in Pascal from the approved design. This is the,",
+    "options": [
+     "coding phase",
+     "requirement phase",
+     "design phase",
+     "testing phase"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q091",
+    "kind": "mcq",
+    "topic": "Applying the Concepts",
+    "difficulty": 1,
+    "stem": "Users of a hospital system test it and sign approval. This is,",
+    "options": [
+     "integration testing",
+     "observation",
+     "unit testing",
+     "acceptance testing"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q092",
+    "kind": "mcq",
+    "topic": "Applying the Concepts",
+    "difficulty": 1,
+    "stem": "Which is NOT an SDLC phase in the lesson?",
+    "options": [
+     "maintenance",
+     "advertising",
+     "testing",
+     "design"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q093",
+    "kind": "mcq",
+    "topic": "Applying the Concepts",
+    "difficulty": 1,
+    "stem": "Which is NOT a requirement-gathering method?",
+    "options": [
+     "interview",
+     "integration testing",
+     "observation",
+     "questionnaire"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q094",
+    "kind": "mcq",
+    "topic": "Applying the Concepts",
+    "difficulty": 1,
+    "stem": "Which is NOT a deployment method?",
+    "options": [
+     "parallel",
+     "direct",
+     "prototyping",
+     "pilot"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q095",
+    "kind": "mcq",
+    "topic": "Applying the Concepts",
+    "difficulty": 1,
+    "stem": "Which is NOT a type of testing in the lesson?",
+    "options": [
+     "acceptance testing",
+     "pilot testing",
+     "unit testing",
+     "system testing"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q096",
+    "kind": "mcq",
+    "topic": "Applying the Concepts",
+    "difficulty": 1,
+    "stem": "In a computer based payroll system, the payslip is the,",
+    "options": [
+     "input",
+     "process",
+     "output",
+     "user"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q097",
+    "kind": "mcq",
+    "topic": "Applying the Concepts",
+    "difficulty": 1,
+    "stem": "Hours worked entered into a payroll system are the,",
+    "options": [
+     "process",
+     "input",
+     "storage device",
+     "output"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q098",
+    "kind": "mcq",
+    "topic": "Applying the Concepts",
+    "difficulty": 1,
+    "stem": "Calculating fines automatically for late books reduces,",
+    "options": [
+     "security",
+     "errors and time",
+     "the need for a library",
+     "the number of books"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q099",
+    "kind": "mcq",
+    "topic": "Applying the Concepts",
+    "difficulty": 1,
+    "stem": "A teacher's mark book kept by hand is part of a,",
+    "options": [
+     "network",
+     "manual information system",
+     "prototype",
+     "computer based information system"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q100",
+    "kind": "mcq",
+    "topic": "Applying the Concepts",
+    "difficulty": 1,
+    "stem": "Which phase decides whether to use a database and what tables are needed?",
+    "options": [
+     "maintenance",
+     "design",
+     "acceptance testing",
+     "deployment"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q101",
+    "kind": "mcq",
+    "topic": "Applying the Concepts",
+    "difficulty": 1,
+    "stem": "Errors in coding, planning and requirements are found mainly in the,",
+    "options": [
+     "testing phase",
+     "deployment phase",
+     "requirement phase",
+     "maintenance contract"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.Q102",
+    "kind": "mcq",
+    "topic": "Applying the Concepts",
+    "difficulty": 1,
+    "stem": "Training staff to use a new system is usually done during,",
+    "options": [
+     "deployment",
+     "design of the interface",
+     "unit testing",
+     "requirement gathering"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.W001",
+    "kind": "one_word",
+    "topic": "Systems",
+    "difficulty": 1,
+    "stem": "Interacting components working towards a goal.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.W002",
+    "kind": "one_word",
+    "topic": "Systems",
+    "difficulty": 1,
+    "stem": "The three components of a system.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.W003",
+    "kind": "one_word",
+    "topic": "Systems",
+    "difficulty": 1,
+    "stem": "System that changes data into information.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.W004",
+    "kind": "one_word",
+    "topic": "Systems",
+    "difficulty": 1,
+    "stem": "System where every task is done by hand.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.W005",
+    "kind": "one_word",
+    "topic": "Systems",
+    "difficulty": 1,
+    "stem": "Two ways to secure data in a computer system.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.W006",
+    "kind": "one_word",
+    "topic": "SDLC",
+    "difficulty": 1,
+    "stem": "First phase of the SDLC.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.W007",
+    "kind": "one_word",
+    "topic": "SDLC",
+    "difficulty": 1,
+    "stem": "Last phase of the SDLC.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.W008",
+    "kind": "one_word",
+    "topic": "SDLC",
+    "difficulty": 1,
+    "stem": "Person who studies the existing system.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.W009",
+    "kind": "one_word",
+    "topic": "SDLC",
+    "difficulty": 1,
+    "stem": "Method of watching work being done.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.W010",
+    "kind": "one_word",
+    "topic": "SDLC",
+    "difficulty": 1,
+    "stem": "Model of the system shown for feedback.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.W011",
+    "kind": "one_word",
+    "topic": "SDLC",
+    "difficulty": 1,
+    "stem": "Gathering method suitable for many users.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.W012",
+    "kind": "one_word",
+    "topic": "Testing and deployment",
+    "difficulty": 1,
+    "stem": "Testing one part on its own.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.W013",
+    "kind": "one_word",
+    "topic": "Testing and deployment",
+    "difficulty": 1,
+    "stem": "Testing combined units.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.W014",
+    "kind": "one_word",
+    "topic": "Testing and deployment",
+    "difficulty": 1,
+    "stem": "Testing by users before approval.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.W015",
+    "kind": "one_word",
+    "topic": "Testing and deployment",
+    "difficulty": 1,
+    "stem": "Old and new systems run together.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.W016",
+    "kind": "one_word",
+    "topic": "Testing and deployment",
+    "difficulty": 1,
+    "stem": "New system tried first in one area.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.W017",
+    "kind": "one_word",
+    "topic": "Testing and deployment",
+    "difficulty": 1,
+    "stem": "New system introduced in stages.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.W018",
+    "kind": "one_word",
+    "topic": "Testing and deployment",
+    "difficulty": 1,
+    "stem": "Old system replaced at once.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.W019",
+    "kind": "one_word",
+    "topic": "Models",
+    "difficulty": 1,
+    "stem": "Linear SDLC model with one stage after another.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.W020",
+    "kind": "one_word",
+    "topic": "Models",
+    "difficulty": 1,
+    "stem": "Model built in repeated cycles of small portions.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.S001",
+    "kind": "structured",
+    "topic": "Systems",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Identify the input, process and output of a school canteen billing system.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.S002",
+    "kind": "structured",
+    "topic": "Systems",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Give four benefits of a computer based library information system.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.S003",
+    "kind": "structured",
+    "topic": "Systems",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Compare a manual and a computer based information system under speed, storage space and security.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.S004",
+    "kind": "structured",
+    "topic": "SDLC",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "List the six phases of the SDLC in order.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.S005",
+    "kind": "structured",
+    "topic": "SDLC",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Name the five requirement-gathering methods and give a library example of two.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.S006",
+    "kind": "structured",
+    "topic": "SDLC",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Describe the four types of testing in order.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.S007",
+    "kind": "structured",
+    "topic": "Deployment",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Explain direct and parallel deployment and give one advantage of each.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.S008",
+    "kind": "structured",
+    "topic": "Deployment",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "A new island-wide land-registry system is to be introduced. Suggest a deployment method and justify it.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.S009",
+    "kind": "structured",
+    "topic": "Models",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Compare the waterfall and iterative incremental models.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C02.S010",
+    "kind": "structured",
+    "topic": "Models",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Give three reasons why a system needs maintenance.",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "A **[[system]]** is a collection of interconnected components working together to achieve a goal. Every system has **input**, **process** and **output**.",
+   "sections": [
+    {
+     "heading": "1. Systems",
+     "points": [
+      "Parts that are not interconnected do not work as a system (the road-construction machine example).",
+      "School system: input = children; process = teaching and learning; output = good citizens.",
+      "Weather forecasting: input = pressure, temperature, wind, humidity; output = tomorrow's weather."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "2. Information Systems",
+     "points": [
+      "An **[[information system]]** converts **data** into **information**.",
+      "**Manual**: all processes by hand (paper files, registers).",
+      "**Computer based**: a computer converts data into information.",
+      "Library system benefits: find book and its location, **bar codes** for issue/return, automatic **fines**, fast search, list of defaulters, online reservation, e-books."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "3. Manual vs Computer Based",
+     "points": [
+      "Computer based: fast processing, accurate, less storage space, easy search and sorting, **backups** and **passwords** for security, easy sharing over a network.",
+      "Manual: slow, more errors, needs a lot of space, hard to copy, open to damage (fire, water) and loss."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "4. System Development Life Cycle",
+     "points": [
+      "**[[SDLC]]** phases: 1 identification of requirements, 2 design, 3 coding, 4 testing and debugging, 5 deployment, 6 maintenance. It repeats when new needs arise."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/ICT/G11/ch02/ict2_sdlc.png",
+       "caption": "Phases of the SDLC"
+      }
+     ]
+    },
+    {
+     "heading": "5. Requirement Gathering",
+     "points": [
+      "The **system analyst** studies the existing system.",
+      "Methods: **observation** (watch the work), **interviews** (personal views), **questionnaires** (many users), **document sample collection** (reports, cards), **prototyping** (a model shown for feedback)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "6. Design, Coding and Testing",
+     "points": [
+      "**Design**: software architecture, **user interface**, hardware, databases.",
+      "**Coding**: write simple, efficient, readable code (lower maintenance cost).",
+      "**Testing**: **unit** (each part alone) → **integration** (parts combined) → **system** (whole system) → **acceptance** (by users, who approve or ask for changes)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "7. Deployment Methods",
+     "points": [
+      "**Direct**: old system stopped, new one started at once (cheap, risky).",
+      "**Parallel**: old and new run together for a time (safe, costly).",
+      "**Pilot**: new system tried in one area first (e.g. one district).",
+      "**Phased**: introduced in stages (e.g. dictionaries, then course books, then fiction)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "8. Maintenance and Models",
+     "points": [
+      "**Maintenance**: fix issues found in use, meet new requirements, add new technology.",
+      "**[[Waterfall model]]**: linear; finish one stage before the next; user sees the system only at the end.",
+      "**Iterative incremental model**: repeated cycles, small portions added each time; feedback improves each version."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/ICT/G11/ch02/ict2_waterfall.png",
+       "caption": "Waterfall model"
+      }
+     ]
+    }
+   ]
+  },
+  "activities": [],
+  "practical": {
+   "intro": "These exercises apply the systems approach to real situations in your school and community. Write short, precise answers as you would in the O/L paper.",
+   "sections": [
+    {
+     "heading": "1. Identifying Input, Process and Output",
+     "method": [
+      "Input = data entering the system; Process = what is done to it; Output = information produced."
+     ],
+     "worked": [
+      {
+       "problem": "A supermarket billing system.",
+       "steps": [
+        "Input: bar codes of items and quantities",
+        "Process: look up prices, multiply and add, apply discounts",
+        "Output: printed bill and updated stock"
+       ],
+       "answer": "As shown"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Give the input, process and output of an examination results system.",
+       "answer": "I: index numbers and marks; P: total, grade and rank; O: result sheets"
+      },
+      {
+       "problem": "Give the input, process and output of a bank ATM withdrawal.",
+       "answer": "I: card, PIN, amount; P: verify and update balance; O: cash, receipt"
+      },
+      {
+       "problem": "Give the input, process and output of a hospital patient registration system.",
+       "answer": "I: patient details; P: create record and assign number; O: patient card / clinic number"
+      }
+     ]
+    },
+    {
+     "heading": "2. Manual or Computer Based?",
+     "method": [
+      "Compare speed, accuracy, storage space, security, searching and sharing."
+     ],
+     "worked": [
+      {
+       "problem": "Give two problems of a manual library system that a computer system solves.",
+       "steps": [
+        "Finding a book takes time → fast search with location",
+        "Fines calculated by hand → calculated automatically"
+       ],
+       "answer": "Slow search and manual fine calculation"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Give two security measures available in a computer based system.",
+       "answer": "Passwords and backups"
+      },
+      {
+       "problem": "Give one disadvantage of a computer based system.",
+       "answer": "Needs electricity, equipment and trained staff; cost of setting up"
+      },
+      {
+       "problem": "How can a library system help when a student asks for a leaving certificate?",
+       "answer": "Networked with the office, it confirms all books have been returned"
+      }
+     ]
+    },
+    {
+     "heading": "3. Choosing a Requirement-Gathering Method",
+     "method": [
+      "Observation: see the real work. Interview: a few key people. Questionnaire: many people. Document samples: existing forms. Prototype: get feedback on a model."
+     ],
+     "worked": [
+      {
+       "problem": "Collect the views of 500 parents about a school app.",
+       "steps": [
+        "Too many people to interview",
+        "A questionnaire reaches all of them quickly"
+       ],
+       "answer": "Questionnaire"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Find how books are issued at the library counter.",
+       "answer": "Observation"
+      },
+      {
+       "problem": "Find the personal requirements of the principal.",
+       "answer": "Interview"
+      },
+      {
+       "problem": "Study the existing admission forms and reports.",
+       "answer": "Document sample collection"
+      },
+      {
+       "problem": "Show screen designs to users and get comments.",
+       "answer": "Prototyping"
+      }
+     ]
+    },
+    {
+     "heading": "4. Testing Types",
+     "method": [
+      "Unit → Integration → System → Acceptance."
+     ],
+     "worked": [
+      {
+       "problem": "The accounts module and the salary module are tested together after each passed its own tests. Name the test.",
+       "steps": [
+        "Each was already unit tested",
+        "Now they are combined"
+       ],
+       "answer": "Integration testing"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "The salary module is tested on its own.",
+       "answer": "Unit testing"
+      },
+      {
+       "problem": "Staff of the company try the finished system and approve it.",
+       "answer": "Acceptance testing"
+      },
+      {
+       "problem": "The full system is tested with sample inputs and expected outputs.",
+       "answer": "System testing"
+      }
+     ]
+    },
+    {
+     "heading": "5. Choosing a Deployment Method",
+     "method": [
+      "Direct: quick, risky. Parallel: safe, costly. Pilot: one area first. Phased: in stages."
+     ],
+     "worked": [
+      {
+       "problem": "A new national vehicle-revenue system is first used in one province.",
+       "steps": [
+        "Only one area uses it first",
+        "If successful it spreads to others"
+       ],
+       "answer": "Pilot deployment"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "A bank runs the old and new systems together for three months.",
+       "answer": "Parallel deployment"
+      },
+      {
+       "problem": "A shop switches off its old system on Friday and starts the new one on Monday.",
+       "answer": "Direct deployment"
+      },
+      {
+       "problem": "A library computerises dictionaries first, then course books, then fiction.",
+       "answer": "Phased deployment"
+      },
+      {
+       "problem": "Which method is safest if the new system fails? Why?",
+       "answer": "Parallel; the old system is still running"
+      }
+     ]
+    },
+    {
+     "heading": "6. SDLC Models",
+     "method": [],
+     "worked": [
+      {
+       "problem": "Why might a waterfall project deliver a system the user does not want?",
+       "steps": [
+        "Stages are linear and finished one after another",
+        "The user sees the system only at the end"
+       ],
+       "answer": "Feedback comes too late to change the design"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "List the six SDLC phases in order.",
+       "answer": "Requirements, design, coding, testing and debugging, deployment, maintenance"
+      },
+      {
+       "problem": "Give one advantage of the iterative incremental model.",
+       "answer": "Users give feedback on each version, so changes are made early"
+      },
+      {
+       "problem": "Give two reasons for system maintenance.",
+       "answer": "New user requirements; fixing issues found in use; adding new technology"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "answer_keys": {
+  "SL_OL.ICT.G11.C02.Q001": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q002": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q003": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q004": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q005": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q006": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q007": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q008": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q009": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q010": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q011": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q012": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q013": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q014": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q015": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q016": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q017": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q018": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q019": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q020": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q021": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q022": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q023": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q024": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q025": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q026": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q027": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q028": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q029": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q030": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q031": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q032": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q033": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q034": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q035": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q036": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q037": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q038": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q039": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q040": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q041": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q042": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q043": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q044": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q045": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q046": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q047": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q048": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q049": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q050": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q051": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q052": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q053": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q054": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q055": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q056": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q057": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q058": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q059": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q060": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q061": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q062": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q063": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q064": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q065": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q066": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q067": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q068": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q069": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q070": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q071": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q072": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q073": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q074": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q075": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q076": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q077": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q078": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q079": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q080": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q081": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q082": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q083": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q084": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q085": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q086": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q087": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q088": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q089": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q090": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q091": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q092": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q093": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q094": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q095": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q096": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q097": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q098": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q099": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q100": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q101": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.Q102": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C02.W001": {
+   "correct_text": "System"
+  },
+  "SL_OL.ICT.G11.C02.W002": {
+   "correct_text": "Input, process, output"
+  },
+  "SL_OL.ICT.G11.C02.W003": {
+   "correct_text": "Information system"
+  },
+  "SL_OL.ICT.G11.C02.W004": {
+   "correct_text": "Manual information system"
+  },
+  "SL_OL.ICT.G11.C02.W005": {
+   "correct_text": "Passwords and backups"
+  },
+  "SL_OL.ICT.G11.C02.W006": {
+   "correct_text": "Identification of requirements"
+  },
+  "SL_OL.ICT.G11.C02.W007": {
+   "correct_text": "Maintenance"
+  },
+  "SL_OL.ICT.G11.C02.W008": {
+   "correct_text": "System analyst"
+  },
+  "SL_OL.ICT.G11.C02.W009": {
+   "correct_text": "Observation"
+  },
+  "SL_OL.ICT.G11.C02.W010": {
+   "correct_text": "Prototype"
+  },
+  "SL_OL.ICT.G11.C02.W011": {
+   "correct_text": "Questionnaire"
+  },
+  "SL_OL.ICT.G11.C02.W012": {
+   "correct_text": "Unit testing"
+  },
+  "SL_OL.ICT.G11.C02.W013": {
+   "correct_text": "Integration testing"
+  },
+  "SL_OL.ICT.G11.C02.W014": {
+   "correct_text": "Acceptance testing"
+  },
+  "SL_OL.ICT.G11.C02.W015": {
+   "correct_text": "Parallel deployment"
+  },
+  "SL_OL.ICT.G11.C02.W016": {
+   "correct_text": "Pilot deployment"
+  },
+  "SL_OL.ICT.G11.C02.W017": {
+   "correct_text": "Phased deployment"
+  },
+  "SL_OL.ICT.G11.C02.W018": {
+   "correct_text": "Direct deployment"
+  },
+  "SL_OL.ICT.G11.C02.W019": {
+   "correct_text": "Waterfall model"
+  },
+  "SL_OL.ICT.G11.C02.W020": {
+   "correct_text": "Iterative incremental model"
+  },
+  "SL_OL.ICT.G11.C02.S001": {
+   "correct_text": "Input: items bought and quantities. Process: look up prices and calculate the total. Output: the bill (and updated stock)."
+  },
+  "SL_OL.ICT.G11.C02.S002": {
+   "correct_text": "Shows whether a book is available and where; bar codes for issue/return; automatic fines; fast searching; lists of defaulters; online reservation; e-books."
+  },
+  "SL_OL.ICT.G11.C02.S003": {
+   "correct_text": "Computer based is faster, needs less physical space and can be secured with passwords and backups; manual is slow, needs large space and records can be lost or damaged."
+  },
+  "SL_OL.ICT.G11.C02.S004": {
+   "correct_text": "Identification of requirements, design, coding, testing and debugging, deployment, maintenance."
+  },
+  "SL_OL.ICT.G11.C02.S005": {
+   "correct_text": "Observation, interviews, questionnaires, document sample collection, prototyping. e.g. observing book issuing; interviewing the librarian; examining library cards."
+  },
+  "SL_OL.ICT.G11.C02.S006": {
+   "correct_text": "Unit: each part alone. Integration: tested units combined. System: whole system checked with inputs and expected outputs. Acceptance: users try it and approve or ask for changes."
+  },
+  "SL_OL.ICT.G11.C02.S007": {
+   "correct_text": "Direct: old system stopped and new started at once; quick and cheap. Parallel: both run together for a period; safe because the old system is a backup."
+  },
+  "SL_OL.ICT.G11.C02.S008": {
+   "correct_text": "Pilot deployment: install it in one district first; problems can be fixed before spreading to all districts, reducing risk."
+  },
+  "SL_OL.ICT.G11.C02.S009": {
+   "correct_text": "Waterfall: linear, each stage finished before the next, user sees the result only at the end. Iterative incremental: repeated cycles, small parts added each time, user feedback improves each version."
+  },
+  "SL_OL.ICT.G11.C02.S010": {
+   "correct_text": "To meet new user requirements, to fix issues found during use, and to add new technology for better efficiency."
+  }
+ }
+}
