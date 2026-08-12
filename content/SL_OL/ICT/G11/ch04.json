@@ -1,0 +1,2640 @@
+{
+ "chapter": {
+  "id": "SL_OL.ICT.G11.C04",
+  "curriculum": "SL_OL",
+  "subject": "ICT",
+  "grade": "G11",
+  "part": null,
+  "number": 4,
+  "title": "Multimedia",
+  "strands": "ICT",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 4.1–4.4: digital graphics (pixel, bits per pixel, resolution, colour models, compression, raster and vector); GIMP; 2D animation with key and tween frames in Vectorian Giotto; audio with Audacity; video with Windows Movie Maker.",
+  "questions": [
+   {
+    "id": "SL_OL.ICT.G11.C04.Q001",
+    "kind": "mcq",
+    "topic": "Digital Graphics Basics",
+    "difficulty": 1,
+    "stem": "Images created using computer graphic software are called,",
+    "options": [
+     "analogue images",
+     "digital graphics",
+     "paintings",
+     "photocopies"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q002",
+    "kind": "mcq",
+    "topic": "Digital Graphics Basics",
+    "difficulty": 1,
+    "stem": "The basic elements of a digital graphic are,",
+    "options": [
+     "byte, bit, word and file",
+     "text, audio, video and animation",
+     "CPU, RAM, ROM and disk",
+     "pixel, resolution, size and colour"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q003",
+    "kind": "mcq",
+    "topic": "Digital Graphics Basics",
+    "difficulty": 1,
+    "stem": "A tiny illuminated coloured dot on a screen is a,",
+    "options": [
+     "vector",
+     "byte",
+     "bit",
+     "pixel"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q004",
+    "kind": "mcq",
+    "topic": "Digital Graphics Basics",
+    "difficulty": 1,
+    "stem": "A digital graphic made of a grid of pixels is called a,",
+    "options": [
+     "font",
+     "bitmap",
+     "vector",
+     "timeline"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q005",
+    "kind": "mcq",
+    "topic": "Digital Graphics Basics",
+    "difficulty": 1,
+    "stem": "When a graphic with few pixels is enlarged, its quality,",
+    "options": [
+     "doubles",
+     "decreases",
+     "stays the same",
+     "increases"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q006",
+    "kind": "mcq",
+    "topic": "Digital Graphics Basics",
+    "difficulty": 1,
+    "stem": "Enlarging a graphic changes the,",
+    "options": [
+     "file format",
+     "size of each pixel",
+     "colour model",
+     "number of colours"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q007",
+    "kind": "mcq",
+    "topic": "Digital Graphics Basics",
+    "difficulty": 1,
+    "stem": "The basic element of a digital graphic is the,",
+    "options": [
+     "brush",
+     "frame",
+     "layer",
+     "pixel"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q008",
+    "kind": "mcq",
+    "topic": "Bits per Pixel and Colours",
+    "difficulty": 1,
+    "stem": "bpp stands for,",
+    "options": [
+     "bits per print",
+     "bytes per page",
+     "bits per pixel",
+     "binary picture point"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q009",
+    "kind": "mcq",
+    "topic": "Bits per Pixel and Colours",
+    "difficulty": 1,
+    "stem": "Graphics using more bits per pixel are,",
+    "options": [
+     "higher in quality",
+     "smaller in file size",
+     "always black and white",
+     "lower in quality"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q010",
+    "kind": "mcq",
+    "topic": "Bits per Pixel and Colours",
+    "difficulty": 1,
+    "stem": "One bit per pixel can show,",
+    "options": [
+     "2 colours",
+     "8 colours",
+     "4 colours",
+     "1 colour"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q011",
+    "kind": "mcq",
+    "topic": "Bits per Pixel and Colours",
+    "difficulty": 1,
+    "stem": "Two bits per pixel can show,",
+    "options": [
+     "4 colours",
+     "8 colours",
+     "2 colours",
+     "16 colours"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q012",
+    "kind": "mcq",
+    "topic": "Bits per Pixel and Colours",
+    "difficulty": 1,
+    "stem": "Four bits per pixel can show,",
+    "options": [
+     "8 colours",
+     "16 colours",
+     "32 colours",
+     "4 colours"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q013",
+    "kind": "mcq",
+    "topic": "Bits per Pixel and Colours",
+    "difficulty": 1,
+    "stem": "Eight bits per pixel can show,",
+    "options": [
+     "128 colours",
+     "64 colours",
+     "256 colours",
+     "512 colours"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q014",
+    "kind": "mcq",
+    "topic": "Bits per Pixel and Colours",
+    "difficulty": 1,
+    "stem": "The number of colours from bits per pixel is given by,",
+    "options": [
+     "8 × bpp",
+     "bpp × 2",
+     "bpp^{2}",
+     "2^{bpp}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q015",
+    "kind": "mcq",
+    "topic": "Bits per Pixel and Colours",
+    "difficulty": 1,
+    "stem": "The bits per pixel needed for 16 colours is,",
+    "options": [
+     "8",
+     "2",
+     "16",
+     "4"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q016",
+    "kind": "mcq",
+    "topic": "Bits per Pixel and Colours",
+    "difficulty": 1,
+    "stem": "The bits per pixel needed for 32 colours is,",
+    "options": [
+     "6",
+     "5",
+     "32",
+     "4"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q017",
+    "kind": "mcq",
+    "topic": "Bits per Pixel and Colours",
+    "difficulty": 1,
+    "stem": "A full-colour pixel using 8 bits each for R, G and B uses,",
+    "options": [
+     "8 bits",
+     "24 bits",
+     "32 bits only",
+     "16 bits"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q018",
+    "kind": "mcq",
+    "topic": "Bits per Pixel and Colours",
+    "difficulty": 1,
+    "stem": "The number of colours recognisable by the naked eye is about,",
+    "options": [
+     "16 million",
+     "65 thousand",
+     "256",
+     "1 million"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q019",
+    "kind": "mcq",
+    "topic": "Bits per Pixel and Colours",
+    "difficulty": 1,
+    "stem": "Which statement about bits per pixel is correct?",
+    "options": [
+     "they are printed on the image",
+     "they are always 1",
+     "they cannot be found just by looking at the graphic",
+     "they decide the screen size"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q020",
+    "kind": "mcq",
+    "topic": "Resolution",
+    "difficulty": 1,
+    "stem": "The physical dimension of a digital graphic measured in pixels is its,",
+    "options": [
+     "colour depth",
+     "opacity",
+     "resolution",
+     "file format"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q021",
+    "kind": "mcq",
+    "topic": "Resolution",
+    "difficulty": 1,
+    "stem": "A graphic 250 pixels wide and 175 pixels high has,",
+    "options": [
+     "43 750 pixels",
+     "425 pixels",
+     "4375 pixels",
+     "437 500 pixels"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q022",
+    "kind": "mcq",
+    "topic": "Resolution",
+    "difficulty": 1,
+    "stem": "A 640 × 480 image has,",
+    "options": [
+     "30 720 pixels",
+     "1120 pixels",
+     "3 072 000 pixels",
+     "307 200 pixels"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q023",
+    "kind": "mcq",
+    "topic": "Resolution",
+    "difficulty": 1,
+    "stem": "A high resolution graphic is,",
+    "options": [
+     "always vector",
+     "higher in quality",
+     "lower in quality",
+     "always smaller"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q024",
+    "kind": "mcq",
+    "topic": "Resolution",
+    "difficulty": 1,
+    "stem": "ppi stands for,",
+    "options": [
+     "prints per inch",
+     "points per image",
+     "pages per inch",
+     "pixels per inch"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q025",
+    "kind": "mcq",
+    "topic": "Resolution",
+    "difficulty": 1,
+    "stem": "dpi stands for,",
+    "options": [
+     "data per image",
+     "dots per inch",
+     "dots per image",
+     "digits per inch"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q026",
+    "kind": "mcq",
+    "topic": "Resolution",
+    "difficulty": 1,
+    "stem": "A graphic with many pixels, colours and high resolution has a,",
+    "options": [
+     "lossless format only",
+     "large file size",
+     "no file size",
+     "small file size"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q027",
+    "kind": "mcq",
+    "topic": "Colour Models",
+    "difficulty": 1,
+    "stem": "The colour model used for screens and televisions is,",
+    "options": [
+     "JPEG",
+     "CMYK",
+     "HTML",
+     "RGB"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q028",
+    "kind": "mcq",
+    "topic": "Colour Models",
+    "difficulty": 1,
+    "stem": "The colour model used for printing with inks is,",
+    "options": [
+     "bpp",
+     "CMYK",
+     "PNG",
+     "RGB"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q029",
+    "kind": "mcq",
+    "topic": "Colour Models",
+    "difficulty": 1,
+    "stem": "The primary colours of the RGB model are,",
+    "options": [
+     "black and white",
+     "red, yellow and blue",
+     "red, green and blue",
+     "cyan, magenta and yellow"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q030",
+    "kind": "mcq",
+    "topic": "Colour Models",
+    "difficulty": 1,
+    "stem": "In CMYK, K stands for,",
+    "options": [
+     "key blue",
+     "khaki",
+     "black",
+     "kelvin"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q031",
+    "kind": "mcq",
+    "topic": "Colour Models",
+    "difficulty": 1,
+    "stem": "CMYK stands for,",
+    "options": [
+     "cyan, magenta, yellow, khaki",
+     "cyan, magenta, yellow, black",
+     "colour, mix, yellow, key",
+     "cyan, maroon, yellow, blue"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q032",
+    "kind": "mcq",
+    "topic": "Colour Models",
+    "difficulty": 1,
+    "stem": "The RGB model creates colours using,",
+    "options": [
+     "coloured ink",
+     "coloured pencils",
+     "coloured paper",
+     "coloured light"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q033",
+    "kind": "mcq",
+    "topic": "Colour Models",
+    "difficulty": 1,
+    "stem": "A colour made by mixing two primary colours is a,",
+    "options": [
+     "neutral colour",
+     "tertiary colour",
+     "primary colour",
+     "secondary colour"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q034",
+    "kind": "mcq",
+    "topic": "Colour Models",
+    "difficulty": 1,
+    "stem": "A colour made by mixing three colours is a,",
+    "options": [
+     "primary colour",
+     "base colour",
+     "tertiary colour",
+     "secondary colour"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q035",
+    "kind": "mcq",
+    "topic": "Colour Models",
+    "difficulty": 1,
+    "stem": "The number of levels of each primary colour in the RGB model is,",
+    "options": [
+     "256 (0–255)",
+     "1000",
+     "16 (0–15)",
+     "100 (0–99)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q036",
+    "kind": "mcq",
+    "topic": "Colour Models",
+    "difficulty": 1,
+    "stem": "RGB(255, 255, 255) is,",
+    "options": [
+     "white",
+     "black",
+     "red",
+     "grey"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q037",
+    "kind": "mcq",
+    "topic": "Colour Models",
+    "difficulty": 1,
+    "stem": "RGB(0, 0, 0) is,",
+    "options": [
+     "green",
+     "white",
+     "black",
+     "blue"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q038",
+    "kind": "mcq",
+    "topic": "Colour Models",
+    "difficulty": 1,
+    "stem": "RGB(245, 102, 36) written in hexadecimal is,",
+    "options": [
+     "F5 66 24",
+     "FF 66 24",
+     "245 102 36",
+     "F5 60 20"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q039",
+    "kind": "mcq",
+    "topic": "Colour Models",
+    "difficulty": 1,
+    "stem": "The HTML notation for white is,",
+    "options": [
+     "00ff00",
+     "ffffff",
+     "000000",
+     "ff0000"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q040",
+    "kind": "mcq",
+    "topic": "Colour Models",
+    "difficulty": 1,
+    "stem": "The model to choose depends on the,",
+    "options": [
+     "keyboard",
+     "output device or media",
+     "user's age",
+     "file name"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q041",
+    "kind": "mcq",
+    "topic": "Compression and Graphic Types",
+    "difficulty": 1,
+    "stem": "Reducing the file size of a graphic is,",
+    "options": [
+     "layering",
+     "compression",
+     "resolution",
+     "rendering"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q042",
+    "kind": "mcq",
+    "topic": "Compression and Graphic Types",
+    "difficulty": 1,
+    "stem": "Compression that reduces quality is,",
+    "options": [
+     "lossy compression",
+     "RGB compression",
+     "lossless compression",
+     "vector compression"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q043",
+    "kind": "mcq",
+    "topic": "Compression and Graphic Types",
+    "difficulty": 1,
+    "stem": "Compression that keeps the original quality is,",
+    "options": [
+     "lossy compression",
+     "CMYK compression",
+     "lossless compression",
+     "raster compression"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q044",
+    "kind": "mcq",
+    "topic": "Compression and Graphic Types",
+    "difficulty": 1,
+    "stem": "A common lossy format for photos is,",
+    "options": [
+     "JPEG",
+     "RAW",
+     "PNG",
+     "XCF"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q045",
+    "kind": "mcq",
+    "topic": "Compression and Graphic Types",
+    "difficulty": 1,
+    "stem": "A lossless format is,",
+    "options": [
+     "MP3",
+     "JPEG",
+     "swf",
+     "PNG"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q046",
+    "kind": "mcq",
+    "topic": "Compression and Graphic Types",
+    "difficulty": 1,
+    "stem": "Lossy compression is useful because files,",
+    "options": [
+     "become larger",
+     "save and download faster",
+     "cannot be opened",
+     "become higher quality"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q047",
+    "kind": "mcq",
+    "topic": "Compression and Graphic Types",
+    "difficulty": 1,
+    "stem": "A graphic made up of pixels is a,",
+    "options": [
+     "vector graphic",
+     "timeline",
+     "raster graphic",
+     "font"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q048",
+    "kind": "mcq",
+    "topic": "Compression and Graphic Types",
+    "difficulty": 1,
+    "stem": "A graphic made of straight and curved lines stored as data is a,",
+    "options": [
+     "vector graphic",
+     "raster graphic",
+     "bitmap",
+     "pixel graphic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q049",
+    "kind": "mcq",
+    "topic": "Compression and Graphic Types",
+    "difficulty": 1,
+    "stem": "A graphic that does not lose quality when resized is a,",
+    "options": [
+     "bitmap",
+     "JPEG photo",
+     "raster graphic",
+     "vector graphic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q050",
+    "kind": "mcq",
+    "topic": "Compression and Graphic Types",
+    "difficulty": 1,
+    "stem": "Which is a raster graphics program?",
+    "options": [
+     "Adobe Illustrator",
+     "CorelDRAW",
+     "DrawPlus",
+     "Adobe Photoshop"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q051",
+    "kind": "mcq",
+    "topic": "Compression and Graphic Types",
+    "difficulty": 1,
+    "stem": "Which is a vector graphics program?",
+    "options": [
+     "Adobe Illustrator",
+     "Microsoft Photo Editor",
+     "GIMP",
+     "Artweaver"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q052",
+    "kind": "mcq",
+    "topic": "Compression and Graphic Types",
+    "difficulty": 1,
+    "stem": "The best type of graphic for a logo that will be resized often is,",
+    "options": [
+     "raster",
+     "JPEG",
+     "vector",
+     "bitmap"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q053",
+    "kind": "mcq",
+    "topic": "GIMP",
+    "difficulty": 1,
+    "stem": "GIMP is,",
+    "options": [
+     "an audio editor",
+     "an animation program",
+     "a free, open source image editing program",
+     "a paid vector program"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q054",
+    "kind": "mcq",
+    "topic": "GIMP",
+    "difficulty": 1,
+    "stem": "GIMP produces,",
+    "options": [
+     "video clips",
+     "raster graphics",
+     "audio files",
+     "vector graphics only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q055",
+    "kind": "mcq",
+    "topic": "GIMP",
+    "difficulty": 1,
+    "stem": "GIMP was originally developed for the,",
+    "options": [
+     "DOS",
+     "mobile phones only",
+     "Mac only",
+     "GNU/UNIX environment"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q056",
+    "kind": "mcq",
+    "topic": "GIMP",
+    "difficulty": 1,
+    "stem": "The native file format of GIMP is,",
+    "options": [
+     ".aup",
+     ".xcf",
+     ".vgd",
+     ".wlmp"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q057",
+    "kind": "mcq",
+    "topic": "GIMP",
+    "difficulty": 1,
+    "stem": "To save a GIMP image as a PNG or JPEG you use,",
+    "options": [
+     "Merge",
+     "Export",
+     "Save only",
+     "Crop"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q058",
+    "kind": "mcq",
+    "topic": "GIMP",
+    "difficulty": 1,
+    "stem": "The GIMP tool that fills an area with colour is the,",
+    "options": [
+     "zoom tool",
+     "clone tool",
+     "bucket fill tool",
+     "move tool"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q059",
+    "kind": "mcq",
+    "topic": "GIMP",
+    "difficulty": 1,
+    "stem": "The GIMP tool that selects areas of similar colour is the,",
+    "options": [
+     "text tool",
+     "rectangle select tool",
+     "fuzzy select tool",
+     "crop tool"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q060",
+    "kind": "mcq",
+    "topic": "GIMP",
+    "difficulty": 1,
+    "stem": "The GIMP tool that copies pixels from one part of an image to another is the,",
+    "options": [
+     "zoom tool",
+     "clone tool",
+     "blend tool",
+     "bucket fill"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q061",
+    "kind": "mcq",
+    "topic": "GIMP",
+    "difficulty": 1,
+    "stem": "The GIMP tool that removes unwanted outer parts of an image is the,",
+    "options": [
+     "crop tool",
+     "scale tool",
+     "rotate tool",
+     "pencil tool"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q062",
+    "kind": "mcq",
+    "topic": "GIMP",
+    "difficulty": 1,
+    "stem": "The tool that paints hard-edged lines is the,",
+    "options": [
+     "pencil",
+     "airbrush",
+     "smudge",
+     "paintbrush"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q063",
+    "kind": "mcq",
+    "topic": "GIMP",
+    "difficulty": 1,
+    "stem": "The tool that changes the size of a layer or selection is the,",
+    "options": [
+     "zoom tool",
+     "colour picker",
+     "scale tool",
+     "move tool"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q064",
+    "kind": "mcq",
+    "topic": "GIMP",
+    "difficulty": 1,
+    "stem": "The tool that picks the colour of any part of an image is the,",
+    "options": [
+     "bucket fill",
+     "crop",
+     "clone",
+     "colour picker"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q065",
+    "kind": "mcq",
+    "topic": "GIMP",
+    "difficulty": 1,
+    "stem": "Layers in GIMP are like,",
+    "options": [
+     "transparent sheets of paper",
+     "folders on disk",
+     "timeline frames",
+     "printed pages"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q066",
+    "kind": "mcq",
+    "topic": "GIMP",
+    "difficulty": 1,
+    "stem": "Using separate layers for each picture means,",
+    "options": [
+     "colours are lost",
+     "the file is always smaller",
+     "changes to one layer do not affect another",
+     "the image cannot be edited"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q067",
+    "kind": "mcq",
+    "topic": "GIMP",
+    "difficulty": 1,
+    "stem": "The eye icon in the Layers window is used to,",
+    "options": [
+     "zoom in",
+     "rename a layer",
+     "show or hide a layer",
+     "delete a layer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q068",
+    "kind": "mcq",
+    "topic": "GIMP",
+    "difficulty": 1,
+    "stem": "Opacity controls,",
+    "options": [
+     "how transparent a layer is",
+     "the file format",
+     "the colour model",
+     "the image size"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q069",
+    "kind": "mcq",
+    "topic": "GIMP",
+    "difficulty": 1,
+    "stem": "Adding an alpha channel to a layer allows,",
+    "options": [
+     "sound",
+     "animation",
+     "more colours",
+     "transparency"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q070",
+    "kind": "mcq",
+    "topic": "GIMP",
+    "difficulty": 1,
+    "stem": "Combining all visible layers into one is done with,",
+    "options": [
+     "Crop",
+     "Merge Visible Layers",
+     "Export",
+     "Alpha to Selection"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q071",
+    "kind": "mcq",
+    "topic": "GIMP",
+    "difficulty": 1,
+    "stem": "Single-Window Mode in GIMP is selected from the,",
+    "options": [
+     "Filters menu",
+     "File menu",
+     "Windows menu",
+     "Layer menu"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q072",
+    "kind": "mcq",
+    "topic": "2D Animation",
+    "difficulty": 1,
+    "stem": "Animation is,",
+    "options": [
+     "a single still picture",
+     "an optical illusion of movement from a sequence of frames",
+     "a type of compression",
+     "an audio recording"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q073",
+    "kind": "mcq",
+    "topic": "2D Animation",
+    "difficulty": 1,
+    "stem": "The main frames set by the user at the start and end of a motion are,",
+    "options": [
+     "key frames",
+     "blank frames",
+     "layers",
+     "tween frames"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q074",
+    "kind": "mcq",
+    "topic": "2D Animation",
+    "difficulty": 1,
+    "stem": "Frames created by the software between key frames are,",
+    "options": [
+     "layers",
+     "blank key frames",
+     "tween frames",
+     "key frames"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q075",
+    "kind": "mcq",
+    "topic": "2D Animation",
+    "difficulty": 1,
+    "stem": "The frame rate for smooth motion mentioned in the lesson is,",
+    "options": [
+     "1 frame per second",
+     "24 frames per second",
+     "2 frames per second",
+     "100 frames per second"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q076",
+    "kind": "mcq",
+    "topic": "2D Animation",
+    "difficulty": 1,
+    "stem": "In a 24-frame motion with two key frames, the number of tween frames is,",
+    "options": [
+     "12",
+     "24",
+     "22",
+     "2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q077",
+    "kind": "mcq",
+    "topic": "2D Animation",
+    "difficulty": 1,
+    "stem": "A frame that provides an empty space for new content is a,",
+    "options": [
+     "work stage",
+     "blank key frame",
+     "tween frame",
+     "layer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q078",
+    "kind": "mcq",
+    "topic": "2D Animation",
+    "difficulty": 1,
+    "stem": "The speed of an animation can be changed by changing the,",
+    "options": [
+     "colour model",
+     "resolution only",
+     "frame rate",
+     "file name"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q079",
+    "kind": "mcq",
+    "topic": "2D Animation",
+    "difficulty": 1,
+    "stem": "Vectorian Giotto is,",
+    "options": [
+     "a paid photo editor",
+     "a web browser",
+     "free animation software that needs no coding",
+     "an audio editor"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q080",
+    "kind": "mcq",
+    "topic": "2D Animation",
+    "difficulty": 1,
+    "stem": "The part of Giotto where animations are created is the,",
+    "options": [
+     "properties window",
+     "timeline",
+     "work stage",
+     "player"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q081",
+    "kind": "mcq",
+    "topic": "2D Animation",
+    "difficulty": 1,
+    "stem": "The part of Giotto that sets the time of each frame is the,",
+    "options": [
+     "work stage",
+     "timeline",
+     "toolbar",
+     "colour window"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q082",
+    "kind": "mcq",
+    "topic": "2D Animation",
+    "difficulty": 1,
+    "stem": "The Giotto feature used to play, stop and rewind an animation is the,",
+    "options": [
+     "layer window",
+     "pen tool",
+     "timeline",
+     "built-in player"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q083",
+    "kind": "mcq",
+    "topic": "2D Animation",
+    "difficulty": 1,
+    "stem": "Smooth movement between two key frames in Giotto is created with,",
+    "options": [
+     "Create Motion Tween",
+     "Insert Blank Frame",
+     "Merge Layers",
+     "Export Audio"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q084",
+    "kind": "mcq",
+    "topic": "2D Animation",
+    "difficulty": 1,
+    "stem": "Giotto project files are saved as,",
+    "options": [
+     ".vgd",
+     ".aup",
+     ".wlmp",
+     ".xcf"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q085",
+    "kind": "mcq",
+    "topic": "2D Animation",
+    "difficulty": 1,
+    "stem": "A Giotto animation exported as a Flash movie has the extension,",
+    "options": [
+     ".swf",
+     ".vgd",
+     ".png",
+     ".mp3"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q086",
+    "kind": "mcq",
+    "topic": "2D Animation",
+    "difficulty": 1,
+    "stem": "In Giotto the border colour is chosen from the,",
+    "options": [
+     "Brush",
+     "Bucket",
+     "Pen",
+     "Eraser"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q087",
+    "kind": "mcq",
+    "topic": "2D Animation",
+    "difficulty": 1,
+    "stem": "In Giotto the fill colour is chosen from the,",
+    "options": [
+     "Player",
+     "Pen",
+     "Brush",
+     "Lasso"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q088",
+    "kind": "mcq",
+    "topic": "2D Animation",
+    "difficulty": 1,
+    "stem": "Animations are used in,",
+    "options": [
+     "only printing",
+     "only e-mail",
+     "advertising, games and cartoon films",
+     "only spreadsheets"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q089",
+    "kind": "mcq",
+    "topic": "Audio",
+    "difficulty": 1,
+    "stem": "Files created from recorded sounds or voices are,",
+    "options": [
+     "databases",
+     "vector graphics",
+     "audio content",
+     "animations"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q090",
+    "kind": "mcq",
+    "topic": "Audio",
+    "difficulty": 1,
+    "stem": "Audacity is,",
+    "options": [
+     "free software to record and edit audio",
+     "an image editor",
+     "a video editor",
+     "an animation tool"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q091",
+    "kind": "mcq",
+    "topic": "Audio",
+    "difficulty": 1,
+    "stem": "Audacity runs on,",
+    "options": [
+     "Windows only",
+     "Windows, Mac and Linux",
+     "Mac only",
+     "mobile phones only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q092",
+    "kind": "mcq",
+    "topic": "Audio",
+    "difficulty": 1,
+    "stem": "An Audacity project is saved as,",
+    "options": [
+     ".wlmp",
+     ".aup",
+     ".mp3",
+     ".xcf"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q093",
+    "kind": "mcq",
+    "topic": "Audio",
+    "difficulty": 1,
+    "stem": "Saving an Audacity project in MP3 or WAV format is called,",
+    "options": [
+     "trimming",
+     "merging",
+     "importing audio",
+     "exporting audio"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q094",
+    "kind": "mcq",
+    "topic": "Audio",
+    "difficulty": 1,
+    "stem": "Which is NOT an audio format that Audacity can export?",
+    "options": [
+     "FLAC",
+     "PNG",
+     "WAV",
+     "MP3"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q095",
+    "kind": "mcq",
+    "topic": "Audio",
+    "difficulty": 1,
+    "stem": "Removing unwanted parts of a recording in Audacity is done with,",
+    "options": [
+     "Record",
+     "Pan and Zoom",
+     "Merge",
+     "Trim Audio"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q096",
+    "kind": "mcq",
+    "topic": "Audio",
+    "difficulty": 1,
+    "stem": "Audacity can change a recording's,",
+    "options": [
+     "colour model",
+     "frame rate",
+     "resolution",
+     "speed and pitch"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q097",
+    "kind": "mcq",
+    "topic": "Audio",
+    "difficulty": 1,
+    "stem": "Details such as title and year are added in Audacity's,",
+    "options": [
+     "Edit Metadata dialogue",
+     "Timeline",
+     "Trim tool",
+     "Record button"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q098",
+    "kind": "mcq",
+    "topic": "Video",
+    "difficulty": 1,
+    "stem": "A video made from a series of visuals is a,",
+    "options": [
+     "audio file",
+     "video clip",
+     "layer",
+     "still graphic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q099",
+    "kind": "mcq",
+    "topic": "Video",
+    "difficulty": 1,
+    "stem": "Windows Movie Maker is produced by,",
+    "options": [
+     "Google",
+     "Adobe",
+     "Microsoft",
+     "Apple"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q100",
+    "kind": "mcq",
+    "topic": "Video",
+    "difficulty": 1,
+    "stem": "In Movie Maker, the area used to view the video before saving is the,",
+    "options": [
+     "editing panel",
+     "credits",
+     "preview/player pane",
+     "timeline"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q101",
+    "kind": "mcq",
+    "topic": "Video",
+    "difficulty": 1,
+    "stem": "The effect showing how one image frame changes to the next is a,",
+    "options": [
+     "credit",
+     "caption",
+     "title",
+     "transition"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q102",
+    "kind": "mcq",
+    "topic": "Video",
+    "difficulty": 1,
+    "stem": "Introducing the director, artists and music at the end of a video is done with,",
+    "options": [
+     "credits",
+     "captions",
+     "transitions",
+     "pan and zoom"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q103",
+    "kind": "mcq",
+    "topic": "Video",
+    "difficulty": 1,
+    "stem": "Text added to each image frame in Movie Maker is a,",
+    "options": [
+     "credit",
+     "caption",
+     "duration",
+     "transition"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q104",
+    "kind": "mcq",
+    "topic": "Video",
+    "difficulty": 1,
+    "stem": "Background music is added in Movie Maker using,",
+    "options": [
+     "Add music",
+     "Pan and Zoom",
+     "Add title",
+     "Credits"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q105",
+    "kind": "mcq",
+    "topic": "Video",
+    "difficulty": 1,
+    "stem": "A Windows Movie Maker project is saved as,",
+    "options": [
+     ".vgd",
+     ".aup",
+     ".xcf",
+     ".wlmp"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q106",
+    "kind": "mcq",
+    "topic": "Video",
+    "difficulty": 1,
+    "stem": "To produce a video that can be watched on a phone or uploaded to YouTube, use,",
+    "options": [
+     "Trim",
+     "Save Movie",
+     "Save Project only",
+     "Export Audio"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.Q107",
+    "kind": "mcq",
+    "topic": "Video",
+    "difficulty": 1,
+    "stem": "The display time of each image in Movie Maker is set with,",
+    "options": [
+     "Credits",
+     "Caption",
+     "Pan",
+     "Duration"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.W001",
+    "kind": "one_word",
+    "topic": "Graphics",
+    "difficulty": 1,
+    "stem": "Smallest coloured dot in a digital graphic.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.W002",
+    "kind": "one_word",
+    "topic": "Graphics",
+    "difficulty": 1,
+    "stem": "Colours with 3 bits per pixel.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.W003",
+    "kind": "one_word",
+    "topic": "Graphics",
+    "difficulty": 1,
+    "stem": "Bits per pixel for 256 colours.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.W004",
+    "kind": "one_word",
+    "topic": "Graphics",
+    "difficulty": 1,
+    "stem": "Colour model for printing.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.W005",
+    "kind": "one_word",
+    "topic": "Graphics",
+    "difficulty": 1,
+    "stem": "Colour model for screens.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.W006",
+    "kind": "one_word",
+    "topic": "Graphics",
+    "difficulty": 1,
+    "stem": "HTML notation for black.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.W007",
+    "kind": "one_word",
+    "topic": "Graphics",
+    "difficulty": 1,
+    "stem": "Compression that loses some quality.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.W008",
+    "kind": "one_word",
+    "topic": "Graphics",
+    "difficulty": 1,
+    "stem": "Graphic type that keeps quality when resized.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.W009",
+    "kind": "one_word",
+    "topic": "Software",
+    "difficulty": 1,
+    "stem": "Free open source raster image editor.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.W010",
+    "kind": "one_word",
+    "topic": "Software",
+    "difficulty": 1,
+    "stem": "GIMP's own file format.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.W011",
+    "kind": "one_word",
+    "topic": "Software",
+    "difficulty": 1,
+    "stem": "Setting that controls layer transparency.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.W012",
+    "kind": "one_word",
+    "topic": "Animation",
+    "difficulty": 1,
+    "stem": "Frames created by the software between key frames.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.W013",
+    "kind": "one_word",
+    "topic": "Animation",
+    "difficulty": 1,
+    "stem": "Frames per second for smooth motion.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.W014",
+    "kind": "one_word",
+    "topic": "Animation",
+    "difficulty": 1,
+    "stem": "Free animation tool used in the lesson.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.W015",
+    "kind": "one_word",
+    "topic": "Animation",
+    "difficulty": 1,
+    "stem": "Flash movie file extension.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.W016",
+    "kind": "one_word",
+    "topic": "Audio and video",
+    "difficulty": 1,
+    "stem": "Free audio recording and editing software.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.W017",
+    "kind": "one_word",
+    "topic": "Audio and video",
+    "difficulty": 1,
+    "stem": "Audacity project file extension.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.W018",
+    "kind": "one_word",
+    "topic": "Audio and video",
+    "difficulty": 1,
+    "stem": "Effect between two frames in a video.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.W019",
+    "kind": "one_word",
+    "topic": "Audio and video",
+    "difficulty": 1,
+    "stem": "Names of artists shown at the end of a video.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.W020",
+    "kind": "one_word",
+    "topic": "Audio and video",
+    "difficulty": 1,
+    "stem": "Movie Maker project file extension.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.S001",
+    "kind": "structured",
+    "topic": "Calculations",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "How many colours can be shown with (a) 5 bits per pixel (b) 24 bits per pixel?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.S002",
+    "kind": "structured",
+    "topic": "Calculations",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "How many bits per pixel are needed for 128 colours? Show working.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.S003",
+    "kind": "structured",
+    "topic": "Calculations",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "An image is 800 × 600 pixels with 24 bits per pixel. Find (a) the number of pixels (b) the uncompressed size in bytes.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.S004",
+    "kind": "structured",
+    "topic": "Calculations",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Convert RGB(255, 165, 0) to hexadecimal notation.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.S005",
+    "kind": "structured",
+    "topic": "Concepts",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Compare raster and vector graphics under how they are made, quality when resized and one software each.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.S006",
+    "kind": "structured",
+    "topic": "Concepts",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Compare lossy and lossless compression with an example format each.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.S007",
+    "kind": "structured",
+    "topic": "Concepts",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "State when RGB and when CMYK should be used.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.S008",
+    "kind": "structured",
+    "topic": "Software",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Explain why layers are used in GIMP and name two layer features.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.S009",
+    "kind": "structured",
+    "topic": "Software",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Explain key frames and tween frames with the 24 fps example.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C04.S010",
+    "kind": "structured",
+    "topic": "Software",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "List the steps to make a video clip in Windows Movie Maker.",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "**Multimedia** combines text, still graphics, animation, audio and video. **Digital graphics** are images created with graphic software; their basic elements are **pixel**, **resolution**, **size** and **colour**.",
+   "sections": [
+    {
+     "heading": "1. Pixels and Colour Depth",
+     "points": [
+      "A **[[pixel]]** is a tiny coloured dot; a graphic is a grid (**bitmap**) of pixels. Enlarging a low-pixel image lowers its quality.",
+      "**Bits per pixel (bpp)** sets the number of colours: 1 bit = 2 colours, 2 bits = 4, 8 bits = 256, 24 bits = about 16 million."
+     ],
+     "equations": [
+      {
+       "lhs": "Colours",
+       "rhs": "2^{bpp}"
+      }
+     ],
+     "images": []
+    },
+    {
+     "heading": "2. Resolution",
+     "points": [
+      "**[[Resolution]]**: width × height in pixels, e.g. 250 × 175 = 43 750 pixels. Higher resolution = better quality, bigger file.",
+      "Quality also measured in **ppi** (pixels per inch) or **dpi** (dots per inch)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "3. Colour Models",
+     "points": [
+      "**RGB** (Red, Green, Blue): coloured **light** for screens and TV.",
+      "**CMYK** (Cyan, Magenta, Yellow, Black): coloured **ink** for printing.",
+      "Each primary has **256** levels (0–255). **RGB triplet** from (0, 0, 0) black to (255, 255, 255) white; e.g. RGB(245, 102, 36) = F5 66 24 in hexadecimal.",
+      "Primary = single colour; secondary = mix of two; tertiary = mix of three."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/ICT/G11/ch04/ict4_models.png",
+       "caption": "RGB and CMYK colour models"
+      }
+     ]
+    },
+    {
+     "heading": "4. Compression and Graphic Types",
+     "points": [
+      "**Lossy**: smaller file, some quality lost (e.g. **JPEG**); fast to download. **Lossless**: original quality kept (e.g. **PNG**, **GIF**, RAW).",
+      "**[[Raster]]** (bitmap): made of pixels; loses quality when enlarged; photos (GIMP, Photoshop).",
+      "**[[Vector]]**: made of lines and curves stored as data; no quality loss when resized; logos (Adobe Illustrator, CorelDRAW, DrawPlus)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "5. GIMP",
+     "points": [
+      "**GIMP**: free, open source **raster** editor (UNIX based; runs on Windows and Mac).",
+      "Parts: **toolbox**, **tool options**, **image window**, **layers/channels/paths**, brushes/patterns/gradients. Single-Window Mode under Windows menu.",
+      "Tools: rectangle/ellipse select, fuzzy select, bucket fill, blend, pencil, paintbrush, clone, move, scale, rotate, crop, text, zoom, colour picker.",
+      "**Layers** are like transparent sheets; the **eye** icon shows/hides a layer; **opacity** changes transparency; **alpha channel** gives transparency; finally **Merge Visible Layers**.",
+      "Native format **.xcf**; **Export** to JPEG or PNG. Colours as HTML notation: 000000 black, ffffff white."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "6. 2D Animation",
+     "points": [
+      "**Animation**: an optical illusion of movement from frames shown in sequence.",
+      "**Key frame**: main frame set by the user (start and end). **Tween frames**: made by the software for smooth motion. **Blank key frame**: empty frame for new content.",
+      "Smooth motion: **24 fps**; with two key frames the software makes **22** tween frames.",
+      "**Vectorian Giotto**: free, no coding. Parts: drawing toolbar, built-in player, layers, **timeline**, work stage, properties. Saves **.vgd**; exports Flash **.swf**."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/ICT/G11/ch04/ict4_frames.png",
+       "caption": "Key frames and tween frames"
+      }
+     ]
+    },
+    {
+     "heading": "7. Audio",
+     "points": [
+      "**Audacity**: free audio recorder and editor (Windows, Mac, Linux): record, trim, mix, join, change speed and pitch.",
+      "Project saved as **.aup**; **Export Audio** to WAV, AIFF, FLAC, MP2, MP3, Ogg Vorbis (with metadata)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "8. Video",
+     "points": [
+      "**Windows Movie Maker**: free video editor. Parts: **preview/player pane**, **timeline (storyboard)**, editing panel.",
+      "Add videos and photos, **transitions** (how frames change), **pan and zoom**, **title**, **caption**, **credits**, **add music**.",
+      "Project saved as **.wlmp**; **Save Movie** for computer, phone or social media (YouTube, Facebook)."
+     ],
+     "equations": [],
+     "images": []
+    }
+   ]
+  },
+  "activities": [],
+  "practical": {
+   "intro": "Part A has calculations that often appear in O/L papers. Part B gives step-by-step projects to do in GIMP, Vectorian Giotto, Audacity and Windows Movie Maker (or similar free software).",
+   "sections": [
+    {
+     "heading": "A1. Colours and Bits per Pixel",
+     "method": [
+      "Colours = 2 to the power of bits per pixel. To find bits, ask: 2 to what power gives the colours?"
+     ],
+     "worked": [
+      {
+       "problem": "How many colours can be shown with 4 bits per pixel?",
+       "steps": [
+        "Colours = 2 to the power 4",
+        "= 16"
+       ],
+       "answer": "16 colours"
+      },
+      {
+       "problem": "How many bits per pixel are needed for 256 colours?",
+       "steps": [
+        "2 to the power 8 = 256"
+       ],
+       "answer": "8 bits"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Colours with 1 bit per pixel?",
+       "answer": "2"
+      },
+      {
+       "problem": "Colours with 3 bits per pixel?",
+       "answer": "8"
+      },
+      {
+       "problem": "Bits needed for 64 colours?",
+       "answer": "6"
+      },
+      {
+       "problem": "Bits needed for 1024 colours?",
+       "answer": "10"
+      },
+      {
+       "problem": "A colour pixel uses 8 bits for each of R, G and B. How many bits per pixel?",
+       "answer": "24 bits"
+      }
+     ]
+    },
+    {
+     "heading": "A2. Resolution and File Size",
+     "method": [
+      "Pixels = width × height. Size in bits = pixels × bits per pixel; divide by 8 for bytes."
+     ],
+     "worked": [
+      {
+       "problem": "An image is 250 × 175 pixels. How many pixels?",
+       "steps": [
+        "250 × 175 = 43 750"
+       ],
+       "answer": "43 750 pixels"
+      },
+      {
+       "problem": "A 100 × 80 image uses 24 bits per pixel. Find its uncompressed size in bytes.",
+       "steps": [
+        "Pixels = 8000",
+        "Bits = 8000 × 24 = 192 000",
+        "Bytes = 192 000 / 8 = 24 000"
+       ],
+       "answer": "24 000 bytes (about 23.4 KB)"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Pixels in a 640 × 480 image?",
+       "answer": "307 200"
+      },
+      {
+       "problem": "Pixels in a 1200 × 800 image?",
+       "answer": "960 000"
+      },
+      {
+       "problem": "Size in bytes of a 200 × 100 image at 8 bits per pixel?",
+       "answer": "20 000 bytes"
+      },
+      {
+       "problem": "Why is a high resolution image larger in file size?",
+       "answer": "It has more pixels, each storing colour bits"
+      }
+     ]
+    },
+    {
+     "heading": "A3. RGB Triplets",
+     "method": [
+      "Each value 0–255; in hexadecimal 00–FF. (0,0,0) black, (255,255,255) white."
+     ],
+     "worked": [
+      {
+       "problem": "Write RGB(245, 102, 36) in hexadecimal.",
+       "steps": [
+        "245 = 15 × 16 + 5 → F5",
+        "102 = 6 × 16 + 6 → 66",
+        "36 = 2 × 16 + 4 → 24"
+       ],
+       "answer": "F56624"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "What colour is RGB(255, 0, 0)?",
+       "answer": "Red"
+      },
+      {
+       "problem": "What colour is RGB(0, 0, 0)?",
+       "answer": "Black"
+      },
+      {
+       "problem": "What is ffffff in HTML notation?",
+       "answer": "White"
+      },
+      {
+       "problem": "Write RGB(0, 128, 255) in hexadecimal.",
+       "answer": "0080FF"
+      },
+      {
+       "problem": "Which colour model should be used for a printed poster?",
+       "answer": "CMYK"
+      }
+     ]
+    },
+    {
+     "heading": "A4. Choosing Formats and Types",
+     "method": [],
+     "worked": [
+      {
+       "problem": "Choose raster or vector for a school logo that will be printed on a pen and a banner.",
+       "steps": [
+        "The logo must be resized a lot",
+        "Vector graphics keep quality when resized"
+       ],
+       "answer": "Vector"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Photograph for a website that must load fast?",
+       "answer": "JPEG (lossy)"
+      },
+      {
+       "problem": "Image that must keep its exact original quality?",
+       "answer": "PNG (lossless)"
+      },
+      {
+       "problem": "Native project file of GIMP?",
+       "answer": ".xcf"
+      },
+      {
+       "problem": "Native file of Audacity?",
+       "answer": ".aup"
+      },
+      {
+       "problem": "Native file of Windows Movie Maker?",
+       "answer": ".wlmp"
+      },
+      {
+       "problem": "Giotto animation exported for the web?",
+       "answer": ".swf"
+      }
+     ]
+    },
+    {
+     "heading": "B1. GIMP Project: Photo Collage",
+     "method": [
+      "File → New (1200 × 800 px). Open each photo; add an alpha channel; select with Ellipse Select; Copy.",
+      "In the new image: Edit → Paste as → New Layer; use Move and Scale tools.",
+      "Use the eye icon and opacity; then Merge Visible Layers; Crop; add a border; Save (.xcf) and Export (.png)."
+     ],
+     "worked": [],
+     "practice": [
+      {
+       "problem": "Make a collage of three photos of a school event with a title 'Sports Meet'.",
+       "answer": "Teacher checks layers, scaling, text and export"
+      },
+      {
+       "problem": "Create a 'NATURE' text graphic with a white text border on a coloured background.",
+       "answer": "Teacher checks text layer and border layer"
+      }
+     ]
+    },
+    {
+     "heading": "B2. Giotto Project: Moving Ball",
+     "method": [
+      "Draw a ball in frame 1 (key frame). Insert a key frame at frame 24 and move the ball.",
+      "Select frames 1–24 → Create Motion Tween. Play with the built-in player. Export as .swf."
+     ],
+     "worked": [],
+     "practice": [
+      {
+       "problem": "Animate a ball moving from the top to the bottom of the stage.",
+       "answer": "Teacher checks key frames and motion tween"
+      },
+      {
+       "problem": "Add a text layer with the 'Falling Leaf' effect and extend the background to the same frame.",
+       "answer": "Teacher checks layers and timeline"
+      }
+     ]
+    },
+    {
+     "heading": "B3. Audacity and Movie Maker",
+     "method": [],
+     "worked": [],
+     "practice": [
+      {
+       "problem": "Record a 30-second introduction about your school, trim silence and export as MP3.",
+       "answer": "Teacher checks the exported MP3"
+      },
+      {
+       "problem": "Make a video clip of five photos with transitions, a title, captions, credits and background music; save as a movie.",
+       "answer": "Teacher checks transitions, title, credits and music"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "answer_keys": {
+  "SL_OL.ICT.G11.C04.Q001": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q002": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q003": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q004": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q005": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q006": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q007": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q008": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q009": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q010": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q011": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q012": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q013": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q014": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q015": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q016": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q017": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q018": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q019": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q020": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q021": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q022": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q023": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q024": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q025": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q026": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q027": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q028": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q029": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q030": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q031": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q032": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q033": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q034": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q035": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q036": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q037": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q038": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q039": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q040": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q041": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q042": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q043": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q044": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q045": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q046": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q047": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q048": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q049": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q050": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q051": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q052": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q053": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q054": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q055": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q056": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q057": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q058": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q059": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q060": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q061": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q062": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q063": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q064": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q065": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q066": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q067": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q068": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q069": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q070": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q071": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q072": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q073": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q074": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q075": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q076": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q077": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q078": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q079": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q080": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q081": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q082": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q083": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q084": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q085": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q086": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q087": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q088": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q089": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q090": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q091": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q092": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q093": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q094": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q095": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q096": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q097": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q098": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q099": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q100": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q101": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q102": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q103": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q104": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q105": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q106": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.Q107": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C04.W001": {
+   "correct_text": "Pixel"
+  },
+  "SL_OL.ICT.G11.C04.W002": {
+   "correct_text": "8"
+  },
+  "SL_OL.ICT.G11.C04.W003": {
+   "correct_text": "8"
+  },
+  "SL_OL.ICT.G11.C04.W004": {
+   "correct_text": "CMYK"
+  },
+  "SL_OL.ICT.G11.C04.W005": {
+   "correct_text": "RGB"
+  },
+  "SL_OL.ICT.G11.C04.W006": {
+   "correct_text": "000000"
+  },
+  "SL_OL.ICT.G11.C04.W007": {
+   "correct_text": "Lossy"
+  },
+  "SL_OL.ICT.G11.C04.W008": {
+   "correct_text": "Vector"
+  },
+  "SL_OL.ICT.G11.C04.W009": {
+   "correct_text": "GIMP"
+  },
+  "SL_OL.ICT.G11.C04.W010": {
+   "correct_text": ".xcf"
+  },
+  "SL_OL.ICT.G11.C04.W011": {
+   "correct_text": "Opacity"
+  },
+  "SL_OL.ICT.G11.C04.W012": {
+   "correct_text": "Tween frames"
+  },
+  "SL_OL.ICT.G11.C04.W013": {
+   "correct_text": "24"
+  },
+  "SL_OL.ICT.G11.C04.W014": {
+   "correct_text": "Vectorian Giotto"
+  },
+  "SL_OL.ICT.G11.C04.W015": {
+   "correct_text": ".swf"
+  },
+  "SL_OL.ICT.G11.C04.W016": {
+   "correct_text": "Audacity"
+  },
+  "SL_OL.ICT.G11.C04.W017": {
+   "correct_text": ".aup"
+  },
+  "SL_OL.ICT.G11.C04.W018": {
+   "correct_text": "Transition"
+  },
+  "SL_OL.ICT.G11.C04.W019": {
+   "correct_text": "Credits"
+  },
+  "SL_OL.ICT.G11.C04.W020": {
+   "correct_text": ".wlmp"
+  },
+  "SL_OL.ICT.G11.C04.S001": {
+   "correct_text": "(a) 2^{5} = 32 colours. (b) 2^{24} = 16 777 216 colours (about 16 million)."
+  },
+  "SL_OL.ICT.G11.C04.S002": {
+   "correct_text": "2^{7} = 128, so 7 bits per pixel."
+  },
+  "SL_OL.ICT.G11.C04.S003": {
+   "correct_text": "(a) 800 × 600 = 480 000 pixels. (b) 480 000 × 24 = 11 520 000 bits ÷ 8 = 1 440 000 bytes (about 1.37 MB)."
+  },
+  "SL_OL.ICT.G11.C04.S004": {
+   "correct_text": "255 = FF, 165 = A5, 0 = 00, so FFA500 (orange)."
+  },
+  "SL_OL.ICT.G11.C04.S005": {
+   "correct_text": "Raster: made of pixels, loses quality when enlarged, e.g. GIMP/Photoshop. Vector: made of lines and curves stored as data, no quality loss, e.g. Adobe Illustrator/CorelDRAW."
+  },
+  "SL_OL.ICT.G11.C04.S006": {
+   "correct_text": "Lossy: smaller file but some quality lost, e.g. JPEG. Lossless: original quality kept, e.g. PNG or GIF."
+  },
+  "SL_OL.ICT.G11.C04.S007": {
+   "correct_text": "RGB for screens and TV that use coloured light; CMYK for printing on paper with coloured inks."
+  },
+  "SL_OL.ICT.G11.C04.S008": {
+   "correct_text": "Layers keep each picture or text separate so changes do not affect others. Features: eye icon (show/hide), opacity, alpha channel, Merge Visible Layers."
+  },
+  "SL_OL.ICT.G11.C04.S009": {
+   "correct_text": "Key frames are set by the user at important points (start and end). The software creates the tween frames in between; with 2 key frames in 24 frames, 22 are tween frames."
+  },
+  "SL_OL.ICT.G11.C04.S010": {
+   "correct_text": "Add videos and photos; apply transitions; set duration and pan and zoom; add a title, captions and credits; add music; preview; save the project (.wlmp) and Save Movie."
+  }
+ }
+}

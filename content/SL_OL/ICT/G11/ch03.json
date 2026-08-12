@@ -1,0 +1,2527 @@
+{
+ "chapter": {
+  "id": "SL_OL.ICT.G11.C03",
+  "curriculum": "SL_OL",
+  "subject": "ICT",
+  "grade": "G11",
+  "part": null,
+  "number": 3,
+  "title": "The Internet and E-mail",
+  "strands": "ICT",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 3.1–3.3: the Internet, URL, domain names, IP addresses and DNS; protocols; the client–server model; WWW, FTP, remote access, file sharing, streaming and search engines; e-mail, instant messaging, video conferencing and social networks; cloud computing (IaaS, PaaS, SaaS).",
+  "questions": [
+   {
+    "id": "SL_OL.ICT.G11.C03.Q001",
+    "kind": "mcq",
+    "topic": "The Internet",
+    "difficulty": 1,
+    "stem": "The Internet is,",
+    "options": [
+     "a web browser",
+     "a single large computer",
+     "a search engine",
+     "a worldwide collection of computer networks"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q002",
+    "kind": "mcq",
+    "topic": "The Internet",
+    "difficulty": 1,
+    "stem": "The Internet is often called the,",
+    "options": [
+     "data bus",
+     "operating system",
+     "local area network",
+     "information super highway"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q003",
+    "kind": "mcq",
+    "topic": "The Internet",
+    "difficulty": 1,
+    "stem": "Because of the Internet the world is said to have become a,",
+    "options": [
+     "closed system",
+     "global village",
+     "small LAN",
+     "single country"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q004",
+    "kind": "mcq",
+    "topic": "The Internet",
+    "difficulty": 1,
+    "stem": "The Internet is owned by,",
+    "options": [
+     "no single owner",
+     "the Sri Lankan government",
+     "the United Nations",
+     "Google"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q005",
+    "kind": "mcq",
+    "topic": "The Internet",
+    "difficulty": 1,
+    "stem": "The non-profit organisation in charge of Internet principles and protocols is the,",
+    "options": [
+     "World Health Organization",
+     "ICTA",
+     "IEEE",
+     "Internet Society"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q006",
+    "kind": "mcq",
+    "topic": "The Internet",
+    "difficulty": 1,
+    "stem": "When your computer connects to the Internet, it,",
+    "options": [
+     "becomes part of the Internet",
+     "becomes a server only",
+     "stops working offline",
+     "becomes a DNS server"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q007",
+    "kind": "mcq",
+    "topic": "The Internet",
+    "difficulty": 1,
+    "stem": "The Internet is an example of a,",
+    "options": [
+     "single PC",
+     "LAN",
+     "WAN",
+     "PAN"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q008",
+    "kind": "mcq",
+    "topic": "URL and Domain Names",
+    "difficulty": 1,
+    "stem": "URL stands for,",
+    "options": [
+     "Uniform Remote Link",
+     "Unique Resource Language",
+     "Uniform Resource Locator",
+     "Universal Read Link"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q009",
+    "kind": "mcq",
+    "topic": "URL and Domain Names",
+    "difficulty": 1,
+    "stem": "A URL is used to,",
+    "options": [
+     "translate programs",
+     "identify a computer's hardware",
+     "send e-mail",
+     "uniquely identify a resource on a website"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q010",
+    "kind": "mcq",
+    "topic": "URL and Domain Names",
+    "difficulty": 1,
+    "stem": "In http://www.edupub.gov.lk/e-books/english/ict.pdf, 'http' is the,",
+    "options": [
+     "protocol",
+     "file name",
+     "domain name",
+     "folder"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q011",
+    "kind": "mcq",
+    "topic": "URL and Domain Names",
+    "difficulty": 1,
+    "stem": "In http://www.edupub.gov.lk/e-books/english/ict.pdf, 'ict.pdf' is the,",
+    "options": [
+     "file name",
+     "protocol",
+     "domain",
+     "server"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q012",
+    "kind": "mcq",
+    "topic": "URL and Domain Names",
+    "difficulty": 1,
+    "stem": "In http://www.edupub.gov.lk/e-books/english/ict.pdf, 'edupub.gov.lk' is the,",
+    "options": [
+     "protocol",
+     "file name",
+     "IP address",
+     "domain name"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q013",
+    "kind": "mcq",
+    "topic": "URL and Domain Names",
+    "difficulty": 1,
+    "stem": "In a domain name, 'gov' indicates,",
+    "options": [
+     "a commercial company",
+     "a network provider",
+     "a government organisation",
+     "a university"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q014",
+    "kind": "mcq",
+    "topic": "URL and Domain Names",
+    "difficulty": 1,
+    "stem": "In a domain name, 'lk' indicates,",
+    "options": [
+     "a local network",
+     "Sri Lanka",
+     "London",
+     "Lanka Kingdom company"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q015",
+    "kind": "mcq",
+    "topic": "URL and Domain Names",
+    "difficulty": 1,
+    "stem": "The right-most part of a domain name is the,",
+    "options": [
+     "protocol",
+     "file name",
+     "user name",
+     "top level domain"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q016",
+    "kind": "mcq",
+    "topic": "URL and Domain Names",
+    "difficulty": 1,
+    "stem": "The domain 'com' is mainly used by,",
+    "options": [
+     "schools only",
+     "commercial organisations",
+     "countries",
+     "governments"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q017",
+    "kind": "mcq",
+    "topic": "URL and Domain Names",
+    "difficulty": 1,
+    "stem": "The domain 'org' is mainly used by,",
+    "options": [
+     "organisations (often non-profit)",
+     "countries",
+     "commercial banks only",
+     "governments"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q018",
+    "kind": "mcq",
+    "topic": "URL and Domain Names",
+    "difficulty": 1,
+    "stem": "A country top level domain for India is,",
+    "options": [
+     "id",
+     "in",
+     "ia",
+     "ind"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q019",
+    "kind": "mcq",
+    "topic": "URL and Domain Names",
+    "difficulty": 1,
+    "stem": "Which is a country domain?",
+    "options": [
+     "com",
+     "edu",
+     "net",
+     "au"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q020",
+    "kind": "mcq",
+    "topic": "URL and Domain Names",
+    "difficulty": 1,
+    "stem": "A domain name is used to,",
+    "options": [
+     "identify a website in a way people can remember",
+     "encrypt data",
+     "identify a computer's MAC",
+     "store e-mail"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q021",
+    "kind": "mcq",
+    "topic": "URL and Domain Names",
+    "difficulty": 1,
+    "stem": "People prefer domain names to IP addresses because names are,",
+    "options": [
+     "more secure",
+     "shorter in bits",
+     "faster to type in binary",
+     "easier to remember"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q022",
+    "kind": "mcq",
+    "topic": "IP Addresses and DNS",
+    "difficulty": 1,
+    "stem": "An IP address is used to,",
+    "options": [
+     "name a file",
+     "identify a website's owner",
+     "uniquely identify a computer on the Internet",
+     "write a URL"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q023",
+    "kind": "mcq",
+    "topic": "IP Addresses and DNS",
+    "difficulty": 1,
+    "stem": "An IP address has how many numbers separated by dots?",
+    "options": [
+     "4",
+     "8",
+     "6",
+     "3"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q024",
+    "kind": "mcq",
+    "topic": "IP Addresses and DNS",
+    "difficulty": 1,
+    "stem": "Each number of an IP address can be from,",
+    "options": [
+     "0 to 255",
+     "0 to 100",
+     "1 to 999",
+     "0 to 9"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q025",
+    "kind": "mcq",
+    "topic": "IP Addresses and DNS",
+    "difficulty": 1,
+    "stem": "Writing an IP address as four numbers separated by dots is,",
+    "options": [
+     "dotted decimal notation",
+     "URL notation",
+     "binary notation",
+     "hexadecimal code"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q026",
+    "kind": "mcq",
+    "topic": "IP Addresses and DNS",
+    "difficulty": 1,
+    "stem": "Which is a valid IP address?",
+    "options": [
+     "172.92.83",
+     "256.10.4.1",
+     "10.300.2.1",
+     "172.92.83.106"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q027",
+    "kind": "mcq",
+    "topic": "IP Addresses and DNS",
+    "difficulty": 1,
+    "stem": "IP addresses for users are assigned by the,",
+    "options": [
+     "web browser",
+     "search engine",
+     "Internet Service Provider (ISP)",
+     "printer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q028",
+    "kind": "mcq",
+    "topic": "IP Addresses and DNS",
+    "difficulty": 1,
+    "stem": "A company that provides Internet access for a fee is an,",
+    "options": [
+     "DNS",
+     "FTP",
+     "ISP",
+     "URL"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q029",
+    "kind": "mcq",
+    "topic": "IP Addresses and DNS",
+    "difficulty": 1,
+    "stem": "The system that converts a domain name into an IP address is the,",
+    "options": [
+     "FTP",
+     "DNS",
+     "HTTP",
+     "SMTP"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q030",
+    "kind": "mcq",
+    "topic": "IP Addresses and DNS",
+    "difficulty": 1,
+    "stem": "DNS stands for,",
+    "options": [
+     "Digital Name Service",
+     "Data Network Server",
+     "Direct Network System",
+     "Domain Name System"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q031",
+    "kind": "mcq",
+    "topic": "IP Addresses and DNS",
+    "difficulty": 1,
+    "stem": "When you type a URL, the request first goes to the,",
+    "options": [
+     "DNS server",
+     "printer",
+     "mail server",
+     "FTP server"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q032",
+    "kind": "mcq",
+    "topic": "Protocols",
+    "difficulty": 1,
+    "stem": "A set of rules that controls communication on a network is a,",
+    "options": [
+     "browser",
+     "domain",
+     "protocol",
+     "URL"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q033",
+    "kind": "mcq",
+    "topic": "Protocols",
+    "difficulty": 1,
+    "stem": "The protocol used to exchange HTML documents (web pages) is,",
+    "options": [
+     "HTTP",
+     "FTP",
+     "SMTP",
+     "ICMP"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q034",
+    "kind": "mcq",
+    "topic": "Protocols",
+    "difficulty": 1,
+    "stem": "HTTP stands for,",
+    "options": [
+     "Home Text Transfer Protocol",
+     "Hypertext Transfer Protocol",
+     "High Text Transmission Program",
+     "Hyperlink Transfer Process"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q035",
+    "kind": "mcq",
+    "topic": "Protocols",
+    "difficulty": 1,
+    "stem": "The protocol used to transfer large files is,",
+    "options": [
+     "SMTP",
+     "HTTP",
+     "FTP",
+     "ICMP"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q036",
+    "kind": "mcq",
+    "topic": "Protocols",
+    "difficulty": 1,
+    "stem": "The protocol used for e-mail exchange is,",
+    "options": [
+     "ICMP",
+     "SMTP",
+     "HTTP",
+     "FTP"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q037",
+    "kind": "mcq",
+    "topic": "Protocols",
+    "difficulty": 1,
+    "stem": "SMTP stands for,",
+    "options": [
+     "Simple Media Transfer Program",
+     "Standard Mail Text Protocol",
+     "Secure Message Text Protocol",
+     "Simple Mail Transfer Protocol"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q038",
+    "kind": "mcq",
+    "topic": "Protocols",
+    "difficulty": 1,
+    "stem": "The protocol that informs and controls messages when errors occur is,",
+    "options": [
+     "FTP",
+     "SMTP",
+     "ICMP",
+     "HTTP"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q039",
+    "kind": "mcq",
+    "topic": "Protocols",
+    "difficulty": 1,
+    "stem": "The protocol that controls the exchange of IP addresses is,",
+    "options": [
+     "SMTP",
+     "ICMP",
+     "FTP",
+     "TCP/IP"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q040",
+    "kind": "mcq",
+    "topic": "Protocols",
+    "difficulty": 1,
+    "stem": "FTP operates on,",
+    "options": [
+     "ICMP only",
+     "TCP/IP",
+     "DNS only",
+     "SMTP"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q041",
+    "kind": "mcq",
+    "topic": "Client–Server Model",
+    "difficulty": 1,
+    "stem": "The Internet is based on the,",
+    "options": [
+     "client–server model",
+     "peer only model",
+     "ring model",
+     "mainframe model"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q042",
+    "kind": "mcq",
+    "topic": "Client–Server Model",
+    "difficulty": 1,
+    "stem": "A computer that provides resources to other computers is a,",
+    "options": [
+     "server",
+     "client",
+     "router only",
+     "modem"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q043",
+    "kind": "mcq",
+    "topic": "Client–Server Model",
+    "difficulty": 1,
+    "stem": "A computer that requests resources from a server is a,",
+    "options": [
+     "server",
+     "ISP",
+     "DNS",
+     "client"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q044",
+    "kind": "mcq",
+    "topic": "Client–Server Model",
+    "difficulty": 1,
+    "stem": "Retrieving information from a server to a client is,",
+    "options": [
+     "downloading",
+     "uploading",
+     "browsing",
+     "streaming only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q045",
+    "kind": "mcq",
+    "topic": "Client–Server Model",
+    "difficulty": 1,
+    "stem": "Sending information from a client to a server is,",
+    "options": [
+     "downloading",
+     "uploading",
+     "searching",
+     "chatting"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q046",
+    "kind": "mcq",
+    "topic": "Client–Server Model",
+    "difficulty": 1,
+    "stem": "A server that stores web pages and sends them to clients is a,",
+    "options": [
+     "mail server",
+     "file client",
+     "web server",
+     "DNS server"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q047",
+    "kind": "mcq",
+    "topic": "Client–Server Model",
+    "difficulty": 1,
+    "stem": "A server that stores e-mail is a,",
+    "options": [
+     "mail server",
+     "print server",
+     "DNS server",
+     "web server"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q048",
+    "kind": "mcq",
+    "topic": "Client–Server Model",
+    "difficulty": 1,
+    "stem": "A server that translates URLs into IP addresses is a,",
+    "options": [
+     "FTP client",
+     "DNS server",
+     "mail server",
+     "web server"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q049",
+    "kind": "mcq",
+    "topic": "Internet Services",
+    "difficulty": 1,
+    "stem": "WWW stands for,",
+    "options": [
+     "World Wide Web",
+     "World Web Window",
+     "Wide World Web",
+     "Web Wide World"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q050",
+    "kind": "mcq",
+    "topic": "Internet Services",
+    "difficulty": 1,
+    "stem": "The father of the World Wide Web is,",
+    "options": [
+     "Charles Babbage",
+     "Bill Gates",
+     "Tim Berners-Lee",
+     "Steve Jobs"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q051",
+    "kind": "mcq",
+    "topic": "Internet Services",
+    "difficulty": 1,
+    "stem": "Software used to view web pages is a,",
+    "options": [
+     "search engine",
+     "compiler",
+     "web server",
+     "web browser"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q052",
+    "kind": "mcq",
+    "topic": "Internet Services",
+    "difficulty": 1,
+    "stem": "Which is a web browser?",
+    "options": [
+     "Mozilla Firefox",
+     "Google search",
+     "Microsoft Excel",
+     "Windows Explorer only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q053",
+    "kind": "mcq",
+    "topic": "Internet Services",
+    "difficulty": 1,
+    "stem": "A website is a collection of,",
+    "options": [
+     "e-mails",
+     "web pages",
+     "servers",
+     "IP addresses"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q054",
+    "kind": "mcq",
+    "topic": "Internet Services",
+    "difficulty": 1,
+    "stem": "The main page of a website with basic information is the,",
+    "options": [
+     "end page",
+     "error page",
+     "draft",
+     "home page"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q055",
+    "kind": "mcq",
+    "topic": "Internet Services",
+    "difficulty": 1,
+    "stem": "Links that take you from one page to another are,",
+    "options": [
+     "protocols",
+     "domains",
+     "hyperlinks",
+     "attachments"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q056",
+    "kind": "mcq",
+    "topic": "Internet Services",
+    "difficulty": 1,
+    "stem": "To open a website you type its URL in the browser's,",
+    "options": [
+     "search engine only",
+     "status bar",
+     "task bar",
+     "address bar"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q057",
+    "kind": "mcq",
+    "topic": "Internet Services",
+    "difficulty": 1,
+    "stem": "Controlling a computer on the Internet from another location is,",
+    "options": [
+     "streaming",
+     "searching",
+     "remote access",
+     "file sharing"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q058",
+    "kind": "mcq",
+    "topic": "Internet Services",
+    "difficulty": 1,
+    "stem": "A danger of remote access is that,",
+    "options": [
+     "files become larger",
+     "hackers may steal data without the owner's knowledge",
+     "e-mail is deleted",
+     "the Internet stops"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q059",
+    "kind": "mcq",
+    "topic": "Internet Services",
+    "difficulty": 1,
+    "stem": "Watching a video as it is received, without waiting for the whole file, is,",
+    "options": [
+     "uploading",
+     "FTP",
+     "remote access",
+     "streaming"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q060",
+    "kind": "mcq",
+    "topic": "Internet Services",
+    "difficulty": 1,
+    "stem": "Thousands of users checking exam results on one website at the same time is an example of,",
+    "options": [
+     "file sharing",
+     "e-mail",
+     "video conferencing",
+     "remote access"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q061",
+    "kind": "mcq",
+    "topic": "Internet Services",
+    "difficulty": 1,
+    "stem": "A tool used to find information on the web using keywords is a,",
+    "options": [
+     "web browser",
+     "search engine",
+     "domain name",
+     "web server"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q062",
+    "kind": "mcq",
+    "topic": "Internet Services",
+    "difficulty": 1,
+    "stem": "Which is a search engine?",
+    "options": [
+     "Google",
+     "Excel",
+     "Firefox",
+     "Facebook"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q063",
+    "kind": "mcq",
+    "topic": "Internet Services",
+    "difficulty": 1,
+    "stem": "Search results are shown as,",
+    "options": [
+     "e-mails",
+     "a list of hyperlinks",
+     "IP addresses only",
+     "attachments"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q064",
+    "kind": "mcq",
+    "topic": "E-mail",
+    "difficulty": 1,
+    "stem": "The cheapest and fastest communication method in the world according to the lesson is,",
+    "options": [
+     "post",
+     "telephone",
+     "e-mail",
+     "fax"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q065",
+    "kind": "mcq",
+    "topic": "E-mail",
+    "difficulty": 1,
+    "stem": "In exams@doenets.lk, 'exams' is the,",
+    "options": [
+     "server",
+     "user name",
+     "protocol",
+     "domain name"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q066",
+    "kind": "mcq",
+    "topic": "E-mail",
+    "difficulty": 1,
+    "stem": "In exams@doenets.lk, 'doenets.lk' is the,",
+    "options": [
+     "password",
+     "domain name",
+     "user name",
+     "folder"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q067",
+    "kind": "mcq",
+    "topic": "E-mail",
+    "difficulty": 1,
+    "stem": "The symbol that separates the user name and domain in an e-mail address is,",
+    "options": [
+     "/",
+     ".",
+     "#",
+     "@"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q068",
+    "kind": "mcq",
+    "topic": "E-mail",
+    "difficulty": 1,
+    "stem": "To send an e-mail,",
+    "options": [
+     "only the receiver needs an account",
+     "both sender and receiver must have e-mail accounts",
+     "only the sender needs an account",
+     "no account is needed"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q069",
+    "kind": "mcq",
+    "topic": "E-mail",
+    "difficulty": 1,
+    "stem": "To open an e-mail account you must enter,",
+    "options": [
+     "the user name and password",
+     "the DNS",
+     "the URL only",
+     "the IP address"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q070",
+    "kind": "mcq",
+    "topic": "E-mail",
+    "difficulty": 1,
+    "stem": "The field for the main receiver of an e-mail is,",
+    "options": [
+     "To",
+     "Subject",
+     "Bcc",
+     "Cc"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q071",
+    "kind": "mcq",
+    "topic": "E-mail",
+    "difficulty": 1,
+    "stem": "Cc stands for,",
+    "options": [
+     "computer copy",
+     "central copy",
+     "closed copy",
+     "carbon copy"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q072",
+    "kind": "mcq",
+    "topic": "E-mail",
+    "difficulty": 1,
+    "stem": "Bcc stands for,",
+    "options": [
+     "basic carbon copy",
+     "back copy control",
+     "bold carbon copy",
+     "blind carbon copy"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q073",
+    "kind": "mcq",
+    "topic": "E-mail",
+    "difficulty": 1,
+    "stem": "Receivers in To and Cc,",
+    "options": [
+     "cannot see the Bcc receivers",
+     "do not receive the mail",
+     "can see the Bcc receivers",
+     "cannot see each other"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q074",
+    "kind": "mcq",
+    "topic": "E-mail",
+    "difficulty": 1,
+    "stem": "A Bcc receiver,",
+    "options": [
+     "cannot see any address",
+     "can see the To and Cc addresses",
+     "cannot read the mail",
+     "must reply"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q075",
+    "kind": "mcq",
+    "topic": "E-mail",
+    "difficulty": 1,
+    "stem": "The title of an e-mail is typed in the,",
+    "options": [
+     "To",
+     "Attachment",
+     "Bcc",
+     "Subject"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q076",
+    "kind": "mcq",
+    "topic": "E-mail",
+    "difficulty": 1,
+    "stem": "Files sent with an e-mail are,",
+    "options": [
+     "attachments",
+     "subjects",
+     "drafts",
+     "spam"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q077",
+    "kind": "mcq",
+    "topic": "E-mail",
+    "difficulty": 1,
+    "stem": "The icon used to attach files is usually a,",
+    "options": [
+     "pencil",
+     "trash can",
+     "paper clip",
+     "star"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q078",
+    "kind": "mcq",
+    "topic": "E-mail",
+    "difficulty": 1,
+    "stem": "The folder that stores received e-mails is the,",
+    "options": [
+     "Trash",
+     "Sent",
+     "Drafts",
+     "Inbox"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q079",
+    "kind": "mcq",
+    "topic": "E-mail",
+    "difficulty": 1,
+    "stem": "The folder that stores e-mails composed but not yet sent is,",
+    "options": [
+     "Drafts",
+     "Trash",
+     "Inbox",
+     "Spam"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q080",
+    "kind": "mcq",
+    "topic": "E-mail",
+    "difficulty": 1,
+    "stem": "The folder that stores deleted e-mails for a time is,",
+    "options": [
+     "Drafts",
+     "Trash",
+     "Sent",
+     "Inbox"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q081",
+    "kind": "mcq",
+    "topic": "E-mail",
+    "difficulty": 1,
+    "stem": "Unwanted e-mails are stored in the,",
+    "options": [
+     "Spam/Junk folder",
+     "Sent",
+     "Drafts",
+     "Inbox"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q082",
+    "kind": "mcq",
+    "topic": "E-mail",
+    "difficulty": 1,
+    "stem": "Very large files are better sent using,",
+    "options": [
+     "Bcc",
+     "SMS",
+     "e-mail attachments",
+     "FTP or a file-sharing service"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q083",
+    "kind": "mcq",
+    "topic": "Instant Messaging, Video Conferencing and Social Networks",
+    "difficulty": 1,
+    "stem": "Exchanging short messages very fast over the Internet is,",
+    "options": [
+     "remote access",
+     "instant messaging (chat)",
+     "e-mail only",
+     "FTP"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q084",
+    "kind": "mcq",
+    "topic": "Instant Messaging, Video Conferencing and Social Networks",
+    "difficulty": 1,
+    "stem": "A conversation between people in different places using audio and video over a network is,",
+    "options": [
+     "video conferencing",
+     "searching",
+     "file sharing",
+     "instant messaging"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q085",
+    "kind": "mcq",
+    "topic": "Instant Messaging, Video Conferencing and Social Networks",
+    "difficulty": 1,
+    "stem": "Which is NOT needed for a video conference?",
+    "options": [
+     "an Internet connection",
+     "a printer",
+     "a web cam",
+     "communication software"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q086",
+    "kind": "mcq",
+    "topic": "Instant Messaging, Video Conferencing and Social Networks",
+    "difficulty": 1,
+    "stem": "Websites used to maintain social relationships over the Internet are,",
+    "options": [
+     "social networks",
+     "search engines",
+     "web servers",
+     "protocols"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q087",
+    "kind": "mcq",
+    "topic": "Instant Messaging, Video Conferencing and Social Networks",
+    "difficulty": 1,
+    "stem": "Which is a social network?",
+    "options": [
+     "Google search",
+     "Facebook",
+     "DNS",
+     "FTP"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q088",
+    "kind": "mcq",
+    "topic": "Instant Messaging, Video Conferencing and Social Networks",
+    "difficulty": 1,
+    "stem": "A possible problem of social networks is,",
+    "options": [
+     "easier e-mail",
+     "faster Internet",
+     "lower costs",
+     "social issues such as misuse of personal information"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q089",
+    "kind": "mcq",
+    "topic": "Instant Messaging, Video Conferencing and Social Networks",
+    "difficulty": 1,
+    "stem": "Sharing photos and daily activities with friends is done on,",
+    "options": [
+     "DNS servers",
+     "compilers",
+     "FTP only",
+     "social networks"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q090",
+    "kind": "mcq",
+    "topic": "Cloud Computing",
+    "difficulty": 1,
+    "stem": "Using remote servers on the Internet to store, manage and process data is,",
+    "options": [
+     "remote access",
+     "streaming",
+     "file transfer",
+     "cloud computing"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q091",
+    "kind": "mcq",
+    "topic": "Cloud Computing",
+    "difficulty": 1,
+    "stem": "IaaS stands for,",
+    "options": [
+     "Infrastructure as a Service",
+     "Information as a System",
+     "Interface as a Service",
+     "Internet as a Service"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q092",
+    "kind": "mcq",
+    "topic": "Cloud Computing",
+    "difficulty": 1,
+    "stem": "PaaS stands for,",
+    "options": [
+     "Process as a System",
+     "Platform as a Service",
+     "Protocol as a Service",
+     "Program as a Software"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q093",
+    "kind": "mcq",
+    "topic": "Cloud Computing",
+    "difficulty": 1,
+    "stem": "SaaS stands for,",
+    "options": [
+     "Security as a Service",
+     "Software as a Service",
+     "Server as a System",
+     "Storage as a Service"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q094",
+    "kind": "mcq",
+    "topic": "Cloud Computing",
+    "difficulty": 1,
+    "stem": "Renting virtual servers, storage and a firewall from the cloud is,",
+    "options": [
+     "FTP",
+     "IaaS",
+     "SaaS",
+     "PaaS"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q095",
+    "kind": "mcq",
+    "topic": "Cloud Computing",
+    "difficulty": 1,
+    "stem": "Developing software online using the provider's operating system and compilers is,",
+    "options": [
+     "SaaS",
+     "IaaS",
+     "DNS",
+     "PaaS"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q096",
+    "kind": "mcq",
+    "topic": "Cloud Computing",
+    "difficulty": 1,
+    "stem": "Using a word processor in a web browser without installing it is,",
+    "options": [
+     "PaaS",
+     "FTP",
+     "IaaS",
+     "SaaS"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q097",
+    "kind": "mcq",
+    "topic": "Cloud Computing",
+    "difficulty": 1,
+    "stem": "An advantage of cloud computing is,",
+    "options": [
+     "lower software cost and instant updates",
+     "working best on slow connections",
+     "no need for servers anywhere",
+     "needing no Internet"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q098",
+    "kind": "mcq",
+    "topic": "Cloud Computing",
+    "difficulty": 1,
+    "stem": "A disadvantage of cloud computing is that it,",
+    "options": [
+     "is always free",
+     "uses no servers",
+     "needs a constant Internet connection",
+     "has no updates"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q099",
+    "kind": "mcq",
+    "topic": "Cloud Computing",
+    "difficulty": 1,
+    "stem": "Cloud computing does not work well with,",
+    "options": [
+     "low-speed Internet connections",
+     "fast connections",
+     "passwords",
+     "web browsers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q100",
+    "kind": "mcq",
+    "topic": "Cloud Computing",
+    "difficulty": 1,
+    "stem": "To check exam results online you must know the website's,",
+    "options": [
+     "e-mail password",
+     "URL (web address)",
+     "printer name",
+     "IP of your own PC"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q101",
+    "kind": "mcq",
+    "topic": "Cloud Computing",
+    "difficulty": 1,
+    "stem": "An e-mail address must contain,",
+    "options": [
+     "a file name",
+     "http://",
+     "an IP address only",
+     "a user name, @ and a domain name"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.Q102",
+    "kind": "mcq",
+    "topic": "Cloud Computing",
+    "difficulty": 1,
+    "stem": "Which service lets two people chat by typing in real time?",
+    "options": [
+     "FTP",
+     "SMTP",
+     "instant messaging",
+     "DNS"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.W001",
+    "kind": "one_word",
+    "topic": "Addresses",
+    "difficulty": 1,
+    "stem": "Address that identifies a web resource.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.W002",
+    "kind": "one_word",
+    "topic": "Addresses",
+    "difficulty": 1,
+    "stem": "Address that identifies a computer on the Internet.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.W003",
+    "kind": "one_word",
+    "topic": "Addresses",
+    "difficulty": 1,
+    "stem": "System that converts a domain name into an IP address.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.W004",
+    "kind": "one_word",
+    "topic": "Addresses",
+    "difficulty": 1,
+    "stem": "Company that provides Internet access.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.W005",
+    "kind": "one_word",
+    "topic": "Addresses",
+    "difficulty": 1,
+    "stem": "Top level domain for Sri Lanka.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.W006",
+    "kind": "one_word",
+    "topic": "Protocols and services",
+    "difficulty": 1,
+    "stem": "Protocol for web pages.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.W007",
+    "kind": "one_word",
+    "topic": "Protocols and services",
+    "difficulty": 1,
+    "stem": "Protocol for large file transfer.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.W008",
+    "kind": "one_word",
+    "topic": "Protocols and services",
+    "difficulty": 1,
+    "stem": "Protocol for e-mail exchange.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.W009",
+    "kind": "one_word",
+    "topic": "Protocols and services",
+    "difficulty": 1,
+    "stem": "Copying files from a server to a client.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.W010",
+    "kind": "one_word",
+    "topic": "Protocols and services",
+    "difficulty": 1,
+    "stem": "Father of the World Wide Web.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.W011",
+    "kind": "one_word",
+    "topic": "Protocols and services",
+    "difficulty": 1,
+    "stem": "Software used to view web pages.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.W012",
+    "kind": "one_word",
+    "topic": "Protocols and services",
+    "difficulty": 1,
+    "stem": "Playing media while it is being received.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.W013",
+    "kind": "one_word",
+    "topic": "E-mail",
+    "difficulty": 1,
+    "stem": "Symbol between user name and domain.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.W014",
+    "kind": "one_word",
+    "topic": "E-mail",
+    "difficulty": 1,
+    "stem": "Field for hidden copies.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.W015",
+    "kind": "one_word",
+    "topic": "E-mail",
+    "difficulty": 1,
+    "stem": "Folder for unsent e-mails.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.W016",
+    "kind": "one_word",
+    "topic": "E-mail",
+    "difficulty": 1,
+    "stem": "Folder for unwanted e-mails.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.W017",
+    "kind": "one_word",
+    "topic": "Communication and cloud",
+    "difficulty": 1,
+    "stem": "Real-time conversation with audio and video over a network.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.W018",
+    "kind": "one_word",
+    "topic": "Communication and cloud",
+    "difficulty": 1,
+    "stem": "Cloud service giving ready-to-use software in a browser.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.W019",
+    "kind": "one_word",
+    "topic": "Communication and cloud",
+    "difficulty": 1,
+    "stem": "Cloud service giving a platform for developers.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.W020",
+    "kind": "one_word",
+    "topic": "Communication and cloud",
+    "difficulty": 1,
+    "stem": "Cloud service giving virtual servers and storage.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.S001",
+    "kind": "structured",
+    "topic": "Addresses",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Name the parts of http://www.nie.lk/pages/syllabus.asp.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.S002",
+    "kind": "structured",
+    "topic": "Addresses",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Explain the difference between a domain name and an IP address, and the role of DNS.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.S003",
+    "kind": "structured",
+    "topic": "Addresses",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "State whether each is a valid IP address: (a) 192.168.1.20 (b) 300.4.5.6 (c) 10.0.0.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.S004",
+    "kind": "structured",
+    "topic": "Protocols",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Match: HTTP, FTP, SMTP, ICMP with their uses.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.S005",
+    "kind": "structured",
+    "topic": "Protocols",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Explain the client–server model with the terms upload and download.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.S006",
+    "kind": "structured",
+    "topic": "E-mail",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Ravi sends an e-mail To Amal, Cc Sunil and Bcc Kumari. Who can see whose addresses?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.S007",
+    "kind": "structured",
+    "topic": "E-mail",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Name four e-mail folders and their use.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.S008",
+    "kind": "structured",
+    "topic": "Services",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "List the requirements for a video conference.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.S009",
+    "kind": "structured",
+    "topic": "Services",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Explain IaaS, PaaS and SaaS with an example each.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C03.S010",
+    "kind": "structured",
+    "topic": "Services",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Give two advantages and two disadvantages of cloud computing.",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "The **[[Internet]]** is a worldwide collection of computer networks (the **information super highway**) that makes the world a **global village**. It has no single owner; the **Internet Society** looks after its principles and protocols.",
+   "sections": [
+    {
+     "heading": "1. URL and Domain Names",
+     "points": [
+      "**[[URL]]** (Uniform Resource Locator) uniquely identifies a resource on the web.",
+      "The **domain name** identifies a website. The right-most part is the **top level domain** (lk, com, org).",
+      "Field domains: **gov** government, **edu/ac** education, **com** commercial, **org** organisation, **net** network. Country: **lk** Sri Lanka, **in** India, **uk**, **au**."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/ICT/G11/ch03/ict3_url.png",
+       "caption": "Parts of a URL"
+      }
+     ]
+    },
+    {
+     "heading": "2. IP Addresses and DNS",
+     "points": [
+      "An **[[IP address]]** uniquely identifies a computer: four numbers 0–255 separated by dots (**dotted decimal notation**), e.g. 209.191.122.70.",
+      "IP addresses are given by the **ISP** (Internet Service Provider), a company that provides Internet access for a fee.",
+      "The **DNS** (Domain Name System) server converts a domain name into an IP address."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/ICT/G11/ch03/ict3_dns.png",
+       "caption": "How DNS finds a website"
+      }
+     ]
+    },
+    {
+     "heading": "3. Protocols",
+     "points": [
+      "A **protocol** is a set of rules for communication on a network; the Internet is controlled by protocols.",
+      "**HTTP**: HTML (web page) exchange. **FTP**: file exchange. **TCP/IP**: controls the exchange of IP addresses. **SMTP**: e-mail exchange. **ICMP**: error and control messages."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "4. Client–Server Model",
+     "points": [
+      "The Internet is a **WAN** using the **client–server** model. A **server** provides resources; a **client** requests them.",
+      "**Downloading**: server → client. **Uploading**: client → server.",
+      "Servers: **web server** (web pages), **mail server** (e-mail), **DNS server** (names to IPs)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "5. Internet Services",
+     "points": [
+      "**WWW**: collection of linked web pages; **Tim Berners-Lee** is its father. Viewed with a **web browser** (Chrome, Firefox, Edge).",
+      "A **website** is a set of web pages; the first page is the **home page**; **hyperlinks** move between pages.",
+      "**FTP** for large files; **remote access** to control a computer from afar (can be misused by hackers); **file sharing**; **streaming** media.",
+      "**Search engines** (Google, Bing, Yahoo) find pages using **keywords**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "6. E-mail",
+     "points": [
+      "Cheapest and fastest communication. Address = **user name @ domain name** (exams@doenets.lk).",
+      "**To**: main receiver. **Cc**: copies, visible to all. **Bcc**: hidden copies; To and Cc cannot see Bcc receivers.",
+      "**Subject**: title. **Attachment**: paper-clip icon for files.",
+      "Folders: **Inbox** (received), **Sent**, **Drafts** (unsent), **Trash** (deleted), **Spam/Junk** (unwanted)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "7. Other Communication",
+     "points": [
+      "**Instant messaging** (chat), **video conferencing** (camera, microphone, speakers, software, Internet), **social networks** (share photos and news; can cause social issues)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "8. Cloud Computing",
+     "points": [
+      "Using **remote servers** on the Internet to store, manage and process data.",
+      "**IaaS**: virtual servers, storage, firewalls. **PaaS**: platform to develop software (OS, language, database). **SaaS**: software used through a browser without installing.",
+      "Advantages: lower cost, access anywhere. Disadvantages: needs a constant, fast Internet connection; data security concerns."
+     ],
+     "equations": [],
+     "images": []
+    }
+   ]
+  },
+  "activities": [],
+  "practical": {
+   "intro": "Practise reading URLs, IP addresses and e-mail headers, then try the hands-on tasks with a browser and a free e-mail account under your teacher's guidance.",
+   "sections": [
+    {
+     "heading": "1. Breaking Down a URL",
+     "method": [
+      "protocol :// web service . domain name / folders / file name. The last part of the domain is the top level domain."
+     ],
+     "worked": [
+      {
+       "problem": "Break down http://www.nie.lk/pages/syllabus.asp",
+       "steps": [
+        "Protocol: http",
+        "Web service: www",
+        "Domain name: nie.lk (top level domain: lk)",
+        "Folder: pages",
+        "File: syllabus.asp"
+       ],
+       "answer": "As shown"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Name the protocol and top level domain in https://www.moe.gov.lk/index.html.",
+       "answer": "https; lk"
+      },
+      {
+       "problem": "What does 'gov' show in a domain name?",
+       "answer": "A government organisation"
+      },
+      {
+       "problem": "What does 'edu' or 'ac' show in a domain name?",
+       "answer": "An educational institution"
+      },
+      {
+       "problem": "In http://www.unicode.org/consortium/, what is the domain name?",
+       "answer": "unicode.org"
+      },
+      {
+       "problem": "Which country does the domain 'in' represent?",
+       "answer": "India"
+      }
+     ]
+    },
+    {
+     "heading": "2. IP Addresses",
+     "method": [
+      "Four numbers, each 0–255, separated by dots."
+     ],
+     "worked": [
+      {
+       "problem": "Is 192.168.300.4 a valid IP address?",
+       "steps": [
+        "Each part must be from 0 to 255",
+        "300 is greater than 255"
+       ],
+       "answer": "Not valid"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Is 10.0.0.255 valid?",
+       "answer": "Yes"
+      },
+      {
+       "problem": "Is 172.16.5 valid?",
+       "answer": "No; it has only three numbers"
+      },
+      {
+       "problem": "What is the largest value in one part of an IP address?",
+       "answer": "255"
+      },
+      {
+       "problem": "Who assigns IP addresses to home users?",
+       "answer": "The Internet Service Provider (ISP)"
+      },
+      {
+       "problem": "What converts www.example.lk into an IP address?",
+       "answer": "The DNS server"
+      }
+     ]
+    },
+    {
+     "heading": "3. Choosing the Protocol or Service",
+     "method": [],
+     "worked": [
+      {
+       "problem": "Upload a 2 GB video to a server.",
+       "steps": [
+        "E-mail attachments are too small",
+        "FTP is designed for large file transfer"
+       ],
+       "answer": "FTP"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Open a web page.",
+       "answer": "HTTP"
+      },
+      {
+       "problem": "Send an e-mail.",
+       "answer": "SMTP"
+      },
+      {
+       "problem": "Watch a live cricket match online.",
+       "answer": "Streaming"
+      },
+      {
+       "problem": "Fix a friend's computer from your home.",
+       "answer": "Remote access"
+      },
+      {
+       "problem": "Find websites about solar energy.",
+       "answer": "A search engine"
+      }
+     ]
+    },
+    {
+     "heading": "4. E-mail Fields",
+     "method": [
+      "To = main reader; Cc = copy, everyone sees it; Bcc = hidden copy."
+     ],
+     "worked": [
+      {
+       "problem": "Nimal sends results to his teacher (To), his father (Cc) and his sister (Bcc). Who can see the sister's address?",
+       "steps": [
+        "To and Cc receivers cannot see Bcc",
+        "Only Nimal and the sister see it"
+       ],
+       "answer": "Only the sender and the sister"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Which field gives the title of the e-mail?",
+       "answer": "Subject"
+      },
+      {
+       "problem": "Which icon is used to add a file?",
+       "answer": "The paper clip (attachment)"
+      },
+      {
+       "problem": "Where are e-mails that were written but not sent?",
+       "answer": "Drafts"
+      },
+      {
+       "problem": "Where do unwanted advertising e-mails go?",
+       "answer": "Spam / Junk"
+      },
+      {
+       "problem": "In kamal@gmail.com, what is the user name and domain?",
+       "answer": "kamal; gmail.com"
+      }
+     ]
+    },
+    {
+     "heading": "5. Cloud Services",
+     "method": [
+      "IaaS = infrastructure (servers, storage); PaaS = platform for developers; SaaS = ready software in a browser."
+     ],
+     "worked": [
+      {
+       "problem": "A student types an essay in an online word processor without installing it.",
+       "steps": [
+        "The software runs in the cloud",
+        "Used through a browser"
+       ],
+       "answer": "SaaS"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "A company rents server space and a firewall from a cloud provider.",
+       "answer": "IaaS"
+      },
+      {
+       "problem": "A programmer writes and tests code online using the provider's OS and compiler.",
+       "answer": "PaaS"
+      },
+      {
+       "problem": "Give one disadvantage of cloud computing.",
+       "answer": "Needs a constant, fast Internet connection"
+      }
+     ]
+    },
+    {
+     "heading": "6. Hands-on Tasks",
+     "method": [],
+     "worked": [],
+     "practice": [
+      {
+       "problem": "Search for 'Sri Lanka O/L ICT syllabus' and write the URL of the first official result.",
+       "answer": "e.g. a page on nie.lk"
+      },
+      {
+       "problem": "Send an e-mail with a picture attached to a friend, with your teacher in Cc.",
+       "answer": "Teacher checks the received mail"
+      },
+      {
+       "problem": "Create a folder in your e-mail account called 'School' and move two e-mails into it.",
+       "answer": "Teacher checks the folder"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "answer_keys": {
+  "SL_OL.ICT.G11.C03.Q001": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q002": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q003": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q004": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q005": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q006": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q007": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q008": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q009": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q010": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q011": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q012": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q013": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q014": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q015": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q016": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q017": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q018": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q019": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q020": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q021": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q022": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q023": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q024": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q025": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q026": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q027": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q028": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q029": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q030": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q031": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q032": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q033": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q034": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q035": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q036": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q037": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q038": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q039": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q040": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q041": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q042": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q043": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q044": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q045": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q046": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q047": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q048": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q049": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q050": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q051": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q052": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q053": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q054": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q055": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q056": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q057": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q058": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q059": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q060": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q061": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q062": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q063": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q064": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q065": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q066": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q067": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q068": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q069": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q070": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q071": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q072": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q073": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q074": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q075": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q076": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q077": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q078": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q079": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q080": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q081": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q082": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q083": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q084": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q085": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q086": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q087": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q088": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q089": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q090": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q091": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q092": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q093": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q094": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q095": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q096": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q097": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q098": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q099": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q100": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q101": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.Q102": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C03.W001": {
+   "correct_text": "URL"
+  },
+  "SL_OL.ICT.G11.C03.W002": {
+   "correct_text": "IP address"
+  },
+  "SL_OL.ICT.G11.C03.W003": {
+   "correct_text": "DNS"
+  },
+  "SL_OL.ICT.G11.C03.W004": {
+   "correct_text": "ISP"
+  },
+  "SL_OL.ICT.G11.C03.W005": {
+   "correct_text": "lk"
+  },
+  "SL_OL.ICT.G11.C03.W006": {
+   "correct_text": "HTTP"
+  },
+  "SL_OL.ICT.G11.C03.W007": {
+   "correct_text": "FTP"
+  },
+  "SL_OL.ICT.G11.C03.W008": {
+   "correct_text": "SMTP"
+  },
+  "SL_OL.ICT.G11.C03.W009": {
+   "correct_text": "Downloading"
+  },
+  "SL_OL.ICT.G11.C03.W010": {
+   "correct_text": "Tim Berners-Lee"
+  },
+  "SL_OL.ICT.G11.C03.W011": {
+   "correct_text": "Web browser"
+  },
+  "SL_OL.ICT.G11.C03.W012": {
+   "correct_text": "Streaming"
+  },
+  "SL_OL.ICT.G11.C03.W013": {
+   "correct_text": "@"
+  },
+  "SL_OL.ICT.G11.C03.W014": {
+   "correct_text": "Bcc"
+  },
+  "SL_OL.ICT.G11.C03.W015": {
+   "correct_text": "Drafts"
+  },
+  "SL_OL.ICT.G11.C03.W016": {
+   "correct_text": "Spam / Junk"
+  },
+  "SL_OL.ICT.G11.C03.W017": {
+   "correct_text": "Video conferencing"
+  },
+  "SL_OL.ICT.G11.C03.W018": {
+   "correct_text": "SaaS"
+  },
+  "SL_OL.ICT.G11.C03.W019": {
+   "correct_text": "PaaS"
+  },
+  "SL_OL.ICT.G11.C03.W020": {
+   "correct_text": "IaaS"
+  },
+  "SL_OL.ICT.G11.C03.S001": {
+   "correct_text": "http = protocol; www = web service; nie.lk = domain name (lk is the top level domain); pages = folder; syllabus.asp = file name."
+  },
+  "SL_OL.ICT.G11.C03.S002": {
+   "correct_text": "A domain name identifies a website in words; an IP address identifies a computer with four numbers 0–255. DNS translates the domain name into the IP address so the connection can be made."
+  },
+  "SL_OL.ICT.G11.C03.S003": {
+   "correct_text": "(a) valid (b) invalid, 300 > 255 (c) invalid, only three numbers."
+  },
+  "SL_OL.ICT.G11.C03.S004": {
+   "correct_text": "HTTP – web page (HTML) exchange; FTP – file exchange; SMTP – e-mail exchange; ICMP – error and control messages."
+  },
+  "SL_OL.ICT.G11.C03.S005": {
+   "correct_text": "Servers provide resources and clients request them. Copying from server to client is downloading; sending from client to server is uploading."
+  },
+  "SL_OL.ICT.G11.C03.S006": {
+   "correct_text": "Amal and Sunil see each other's addresses but not Kumari's. Kumari sees Amal's and Sunil's addresses."
+  },
+  "SL_OL.ICT.G11.C03.S007": {
+   "correct_text": "Inbox – received; Drafts – composed but not sent; Trash – deleted mail; Spam/Junk – unwanted mail. (Sent – sent mail.)"
+  },
+  "SL_OL.ICT.G11.C03.S008": {
+   "correct_text": "Computers, a web cam (with microphone and speakers), an Internet connection and communication software with audiovisual facilities."
+  },
+  "SL_OL.ICT.G11.C03.S009": {
+   "correct_text": "IaaS: renting server space and a firewall. PaaS: developing software online using the provider's OS and compilers. SaaS: using a word processor in a browser without installing it."
+  },
+  "SL_OL.ICT.G11.C03.S010": {
+   "correct_text": "Advantages: lower software cost, instant updates, better performance, fewer maintenance issues. Disadvantages: needs a constant Internet connection; works poorly on slow connections."
+  }
+ }
+}
