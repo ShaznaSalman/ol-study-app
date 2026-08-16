@@ -1,0 +1,2479 @@
+{
+ "chapter": {
+  "id": "SL_OL.ICT.G11.C06",
+  "curriculum": "SL_OL",
+  "subject": "ICT",
+  "grade": "G11",
+  "part": null,
+  "number": 6,
+  "title": "ICT and Society",
+  "strands": "ICT",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 6.1–6.2: ICT in entertainment; legal and ethical issues; physical and logical security; malware and cyber security; health issues and ergonomics; e-waste; the digital divide and digital bridge, de-skilling, ICT jobs and safe use of social media.",
+  "questions": [
+   {
+    "id": "SL_OL.ICT.G11.C06.Q001",
+    "kind": "mcq",
+    "topic": "ICT in Entertainment",
+    "difficulty": 1,
+    "stem": "Films that make scenes look real and are watched with special spectacles use,",
+    "options": [
+     "holographic printing",
+     "3D technology",
+     "2D animation only",
+     "CMYK"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q002",
+    "kind": "mcq",
+    "topic": "ICT in Entertainment",
+    "difficulty": 1,
+    "stem": "Displaying a scene recorded in one place as an image elsewhere uses,",
+    "options": [
+     "home theatre",
+     "holographic image processing",
+     "3D spectacles",
+     "e-mail"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q003",
+    "kind": "mcq",
+    "topic": "ICT in Entertainment",
+    "difficulty": 1,
+    "stem": "Recording songs, creating rhythm and mixing with software is an example of,",
+    "options": [
+     "plagiarism",
+     "digital audio",
+     "simulation",
+     "holography"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q004",
+    "kind": "mcq",
+    "topic": "ICT in Entertainment",
+    "difficulty": 1,
+    "stem": "A system for enjoying films and music at home with surround sound is a,",
+    "options": [
+     "router",
+     "UPS",
+     "firewall",
+     "home theatre system"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q005",
+    "kind": "mcq",
+    "topic": "ICT in Entertainment",
+    "difficulty": 1,
+    "stem": "Games based on an everyday activity used for training, such as flight training, are,",
+    "options": [
+     "adware",
+     "puzzle games",
+     "simulation games",
+     "cartoons"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q006",
+    "kind": "mcq",
+    "topic": "ICT in Entertainment",
+    "difficulty": 1,
+    "stem": "Digital games can be played on,",
+    "options": [
+     "only arcade machines",
+     "computers and mobile phones",
+     "only televisions",
+     "only consoles"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q007",
+    "kind": "mcq",
+    "topic": "ICT in Entertainment",
+    "difficulty": 1,
+    "stem": "Cartoon films have become more popular because of,",
+    "options": [
+     "fewer computers",
+     "3D features and better software",
+     "e-waste",
+     "the digital divide"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q008",
+    "kind": "mcq",
+    "topic": "Legal Issues",
+    "difficulty": 1,
+    "stem": "Stealing a flash drive that contains people's names and photos is,",
+    "options": [
+     "de-skilling",
+     "ergonomics",
+     "data theft",
+     "plagiarism"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q009",
+    "kind": "mcq",
+    "topic": "Legal Issues",
+    "difficulty": 1,
+    "stem": "PII stands for,",
+    "options": [
+     "Public Information Index",
+     "Personally Identifiable Information",
+     "Personal Internet Interface",
+     "Private Internet Identity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q010",
+    "kind": "mcq",
+    "topic": "Legal Issues",
+    "difficulty": 1,
+    "stem": "Entering a computer system using someone else's stolen password is,",
+    "options": [
+     "digital bridge",
+     "citing",
+     "referencing",
+     "unauthorised access"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q011",
+    "kind": "mcq",
+    "topic": "Legal Issues",
+    "difficulty": 1,
+    "stem": "Creations of the mind such as inventions and software are,",
+    "options": [
+     "intellectual property",
+     "e-waste",
+     "spam",
+     "malware"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q012",
+    "kind": "mcq",
+    "topic": "Legal Issues",
+    "difficulty": 1,
+    "stem": "The right to an innovation belongs to,",
+    "options": [
+     "the government always",
+     "the buyer",
+     "anyone who copies it",
+     "the first person or organisation to develop it"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q013",
+    "kind": "mcq",
+    "topic": "Legal Issues",
+    "difficulty": 1,
+    "stem": "A licence issued by the State to protect an invention is a,",
+    "options": [
+     "domain",
+     "backup",
+     "patent",
+     "firewall"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q014",
+    "kind": "mcq",
+    "topic": "Legal Issues",
+    "difficulty": 1,
+    "stem": "To get a patent, an innovator applies to the,",
+    "options": [
+     "national office governing patents",
+     "web host",
+     "Internet Society",
+     "ISP"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q015",
+    "kind": "mcq",
+    "topic": "Legal Issues",
+    "difficulty": 1,
+    "stem": "Selling copies of another company's software as your own is a violation of,",
+    "options": [
+     "ergonomics",
+     "digital literacy",
+     "intellectual property rights",
+     "e-waste rules"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q016",
+    "kind": "mcq",
+    "topic": "Legal Issues",
+    "difficulty": 1,
+    "stem": "Dishonestly altering data to gain a benefit, such as entering false data, is,",
+    "options": [
+     "phishing only",
+     "recycling",
+     "plagiarism",
+     "computer fraud"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q017",
+    "kind": "mcq",
+    "topic": "Legal Issues",
+    "difficulty": 1,
+    "stem": "Using another person's NIC or credit card number for financial gain is,",
+    "options": [
+     "identity theft",
+     "spam",
+     "plagiarism",
+     "de-skilling"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q018",
+    "kind": "mcq",
+    "topic": "Legal Issues",
+    "difficulty": 1,
+    "stem": "Which is a legal issue related to ICT?",
+    "options": [
+     "plagiarism only",
+     "digital literacy",
+     "unauthorised access",
+     "eye strain"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q019",
+    "kind": "mcq",
+    "topic": "Ethical Issues",
+    "difficulty": 1,
+    "stem": "Presenting another person's creative work as your own is,",
+    "options": [
+     "plagiarism",
+     "citing",
+     "referencing",
+     "patenting"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q020",
+    "kind": "mcq",
+    "topic": "Ethical Issues",
+    "difficulty": 1,
+    "stem": "Plagiarism is classified as an,",
+    "options": [
+     "ethical (value) issue",
+     "environmental issue",
+     "physical issue",
+     "hardware issue"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q021",
+    "kind": "mcq",
+    "topic": "Ethical Issues",
+    "difficulty": 1,
+    "stem": "Mentioning the rightful owner of information you use is,",
+    "options": [
+     "hijacking",
+     "phishing",
+     "plagiarism",
+     "citing"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q022",
+    "kind": "mcq",
+    "topic": "Ethical Issues",
+    "difficulty": 1,
+    "stem": "Using inverted commas around borrowed words is,",
+    "options": [
+     "patenting",
+     "spamming",
+     "quoting",
+     "referencing"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q023",
+    "kind": "mcq",
+    "topic": "Ethical Issues",
+    "difficulty": 1,
+    "stem": "Listing the sources used at the end of an essay is,",
+    "options": [
+     "referencing",
+     "quoting",
+     "backing up",
+     "citing only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q024",
+    "kind": "mcq",
+    "topic": "Ethical Issues",
+    "difficulty": 1,
+    "stem": "Copying a picture from the Internet for a school project is acceptable if you,",
+    "options": [
+     "remove the owner's name",
+     "cite the source correctly",
+     "sell it",
+     "say it is yours"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q025",
+    "kind": "mcq",
+    "topic": "Physical and Logical Security",
+    "difficulty": 1,
+    "stem": "A device that supplies battery power to a computer during a power cut is a,",
+    "options": [
+     "surge protector",
+     "UPS",
+     "router",
+     "firewall"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q026",
+    "kind": "mcq",
+    "topic": "Physical and Logical Security",
+    "difficulty": 1,
+    "stem": "UPS stands for,",
+    "options": [
+     "Ultra Power Supply",
+     "Uninterrupted Power Supply",
+     "Unit Power Switch",
+     "Universal Power System"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q027",
+    "kind": "mcq",
+    "topic": "Physical and Logical Security",
+    "difficulty": 1,
+    "stem": "A device that protects computers from voltages above the normal supply is a,",
+    "options": [
+     "CCTV camera",
+     "scanner",
+     "UPS",
+     "surge protector"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q028",
+    "kind": "mcq",
+    "topic": "Physical and Logical Security",
+    "difficulty": 1,
+    "stem": "The normal household voltage supply in Sri Lanka is,",
+    "options": [
+     "400 V",
+     "230 V",
+     "110 V",
+     "12 V"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q029",
+    "kind": "mcq",
+    "topic": "Physical and Logical Security",
+    "difficulty": 1,
+    "stem": "A system that filters data entering or leaving a network and blocks unsafe messages is a,",
+    "options": [
+     "firewall",
+     "CCTV",
+     "surge protector",
+     "UPS"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q030",
+    "kind": "mcq",
+    "topic": "Physical and Logical Security",
+    "difficulty": 1,
+    "stem": "Hardware firewalls are now often built into,",
+    "options": [
+     "printers",
+     "broadband routers",
+     "keyboards",
+     "monitors"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q031",
+    "kind": "mcq",
+    "topic": "Physical and Logical Security",
+    "difficulty": 1,
+    "stem": "A firewall installed on a computer like any other program is a,",
+    "options": [
+     "hardware firewall",
+     "software firewall",
+     "patent",
+     "UPS"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q032",
+    "kind": "mcq",
+    "topic": "Physical and Logical Security",
+    "difficulty": 1,
+    "stem": "Cameras used to monitor a computer laboratory are,",
+    "options": [
+     "web cams only",
+     "scanners",
+     "3D cameras",
+     "CCTV cameras"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q033",
+    "kind": "mcq",
+    "topic": "Physical and Logical Security",
+    "difficulty": 1,
+    "stem": "Locked doors in a computer laboratory mainly prevent,",
+    "options": [
+     "unlawful entry and theft",
+     "plagiarism",
+     "eye strain",
+     "viruses"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q034",
+    "kind": "mcq",
+    "topic": "Physical and Logical Security",
+    "difficulty": 1,
+    "stem": "A strong password contains,",
+    "options": [
+     "a mix of letters, numbers and symbols",
+     "only your name",
+     "your birthday only",
+     "only numbers like 1234"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q035",
+    "kind": "mcq",
+    "topic": "Physical and Logical Security",
+    "difficulty": 1,
+    "stem": "A copy of data kept in case the original is lost is a,",
+    "options": [
+     "patent",
+     "firewall",
+     "backup",
+     "virus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q036",
+    "kind": "mcq",
+    "topic": "Physical and Logical Security",
+    "difficulty": 1,
+    "stem": "Backups are best kept,",
+    "options": [
+     "in the same computer only",
+     "in the recycle bin",
+     "on the desktop",
+     "in a different physical location"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q037",
+    "kind": "mcq",
+    "topic": "Physical and Logical Security",
+    "difficulty": 1,
+    "stem": "Which can store a backup?",
+    "options": [
+     "a mouse",
+     "an external hard disk",
+     "a monitor",
+     "a keyboard"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q038",
+    "kind": "mcq",
+    "topic": "Physical and Logical Security",
+    "difficulty": 1,
+    "stem": "Dust, moisture and heat are examples of,",
+    "options": [
+     "malware",
+     "environmental factors that harm computers",
+     "ethical issues",
+     "legal issues"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q039",
+    "kind": "mcq",
+    "topic": "Malware",
+    "difficulty": 1,
+    "stem": "Software designed to harm computers and networks is,",
+    "options": [
+     "malware",
+     "shareware",
+     "firmware",
+     "freeware"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q040",
+    "kind": "mcq",
+    "topic": "Malware",
+    "difficulty": 1,
+    "stem": "A possible effect of malware is,",
+    "options": [
+     "better graphics",
+     "faster processing",
+     "more storage space",
+     "slowing down the computer and data theft"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q041",
+    "kind": "mcq",
+    "topic": "Malware",
+    "difficulty": 1,
+    "stem": "Malware that attaches to a program and spreads when the program runs is a,",
+    "options": [
+     "adware",
+     "spam",
+     "worm",
+     "virus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q042",
+    "kind": "mcq",
+    "topic": "Malware",
+    "difficulty": 1,
+    "stem": "Malware that spreads by itself through networks and e-mail attachments is a,",
+    "options": [
+     "adware",
+     "Trojan horse",
+     "hijacker",
+     "worm"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q043",
+    "kind": "mcq",
+    "topic": "Malware",
+    "difficulty": 1,
+    "stem": "Malware that pretends to be harmless and lets other malware in is a,",
+    "options": [
+     "bot",
+     "Trojan horse",
+     "spam",
+     "worm"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q044",
+    "kind": "mcq",
+    "topic": "Malware",
+    "difficulty": 1,
+    "stem": "Unlike viruses and worms, a Trojan horse,",
+    "options": [
+     "does not replicate itself",
+     "only shows adverts",
+     "spreads very fast",
+     "is always harmless"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q045",
+    "kind": "mcq",
+    "topic": "Malware",
+    "difficulty": 1,
+    "stem": "Malware that displays unwanted advertisements is,",
+    "options": [
+     "a Trojan",
+     "adware",
+     "a firewall",
+     "a worm"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q046",
+    "kind": "mcq",
+    "topic": "Malware",
+    "difficulty": 1,
+    "stem": "Malware that works on its own, communicating with other networks to collect information, is a,",
+    "options": [
+     "UPS",
+     "cookie",
+     "patent",
+     "bot"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q047",
+    "kind": "mcq",
+    "topic": "Malware",
+    "difficulty": 1,
+    "stem": "Malware that redirects your browser to other websites is a,",
+    "options": [
+     "browser hijacker",
+     "worm",
+     "surge protector",
+     "UPS"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q048",
+    "kind": "mcq",
+    "topic": "Malware",
+    "difficulty": 1,
+    "stem": "Tricking users with fake e-mails to steal bank account details is,",
+    "options": [
+     "phishing",
+     "citing",
+     "spam only",
+     "de-skilling"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q049",
+    "kind": "mcq",
+    "topic": "Malware",
+    "difficulty": 1,
+    "stem": "Unwanted e-mail, often advertisements from unknown senders, is,",
+    "options": [
+     "phishing",
+     "a worm",
+     "a patent",
+     "spam"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q050",
+    "kind": "mcq",
+    "topic": "Malware",
+    "difficulty": 1,
+    "stem": "Viruses can enter a computer through,",
+    "options": [
+     "the mouse pad",
+     "the power cable only",
+     "USB drives, networks and e-mail",
+     "the monitor screen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q051",
+    "kind": "mcq",
+    "topic": "Malware",
+    "difficulty": 1,
+    "stem": "The best protection against viruses is to,",
+    "options": [
+     "install antivirus and keep it updated",
+     "never switch on the computer",
+     "open all attachments",
+     "use only admin accounts"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q052",
+    "kind": "mcq",
+    "topic": "Malware",
+    "difficulty": 1,
+    "stem": "Which is an antivirus program?",
+    "options": [
+     "GIMP",
+     "AVG",
+     "FileZilla",
+     "Audacity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q053",
+    "kind": "mcq",
+    "topic": "Malware",
+    "difficulty": 1,
+    "stem": "Using a user account instead of an administrator account helps because,",
+    "options": [
+     "backups are made automatically",
+     "malware gets fewer permissions to change the system",
+     "the screen is brighter",
+     "the computer is faster"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q054",
+    "kind": "mcq",
+    "topic": "Malware",
+    "difficulty": 1,
+    "stem": "Before opening an attachment from an unknown sender you should,",
+    "options": [
+     "open it immediately",
+     "scan it with antivirus or avoid opening it",
+     "forward it to everyone",
+     "reply with your password"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q055",
+    "kind": "mcq",
+    "topic": "Malware",
+    "difficulty": 1,
+    "stem": "'Prevention is better than cure' in ICT security means,",
+    "options": [
+     "protect the computer before malware attacks",
+     "repair after infection only",
+     "ignore suspicious e-mails",
+     "never use antivirus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q056",
+    "kind": "mcq",
+    "topic": "Malware",
+    "difficulty": 1,
+    "stem": "Protecting systems, networks and data from Internet attacks is called,",
+    "options": [
+     "e-waste",
+     "cyber security",
+     "digital divide",
+     "ergonomics"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q057",
+    "kind": "mcq",
+    "topic": "Malware",
+    "difficulty": 1,
+    "stem": "The agency responsible for establishing information security support in Sri Lanka is,",
+    "options": [
+     "ICTA",
+     "ICANN",
+     "WHO",
+     "CEA"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q058",
+    "kind": "mcq",
+    "topic": "Malware",
+    "difficulty": 1,
+    "stem": "Sri Lanka CERT's website is,",
+    "options": [
+     "ewaste.lk",
+     "doenets.lk",
+     "cert.gov.lk",
+     "nie.lk"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q059",
+    "kind": "mcq",
+    "topic": "Health and Ergonomics",
+    "difficulty": 1,
+    "stem": "Ergonomics means,",
+    "options": [
+     "the worker must adjust to any job",
+     "a type of malware",
+     "a computer brand",
+     "designing the job to suit the comfort of the worker"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q060",
+    "kind": "mcq",
+    "topic": "Health and Ergonomics",
+    "difficulty": 1,
+    "stem": "The Greek word 'ergon' means,",
+    "options": [
+     "comfort",
+     "body",
+     "law",
+     "work"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q061",
+    "kind": "mcq",
+    "topic": "Health and Ergonomics",
+    "difficulty": 1,
+    "stem": "Health issues usually appear after continuous computer use of more than about,",
+    "options": [
+     "10 minutes",
+     "30 minutes",
+     "1 hour",
+     "4 hours"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q062",
+    "kind": "mcq",
+    "topic": "Health and Ergonomics",
+    "difficulty": 1,
+    "stem": "Pain in muscles and bones due to wrong posture is a,",
+    "options": [
+     "CVS",
+     "virus",
+     "digital divide",
+     "musculoskeletal problem"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q063",
+    "kind": "mcq",
+    "topic": "Health and Ergonomics",
+    "difficulty": 1,
+    "stem": "RSI stands for,",
+    "options": [
+     "Repeated System Infection",
+     "Random Screen Injury",
+     "Repetitive Stress Injury",
+     "Rapid Sight Issue"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q064",
+    "kind": "mcq",
+    "topic": "Health and Ergonomics",
+    "difficulty": 1,
+    "stem": "Pain from the shoulder to the fingers, making mouse use difficult, is,",
+    "options": [
+     "CTS only of the eyes",
+     "CVS",
+     "RSI",
+     "headache"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q065",
+    "kind": "mcq",
+    "topic": "Health and Ergonomics",
+    "difficulty": 1,
+    "stem": "Numbness and pain in the fingers due to pressure on the wrist is,",
+    "options": [
+     "carpal tunnel syndrome",
+     "computer vision syndrome",
+     "RSI of the back",
+     "stress"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q066",
+    "kind": "mcq",
+    "topic": "Health and Ergonomics",
+    "difficulty": 1,
+    "stem": "Dry, red eyes and blurred vision after long screen use is,",
+    "options": [
+     "RSI",
+     "musculoskeletal pain",
+     "computer vision syndrome",
+     "carpal tunnel syndrome"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q067",
+    "kind": "mcq",
+    "topic": "Health and Ergonomics",
+    "difficulty": 1,
+    "stem": "CVS stands for,",
+    "options": [
+     "Computer Vision Syndrome",
+     "Carpal Vision Stress",
+     "Central Virus System",
+     "Computer Voltage Supply"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q068",
+    "kind": "mcq",
+    "topic": "Health and Ergonomics",
+    "difficulty": 1,
+    "stem": "The recommended distance between the eyes and the screen is,",
+    "options": [
+     "1–2 metres",
+     "18–28 inches",
+     "50–60 inches",
+     "2–5 inches"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q069",
+    "kind": "mcq",
+    "topic": "Health and Ergonomics",
+    "difficulty": 1,
+    "stem": "The computer screen should be placed,",
+    "options": [
+     "at eye level or a little lower",
+     "far above eye level",
+     "behind the user",
+     "on the floor"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q070",
+    "kind": "mcq",
+    "topic": "Health and Ergonomics",
+    "difficulty": 1,
+    "stem": "The keyboard should be kept,",
+    "options": [
+     "above shoulder height",
+     "far from the user",
+     "on the user's lap only",
+     "straight at elbow level or lower"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q071",
+    "kind": "mcq",
+    "topic": "Health and Ergonomics",
+    "difficulty": 1,
+    "stem": "While using a computer, the feet should be,",
+    "options": [
+     "crossed under the chair",
+     "on the desk",
+     "flat on the floor",
+     "hanging in the air"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q072",
+    "kind": "mcq",
+    "topic": "Health and Ergonomics",
+    "difficulty": 1,
+    "stem": "A simple way to reduce eye strain is to,",
+    "options": [
+     "blink and look away from the screen regularly",
+     "work without breaks",
+     "increase brightness to maximum",
+     "sit closer to the screen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q073",
+    "kind": "mcq",
+    "topic": "Health and Ergonomics",
+    "difficulty": 1,
+    "stem": "Stress, sleeplessness and lack of appetite from heavy computer work are,",
+    "options": [
+     "ethical issues",
+     "health issues",
+     "legal issues",
+     "malware"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q074",
+    "kind": "mcq",
+    "topic": "E-waste",
+    "difficulty": 1,
+    "stem": "Electronic devices discarded at the end of their useful life are,",
+    "options": [
+     "e-waste",
+     "intellectual property",
+     "spam",
+     "malware"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q075",
+    "kind": "mcq",
+    "topic": "E-waste",
+    "difficulty": 1,
+    "stem": "CFL bulbs are harmful when broken or dumped because they contain,",
+    "options": [
+     "gold",
+     "mercury",
+     "silicon only",
+     "copper only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q076",
+    "kind": "mcq",
+    "topic": "E-waste",
+    "difficulty": 1,
+    "stem": "Inhaled mercury vapour can harm the,",
+    "options": [
+     "hair only",
+     "nails only",
+     "teeth only",
+     "kidneys, liver and nervous system"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q077",
+    "kind": "mcq",
+    "topic": "E-waste",
+    "difficulty": 1,
+    "stem": "Which is a harmful element in e-waste?",
+    "options": [
+     "helium",
+     "lead",
+     "oxygen",
+     "nitrogen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q078",
+    "kind": "mcq",
+    "topic": "E-waste",
+    "difficulty": 1,
+    "stem": "Selling or donating an old but working computer is,",
+    "options": [
+     "dumping",
+     "reuse",
+     "reduce",
+     "recycle"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q079",
+    "kind": "mcq",
+    "topic": "E-waste",
+    "difficulty": 1,
+    "stem": "Sending broken devices to an institute that recovers materials is,",
+    "options": [
+     "burning",
+     "reuse",
+     "reduce",
+     "recycle"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q080",
+    "kind": "mcq",
+    "topic": "E-waste",
+    "difficulty": 1,
+    "stem": "Avoiding unnecessary purchases of new devices is,",
+    "options": [
+     "reuse",
+     "reduce",
+     "recycle",
+     "replace"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q081",
+    "kind": "mcq",
+    "topic": "E-waste",
+    "difficulty": 1,
+    "stem": "The website of an institute in Sri Lanka dedicated to e-waste disposal is,",
+    "options": [
+     "nic.lk",
+     "cert.gov.lk",
+     "ewaste.lk",
+     "nie.lk"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q082",
+    "kind": "mcq",
+    "topic": "Social Issues",
+    "difficulty": 1,
+    "stem": "Inequality between people in access to and use of ICT is the,",
+    "options": [
+     "digital bridge",
+     "digital divide",
+     "de-skilling",
+     "plagiarism"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q083",
+    "kind": "mcq",
+    "topic": "Social Issues",
+    "difficulty": 1,
+    "stem": "A cause of the digital divide is,",
+    "options": [
+     "poverty and lack of education",
+     "many Nenasala centres",
+     "high digital literacy",
+     "cheap Internet for all"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q084",
+    "kind": "mcq",
+    "topic": "Social Issues",
+    "difficulty": 1,
+    "stem": "The difference in ICT use between busy urban people and rural people creates a,",
+    "options": [
+     "patent",
+     "firewall",
+     "digital bridge",
+     "digital divide"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q085",
+    "kind": "mcq",
+    "topic": "Social Issues",
+    "difficulty": 1,
+    "stem": "Forming connections among people to overcome the digital divide is a,",
+    "options": [
+     "digital divide",
+     "Trojan",
+     "spam",
+     "digital bridge"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q086",
+    "kind": "mcq",
+    "topic": "Social Issues",
+    "difficulty": 1,
+    "stem": "The foundation of the digital bridge is,",
+    "options": [
+     "digital literacy",
+     "more games",
+     "e-waste",
+     "de-skilling"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q087",
+    "kind": "mcq",
+    "topic": "Social Issues",
+    "difficulty": 1,
+    "stem": "Centres giving free or low-cost computer access in Sri Lanka include,",
+    "options": [
+     "web hosts",
+     "banks only",
+     "Nenasala centres",
+     "ISP offices only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q088",
+    "kind": "mcq",
+    "topic": "Social Issues",
+    "difficulty": 1,
+    "stem": "Machines and automation replacing skilled workers is,",
+    "options": [
+     "recycling",
+     "citing",
+     "digital literacy",
+     "de-skilling"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q089",
+    "kind": "mcq",
+    "topic": "Social Issues",
+    "difficulty": 1,
+    "stem": "An example of de-skilling is,",
+    "options": [
+     "more teachers being hired",
+     "more manual typists",
+     "new web developer jobs",
+     "libraries closing because of e-books"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q090",
+    "kind": "mcq",
+    "topic": "Social Issues",
+    "difficulty": 1,
+    "stem": "The ICT job most in demand locally and globally according to the lesson is,",
+    "options": [
+     "software engineer",
+     "typist",
+     "telephone operator",
+     "librarian"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q091",
+    "kind": "mcq",
+    "topic": "Social Issues",
+    "difficulty": 1,
+    "stem": "Which is a technology-related job?",
+    "options": [
+     "network administrator",
+     "telegraph operator",
+     "manual ledger clerk",
+     "bullock-cart driver"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q092",
+    "kind": "mcq",
+    "topic": "Social Issues",
+    "difficulty": 1,
+    "stem": "Personal online diaries where people share daily experiences are,",
+    "options": [
+     "firewalls",
+     "forums",
+     "blogs",
+     "patents"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q093",
+    "kind": "mcq",
+    "topic": "Social Issues",
+    "difficulty": 1,
+    "stem": "Online discussion panels where people express opinions are,",
+    "options": [
+     "forums",
+     "hijackers",
+     "blogs",
+     "UPS units"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q094",
+    "kind": "mcq",
+    "topic": "Social Issues",
+    "difficulty": 1,
+    "stem": "Irresponsible and illegal use of social media is called,",
+    "options": [
+     "digital literacy",
+     "recycling",
+     "ergonomics",
+     "cyber crime"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q095",
+    "kind": "mcq",
+    "topic": "Social Issues",
+    "difficulty": 1,
+    "stem": "Uploading someone's photos without permission is,",
+    "options": [
+     "a digital bridge",
+     "referencing",
+     "citing",
+     "a form of cyber crime"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q096",
+    "kind": "mcq",
+    "topic": "Social Issues",
+    "difficulty": 1,
+    "stem": "A safe practice on social media is to,",
+    "options": [
+     "accept every friend request",
+     "be careful about sharing personal information",
+     "click all links",
+     "share passwords"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q097",
+    "kind": "mcq",
+    "topic": "Social Issues",
+    "difficulty": 1,
+    "stem": "You should NOT allow social media apps to access your,",
+    "options": [
+     "e-mail address book",
+     "speaker volume",
+     "keyboard layout",
+     "screen brightness"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q098",
+    "kind": "mcq",
+    "topic": "Social Issues",
+    "difficulty": 1,
+    "stem": "A safe way to deal with a suspicious link in an e-mail is to,",
+    "options": [
+     "not click it",
+     "forward it to friends",
+     "reply with details",
+     "click it to check"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q099",
+    "kind": "mcq",
+    "topic": "Social Issues",
+    "difficulty": 1,
+    "stem": "Keeping a computer lab free from dust and moisture protects against,",
+    "options": [
+     "plagiarism",
+     "phishing",
+     "identity theft",
+     "physical damage to computers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q100",
+    "kind": "mcq",
+    "topic": "Social Issues",
+    "difficulty": 1,
+    "stem": "A patent gives the inventor,",
+    "options": [
+     "legal ownership of the invention",
+     "a domain name",
+     "an antivirus",
+     "free Internet"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.Q101",
+    "kind": "mcq",
+    "topic": "Social Issues",
+    "difficulty": 1,
+    "stem": "Which action reduces the digital divide?",
+    "options": [
+     "closing Nenasala centres",
+     "banning computers in schools",
+     "giving low-cost computers and training",
+     "raising Internet prices"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.W001",
+    "kind": "one_word",
+    "topic": "Legal and ethical",
+    "difficulty": 1,
+    "stem": "Licence issued by the State for an invention.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.W002",
+    "kind": "one_word",
+    "topic": "Legal and ethical",
+    "difficulty": 1,
+    "stem": "Using another person's identity for financial gain.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.W003",
+    "kind": "one_word",
+    "topic": "Legal and ethical",
+    "difficulty": 1,
+    "stem": "Presenting another's work as your own.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.W004",
+    "kind": "one_word",
+    "topic": "Legal and ethical",
+    "difficulty": 1,
+    "stem": "Listing sources at the end of an essay.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.W005",
+    "kind": "one_word",
+    "topic": "Security",
+    "difficulty": 1,
+    "stem": "Device giving battery power during a power cut.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.W006",
+    "kind": "one_word",
+    "topic": "Security",
+    "difficulty": 1,
+    "stem": "Device protecting against high voltage.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.W007",
+    "kind": "one_word",
+    "topic": "Security",
+    "difficulty": 1,
+    "stem": "System that filters network traffic.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.W008",
+    "kind": "one_word",
+    "topic": "Security",
+    "difficulty": 1,
+    "stem": "Copy of data kept for safety.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.W009",
+    "kind": "one_word",
+    "topic": "Malware",
+    "difficulty": 1,
+    "stem": "Malware that spreads by itself.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.W010",
+    "kind": "one_word",
+    "topic": "Malware",
+    "difficulty": 1,
+    "stem": "Malware that looks harmless but lets others in.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.W011",
+    "kind": "one_word",
+    "topic": "Malware",
+    "difficulty": 1,
+    "stem": "Fake e-mail used to steal bank details.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.W012",
+    "kind": "one_word",
+    "topic": "Malware",
+    "difficulty": 1,
+    "stem": "Malware showing unwanted adverts.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.W013",
+    "kind": "one_word",
+    "topic": "Health",
+    "difficulty": 1,
+    "stem": "Designing the job to suit the worker.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.W014",
+    "kind": "one_word",
+    "topic": "Health",
+    "difficulty": 1,
+    "stem": "Finger numbness from pressure on the wrist.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.W015",
+    "kind": "one_word",
+    "topic": "Health",
+    "difficulty": 1,
+    "stem": "Dry, red eyes from long screen use.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.W016",
+    "kind": "one_word",
+    "topic": "Health",
+    "difficulty": 1,
+    "stem": "Recommended eye-to-screen distance.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.W017",
+    "kind": "one_word",
+    "topic": "Environment and society",
+    "difficulty": 1,
+    "stem": "Discarded electronic devices.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.W018",
+    "kind": "one_word",
+    "topic": "Environment and society",
+    "difficulty": 1,
+    "stem": "Toxic metal in CFL bulbs.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.W019",
+    "kind": "one_word",
+    "topic": "Environment and society",
+    "difficulty": 1,
+    "stem": "Inequality in access to ICT.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.W020",
+    "kind": "one_word",
+    "topic": "Environment and society",
+    "difficulty": 1,
+    "stem": "Machines replacing skilled workers.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.S001",
+    "kind": "structured",
+    "topic": "Legal and ethical",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Name four legal issues related to ICT with an example of each.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.S002",
+    "kind": "structured",
+    "topic": "Legal and ethical",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "A student uses information from a website in an essay. Explain three ways to use it ethically.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.S003",
+    "kind": "structured",
+    "topic": "Security",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Suggest suitable protection for each: (a) power cuts (b) high voltage spikes (c) hackers from the Internet (d) disk failure.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.S004",
+    "kind": "structured",
+    "topic": "Security",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Distinguish between a virus, a worm and a Trojan horse.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.S005",
+    "kind": "structured",
+    "topic": "Security",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "You receive an e-mail from 'your bank' asking you to click a link and confirm your PIN. Name this threat and give two correct actions.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.S006",
+    "kind": "structured",
+    "topic": "Security",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "List five precautions to protect a computer from malware.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.S007",
+    "kind": "structured",
+    "topic": "Health and environment",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Name three health problems caused by long computer use and give the cause of each.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.S008",
+    "kind": "structured",
+    "topic": "Health and environment",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Describe the correct posture for using a computer (four points).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.S009",
+    "kind": "structured",
+    "topic": "Health and environment",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Why is e-waste harmful and how should it be managed?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C06.S010",
+    "kind": "structured",
+    "topic": "Society",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Explain the digital divide, two causes, and two ways to build a digital bridge in Sri Lanka.",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "ICT makes life comfortable and entertaining, but it also brings **legal**, **ethical**, **physical and logical**, **health**, **environmental** and **social** issues that we must manage responsibly.",
+   "sections": [
+    {
+     "heading": "1. ICT in Entertainment",
+     "points": [
+      "**3D films** (viewed with 3D glasses), **holographic image processing** (scene shown elsewhere), **cartoon films**, **digital audio** (recording, mixing), **home theatre**, **digital games** (2D/3D) and **simulation games** (training, e.g. driving, flying)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "2. Legal Issues",
+     "points": [
+      "**Data theft**: stealing personally identifiable information (PII), e.g. taking a flash drive with names and photos.",
+      "**Unauthorised access**: entering a system with stolen user names and passwords.",
+      "**[[Intellectual property]]**: creations of the mind belong to the first creator; protected by a **patent** issued by the State.",
+      "**Computer fraud**: dishonest acts causing loss, e.g. entering false data. **Identity theft**: using another's NIC or card number for gain."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "3. Ethical Issues",
+     "points": [
+      "**[[Plagiarism]]**: presenting another's work as your own.",
+      "Use information correctly by **citing** (name the owner), **quoting** (\"…\") and **referencing** (list of sources at the end)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "4. Physical and Logical Security",
+     "points": [
+      "**UPS** (battery power during power cuts), **surge protector** (controls voltage above 230 V), **locked doors**, **CCTV**, clean dust-free environment.",
+      "**Hardware firewall** (in routers) and **software firewall** filter network traffic; strong **passwords** (letters, numbers, symbols); **backups** kept in another place."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "5. Malware",
+     "points": [
+      "**Virus**: attaches to programs; spreads via USB, networks, e-mail. **Worm**: spreads by itself. **Trojan horse**: looks harmless, lets in other malware, does not spread.",
+      "**Adware**: unwanted adverts. **Bots**: work on their own, collect data. **Hijacker**: redirects the browser. **[[Phishing]]**: fake e-mail links to steal bank details. **Spam**: unwanted e-mail.",
+      "Protect: install and **update antivirus**, scan USBs, authorised software, user (not admin) account, secure websites, don't click suspicious links. **Prevention is better than cure.**",
+      "**Cyber security** agencies: ICTA, **Sri Lanka CERT** (cert.gov.lk), TechCERT; ISMS certification."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/ICT/G11/ch06/ict6_malware.png",
+       "caption": "Common malware"
+      }
+     ]
+    },
+    {
+     "heading": "6. Health and Ergonomics",
+     "points": [
+      "**[[Ergonomics]]** (ergon = work, nomos = law): fit the job to the worker.",
+      "Problems: **musculoskeletal** pain, **RSI** (shoulder to fingers), **CTS** carpal tunnel (wrist pressure, finger numbness), **CVS** computer vision syndrome (dry, red eyes, blur), headache, stress.",
+      "Prevent: correct **posture**, screen at eye level 18–28 inches away, back straight, feet flat, mouse near, regular **breaks**, blink often."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/ICT/G11/ch06/ict6_posture.png",
+       "caption": "Correct posture at a computer"
+      }
+     ]
+    },
+    {
+     "heading": "7. E-waste",
+     "points": [
+      "Discarded electronic goods. Contain **lead, mercury** (CFL bulbs), cadmium, arsenic, beryllium, chromium, dioxins; harm nerves, kidneys, DNA.",
+      "Dispose properly: **reduce**, **reuse** (sell or donate), **recycle** (e.g. through ewaste.lk, CEA)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "8. Social Issues",
+     "points": [
+      "**[[Digital divide]]**: inequality in access to and use of ICT due to education, skills, income, industrial development, urban vs rural.",
+      "**Digital bridge**: digital literacy, **Nenasala** and Vidatha centres, cheap computers, low-cost Internet, support from intermediaries.",
+      "**De-skilling**: machines replace skilled workers. New jobs: software engineer, systems analyst, network administrator, web developer, security specialist.",
+      "Social media: blogs, forums. **Cyber crime**: posting others' photos without permission, harassment, false information, hacking accounts. Be careful with friends, links and personal data."
+     ],
+     "equations": [],
+     "images": []
+    }
+   ]
+  },
+  "activities": [],
+  "practical": {
+   "intro": "These are scenario exercises. For each case, name the issue and give the correct action. This is how Lesson 6 is usually tested in the O/L paper.",
+   "sections": [
+    {
+     "heading": "1. Name the Issue",
+     "method": [
+      "Legal: data theft, unauthorised access, IP violation, fraud, identity theft. Ethical: plagiarism."
+     ],
+     "worked": [
+      {
+       "problem": "Kasun copies a whole essay from a website and submits it as his own.",
+       "steps": [
+        "He presents another person's work as his",
+        "This is unethical"
+       ],
+       "answer": "Plagiarism (ethical issue)"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Someone uses a stolen NIC number to open a bank account.",
+       "answer": "Identity theft (legal issue)"
+      },
+      {
+       "problem": "A worker logs in with a colleague's password to read salary files.",
+       "answer": "Unauthorised access"
+      },
+      {
+       "problem": "A company sells copies of another company's software as its own.",
+       "answer": "Intellectual property violation (piracy)"
+      },
+      {
+       "problem": "An employee enters false data to receive extra pay.",
+       "answer": "Computer fraud"
+      },
+      {
+       "problem": "A pen drive with students' names and photos is taken without permission.",
+       "answer": "Data theft"
+      }
+     ]
+    },
+    {
+     "heading": "2. Choose the Protection",
+     "method": [],
+     "worked": [
+      {
+       "problem": "The school lab loses work whenever the power fails.",
+       "steps": [
+        "Power must continue long enough to save work",
+        "A battery backup is needed"
+       ],
+       "answer": "UPS (uninterruptible power supply)"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Lightning causes voltage spikes that damage computers.",
+       "answer": "Surge protector"
+      },
+      {
+       "problem": "Outsiders try to access the office network from the Internet.",
+       "answer": "Firewall (hardware or software)"
+      },
+      {
+       "problem": "A hard disk crash could destroy all the school's records.",
+       "answer": "Regular backups kept in another place"
+      },
+      {
+       "problem": "Equipment is stolen from the lab at night.",
+       "answer": "Locked doors and CCTV"
+      },
+      {
+       "problem": "Make 'kamal' a stronger password.",
+       "answer": "e.g. K@ma1#2025 – mix of capitals, numbers and symbols"
+      }
+     ]
+    },
+    {
+     "heading": "3. Identify the Malware",
+     "method": [],
+     "worked": [
+      {
+       "problem": "A free game is downloaded. It seems to work, but files start disappearing and other malware appears.",
+       "steps": [
+        "It looked harmless",
+        "It let other malware in"
+       ],
+       "answer": "Trojan horse"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "A program copies itself across a network without any user action.",
+       "answer": "Worm"
+      },
+      {
+       "problem": "An e-mail 'from your bank' asks you to click a link and enter your PIN.",
+       "answer": "Phishing"
+      },
+      {
+       "problem": "Your browser keeps opening a shopping site you did not choose.",
+       "answer": "Browser hijacker"
+      },
+      {
+       "problem": "Advertisements keep popping up on the screen.",
+       "answer": "Adware"
+      },
+      {
+       "problem": "Your inbox fills with unknown advertising mail.",
+       "answer": "Spam"
+      },
+      {
+       "problem": "Give four ways to protect a computer from malware.",
+       "answer": "Updated antivirus; scan USBs; install authorised software; avoid suspicious links and e-mails; use a firewall"
+      }
+     ]
+    },
+    {
+     "heading": "4. Health and Ergonomics",
+     "method": [],
+     "worked": [
+      {
+       "problem": "Nimali feels numbness and pain in her fingers after typing for long hours.",
+       "steps": [
+        "Pressure on the wrist from poor keyboard position",
+        "Affects nerves in the wrist"
+       ],
+       "answer": "Carpal tunnel syndrome; keep wrists straight and take breaks"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Dry, red eyes and blurred vision after 7 hours at a screen.",
+       "answer": "Computer vision syndrome; breaks, blinking, correct lighting"
+      },
+      {
+       "problem": "Pain from the shoulder to the fingers that makes mouse use hard.",
+       "answer": "Repetitive stress injury (RSI)"
+      },
+      {
+       "problem": "List four features of correct posture.",
+       "answer": "Screen at eye level, 18–28 inches away, back straight, feet flat, keyboard at elbow level"
+      },
+      {
+       "problem": "What does ergonomics mean?",
+       "answer": "Designing the job to fit the worker's comfort"
+      }
+     ]
+    },
+    {
+     "heading": "5. E-waste and Society",
+     "method": [],
+     "worked": [],
+     "practice": [
+      {
+       "problem": "A family has an old but working laptop. What should they do?",
+       "answer": "Reuse: sell or donate it"
+      },
+      {
+       "problem": "Why must CFL bulbs not be thrown into the garbage?",
+       "answer": "They contain mercury, which is toxic"
+      },
+      {
+       "problem": "Give three causes of the digital divide.",
+       "answer": "Lack of education, poverty, rural areas, lack of skills, under-development"
+      },
+      {
+       "problem": "Give two ways Sri Lanka builds a digital bridge.",
+       "answer": "Nenasala centres; low-cost computers and Internet; digital literacy programmes"
+      },
+      {
+       "problem": "Give two rules for safe use of social media.",
+       "answer": "Don't share personal details; don't accept unknown friends; don't click suspicious links"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "answer_keys": {
+  "SL_OL.ICT.G11.C06.Q001": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q002": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q003": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q004": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q005": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q006": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q007": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q008": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q009": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q010": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q011": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q012": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q013": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q014": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q015": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q016": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q017": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q018": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q019": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q020": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q021": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q022": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q023": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q024": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q025": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q026": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q027": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q028": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q029": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q030": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q031": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q032": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q033": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q034": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q035": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q036": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q037": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q038": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q039": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q040": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q041": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q042": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q043": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q044": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q045": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q046": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q047": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q048": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q049": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q050": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q051": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q052": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q053": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q054": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q055": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q056": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q057": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q058": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q059": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q060": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q061": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q062": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q063": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q064": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q065": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q066": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q067": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q068": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q069": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q070": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q071": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q072": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q073": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q074": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q075": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q076": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q077": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q078": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q079": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q080": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q081": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q082": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q083": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q084": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q085": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q086": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q087": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q088": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q089": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q090": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q091": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q092": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q093": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q094": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q095": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q096": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q097": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q098": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q099": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q100": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.Q101": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C06.W001": {
+   "correct_text": "Patent"
+  },
+  "SL_OL.ICT.G11.C06.W002": {
+   "correct_text": "Identity theft"
+  },
+  "SL_OL.ICT.G11.C06.W003": {
+   "correct_text": "Plagiarism"
+  },
+  "SL_OL.ICT.G11.C06.W004": {
+   "correct_text": "Referencing"
+  },
+  "SL_OL.ICT.G11.C06.W005": {
+   "correct_text": "UPS"
+  },
+  "SL_OL.ICT.G11.C06.W006": {
+   "correct_text": "Surge protector"
+  },
+  "SL_OL.ICT.G11.C06.W007": {
+   "correct_text": "Firewall"
+  },
+  "SL_OL.ICT.G11.C06.W008": {
+   "correct_text": "Backup"
+  },
+  "SL_OL.ICT.G11.C06.W009": {
+   "correct_text": "Worm"
+  },
+  "SL_OL.ICT.G11.C06.W010": {
+   "correct_text": "Trojan horse"
+  },
+  "SL_OL.ICT.G11.C06.W011": {
+   "correct_text": "Phishing"
+  },
+  "SL_OL.ICT.G11.C06.W012": {
+   "correct_text": "Adware"
+  },
+  "SL_OL.ICT.G11.C06.W013": {
+   "correct_text": "Ergonomics"
+  },
+  "SL_OL.ICT.G11.C06.W014": {
+   "correct_text": "Carpal tunnel syndrome"
+  },
+  "SL_OL.ICT.G11.C06.W015": {
+   "correct_text": "Computer vision syndrome"
+  },
+  "SL_OL.ICT.G11.C06.W016": {
+   "correct_text": "18–28 inches"
+  },
+  "SL_OL.ICT.G11.C06.W017": {
+   "correct_text": "E-waste"
+  },
+  "SL_OL.ICT.G11.C06.W018": {
+   "correct_text": "Mercury"
+  },
+  "SL_OL.ICT.G11.C06.W019": {
+   "correct_text": "Digital divide"
+  },
+  "SL_OL.ICT.G11.C06.W020": {
+   "correct_text": "De-skilling"
+  },
+  "SL_OL.ICT.G11.C06.S001": {
+   "correct_text": "Data theft – taking a pen drive with personal data; unauthorised access – logging in with a stolen password; IP violation – selling pirated software; computer fraud/identity theft – using another's NIC or card number."
+  },
+  "SL_OL.ICT.G11.C06.S002": {
+   "correct_text": "Citing – name the owner; quoting – put borrowed words in inverted commas; referencing – list the sources at the end of the essay."
+  },
+  "SL_OL.ICT.G11.C06.S003": {
+   "correct_text": "(a) UPS (b) surge protector (c) firewall and strong passwords (d) regular backups kept in another place."
+  },
+  "SL_OL.ICT.G11.C06.S004": {
+   "correct_text": "Virus: attaches to a program and spreads when it runs. Worm: spreads by itself over networks. Trojan horse: pretends to be useful, lets other malware in and does not replicate."
+  },
+  "SL_OL.ICT.G11.C06.S005": {
+   "correct_text": "Phishing. Do not click the link or give details; delete or report the e-mail; contact the bank directly."
+  },
+  "SL_OL.ICT.G11.C06.S006": {
+   "correct_text": "Install and update antivirus; scan USB drives; install authorised software; use a user account, not admin; use secure websites; avoid suspicious e-mails and links; use a firewall."
+  },
+  "SL_OL.ICT.G11.C06.S007": {
+   "correct_text": "RSI – repeated movements and wrong posture; carpal tunnel syndrome – pressure on the wrist from keyboard/mouse; computer vision syndrome – staring at the screen for hours (also back pain from poor posture)."
+  },
+  "SL_OL.ICT.G11.C06.S008": {
+   "correct_text": "Screen at eye level or a little lower, 18–28 inches away; back straight against the chair; feet flat on the floor; keyboard straight at elbow level and mouse close by; take regular breaks."
+  },
+  "SL_OL.ICT.G11.C06.S009": {
+   "correct_text": "It contains toxic elements such as lead, mercury and cadmium that harm the nervous system, kidneys and environment. Manage it by reduce, reuse (sell/donate) and recycle through approved institutes."
+  },
+  "SL_OL.ICT.G11.C06.S010": {
+   "correct_text": "Inequality in access to and use of ICT. Causes: poverty, lack of education/skills, rural areas, under-development. Bridge: digital literacy programmes, Nenasala centres, low-cost computers and Internet, support from public and private sponsors."
+  }
+ }
+}

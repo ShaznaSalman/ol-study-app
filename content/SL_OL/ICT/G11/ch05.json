@@ -1,0 +1,2767 @@
+{
+ "chapter": {
+  "id": "SL_OL.ICT.G11.C05",
+  "curriculum": "SL_OL",
+  "subject": "ICT",
+  "grade": "G11",
+  "part": null,
+  "number": 5,
+  "title": "Web Designing Using HTML",
+  "strands": "ICT",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 5.1–5.3: planning a website (purpose, users, content, site map, layout, media, copyright); HTML structure and tags for text, images, lists, hyperlinks and tables; web design software, static and dynamic websites, CMS; roles; publishing (web host, domain name, FTP) and maintenance.",
+  "questions": [
+   {
+    "id": "SL_OL.ICT.G11.C05.Q001",
+    "kind": "mcq",
+    "topic": "Planning a Website",
+    "difficulty": 1,
+    "stem": "Websites that sell goods and services over the Internet are,",
+    "options": [
+     "blogs",
+     "e-commerce websites",
+     "search engines",
+     "news websites"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q002",
+    "kind": "mcq",
+    "topic": "Planning a Website",
+    "difficulty": 1,
+    "stem": "www.amazon.com is an example of a,",
+    "options": [
+     "search engine",
+     "social network",
+     "news website",
+     "e-commerce website"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q003",
+    "kind": "mcq",
+    "topic": "Planning a Website",
+    "difficulty": 1,
+    "stem": "www.bbc.co.uk and www.itnnews.lk are examples of,",
+    "options": [
+     "search engines",
+     "news websites",
+     "personal websites",
+     "e-commerce websites"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q004",
+    "kind": "mcq",
+    "topic": "Planning a Website",
+    "difficulty": 1,
+    "stem": "www.linkedin.com is an example of a,",
+    "options": [
+     "news website",
+     "social networking website",
+     "search engine",
+     "web host"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q005",
+    "kind": "mcq",
+    "topic": "Planning a Website",
+    "difficulty": 1,
+    "stem": "www.bing.com is an example of a,",
+    "options": [
+     "social network",
+     "blog",
+     "web host",
+     "search engine"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q006",
+    "kind": "mcq",
+    "topic": "Planning a Website",
+    "difficulty": 1,
+    "stem": "Websites used by writers and politicians to share their own views are,",
+    "options": [
+     "web hosts",
+     "personal websites (blogs)",
+     "search engines",
+     "e-commerce sites"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q007",
+    "kind": "mcq",
+    "topic": "Planning a Website",
+    "difficulty": 1,
+    "stem": "The people who access and use a website are its,",
+    "options": [
+     "editors only",
+     "users",
+     "servers",
+     "hosts"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q008",
+    "kind": "mcq",
+    "topic": "Planning a Website",
+    "difficulty": 1,
+    "stem": "A good way to understand the needs of a new website's users is to,",
+    "options": [
+     "copy another website",
+     "ignore them",
+     "conduct a study on target users",
+     "use only images"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q009",
+    "kind": "mcq",
+    "topic": "Planning a Website",
+    "difficulty": 1,
+    "stem": "Allowing users to change the font size on a website helps,",
+    "options": [
+     "users with different needs",
+     "the domain registrar",
+     "the web host",
+     "the FTP software"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q010",
+    "kind": "mcq",
+    "topic": "Planning a Website",
+    "difficulty": 1,
+    "stem": "All the audio-visual information and services a user finds on a website is its,",
+    "options": [
+     "web content",
+     "domain name",
+     "web host",
+     "protocol"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q011",
+    "kind": "mcq",
+    "topic": "Planning a Website",
+    "difficulty": 1,
+    "stem": "Systematic organisation of the selected content of a website is,",
+    "options": [
+     "domain registration",
+     "web hosting",
+     "content management",
+     "file transfer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q012",
+    "kind": "mcq",
+    "topic": "Planning a Website",
+    "difficulty": 1,
+    "stem": "A diagram showing the pages of a website and the links between them is a,",
+    "options": [
+     "flowchart",
+     "site map",
+     "table",
+     "domain"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q013",
+    "kind": "mcq",
+    "topic": "Planning a Website",
+    "difficulty": 1,
+    "stem": "Using a main menu and sub menus on the home page helps to,",
+    "options": [
+     "make pages load slowly",
+     "manage space and summarise the content",
+     "hide information",
+     "register the domain"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q014",
+    "kind": "mcq",
+    "topic": "Planning a Website",
+    "difficulty": 1,
+    "stem": "Long text on web pages should be broken up using,",
+    "options": [
+     "no headings",
+     "larger images only",
+     "more colours only",
+     "numbered lists, bullets and indentation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q015",
+    "kind": "mcq",
+    "topic": "Planning a Website",
+    "difficulty": 1,
+    "stem": "Keeping the same background and fonts on every page maintains the website's,",
+    "options": [
+     "identity",
+     "host",
+     "protocol",
+     "domain"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q016",
+    "kind": "mcq",
+    "topic": "Planning a Website",
+    "difficulty": 1,
+    "stem": "A website should adjust automatically to different screen sizes because,",
+    "options": [
+     "it reduces copyright issues",
+     "all screens are the same",
+     "users browse from phones, tablets and computers",
+     "it removes the need for a host"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q017",
+    "kind": "mcq",
+    "topic": "Planning a Website",
+    "difficulty": 1,
+    "stem": "Large media files on a web page make it,",
+    "options": [
+     "more secure",
+     "slow to download",
+     "faster to load",
+     "easier to find"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q018",
+    "kind": "mcq",
+    "topic": "Planning a Website",
+    "difficulty": 1,
+    "stem": "Using someone else's photo on your website without permission is,",
+    "options": [
+     "unethical and may be illegal",
+     "always allowed",
+     "fair use for advertising",
+     "required"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q019",
+    "kind": "mcq",
+    "topic": "Planning a Website",
+    "difficulty": 1,
+    "stem": "Fair use allows using media without permission for,",
+    "options": [
+     "any commercial purpose",
+     "selling products",
+     "news reporting and academic purposes",
+     "advertising"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q020",
+    "kind": "mcq",
+    "topic": "HTML Basics",
+    "difficulty": 1,
+    "stem": "HTML stands for,",
+    "options": [
+     "Home Tool Markup Language",
+     "High Text Making Language",
+     "Hyper Text Markup Language",
+     "Hyper Transfer Markup Language"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q021",
+    "kind": "mcq",
+    "topic": "HTML Basics",
+    "difficulty": 1,
+    "stem": "HTML is described as,",
+    "options": [
+     "an operating system",
+     "a programming language like Pascal",
+     "a markup language, not a programming language",
+     "a machine language"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q022",
+    "kind": "mcq",
+    "topic": "HTML Basics",
+    "difficulty": 1,
+    "stem": "An HTML document displayed by a web browser is a,",
+    "options": [
+     "domain",
+     "database",
+     "web page",
+     "web host"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q023",
+    "kind": "mcq",
+    "topic": "HTML Basics",
+    "difficulty": 1,
+    "stem": "When saving an HTML file in Notepad, the 'Save as type' should be,",
+    "options": [
+     "Rich Text",
+     "Text Documents",
+     "All Files",
+     "Word Document"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q024",
+    "kind": "mcq",
+    "topic": "HTML Basics",
+    "difficulty": 1,
+    "stem": "A suitable file name for a web page is,",
+    "options": [
+     "myfirst.doc",
+     "myfirst.txt",
+     "myfirst.exe",
+     "myfirst.html"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q025",
+    "kind": "mcq",
+    "topic": "HTML Basics",
+    "difficulty": 1,
+    "stem": "Which is an HTML editor?",
+    "options": [
+     "CoffeeCup",
+     "GIMP",
+     "FileZilla",
+     "Audacity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q026",
+    "kind": "mcq",
+    "topic": "HTML Basics",
+    "difficulty": 1,
+    "stem": "HTML tags are written inside,",
+    "options": [
+     "angle brackets < >",
+     "curly brackets { }",
+     "square brackets [ ]",
+     "round brackets ( )"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q027",
+    "kind": "mcq",
+    "topic": "HTML Basics",
+    "difficulty": 1,
+    "stem": "A closing tag contains a,",
+    "options": [
+     "dollar sign",
+     "colon",
+     "hash (#)",
+     "slash (/) before the tag name"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q028",
+    "kind": "mcq",
+    "topic": "HTML Basics",
+    "difficulty": 1,
+    "stem": "HTML tags are,",
+    "options": [
+     "not case sensitive",
+     "only in simple letters",
+     "only in capitals",
+     "case sensitive"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q029",
+    "kind": "mcq",
+    "topic": "HTML Basics",
+    "difficulty": 1,
+    "stem": "If an HTML tag is written incorrectly, the browser,",
+    "options": [
+     "crashes",
+     "shows an error and stops",
+     "ignores it without an error message",
+     "deletes the page"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q030",
+    "kind": "mcq",
+    "topic": "HTML Basics",
+    "difficulty": 1,
+    "stem": "The three parts of an HTML tag are,",
+    "options": [
+     "opening, middle and closing",
+     "element, attribute and value",
+     "head, body and title",
+     "font, size and colour"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q031",
+    "kind": "mcq",
+    "topic": "HTML Basics",
+    "difficulty": 1,
+    "stem": "Attribute values are written,",
+    "options": [
+     "outside the tag",
+     "in the closing tag",
+     "inside quotation marks in the opening tag",
+     "in square brackets"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q032",
+    "kind": "mcq",
+    "topic": "HTML Basics",
+    "difficulty": 1,
+    "stem": "The two main parts of an HTML document are,",
+    "options": [
+     "title and paragraph",
+     "top and bottom",
+     "table and list",
+     "head and body"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q033",
+    "kind": "mcq",
+    "topic": "HTML Basics",
+    "difficulty": 1,
+    "stem": "The whole HTML document begins with,",
+    "options": [
+     "<body>",
+     "<head>",
+     "<html>",
+     "<title>"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q034",
+    "kind": "mcq",
+    "topic": "HTML Basics",
+    "difficulty": 1,
+    "stem": "The content shown in the browser window is placed in the,",
+    "options": [
+     "body",
+     "head",
+     "title",
+     "meta tag"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q035",
+    "kind": "mcq",
+    "topic": "HTML Basics",
+    "difficulty": 1,
+    "stem": "The text inside the <title> tag appears on the,",
+    "options": [
+     "body of the page",
+     "address bar",
+     "status bar",
+     "title bar of the browser"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q036",
+    "kind": "mcq",
+    "topic": "HTML Basics",
+    "difficulty": 1,
+    "stem": "The <title> tag is placed inside the,",
+    "options": [
+     "paragraph",
+     "table",
+     "head",
+     "body"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q037",
+    "kind": "mcq",
+    "topic": "Text Formatting Tags",
+    "difficulty": 1,
+    "stem": "The heading tag that gives the largest text is,",
+    "options": [
+     "<h3>",
+     "<h1>",
+     "<h6>",
+     "<p>"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q038",
+    "kind": "mcq",
+    "topic": "Text Formatting Tags",
+    "difficulty": 1,
+    "stem": "The heading tag that gives the smallest text is,",
+    "options": [
+     "<h6>",
+     "<h2>",
+     "<h4>",
+     "<h1>"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q039",
+    "kind": "mcq",
+    "topic": "Text Formatting Tags",
+    "difficulty": 1,
+    "stem": "The number of heading levels in HTML is,",
+    "options": [
+     "7",
+     "6",
+     "10",
+     "3"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q040",
+    "kind": "mcq",
+    "topic": "Text Formatting Tags",
+    "difficulty": 1,
+    "stem": "The three main attributes of the font tag are,",
+    "options": [
+     "size, face and color",
+     "href, name and target",
+     "border, align and bgcolor",
+     "src, alt and width"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q041",
+    "kind": "mcq",
+    "topic": "Text Formatting Tags",
+    "difficulty": 1,
+    "stem": "Font size values range from,",
+    "options": [
+     "1 to 6",
+     "0 to 255",
+     "1 to 7",
+     "10 to 72"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q042",
+    "kind": "mcq",
+    "topic": "Text Formatting Tags",
+    "difficulty": 1,
+    "stem": "The default font size in HTML is,",
+    "options": [
+     "5",
+     "3",
+     "1",
+     "7"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q043",
+    "kind": "mcq",
+    "topic": "Text Formatting Tags",
+    "difficulty": 1,
+    "stem": "The font attribute that sets the type of letters is,",
+    "options": [
+     "color",
+     "type",
+     "size",
+     "face"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q044",
+    "kind": "mcq",
+    "topic": "Text Formatting Tags",
+    "difficulty": 1,
+    "stem": "A colour code such as #0000FF represents,",
+    "options": [
+     "white",
+     "blue",
+     "green",
+     "red"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q045",
+    "kind": "mcq",
+    "topic": "Text Formatting Tags",
+    "difficulty": 1,
+    "stem": "In #RRGGBB, the first two characters represent,",
+    "options": [
+     "red",
+     "brightness",
+     "blue",
+     "green"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q046",
+    "kind": "mcq",
+    "topic": "Text Formatting Tags",
+    "difficulty": 1,
+    "stem": "#FFFFFF represents,",
+    "options": [
+     "black",
+     "white",
+     "red",
+     "yellow"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q047",
+    "kind": "mcq",
+    "topic": "Text Formatting Tags",
+    "difficulty": 1,
+    "stem": "The number of standard colour names usable in HTML (in the lesson) is,",
+    "options": [
+     "8",
+     "7",
+     "256",
+     "16"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q048",
+    "kind": "mcq",
+    "topic": "Text Formatting Tags",
+    "difficulty": 1,
+    "stem": "The tag used to centre text or images horizontally is,",
+    "options": [
+     "<middle>",
+     "<align>",
+     "<p>",
+     "<center>"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q049",
+    "kind": "mcq",
+    "topic": "Text Formatting Tags",
+    "difficulty": 1,
+    "stem": "The tag that makes text bold is,",
+    "options": [
+     "<b>",
+     "<i>",
+     "<bold-text>",
+     "<u>"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q050",
+    "kind": "mcq",
+    "topic": "Text Formatting Tags",
+    "difficulty": 1,
+    "stem": "The tag that makes text italic is,",
+    "options": [
+     "<b>",
+     "<it>",
+     "<u>",
+     "<i>"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q051",
+    "kind": "mcq",
+    "topic": "Text Formatting Tags",
+    "difficulty": 1,
+    "stem": "The tag that underlines text is,",
+    "options": [
+     "<b>",
+     "<ul>",
+     "<i>",
+     "<u>"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q052",
+    "kind": "mcq",
+    "topic": "Text Formatting Tags",
+    "difficulty": 1,
+    "stem": "The tag used to write the 2 in H2O lower than the line is,",
+    "options": [
+     "<small>",
+     "<sup>",
+     "<sub>",
+     "<low>"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q053",
+    "kind": "mcq",
+    "topic": "Text Formatting Tags",
+    "difficulty": 1,
+    "stem": "The tag used to write the 2 in x squared above the line is,",
+    "options": [
+     "<sub>",
+     "<up>",
+     "<big>",
+     "<sup>"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q054",
+    "kind": "mcq",
+    "topic": "Text Formatting Tags",
+    "difficulty": 1,
+    "stem": "The tag that shows moving (scrolling) text is,",
+    "options": [
+     "<run>",
+     "<marquee>",
+     "<scroll>",
+     "<move>"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q055",
+    "kind": "mcq",
+    "topic": "Text Formatting Tags",
+    "difficulty": 1,
+    "stem": "The tag used for a paragraph is,",
+    "options": [
+     "<p>",
+     "<pg>",
+     "<br/>",
+     "<para>"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q056",
+    "kind": "mcq",
+    "topic": "Text Formatting Tags",
+    "difficulty": 1,
+    "stem": "The default alignment of a paragraph is,",
+    "options": [
+     "justify",
+     "left",
+     "center",
+     "right"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q057",
+    "kind": "mcq",
+    "topic": "Text Formatting Tags",
+    "difficulty": 1,
+    "stem": "Which is NOT a valid value for the align attribute of <p>?",
+    "options": [
+     "top",
+     "left",
+     "center",
+     "justify"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q058",
+    "kind": "mcq",
+    "topic": "Text Formatting Tags",
+    "difficulty": 1,
+    "stem": "A line break is inserted with,",
+    "options": [
+     "<hr/>",
+     "<br/>",
+     "<lb>",
+     "<p>"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q059",
+    "kind": "mcq",
+    "topic": "Text Formatting Tags",
+    "difficulty": 1,
+    "stem": "Tags such as <br/> and <img> with no closing tag are called,",
+    "options": [
+     "attributes",
+     "paired tags",
+     "head tags",
+     "empty (blank) tags"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q060",
+    "kind": "mcq",
+    "topic": "Text Formatting Tags",
+    "difficulty": 1,
+    "stem": "The character entity used to add an extra space is,",
+    "options": [
+     "&space;",
+     "<sp>",
+     "&nbsp;",
+     "&gap;"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q061",
+    "kind": "mcq",
+    "topic": "Images",
+    "difficulty": 1,
+    "stem": "The tag used to insert an image is,",
+    "options": [
+     "<img>",
+     "<image>",
+     "<src>",
+     "<pic>"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q062",
+    "kind": "mcq",
+    "topic": "Images",
+    "difficulty": 1,
+    "stem": "The img attribute that gives the image file name is,",
+    "options": [
+     "href",
+     "alt",
+     "name",
+     "src"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q063",
+    "kind": "mcq",
+    "topic": "Images",
+    "difficulty": 1,
+    "stem": "The img attribute that gives text shown if the image is not available is,",
+    "options": [
+     "title only",
+     "alt",
+     "src",
+     "border"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q064",
+    "kind": "mcq",
+    "topic": "Images",
+    "difficulty": 1,
+    "stem": "The width of an image can be given as,",
+    "options": [
+     "inches only",
+     "font size",
+     "centimetres only",
+     "pixels or a percentage"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q065",
+    "kind": "mcq",
+    "topic": "Images",
+    "difficulty": 1,
+    "stem": "To have no border around an image, set border to,",
+    "options": [
+     "0",
+     "1",
+     "-1",
+     "none-border"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q066",
+    "kind": "mcq",
+    "topic": "Images",
+    "difficulty": 1,
+    "stem": "Image formats suitable for web pages are,",
+    "options": [
+     ".aup and .wlmp",
+     ".xcf and .vgd",
+     ".exe and .bat",
+     ".png, .gif and .jpg"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q067",
+    "kind": "mcq",
+    "topic": "Images",
+    "difficulty": 1,
+    "stem": "If the image is in another folder, the src must give,",
+    "options": [
+     "the domain name",
+     "the correct path",
+     "the alt text",
+     "only the size"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q068",
+    "kind": "mcq",
+    "topic": "Lists",
+    "difficulty": 1,
+    "stem": "A list where items are shown with bullets is,",
+    "options": [
+     "an ordered list",
+     "a description list",
+     "an unordered list",
+     "a table"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q069",
+    "kind": "mcq",
+    "topic": "Lists",
+    "difficulty": 1,
+    "stem": "The tag that begins an unordered list is,",
+    "options": [
+     "<ul>",
+     "<dl>",
+     "<ol>",
+     "<li>"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q070",
+    "kind": "mcq",
+    "topic": "Lists",
+    "difficulty": 1,
+    "stem": "The tag that begins an ordered list is,",
+    "options": [
+     "<ol>",
+     "<li>",
+     "<dt>",
+     "<ul>"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q071",
+    "kind": "mcq",
+    "topic": "Lists",
+    "difficulty": 1,
+    "stem": "Each item in an ordered or unordered list is written in,",
+    "options": [
+     "<dd>",
+     "<li>",
+     "<p>",
+     "<td>"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q072",
+    "kind": "mcq",
+    "topic": "Lists",
+    "difficulty": 1,
+    "stem": "Which is a valid type value for an unordered list?",
+    "options": [
+     "A",
+     "square",
+     "I",
+     "1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q073",
+    "kind": "mcq",
+    "topic": "Lists",
+    "difficulty": 1,
+    "stem": "<ol type=\"I\"> numbers the items as,",
+    "options": [
+     "1, 2, 3",
+     "I, II, III",
+     "square bullets",
+     "a, b, c"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q074",
+    "kind": "mcq",
+    "topic": "Lists",
+    "difficulty": 1,
+    "stem": "<ol type=\"a\"> numbers the items as,",
+    "options": [
+     "a, b, c",
+     "I, II, III",
+     "1, 2, 3",
+     "disc bullets"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q075",
+    "kind": "mcq",
+    "topic": "Lists",
+    "difficulty": 1,
+    "stem": "The tags used for a description list are,",
+    "options": [
+     "<tr> and <td>",
+     "<ul> and <li>",
+     "<dl>, <dt> and <dd>",
+     "<ol> and <li>"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q076",
+    "kind": "mcq",
+    "topic": "Lists",
+    "difficulty": 1,
+    "stem": "In a description list, the description of a term is written in,",
+    "options": [
+     "<li>",
+     "<dt>",
+     "<dd>",
+     "<dl>"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q077",
+    "kind": "mcq",
+    "topic": "Hyperlinks and Tables",
+    "difficulty": 1,
+    "stem": "The tag used to create a hyperlink is,",
+    "options": [
+     "<url>",
+     "<href>",
+     "<link>",
+     "<a>"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q078",
+    "kind": "mcq",
+    "topic": "Hyperlinks and Tables",
+    "difficulty": 1,
+    "stem": "The attribute of <a> that gives the destination is,",
+    "options": [
+     "alt",
+     "src",
+     "href",
+     "dest"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q079",
+    "kind": "mcq",
+    "topic": "Hyperlinks and Tables",
+    "difficulty": 1,
+    "stem": "To link to a page in the same folder, href needs only,",
+    "options": [
+     "the image size",
+     "the IP address",
+     "the full domain",
+     "the file name with extension"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q080",
+    "kind": "mcq",
+    "topic": "Hyperlinks and Tables",
+    "difficulty": 1,
+    "stem": "The tag that starts a table is,",
+    "options": [
+     "<tr>",
+     "<table>",
+     "<th>",
+     "<td>"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q081",
+    "kind": "mcq",
+    "topic": "Hyperlinks and Tables",
+    "difficulty": 1,
+    "stem": "The tag that adds a new row to a table is,",
+    "options": [
+     "<row>",
+     "<th>",
+     "<tr>",
+     "<td>"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q082",
+    "kind": "mcq",
+    "topic": "Hyperlinks and Tables",
+    "difficulty": 1,
+    "stem": "The tag that creates a data cell is,",
+    "options": [
+     "<caption>",
+     "<tr>",
+     "<td>",
+     "<table>"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q083",
+    "kind": "mcq",
+    "topic": "Hyperlinks and Tables",
+    "difficulty": 1,
+    "stem": "The tag for a header cell whose text is bold is,",
+    "options": [
+     "<td>",
+     "<th>",
+     "<tr>",
+     "<b-cell>"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q084",
+    "kind": "mcq",
+    "topic": "Hyperlinks and Tables",
+    "difficulty": 1,
+    "stem": "The tag that gives a title above a table is,",
+    "options": [
+     "<caption>",
+     "<th>",
+     "<head>",
+     "<title>"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q085",
+    "kind": "mcq",
+    "topic": "Hyperlinks and Tables",
+    "difficulty": 1,
+    "stem": "The attribute that merges several columns into one cell is,",
+    "options": [
+     "colspan",
+     "cellspacing",
+     "cellpadding",
+     "rowspan"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q086",
+    "kind": "mcq",
+    "topic": "Hyperlinks and Tables",
+    "difficulty": 1,
+    "stem": "The attribute that merges several rows into one cell is,",
+    "options": [
+     "border",
+     "rowspan",
+     "width",
+     "colspan"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q087",
+    "kind": "mcq",
+    "topic": "Hyperlinks and Tables",
+    "difficulty": 1,
+    "stem": "The gap between a cell's border and its content is set by,",
+    "options": [
+     "border",
+     "bgcolor",
+     "cellspacing",
+     "cellpadding"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q088",
+    "kind": "mcq",
+    "topic": "Hyperlinks and Tables",
+    "difficulty": 1,
+    "stem": "The gap between cells is set by,",
+    "options": [
+     "colspan",
+     "align",
+     "cellpadding",
+     "cellspacing"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q089",
+    "kind": "mcq",
+    "topic": "Hyperlinks and Tables",
+    "difficulty": 1,
+    "stem": "The table attribute that sets the background colour is,",
+    "options": [
+     "bgcolor",
+     "face",
+     "background-text",
+     "color"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q090",
+    "kind": "mcq",
+    "topic": "Hyperlinks and Tables",
+    "difficulty": 1,
+    "stem": "border=\"0\" in a table means,",
+    "options": [
+     "no border is shown",
+     "a thick border",
+     "a red border",
+     "no table"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q091",
+    "kind": "mcq",
+    "topic": "Web Design Software, Static and Dynamic Sites",
+    "difficulty": 1,
+    "stem": "WYSIWYG stands for,",
+    "options": [
+     "Write Your Site In Web Your Group",
+     "What You See Is What You Get",
+     "Web Your Site Is Web You Get",
+     "What You Save Is What You Give"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q092",
+    "kind": "mcq",
+    "topic": "Web Design Software, Static and Dynamic Sites",
+    "difficulty": 1,
+    "stem": "A free, open source web editor is,",
+    "options": [
+     "Visual Studio",
+     "KompoZer",
+     "Microsoft FrontPage",
+     "Adobe Dreamweaver"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q093",
+    "kind": "mcq",
+    "topic": "Web Design Software, Static and Dynamic Sites",
+    "difficulty": 1,
+    "stem": "A web editor that must be bought is,",
+    "options": [
+     "Adobe Dreamweaver",
+     "BlueGriffon",
+     "KompoZer",
+     "CKEditor"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q094",
+    "kind": "mcq",
+    "topic": "Web Design Software, Static and Dynamic Sites",
+    "difficulty": 1,
+    "stem": "A website whose content stays the same over time is a,",
+    "options": [
+     "web host",
+     "CMS",
+     "dynamic website",
+     "static website"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q095",
+    "kind": "mcq",
+    "topic": "Web Design Software, Static and Dynamic Sites",
+    "difficulty": 1,
+    "stem": "Static websites are usually built with,",
+    "options": [
+     "HTML",
+     "JSP only",
+     "ASP.net only",
+     "PHP and a database"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q096",
+    "kind": "mcq",
+    "topic": "Web Design Software, Static and Dynamic Sites",
+    "difficulty": 1,
+    "stem": "A website whose content changes often and is produced by the server from a database is,",
+    "options": [
+     "static",
+     "empty",
+     "dynamic",
+     "offline"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q097",
+    "kind": "mcq",
+    "topic": "Web Design Software, Static and Dynamic Sites",
+    "difficulty": 1,
+    "stem": "Which is used to build dynamic websites?",
+    "options": [
+     "Audacity",
+     "GIMP",
+     "PHP",
+     "Notepad only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q098",
+    "kind": "mcq",
+    "topic": "Web Design Software, Static and Dynamic Sites",
+    "difficulty": 1,
+    "stem": "Showing exam results for an entered index number needs a,",
+    "options": [
+     "site map only",
+     "static website",
+     "dynamic website",
+     "blank tag"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q099",
+    "kind": "mcq",
+    "topic": "Web Design Software, Static and Dynamic Sites",
+    "difficulty": 1,
+    "stem": "Compared with static websites, dynamic websites are,",
+    "options": [
+     "less secure because users connect directly to the server",
+     "written only in HTML",
+     "never updated",
+     "more secure"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q100",
+    "kind": "mcq",
+    "topic": "Web Design Software, Static and Dynamic Sites",
+    "difficulty": 1,
+    "stem": "Software for designing, managing and publishing dynamic websites without coding is a,",
+    "options": [
+     "web browser",
+     "FTP client",
+     "Content Management System (CMS)",
+     "compiler"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q101",
+    "kind": "mcq",
+    "topic": "Web Design Software, Static and Dynamic Sites",
+    "difficulty": 1,
+    "stem": "Which is a CMS?",
+    "options": [
+     "CoffeeCup",
+     "FileZilla",
+     "WordPress",
+     "Firefox"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q102",
+    "kind": "mcq",
+    "topic": "Web Design Software, Static and Dynamic Sites",
+    "difficulty": 1,
+    "stem": "A weakness of designing only with CMS templates is that,",
+    "options": [
+     "it is very slow",
+     "it needs deep coding knowledge",
+     "websites may look monotonous",
+     "it cannot publish"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q103",
+    "kind": "mcq",
+    "topic": "Web Design Software, Static and Dynamic Sites",
+    "difficulty": 1,
+    "stem": "WAMP and XAMPP packages include,",
+    "options": [
+     "Word and Excel",
+     "Apache, MySQL and PHP",
+     "FTP and SMTP",
+     "GIMP and Audacity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q104",
+    "kind": "mcq",
+    "topic": "Roles, Publishing and Maintenance",
+    "difficulty": 1,
+    "stem": "The person who designs the interfaces of a website is the,",
+    "options": [
+     "editor",
+     "administrator",
+     "publisher",
+     "author"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q105",
+    "kind": "mcq",
+    "topic": "Roles, Publishing and Maintenance",
+    "difficulty": 1,
+    "stem": "The person who writes code and corrects errors is the,",
+    "options": [
+     "author",
+     "editor",
+     "user",
+     "publisher"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q106",
+    "kind": "mcq",
+    "topic": "Roles, Publishing and Maintenance",
+    "difficulty": 1,
+    "stem": "The person who maintains the web server and website is the,",
+    "options": [
+     "editor",
+     "administrator",
+     "author",
+     "user"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q107",
+    "kind": "mcq",
+    "topic": "Roles, Publishing and Maintenance",
+    "difficulty": 1,
+    "stem": "A computer that stores a website so anyone can access it at any time is a,",
+    "options": [
+     "web host",
+     "browser",
+     "router",
+     "client"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q108",
+    "kind": "mcq",
+    "topic": "Roles, Publishing and Maintenance",
+    "difficulty": 1,
+    "stem": "Small organisations usually host their websites on,",
+    "options": [
+     "dedicated hosts only",
+     "printers",
+     "shared hosts",
+     "their phones"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q109",
+    "kind": "mcq",
+    "topic": "Roles, Publishing and Maintenance",
+    "difficulty": 1,
+    "stem": "Free web hosting services usually,",
+    "options": [
+     "cost a lot",
+     "do not need the Internet",
+     "never show adverts",
+     "show their advertisements on your website"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q110",
+    "kind": "mcq",
+    "topic": "Roles, Publishing and Maintenance",
+    "difficulty": 1,
+    "stem": "The organisation responsible for assigning domain names worldwide is,",
+    "options": [
+     "WAMP",
+     "ICANN",
+     "ISP",
+     "W3C"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q111",
+    "kind": "mcq",
+    "topic": "Roles, Publishing and Maintenance",
+    "difficulty": 1,
+    "stem": ".lk domain names can be obtained from,",
+    "options": [
+     "google.com",
+     "nic.lk",
+     "joomla.org",
+     "filezilla-project.org"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q112",
+    "kind": "mcq",
+    "topic": "Roles, Publishing and Maintenance",
+    "difficulty": 1,
+    "stem": "A good domain name should be,",
+    "options": [
+     "full of hyphens",
+     "full of numbers",
+     "very long",
+     "short and meaningful"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q113",
+    "kind": "mcq",
+    "topic": "Roles, Publishing and Maintenance",
+    "difficulty": 1,
+    "stem": "Software used to transfer a website to the web host is,",
+    "options": [
+     "Audacity",
+     "GIMP",
+     "a web browser only",
+     "FTP software such as FileZilla"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q114",
+    "kind": "mcq",
+    "topic": "Roles, Publishing and Maintenance",
+    "difficulty": 1,
+    "stem": "Which is needed to publish a website?",
+    "options": [
+     "a printer",
+     "a CD writer only",
+     "a web host, domain name and Internet connection",
+     "a scanner"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.Q115",
+    "kind": "mcq",
+    "topic": "Roles, Publishing and Maintenance",
+    "difficulty": 1,
+    "stem": "Regular website maintenance includes,",
+    "options": [
+     "deleting the home page",
+     "updating content and keeping backups",
+     "changing the domain daily",
+     "removing all links"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.W001",
+    "kind": "one_word",
+    "topic": "Planning",
+    "difficulty": 1,
+    "stem": "Diagram of pages and links in a website.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.W002",
+    "kind": "one_word",
+    "topic": "Planning",
+    "difficulty": 1,
+    "stem": "All information and services on a website.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.W003",
+    "kind": "one_word",
+    "topic": "HTML",
+    "difficulty": 1,
+    "stem": "Language used to create web pages.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.W004",
+    "kind": "one_word",
+    "topic": "HTML",
+    "difficulty": 1,
+    "stem": "Part of an HTML document that holds the title.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.W005",
+    "kind": "one_word",
+    "topic": "HTML",
+    "difficulty": 1,
+    "stem": "Largest heading tag.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.W006",
+    "kind": "one_word",
+    "topic": "HTML",
+    "difficulty": 1,
+    "stem": "Tag for a line break.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.W007",
+    "kind": "one_word",
+    "topic": "HTML",
+    "difficulty": 1,
+    "stem": "Default font size.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.W008",
+    "kind": "one_word",
+    "topic": "HTML",
+    "difficulty": 1,
+    "stem": "Attribute of <img> naming the file.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.W009",
+    "kind": "one_word",
+    "topic": "HTML",
+    "difficulty": 1,
+    "stem": "Attribute of <a> giving the link destination.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.W010",
+    "kind": "one_word",
+    "topic": "HTML",
+    "difficulty": 1,
+    "stem": "Tag for an item in a list.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.W011",
+    "kind": "one_word",
+    "topic": "HTML",
+    "difficulty": 1,
+    "stem": "Tag that starts a table row.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.W012",
+    "kind": "one_word",
+    "topic": "HTML",
+    "difficulty": 1,
+    "stem": "Attribute that merges columns.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.W013",
+    "kind": "one_word",
+    "topic": "HTML",
+    "difficulty": 1,
+    "stem": "Tag for bold header cells.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.W014",
+    "kind": "one_word",
+    "topic": "Software and publishing",
+    "difficulty": 1,
+    "stem": "Editor type that shows the page as it will look.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.W015",
+    "kind": "one_word",
+    "topic": "Software and publishing",
+    "difficulty": 1,
+    "stem": "Website whose content is generated from a database.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.W016",
+    "kind": "one_word",
+    "topic": "Software and publishing",
+    "difficulty": 1,
+    "stem": "Example of a CMS.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.W017",
+    "kind": "one_word",
+    "topic": "Software and publishing",
+    "difficulty": 1,
+    "stem": "Computer that stores a website for public access.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.W018",
+    "kind": "one_word",
+    "topic": "Software and publishing",
+    "difficulty": 1,
+    "stem": "Organisation that manages domain names worldwide.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.W019",
+    "kind": "one_word",
+    "topic": "Software and publishing",
+    "difficulty": 1,
+    "stem": "Free software to upload a website to a host.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.W020",
+    "kind": "one_word",
+    "topic": "Software and publishing",
+    "difficulty": 1,
+    "stem": "Person who maintains the web server and site.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.S001",
+    "kind": "structured",
+    "topic": "Planning",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "List four things to consider when planning the web content of a school website.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.S002",
+    "kind": "structured",
+    "topic": "Planning",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Give three ways to make a web page load faster.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.S003",
+    "kind": "structured",
+    "topic": "HTML",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Write the basic structure of an HTML document whose title is 'My Village' and whose body shows 'Welcome' as a level 2 heading.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.S004",
+    "kind": "structured",
+    "topic": "HTML",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Write HTML to display 'Sri Lanka' in Arial, size 6, in red, centred.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.S005",
+    "kind": "structured",
+    "topic": "HTML",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Write HTML for an ordered list numbered A, B, C of three subjects.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.S006",
+    "kind": "structured",
+    "topic": "HTML",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Write HTML to insert flag.png (150 pixels wide, alt 'Flag') as a hyperlink to flag.html.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.S007",
+    "kind": "structured",
+    "topic": "HTML",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Write HTML for a 2-row table with border 1: a header cell 'Results' spanning 2 columns, then cells 'Amal' and '80'.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.S008",
+    "kind": "structured",
+    "topic": "Websites",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Compare static and dynamic websites with one example of each.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.S009",
+    "kind": "structured",
+    "topic": "Websites",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Name the roles in a web design team and their tasks.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.ICT.G11.C05.S010",
+    "kind": "structured",
+    "topic": "Websites",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "List the requirements for publishing a website and give two things to consider when choosing a domain name.",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "Designing a website starts with its **purpose**, its **users** and its **content**, then builds pages with **[[HTML]]** or web design software, and ends with **publishing** and **maintenance**.",
+   "sections": [
+    {
+     "heading": "1. Planning a Website",
+     "points": [
+      "Types: information, e-commerce, entertainment, advertising, news, social networking, search engines, personal (blogs).",
+      "Understand the **users** (study target users; e.g. font-size options and multiple languages).",
+      "**Web content**: all text, images, audio, video, animation, hyperlinks, contact details, copyright and update information.",
+      "**Content management**: organise content so users find it fast. Use a **[[site map]]**, main and sub menus, brief text, lists and easy navigation."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/ICT/G11/ch05/ict5_sitemap.png",
+       "caption": "Site map of a school website"
+      }
+     ]
+    },
+    {
+     "heading": "2. Layout and Media",
+     "points": [
+      "Keep the **identity** (same background, fonts) on every page; highlight important information; pages should adjust to any screen size.",
+      "Keep media files **small** so pages load fast (crop images, remove unwanted frames and sound).",
+      "Respect **copyright**; get permission. **Fair use** allows news, academic and research use."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "3. HTML Basics",
+     "points": [
+      "**HTML** (Hyper Text Markup Language) is a **markup language**, not a programming language; it tells the browser how to display content.",
+      "Write in **Notepad** and save as **.html** (All Files), or use an **HTML editor** (CoffeeCup, SeaMonkey Composer).",
+      "Tags in **< >**; most have an opening and a **closing tag with /**. Tags are **not case sensitive**; wrong tags are ignored (no error).",
+      "A tag has **element**, **attribute** and **value** (value in quotes), e.g. <font color=\"blue\">."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/ICT/G11/ch05/ict5_structure.png",
+       "caption": "Basic structure of an HTML document"
+      }
+     ]
+    },
+    {
+     "heading": "4. Text Tags",
+     "points": [
+      "**<h1>** (largest) to **<h6>** (smallest) headings. <p> paragraph with align = left, right, center, justify.",
+      "<font size=\"1–7\" face=\"Arial\" color=\"red\"> (default size **3**). Colours by name (16 standard) or **#RRGGBB**, e.g. #0000FF blue.",
+      "<b> bold, <i> italic, <u> underline, <sup> superscript, <sub> subscript, <center>, <marquee> moving text.",
+      "**<br/>** line break and **<img>** are **empty tags** (no closing tag). **&nbsp;** adds a space."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "5. Images, Lists, Links, Tables",
+     "points": [
+      "<img src=\"map.jpg\" alt=\"Map\" width height border align>. Use small .png, .gif or .jpg files.",
+      "**<ul>** unordered (type = disc, circle, square); **<ol>** ordered (type = 1, A, a, I, i); **<li>** list item; **<dl> <dt> <dd>** description list.",
+      "**<a href=\"page.html\">** text </a> creates a **hyperlink**.",
+      "**<table>** (border, width, bgcolor, cellpadding, cellspacing), <caption>, **<tr>** row, **<td>** cell, **<th>** header cell (bold). **colspan** merges columns; **rowspan** merges rows."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "6. Web Design Software",
+     "points": [
+      "**WYSIWYG** (What You See Is What You Get) editors create HTML automatically: KompoZer, BlueGriffon (free); Dreamweaver, FrontPage (paid).",
+      "**Static** website: content fixed, written in HTML, changed only by the designer; safer.",
+      "**Dynamic** website: content changes, made by the server from a database (PHP, ASP.net, JSP); e.g. exam results, current time; less secure.",
+      "**[[CMS]]** (Content Management System): Joomla, WordPress, Drupal; no coding needed; needs Apache, MySQL, PHP (WAMP or XAMPP packages)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "7. Roles",
+     "points": [
+      "**Author**: designs interfaces. **Editor**: writes code and corrects errors. **Publisher**: publishes the site. **Administrator**: maintains server and site. **Users**: use the site."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "8. Publishing and Maintenance",
+     "points": [
+      "Needs: web design software, a **web host** (dedicated or shared; free hosts show adverts), a registered **domain name**, **FTP** software (FileZilla, SmartFTP) and an Internet connection from an **ISP**.",
+      "**ICANN** manages domain names; .lk names from **nic.lk**. Good names are short, meaningful and without numbers or hyphens.",
+      "**Maintenance**: update content regularly, protect from viruses and unauthorised access, keep **backups**, update software."
+     ],
+     "equations": [],
+     "images": []
+    }
+   ]
+  },
+  "activities": [],
+  "practical": {
+   "intro": "Type each code in Notepad, save it as a .html file (Save as type: All Files) and open it in a browser. Check that the output matches what you expected before moving to the next task.",
+   "sections": [
+    {
+     "heading": "1. Your First Page",
+     "method": [
+      "<html> <head> <title> … </title> </head> <body> … </body> </html>"
+     ],
+     "worked": [
+      {
+       "problem": "Write a page whose title bar shows 'My School' and whose body shows the heading 'Welcome'.",
+       "steps": [
+        "<html>",
+        "<head><title>My School</title></head>",
+        "<body><h1>Welcome</h1></body>",
+        "</html>"
+       ],
+       "answer": "Title bar: My School; page: Welcome as a large bold heading"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Which part of the document holds the title?",
+       "answer": "The head"
+      },
+      {
+       "problem": "Where is the text of <title> displayed?",
+       "answer": "On the browser's title bar (tab)"
+      },
+      {
+       "problem": "What file extension must an HTML file have?",
+       "answer": ".html (or .htm)"
+      },
+      {
+       "problem": "Change <h1> to <h4>. What happens to the heading?",
+       "answer": "It becomes smaller"
+      }
+     ]
+    },
+    {
+     "heading": "2. Formatting Text",
+     "method": [],
+     "worked": [
+      {
+       "problem": "Display SRI LANKA in Verdana, size 5, in blue, centred.",
+       "steps": [
+        "<center>",
+        "<font size=\"5\" face=\"Verdana\" color=\"#0000FF\">SRI LANKA</font>",
+        "</center>"
+       ],
+       "answer": "As shown"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Write the code to show 'H2O' with 2 as a subscript.",
+       "answer": "H<sub>2</sub>O"
+      },
+      {
+       "problem": "Write the code to show x squared.",
+       "answer": "x<sup>2</sup>"
+      },
+      {
+       "problem": "Write the code for a right-aligned paragraph.",
+       "answer": "<p align=\"right\"> … </p>"
+      },
+      {
+       "problem": "What is the default font size in HTML?",
+       "answer": "3"
+      },
+      {
+       "problem": "What hexadecimal code gives pure red?",
+       "answer": "#FF0000"
+      },
+      {
+       "problem": "Which tag breaks a line without starting a new paragraph?",
+       "answer": "<br/>"
+      }
+     ]
+    },
+    {
+     "heading": "3. Lists",
+     "method": [],
+     "worked": [
+      {
+       "problem": "Write an ordered list of three provinces numbered with capital Roman numerals.",
+       "steps": [
+        "<ol type=\"I\">",
+        "<li>Western</li>",
+        "<li>Central</li>",
+        "<li>Southern</li>",
+        "</ol>"
+       ],
+       "answer": "I. Western  II. Central  III. Southern"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Write an unordered list with square bullets of three fruits.",
+       "answer": "<ul type=\"square\"><li>Mango</li><li>Banana</li><li>Papaya</li></ul>"
+      },
+      {
+       "problem": "Which type value gives a, b, c in an ordered list?",
+       "answer": "type=\"a\""
+      },
+      {
+       "problem": "Which tags make a description list?",
+       "answer": "<dl>, <dt> and <dd>"
+      }
+     ]
+    },
+    {
+     "heading": "4. Images and Hyperlinks",
+     "method": [],
+     "worked": [
+      {
+       "problem": "Insert map.jpg, 200 pixels wide, with the alternative text 'Map of Sri Lanka', and make it a link to map.html.",
+       "steps": [
+        "<a href=\"map.html\">",
+        "<img src=\"map.jpg\" width=\"200\" alt=\"Map of Sri Lanka\">",
+        "</a>"
+       ],
+       "answer": "As shown"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "Which attribute gives the image file name?",
+       "answer": "src"
+      },
+      {
+       "problem": "When is the alt text displayed?",
+       "answer": "When the image cannot be found or displayed"
+      },
+      {
+       "problem": "Write a link to www.nie.lk with the text 'NIE'.",
+       "answer": "<a href=\"http://www.nie.lk\">NIE</a>"
+      },
+      {
+       "problem": "Why should .png or .jpg images be small in size?",
+       "answer": "So the web page loads quickly"
+      }
+     ]
+    },
+    {
+     "heading": "5. Tables",
+     "method": [
+      "<table> → <tr> rows → <td> cells. <th> for bold header cells. colspan merges columns; rowspan merges rows."
+     ],
+     "worked": [
+      {
+       "problem": "Write a table with a header row 'Name | Marks' and one row 'Amal | 75', border 1.",
+       "steps": [
+        "<table border=\"1\">",
+        "<tr><th>Name</th><th>Marks</th></tr>",
+        "<tr><td>Amal</td><td>75</td></tr>",
+        "</table>"
+       ],
+       "answer": "As shown"
+      }
+     ],
+     "practice": [
+      {
+       "problem": "How many <tr> tags are needed for a table with 4 rows?",
+       "answer": "4"
+      },
+      {
+       "problem": "Write a cell that spans 3 columns.",
+       "answer": "<td colspan=\"3\"> … </td>"
+      },
+      {
+       "problem": "Which attribute sets the gap between cell border and content?",
+       "answer": "cellpadding"
+      },
+      {
+       "problem": "Which attribute sets the gap between cells?",
+       "answer": "cellspacing"
+      },
+      {
+       "problem": "Which tag adds a title above the table?",
+       "answer": "<caption>"
+      }
+     ]
+    },
+    {
+     "heading": "6. Planning and Publishing",
+     "method": [],
+     "worked": [],
+     "practice": [
+      {
+       "problem": "Draw a site map for a five-page website of your village.",
+       "answer": "Home page linked to four pages, e.g. History, Temples, Farming, Contact"
+      },
+      {
+       "problem": "Is an online exam-results site static or dynamic? Why?",
+       "answer": "Dynamic; results are produced from a database for each index number"
+      },
+      {
+       "problem": "List four things needed to publish a website.",
+       "answer": "Web host, domain name, FTP software, Internet connection"
+      },
+      {
+       "problem": "Suggest a good domain name for a school called Sunrise College and explain your choice.",
+       "answer": "e.g. sunrisecollege.lk – short, meaningful, no numbers or hyphens, .lk for Sri Lanka"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "answer_keys": {
+  "SL_OL.ICT.G11.C05.Q001": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q002": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q003": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q004": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q005": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q006": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q007": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q008": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q009": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q010": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q011": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q012": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q013": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q014": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q015": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q016": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q017": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q018": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q019": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q020": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q021": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q022": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q023": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q024": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q025": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q026": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q027": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q028": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q029": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q030": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q031": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q032": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q033": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q034": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q035": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q036": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q037": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q038": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q039": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q040": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q041": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q042": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q043": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q044": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q045": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q046": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q047": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q048": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q049": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q050": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q051": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q052": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q053": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q054": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q055": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q056": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q057": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q058": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q059": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q060": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q061": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q062": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q063": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q064": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q065": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q066": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q067": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q068": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q069": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q070": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q071": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q072": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q073": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q074": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q075": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q076": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q077": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q078": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q079": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q080": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q081": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q082": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q083": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q084": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q085": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q086": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q087": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q088": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q089": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q090": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q091": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q092": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q093": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q094": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q095": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q096": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q097": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q098": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q099": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q100": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q101": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q102": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q103": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q104": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q105": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q106": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q107": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q108": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q109": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q110": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q111": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q112": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q113": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q114": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.Q115": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.ICT.G11.C05.W001": {
+   "correct_text": "Site map"
+  },
+  "SL_OL.ICT.G11.C05.W002": {
+   "correct_text": "Web content"
+  },
+  "SL_OL.ICT.G11.C05.W003": {
+   "correct_text": "HTML"
+  },
+  "SL_OL.ICT.G11.C05.W004": {
+   "correct_text": "Head"
+  },
+  "SL_OL.ICT.G11.C05.W005": {
+   "correct_text": "<h1>"
+  },
+  "SL_OL.ICT.G11.C05.W006": {
+   "correct_text": "<br/>"
+  },
+  "SL_OL.ICT.G11.C05.W007": {
+   "correct_text": "3"
+  },
+  "SL_OL.ICT.G11.C05.W008": {
+   "correct_text": "src"
+  },
+  "SL_OL.ICT.G11.C05.W009": {
+   "correct_text": "href"
+  },
+  "SL_OL.ICT.G11.C05.W010": {
+   "correct_text": "<li>"
+  },
+  "SL_OL.ICT.G11.C05.W011": {
+   "correct_text": "<tr>"
+  },
+  "SL_OL.ICT.G11.C05.W012": {
+   "correct_text": "colspan"
+  },
+  "SL_OL.ICT.G11.C05.W013": {
+   "correct_text": "<th>"
+  },
+  "SL_OL.ICT.G11.C05.W014": {
+   "correct_text": "WYSIWYG"
+  },
+  "SL_OL.ICT.G11.C05.W015": {
+   "correct_text": "Dynamic website"
+  },
+  "SL_OL.ICT.G11.C05.W016": {
+   "correct_text": "Joomla / WordPress / Drupal"
+  },
+  "SL_OL.ICT.G11.C05.W017": {
+   "correct_text": "Web host"
+  },
+  "SL_OL.ICT.G11.C05.W018": {
+   "correct_text": "ICANN"
+  },
+  "SL_OL.ICT.G11.C05.W019": {
+   "correct_text": "FileZilla"
+  },
+  "SL_OL.ICT.G11.C05.W020": {
+   "correct_text": "Administrator"
+  },
+  "SL_OL.ICT.G11.C05.S001": {
+   "correct_text": "Purpose of the site; needs of the users; text, images, video and links to include; contact details; copyright and update dates; easy navigation with a site map and menus."
+  },
+  "SL_OL.ICT.G11.C05.S002": {
+   "correct_text": "Crop or reduce image pixels; use compressed formats such as .jpg or .png; remove unnecessary animation frames and sound; keep video short."
+  },
+  "SL_OL.ICT.G11.C05.S003": {
+   "correct_text": "<html><head><title>My Village</title></head><body><h2>Welcome</h2></body></html>"
+  },
+  "SL_OL.ICT.G11.C05.S004": {
+   "correct_text": "<center><font face=\"Arial\" size=\"6\" color=\"red\">Sri Lanka</font></center> (or color=\"#FF0000\")"
+  },
+  "SL_OL.ICT.G11.C05.S005": {
+   "correct_text": "<ol type=\"A\"><li>Science</li><li>Maths</li><li>ICT</li></ol>"
+  },
+  "SL_OL.ICT.G11.C05.S006": {
+   "correct_text": "<a href=\"flag.html\"><img src=\"flag.png\" width=\"150\" alt=\"Flag\"></a>"
+  },
+  "SL_OL.ICT.G11.C05.S007": {
+   "correct_text": "<table border=\"1\"><tr><th colspan=\"2\">Results</th></tr><tr><td>Amal</td><td>80</td></tr></table>"
+  },
+  "SL_OL.ICT.G11.C05.S008": {
+   "correct_text": "Static: fixed content in HTML, changed only by the designer, safer; e.g. a school information page. Dynamic: content generated from a database by PHP/ASP.net/JSP, users connect to the server, less secure; e.g. exam results site."
+  },
+  "SL_OL.ICT.G11.C05.S009": {
+   "correct_text": "Author – designs interfaces; Editor – writes code and fixes errors; Publisher – publishes the site; Administrator – maintains the server and site; Users – use the site."
+  },
+  "SL_OL.ICT.G11.C05.S010": {
+   "correct_text": "Web design software, web host, registered domain name, FTP software and an Internet connection. Domain name: short, meaningful (identifies the institute), suitable top level domain, no numbers or hyphens."
+  }
+ }
+}
