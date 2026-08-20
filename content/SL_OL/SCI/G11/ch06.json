@@ -1,0 +1,2763 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G11.C06",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G11",
+  "part": "I",
+  "number": 6,
+  "title": "Human Body Processes",
+  "strands": "Biology",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 6.1–6.5: food digestion and absorption with related diseases; respiration (breathing, gas exchange, aerobic and anaerobic respiration, ATP, respiratory diseases); excretion and the urinary system; blood, heart and circulation, blood pressure, lymph and circulatory disorders; nervous and chemical coordination and homeostasis.",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G11.C06.Q001",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "The process that converts complex insoluble food into simple soluble substances that can be absorbed is,",
+    "options": [
+     "excretion",
+     "assimilation",
+     "absorption",
+     "digestion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q002",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "Breaking food into small pieces with the teeth is an example of,",
+    "options": [
+     "egestion",
+     "chemical digestion",
+     "mechanical digestion",
+     "absorption"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q003",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "Which nutrient can be absorbed without digestion?",
+    "options": [
+     "protein",
+     "glucose",
+     "starch",
+     "fat"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q004",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "The enzyme in saliva that acts on starch is,",
+    "options": [
+     "salivary amylase (ptyalin)",
+     "lipase",
+     "trypsin",
+     "pepsin"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q005",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "Salivary amylase converts starch into,",
+    "options": [
+     "fatty acids",
+     "amino acids",
+     "glucose",
+     "maltose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q006",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "Rice tastes sweet after chewing for some time because,",
+    "options": [
+     "the teeth release glucose",
+     "sugar is added by the tongue",
+     "starch is converted to maltose",
+     "proteins become sugars"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q007",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "The structure that closes the trachea when food is swallowed is the,",
+    "options": [
+     "tongue",
+     "larynx",
+     "uvula",
+     "epiglottis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q008",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "Food is moved along the oesophagus by,",
+    "options": [
+     "gravity only",
+     "cilia",
+     "peristalsis",
+     "diffusion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q009",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "The two main components of gastric juice are,",
+    "options": [
+     "amylase and maltase",
+     "trypsin and sucrase",
+     "hydrochloric acid and pepsin",
+     "bile and lipase"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q010",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "Pepsin begins the digestion of,",
+    "options": [
+     "proteins",
+     "starch",
+     "fats",
+     "cellulose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q011",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "In infants, the enzyme in the stomach that coagulates milk is,",
+    "options": [
+     "rennin",
+     "maltase",
+     "lipase",
+     "pepsin"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q012",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "Food stays in the stomach for about,",
+    "options": [
+     "three minutes",
+     "three days",
+     "thirty hours",
+     "three hours"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q013",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "Most chemical digestion takes place in the,",
+    "options": [
+     "mouth",
+     "stomach",
+     "small intestine",
+     "large intestine"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q014",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "The C-shaped first part of the small intestine is the,",
+    "options": [
+     "rectum",
+     "ileum",
+     "duodenum",
+     "caecum"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q015",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "Pancreatic juice contains the enzymes,",
+    "options": [
+     "ptyalin only",
+     "pepsin and rennin",
+     "maltase and sucrase only",
+     "trypsin, amylase and lipase"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q016",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "Bile is produced in the,",
+    "options": [
+     "stomach",
+     "gall bladder",
+     "liver",
+     "pancreas"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q017",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "Bile is stored in the,",
+    "options": [
+     "duodenum",
+     "liver",
+     "gall bladder",
+     "pancreas"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q018",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "Bile breaks fats into small droplets. This is called,",
+    "options": [
+     "absorption",
+     "emulsification",
+     "coagulation",
+     "hydrolysis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q019",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "Bile does NOT contain,",
+    "options": [
+     "digestive enzymes",
+     "bile salts",
+     "bile pigments",
+     "bicarbonate ions"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q020",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "Intestinal juice contains maltase, sucrase, lactase, peptidase and,",
+    "options": [
+     "pepsin",
+     "hydrochloric acid",
+     "ptyalin",
+     "mucus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q021",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "The end products of protein digestion are,",
+    "options": [
+     "glucose",
+     "glycerol",
+     "fatty acids",
+     "amino acids"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q022",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "The end products of fat digestion are,",
+    "options": [
+     "amino acids",
+     "maltose",
+     "glucose and fructose",
+     "fatty acids and glycerol"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q023",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "Finger-like projections that increase the absorbing surface of the small intestine are,",
+    "options": [
+     "cilia",
+     "villi",
+     "alveoli",
+     "nephrons"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q024",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "Fatty acids and glycerol are absorbed into the,",
+    "options": [
+     "large intestine",
+     "stomach",
+     "blood capillaries of the villi only",
+     "lacteals"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q025",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "Excess glucose is stored in the liver as,",
+    "options": [
+     "glycogen",
+     "protein",
+     "cellulose",
+     "starch"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q026",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "The main function of the large intestine is,",
+    "options": [
+     "secretion of bile",
+     "absorption of water",
+     "absorption of amino acids",
+     "digestion of protein"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q027",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "Faecal matter is yellow because of,",
+    "options": [
+     "haemoglobin",
+     "starch",
+     "pepsin",
+     "bile pigments"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q028",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "Inflammation of the stomach lining, commonly called acidity, is,",
+    "options": [
+     "gastritis",
+     "diarrhoea",
+     "typhoid",
+     "appendicitis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q029",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "Constipation is mainly caused by,",
+    "options": [
+     "eating fruit",
+     "too much water",
+     "a diet low in fibre and too little water",
+     "a virus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q030",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "Typhoid is caused by a,",
+    "options": [
+     "virus spread by mosquitoes",
+     "lack of vitamins",
+     "fungus on the skin",
+     "bacterium spread through contaminated food and water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q031",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "The main danger of severe diarrhoea is,",
+    "options": [
+     "dehydration",
+     "constipation",
+     "obesity",
+     "high blood sugar"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q032",
+    "kind": "mcq",
+    "topic": "Food Digestion",
+    "difficulty": 1,
+    "stem": "Which practice helps prevent diarrhoea and typhoid?",
+    "options": [
+     "eating food sold in open places",
+     "drinking boiled water and using water-seal latrines",
+     "leaving food uncovered",
+     "swimming in contaminated water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q033",
+    "kind": "mcq",
+    "topic": "Respiration",
+    "difficulty": 1,
+    "stem": "The three stages of respiration in humans are external gas exchange, gas exchange in the alveoli and,",
+    "options": [
+     "cellular respiration",
+     "excretion",
+     "circulation",
+     "digestion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q034",
+    "kind": "mcq",
+    "topic": "Respiration",
+    "difficulty": 1,
+    "stem": "In the bell-jar lung model, pulling the rubber sheet down makes the balloons,",
+    "options": [
+     "inflate",
+     "stay the same",
+     "burst",
+     "deflate"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q035",
+    "kind": "mcq",
+    "topic": "Respiration",
+    "difficulty": 1,
+    "stem": "The nasal cavity treats inhaled air by,",
+    "options": [
+     "cooling and drying it",
+     "warming, moistening and filtering it",
+     "removing oxygen",
+     "adding carbon dioxide"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q036",
+    "kind": "mcq",
+    "topic": "Respiration",
+    "difficulty": 1,
+    "stem": "Dust trapped in the nasal mucus is moved out by,",
+    "options": [
+     "villi",
+     "alveoli",
+     "the diaphragm",
+     "cilia"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q037",
+    "kind": "mcq",
+    "topic": "Respiration",
+    "difficulty": 1,
+    "stem": "During inhalation (inspiration),",
+    "options": [
+     "the diaphragm relaxes and becomes dome-shaped",
+     "the lungs become smaller",
+     "the ribs move down",
+     "the intercostal muscles and diaphragm contract and the chest volume increases"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q038",
+    "kind": "mcq",
+    "topic": "Respiration",
+    "difficulty": 1,
+    "stem": "During exhalation (expiration), the diaphragm,",
+    "options": [
+     "relaxes and becomes curved upward",
+     "disappears",
+     "moves down",
+     "contracts and flattens"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q039",
+    "kind": "mcq",
+    "topic": "Respiration",
+    "difficulty": 1,
+    "stem": "Gas exchange in the lungs takes place in the,",
+    "options": [
+     "trachea",
+     "larynx",
+     "bronchi",
+     "alveoli"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q040",
+    "kind": "mcq",
+    "topic": "Respiration",
+    "difficulty": 1,
+    "stem": "Oxygen moves from the alveoli into the blood by,",
+    "options": [
+     "active transport",
+     "osmosis",
+     "filtration",
+     "diffusion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q041",
+    "kind": "mcq",
+    "topic": "Respiration",
+    "difficulty": 1,
+    "stem": "Which is NOT a feature of a good respiratory surface?",
+    "options": [
+     "large surface area",
+     "moist and permeable",
+     "rich blood supply",
+     "thick walls"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q042",
+    "kind": "mcq",
+    "topic": "Respiration",
+    "difficulty": 1,
+    "stem": "The balanced equation for aerobic respiration is C6H12O6 + 6O2 →,",
+    "options": [
+     "6CO2 + 6O2",
+     "lactic acid + energy",
+     "2C2H5OH + 2CO2 + energy",
+     "6CO2 + 6H2O + energy"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q043",
+    "kind": "mcq",
+    "topic": "Respiration",
+    "difficulty": 1,
+    "stem": "Anaerobic respiration in yeast produces,",
+    "options": [
+     "ethyl alcohol, carbon dioxide and energy",
+     "lactic acid and energy",
+     "carbon dioxide, water and energy",
+     "oxygen and glucose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q044",
+    "kind": "mcq",
+    "topic": "Respiration",
+    "difficulty": 1,
+    "stem": "Muscle cramps after a 100 m race are caused by accumulation of,",
+    "options": [
+     "ethyl alcohol",
+     "lactic acid",
+     "carbon dioxide",
+     "urea"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q045",
+    "kind": "mcq",
+    "topic": "Respiration",
+    "difficulty": 1,
+    "stem": "Aerobic respiration releases more energy than anaerobic respiration because,",
+    "options": [
+     "it uses less oxygen",
+     "it produces alcohol",
+     "glucose is broken down completely",
+     "it happens faster"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q046",
+    "kind": "mcq",
+    "topic": "Respiration",
+    "difficulty": 1,
+    "stem": "The energy released in respiration is stored as chemical energy in,",
+    "options": [
+     "haemoglobin",
+     "ATP",
+     "DNA",
+     "glycogen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q047",
+    "kind": "mcq",
+    "topic": "Respiration",
+    "difficulty": 1,
+    "stem": "The firefly uses energy from ATP to,",
+    "options": [
+     "store water",
+     "produce sound",
+     "produce light",
+     "make glucose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q048",
+    "kind": "mcq",
+    "topic": "Respiration",
+    "difficulty": 1,
+    "stem": "Asthma is caused mainly by,",
+    "options": [
+     "allergic inflammation narrowing the bronchioles",
+     "a bacterium destroying lung tissue",
+     "a virus in the nose",
+     "smoking only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q049",
+    "kind": "mcq",
+    "topic": "Respiration",
+    "difficulty": 1,
+    "stem": "Tuberculosis is caused by a,",
+    "options": [
+     "virus",
+     "fungus",
+     "allergen",
+     "bacterium"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q050",
+    "kind": "mcq",
+    "topic": "Respiration",
+    "difficulty": 1,
+    "stem": "Carbon monoxide in cigarette smoke is harmful because it,",
+    "options": [
+     "binds to haemoglobin and reduces oxygen transport",
+     "raises blood sugar",
+     "increases the oxygen in blood",
+     "cleans the lungs"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q051",
+    "kind": "mcq",
+    "topic": "Respiration",
+    "difficulty": 1,
+    "stem": "Nicotine in cigarette smoke,",
+    "options": [
+     "temporarily increases the heart rate",
+     "repairs cilia",
+     "reduces the heart rate permanently",
+     "kills bacteria in the lungs"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q052",
+    "kind": "mcq",
+    "topic": "Respiration",
+    "difficulty": 1,
+    "stem": "A lung disease of workers in quarries and the glass industry caused by inhaling silica is,",
+    "options": [
+     "silicosis",
+     "asbestosis",
+     "bronchitis",
+     "pneumonia"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q053",
+    "kind": "mcq",
+    "topic": "Excretion",
+    "difficulty": 1,
+    "stem": "The sum of all chemical reactions in the body is called,",
+    "options": [
+     "homeostasis",
+     "metabolism",
+     "digestion",
+     "excretion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q054",
+    "kind": "mcq",
+    "topic": "Excretion",
+    "difficulty": 1,
+    "stem": "Removal of waste products of metabolism from the body is,",
+    "options": [
+     "egestion",
+     "excretion",
+     "secretion",
+     "digestion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q055",
+    "kind": "mcq",
+    "topic": "Excretion",
+    "difficulty": 1,
+    "stem": "Faeces is NOT considered an excretory product because,",
+    "options": [
+     "it is solid",
+     "it contains water",
+     "it consists mainly of undigested food that was never part of cell metabolism",
+     "it leaves through the anus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q056",
+    "kind": "mcq",
+    "topic": "Excretion",
+    "difficulty": 1,
+    "stem": "Urea is produced in the,",
+    "options": [
+     "kidney",
+     "bladder",
+     "lungs",
+     "liver"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q057",
+    "kind": "mcq",
+    "topic": "Excretion",
+    "difficulty": 1,
+    "stem": "The structural and functional unit of the kidney is the,",
+    "options": [
+     "alveolus",
+     "neuron",
+     "villus",
+     "nephron"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q058",
+    "kind": "mcq",
+    "topic": "Excretion",
+    "difficulty": 1,
+    "stem": "Urine is carried from the kidney to the bladder by the,",
+    "options": [
+     "ureter",
+     "urethra",
+     "renal vein",
+     "renal artery"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q059",
+    "kind": "mcq",
+    "topic": "Excretion",
+    "difficulty": 1,
+    "stem": "The network of capillaries inside Bowman's capsule is the,",
+    "options": [
+     "pelvis",
+     "glomerulus",
+     "collecting duct",
+     "loop of Henle"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q060",
+    "kind": "mcq",
+    "topic": "Excretion",
+    "difficulty": 1,
+    "stem": "Blood in the glomerulus is under high pressure because,",
+    "options": [
+     "the glomerulus has no walls",
+     "the renal vein is blocked",
+     "the efferent arteriole is narrower than the afferent arteriole",
+     "the heart is in the kidney"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q061",
+    "kind": "mcq",
+    "topic": "Excretion",
+    "difficulty": 1,
+    "stem": "Filtration of blood under pressure into Bowman's capsule is called,",
+    "options": [
+     "secretion",
+     "osmosis",
+     "ultrafiltration",
+     "selective reabsorption"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q062",
+    "kind": "mcq",
+    "topic": "Excretion",
+    "difficulty": 1,
+    "stem": "Which substance is NOT normally found in the glomerular filtrate?",
+    "options": [
+     "urea",
+     "water",
+     "plasma proteins",
+     "glucose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q063",
+    "kind": "mcq",
+    "topic": "Excretion",
+    "difficulty": 1,
+    "stem": "In a healthy person, the amount of glucose reabsorbed from the filtrate is,",
+    "options": [
+     "0%",
+     "50%",
+     "10%",
+     "100%"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q064",
+    "kind": "mcq",
+    "topic": "Excretion",
+    "difficulty": 1,
+    "stem": "Glucose in the urine may be a sign of,",
+    "options": [
+     "anaemia",
+     "asthma",
+     "constipation",
+     "diabetes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q065",
+    "kind": "mcq",
+    "topic": "Excretion",
+    "difficulty": 1,
+    "stem": "Movement of H+, K+ and certain drugs from blood into the tubule is,",
+    "options": [
+     "ultrafiltration",
+     "reabsorption",
+     "secretion",
+     "excretion by the lungs"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q066",
+    "kind": "mcq",
+    "topic": "Excretion",
+    "difficulty": 1,
+    "stem": "When both kidneys fail, blood can be cleaned by a machine. This is,",
+    "options": [
+     "dialysis",
+     "filtration by the liver",
+     "lithotripsy",
+     "transfusion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q067",
+    "kind": "mcq",
+    "topic": "Excretion",
+    "difficulty": 1,
+    "stem": "Kidney stones are mostly crystals of,",
+    "options": [
+     "glucose",
+     "sodium chloride",
+     "calcium oxalate",
+     "urea"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q068",
+    "kind": "mcq",
+    "topic": "Excretion",
+    "difficulty": 1,
+    "stem": "Kidney and bladder stones can be broken with ultrasound or laser. This is,",
+    "options": [
+     "endoscopy",
+     "angioplasty",
+     "dialysis",
+     "lithotripsy"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q069",
+    "kind": "mcq",
+    "topic": "Excretion",
+    "difficulty": 1,
+    "stem": "Excretory products removed by the skin in sweat are,",
+    "options": [
+     "carbon dioxide only",
+     "bile pigments",
+     "glucose",
+     "water, salts and a little urea"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q070",
+    "kind": "mcq",
+    "topic": "Blood and Circulation",
+    "difficulty": 1,
+    "stem": "When blood is centrifuged, the pale yellow upper layer is the,",
+    "options": [
+     "plasma",
+     "white blood cells",
+     "red blood cells",
+     "platelets"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q071",
+    "kind": "mcq",
+    "topic": "Blood and Circulation",
+    "difficulty": 1,
+    "stem": "About what percentage of blood plasma is water?",
+    "options": [
+     "70%",
+     "92%",
+     "50%",
+     "99%"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q072",
+    "kind": "mcq",
+    "topic": "Blood and Circulation",
+    "difficulty": 1,
+    "stem": "Red blood cells are biconcave and have no nucleus. This helps them to,",
+    "options": [
+     "make antibodies",
+     "fight germs",
+     "carry more haemoglobin and oxygen",
+     "clot blood"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q073",
+    "kind": "mcq",
+    "topic": "Blood and Circulation",
+    "difficulty": 1,
+    "stem": "The life span of a red blood cell is about,",
+    "options": [
+     "24 hours",
+     "120 days",
+     "7 days",
+     "1 year"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q074",
+    "kind": "mcq",
+    "topic": "Blood and Circulation",
+    "difficulty": 1,
+    "stem": "One cubic millimetre of blood contains about how many red blood cells?",
+    "options": [
+     "five hundred million",
+     "five thousand",
+     "five million",
+     "fifty"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q075",
+    "kind": "mcq",
+    "topic": "Blood and Circulation",
+    "difficulty": 1,
+    "stem": "Haemoglobin combines with oxygen to form,",
+    "options": [
+     "oxyhaemoglobin",
+     "carboxyhaemoglobin",
+     "glycogen",
+     "plasma"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q076",
+    "kind": "mcq",
+    "topic": "Blood and Circulation",
+    "difficulty": 1,
+    "stem": "White blood cells protect the body by,",
+    "options": [
+     "clotting blood",
+     "phagocytosis and producing antibodies",
+     "producing hormones",
+     "carrying oxygen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q077",
+    "kind": "mcq",
+    "topic": "Blood and Circulation",
+    "difficulty": 1,
+    "stem": "The number of white blood cells in 1 mm^{3} of blood is about,",
+    "options": [
+     "100",
+     "150 000 to 400 000",
+     "4 000 to 11 000",
+     "5 million"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q078",
+    "kind": "mcq",
+    "topic": "Blood and Circulation",
+    "difficulty": 1,
+    "stem": "Cell fragments that help blood to clot are,",
+    "options": [
+     "neutrophils",
+     "red blood cells",
+     "platelets",
+     "lymphocytes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q079",
+    "kind": "mcq",
+    "topic": "Blood and Circulation",
+    "difficulty": 1,
+    "stem": "The platelet count drops sharply in,",
+    "options": [
+     "dengue",
+     "diabetes",
+     "asthma",
+     "constipation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q080",
+    "kind": "mcq",
+    "topic": "Blood and Circulation",
+    "difficulty": 1,
+    "stem": "Blood cells are produced in the,",
+    "options": [
+     "red bone marrow",
+     "kidney",
+     "heart",
+     "liver"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q081",
+    "kind": "mcq",
+    "topic": "Blood and Circulation",
+    "difficulty": 1,
+    "stem": "The chamber of the heart with the thickest wall is the,",
+    "options": [
+     "right ventricle",
+     "left ventricle",
+     "right atrium",
+     "left atrium"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q082",
+    "kind": "mcq",
+    "topic": "Blood and Circulation",
+    "difficulty": 1,
+    "stem": "Oxygenated blood returns from the lungs to the heart through the,",
+    "options": [
+     "pulmonary artery",
+     "aorta",
+     "vena cava",
+     "pulmonary veins"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q083",
+    "kind": "mcq",
+    "topic": "Blood and Circulation",
+    "difficulty": 1,
+    "stem": "In humans, blood passes through the heart twice in one complete circuit. This is,",
+    "options": [
+     "double circulation",
+     "open circulation",
+     "single circulation",
+     "lymph circulation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q084",
+    "kind": "mcq",
+    "topic": "Blood and Circulation",
+    "difficulty": 1,
+    "stem": "The normal resting heart rate of a healthy adult is about,",
+    "options": [
+     "20 beats per minute",
+     "150 beats per minute",
+     "72 beats per minute",
+     "7 beats per minute"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q085",
+    "kind": "mcq",
+    "topic": "Blood and Circulation",
+    "difficulty": 1,
+    "stem": "A record of the electrical activity of the heart is the,",
+    "options": [
+     "ultrasound",
+     "electrocardiogram (ECG)",
+     "X-ray",
+     "blood test"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q086",
+    "kind": "mcq",
+    "topic": "Blood and Circulation",
+    "difficulty": 1,
+    "stem": "The 'lub' sound of the heart is made when,",
+    "options": [
+     "blood enters the lungs",
+     "the semilunar valves close",
+     "the atria open",
+     "the bicuspid and tricuspid valves close"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q087",
+    "kind": "mcq",
+    "topic": "Blood and Circulation",
+    "difficulty": 1,
+    "stem": "Normal resting blood pressure of an adult is about,",
+    "options": [
+     "200/150 mmHg",
+     "80/120 mmHg",
+     "120/80 mmHg",
+     "60/40 mmHg"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q088",
+    "kind": "mcq",
+    "topic": "Blood and Circulation",
+    "difficulty": 1,
+    "stem": "Excess tissue fluid is returned to the blood through the,",
+    "options": [
+     "lymphatic system",
+     "digestive system",
+     "urinary system",
+     "nervous system"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q089",
+    "kind": "mcq",
+    "topic": "Blood and Circulation",
+    "difficulty": 1,
+    "stem": "Lymph nodes swell during an infection because they,",
+    "options": [
+     "make red blood cells",
+     "destroy pathogens by phagocytosis",
+     "pump lymph",
+     "store fat"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q090",
+    "kind": "mcq",
+    "topic": "Blood and Circulation",
+    "difficulty": 1,
+    "stem": "Fatty deposits of LDL cholesterol on the inner walls of arteries are called,",
+    "options": [
+     "anaemia",
+     "hypotension",
+     "atheroma",
+     "thrombosis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q091",
+    "kind": "mcq",
+    "topic": "Blood and Circulation",
+    "difficulty": 1,
+    "stem": "Chest pain caused by narrowed coronary arteries is,",
+    "options": [
+     "angina",
+     "asthma",
+     "nephritis",
+     "gastritis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q092",
+    "kind": "mcq",
+    "topic": "Blood and Circulation",
+    "difficulty": 1,
+    "stem": "A blood clot blocking a blood vessel is,",
+    "options": [
+     "dialysis",
+     "emulsification",
+     "thrombosis",
+     "hypertension"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q093",
+    "kind": "mcq",
+    "topic": "Blood and Circulation",
+    "difficulty": 1,
+    "stem": "High blood pressure is called,",
+    "options": [
+     "homeostasis",
+     "hypoglycaemia",
+     "hypertension",
+     "hypotension"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q094",
+    "kind": "mcq",
+    "topic": "Blood and Circulation",
+    "difficulty": 1,
+    "stem": "Which food is high in saturated fat and raises LDL?",
+    "options": [
+     "whole grains",
+     "fruits",
+     "beef and full-cream milk",
+     "green leaves"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q095",
+    "kind": "mcq",
+    "topic": "Coordination",
+    "difficulty": 1,
+    "stem": "The ability of living things to respond to stimuli is,",
+    "options": [
+     "irritability",
+     "metabolism",
+     "homeostasis",
+     "excretion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q096",
+    "kind": "mcq",
+    "topic": "Coordination",
+    "difficulty": 1,
+    "stem": "Muscles and glands that carry out a response are called,",
+    "options": [
+     "stimuli",
+     "neurons",
+     "effectors",
+     "receptors"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q097",
+    "kind": "mcq",
+    "topic": "Coordination",
+    "difficulty": 1,
+    "stem": "In nervous coordination, messages are carried as,",
+    "options": [
+     "enzymes",
+     "lymph",
+     "hormones in blood",
+     "nerve impulses"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q098",
+    "kind": "mcq",
+    "topic": "Coordination",
+    "difficulty": 1,
+    "stem": "The structural unit of the nervous system is the,",
+    "options": [
+     "neuron",
+     "nephron",
+     "alveolus",
+     "villus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q099",
+    "kind": "mcq",
+    "topic": "Coordination",
+    "difficulty": 1,
+    "stem": "The central nervous system consists of the,",
+    "options": [
+     "spinal cord and nerves",
+     "brain and nerves",
+     "brain and spinal cord",
+     "heart and brain"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q100",
+    "kind": "mcq",
+    "topic": "Coordination",
+    "difficulty": 1,
+    "stem": "The fluid around the brain and spinal cord that protects them is,",
+    "options": [
+     "plasma",
+     "cerebrospinal fluid",
+     "bile",
+     "lymph"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q101",
+    "kind": "mcq",
+    "topic": "Coordination",
+    "difficulty": 1,
+    "stem": "Thinking, learning, memory and voluntary movement are controlled by the,",
+    "options": [
+     "medulla oblongata",
+     "cerebellum",
+     "cerebrum",
+     "spinal cord"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q102",
+    "kind": "mcq",
+    "topic": "Coordination",
+    "difficulty": 1,
+    "stem": "Balance and coordination of muscular movement are controlled by the,",
+    "options": [
+     "medulla oblongata",
+     "cerebellum",
+     "hypothalamus",
+     "cerebrum"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q103",
+    "kind": "mcq",
+    "topic": "Coordination",
+    "difficulty": 1,
+    "stem": "Heart rate, breathing rate, coughing and vomiting are controlled by the,",
+    "options": [
+     "cerebrum",
+     "cerebellum",
+     "medulla oblongata",
+     "pituitary"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q104",
+    "kind": "mcq",
+    "topic": "Coordination",
+    "difficulty": 1,
+    "stem": "A rapid automatic response to a stimulus without conscious thought is,",
+    "options": [
+     "a reflex action",
+     "learning",
+     "a voluntary action",
+     "homeostasis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q105",
+    "kind": "mcq",
+    "topic": "Coordination",
+    "difficulty": 1,
+    "stem": "The neurons in a reflex arc, in order, are,",
+    "options": [
+     "motor, sensory, inter",
+     "inter, motor, sensory",
+     "sensory, motor, inter",
+     "sensory, inter (relay), motor"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q106",
+    "kind": "mcq",
+    "topic": "Coordination",
+    "difficulty": 1,
+    "stem": "The 'fight or flight' response is produced by the,",
+    "options": [
+     "kidney",
+     "cerebellum",
+     "parasympathetic nervous system",
+     "sympathetic nervous system"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q107",
+    "kind": "mcq",
+    "topic": "Coordination",
+    "difficulty": 1,
+    "stem": "Hormones are produced by,",
+    "options": [
+     "sweat glands",
+     "salivary glands",
+     "tear glands",
+     "endocrine (ductless) glands"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q108",
+    "kind": "mcq",
+    "topic": "Coordination",
+    "difficulty": 1,
+    "stem": "Which is a feature of hormones?",
+    "options": [
+     "they travel along nerves",
+     "they act only where they are made",
+     "they are needed in large amounts",
+     "they are carried in the blood and needed in small amounts"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q109",
+    "kind": "mcq",
+    "topic": "Homeostasis",
+    "difficulty": 1,
+    "stem": "Keeping the internal environment of the body constant is,",
+    "options": [
+     "homeostasis",
+     "irritability",
+     "coordination",
+     "metabolism"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q110",
+    "kind": "mcq",
+    "topic": "Homeostasis",
+    "difficulty": 1,
+    "stem": "The normal blood glucose level of a healthy adult is,",
+    "options": [
+     "300 to 400 mg per 100 ml",
+     "1 to 2 g per 100 ml",
+     "10 to 20 mg per 100 ml",
+     "80 to 120 mg per 100 ml"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q111",
+    "kind": "mcq",
+    "topic": "Homeostasis",
+    "difficulty": 1,
+    "stem": "When blood glucose is high, the pancreas secretes,",
+    "options": [
+     "insulin",
+     "adrenaline",
+     "glucagon",
+     "ADH"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q112",
+    "kind": "mcq",
+    "topic": "Homeostasis",
+    "difficulty": 1,
+    "stem": "Insulin is secreted by the,",
+    "options": [
+     "thyroid gland",
+     "beta cells of the islets of Langerhans",
+     "pituitary gland",
+     "alpha cells of the islets of Langerhans"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q113",
+    "kind": "mcq",
+    "topic": "Homeostasis",
+    "difficulty": 1,
+    "stem": "When blood glucose falls, glucagon converts,",
+    "options": [
+     "liver glycogen into glucose",
+     "protein into fat",
+     "glucose into glycogen",
+     "urea into glucose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q114",
+    "kind": "mcq",
+    "topic": "Homeostasis",
+    "difficulty": 1,
+    "stem": "Lack of insulin causes,",
+    "options": [
+     "diabetes",
+     "anaemia",
+     "goitre",
+     "dwarfism"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q115",
+    "kind": "mcq",
+    "topic": "Homeostasis",
+    "difficulty": 1,
+    "stem": "The thermoregulatory centre of the body is in the,",
+    "options": [
+     "hypothalamus",
+     "cerebellum",
+     "pancreas",
+     "medulla oblongata"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q116",
+    "kind": "mcq",
+    "topic": "Homeostasis",
+    "difficulty": 1,
+    "stem": "On a cold day, the body reduces heat loss by,",
+    "options": [
+     "dilating skin blood vessels",
+     "lying in the sun",
+     "narrowing skin blood vessels and reducing sweating",
+     "sweating more"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q117",
+    "kind": "mcq",
+    "topic": "Homeostasis",
+    "difficulty": 1,
+    "stem": "Shivering helps the body by,",
+    "options": [
+     "storing water",
+     "producing heat",
+     "losing heat",
+     "removing urea"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.Q118",
+    "kind": "mcq",
+    "topic": "Homeostasis",
+    "difficulty": 1,
+    "stem": "When body water is low, the pituitary secretes,",
+    "options": [
+     "glucagon",
+     "thyroxine",
+     "insulin",
+     "ADH, which increases water reabsorption in the kidney"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.W001",
+    "kind": "one_word",
+    "topic": "Digestion",
+    "difficulty": 1,
+    "stem": "Enzyme in saliva.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.W002",
+    "kind": "one_word",
+    "topic": "Digestion",
+    "difficulty": 1,
+    "stem": "Wave-like muscle contractions moving food along the gut.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.W003",
+    "kind": "one_word",
+    "topic": "Digestion",
+    "difficulty": 1,
+    "stem": "Flap that closes the trachea during swallowing.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.W004",
+    "kind": "one_word",
+    "topic": "Digestion",
+    "difficulty": 1,
+    "stem": "Breaking fats into small droplets by bile.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.W005",
+    "kind": "one_word",
+    "topic": "Digestion",
+    "difficulty": 1,
+    "stem": "Finger-like projections of the small intestine.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.W006",
+    "kind": "one_word",
+    "topic": "Digestion",
+    "difficulty": 1,
+    "stem": "Vessel in a villus that absorbs fatty acids and glycerol.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.W007",
+    "kind": "one_word",
+    "topic": "Respiration",
+    "difficulty": 1,
+    "stem": "Air sacs where gas exchange occurs.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.W008",
+    "kind": "one_word",
+    "topic": "Respiration",
+    "difficulty": 1,
+    "stem": "Product of anaerobic respiration in muscles.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.W009",
+    "kind": "one_word",
+    "topic": "Respiration",
+    "difficulty": 1,
+    "stem": "Molecule storing energy for cell processes.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.W010",
+    "kind": "one_word",
+    "topic": "Respiration",
+    "difficulty": 1,
+    "stem": "Gas in cigarette smoke that blocks haemoglobin.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.W011",
+    "kind": "one_word",
+    "topic": "Excretion",
+    "difficulty": 1,
+    "stem": "Functional unit of the kidney.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.W012",
+    "kind": "one_word",
+    "topic": "Excretion",
+    "difficulty": 1,
+    "stem": "Filtering of blood into Bowman's capsule.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.W013",
+    "kind": "one_word",
+    "topic": "Excretion",
+    "difficulty": 1,
+    "stem": "Cleaning blood with a machine after kidney failure.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.W014",
+    "kind": "one_word",
+    "topic": "Circulation",
+    "difficulty": 1,
+    "stem": "Protein in red blood cells that carries oxygen.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.W015",
+    "kind": "one_word",
+    "topic": "Circulation",
+    "difficulty": 1,
+    "stem": "Cell fragments that help clotting.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.W016",
+    "kind": "one_word",
+    "topic": "Circulation",
+    "difficulty": 1,
+    "stem": "Heart chamber with the thickest wall.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.W017",
+    "kind": "one_word",
+    "topic": "Circulation",
+    "difficulty": 1,
+    "stem": "Blood passing through the heart twice per circuit.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.W018",
+    "kind": "one_word",
+    "topic": "Circulation",
+    "difficulty": 1,
+    "stem": "Fatty deposit inside arteries.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.W019",
+    "kind": "one_word",
+    "topic": "Coordination",
+    "difficulty": 1,
+    "stem": "Part of the brain controlling balance.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.W020",
+    "kind": "one_word",
+    "topic": "Coordination",
+    "difficulty": 1,
+    "stem": "Part of the brain controlling heart rate and breathing.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.W021",
+    "kind": "one_word",
+    "topic": "Coordination",
+    "difficulty": 1,
+    "stem": "Automatic rapid response to a stimulus.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.W022",
+    "kind": "one_word",
+    "topic": "Coordination",
+    "difficulty": 1,
+    "stem": "Keeping the internal environment constant.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.W023",
+    "kind": "one_word",
+    "topic": "Coordination",
+    "difficulty": 1,
+    "stem": "Hormone that lowers blood glucose.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.W024",
+    "kind": "one_word",
+    "topic": "Coordination",
+    "difficulty": 1,
+    "stem": "Hormone that increases water reabsorption in the kidney.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.S001",
+    "kind": "structured",
+    "topic": "Digestion",
+    "difficulty": 2,
+    "section_title": "Structured Questions & Activities",
+    "stem": "Name the digestive juice, its source and the enzymes it contains: (a) saliva, (b) gastric juice, (c) pancreatic juice.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.S002",
+    "kind": "structured",
+    "topic": "Digestion",
+    "difficulty": 2,
+    "section_title": "Structured Questions & Activities",
+    "stem": "State four ways in which the small intestine is adapted for absorption.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.S003",
+    "kind": "structured",
+    "topic": "Respiration",
+    "difficulty": 2,
+    "section_title": "Structured Questions & Activities",
+    "stem": "Describe the bell-jar lung model and what each part represents.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.S004",
+    "kind": "structured",
+    "topic": "Respiration",
+    "difficulty": 2,
+    "section_title": "Structured Questions & Activities",
+    "stem": "Compare aerobic and anaerobic respiration in humans (oxygen, products, energy).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.S005",
+    "kind": "structured",
+    "topic": "Excretion",
+    "difficulty": 2,
+    "section_title": "Structured Questions & Activities",
+    "stem": "Name and explain the three processes in urine formation.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.S006",
+    "kind": "structured",
+    "topic": "Circulation",
+    "difficulty": 2,
+    "section_title": "Structured Questions & Activities",
+    "stem": "State one function each of red blood cells, white blood cells, platelets and plasma.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.S007",
+    "kind": "structured",
+    "topic": "Circulation",
+    "difficulty": 2,
+    "section_title": "Structured Questions & Activities",
+    "stem": "Explain how a diet high in saturated fat can lead to a heart attack.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.S008",
+    "kind": "structured",
+    "topic": "Coordination",
+    "difficulty": 2,
+    "section_title": "Structured Questions & Activities",
+    "stem": "Trace the reflex arc when you step on a thorn.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.S009",
+    "kind": "structured",
+    "topic": "Coordination",
+    "difficulty": 2,
+    "section_title": "Structured Questions & Activities",
+    "stem": "Explain how blood glucose is kept between 80 and 120 mg per 100 ml.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C06.S010",
+    "kind": "structured",
+    "topic": "Coordination",
+    "difficulty": 2,
+    "section_title": "Structured Questions & Activities",
+    "stem": "How does the body respond when the surroundings are very hot?",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "The human body carries out **digestion, respiration, excretion, circulation** and **coordination**, and keeps its internal environment constant (**[[homeostasis]]**).",
+   "sections": [
+    {
+     "heading": "1. Digestion",
+     "points": [
+      "**[[Digestion]]**: complex insoluble food → simple soluble products. Mechanical (teeth, churning) and chemical (enzymes).",
+      "Mouth: **salivary amylase** starch → maltose. **Epiglottis** closes the trachea; **peristalsis** moves food.",
+      "Stomach: **HCl + pepsin** (protein → polypeptides); **rennin** in infants; food stays about 3 h.",
+      "Duodenum: **bile** (liver, stored in gall bladder) **emulsifies** fat; pancreatic **trypsin, amylase, lipase**.",
+      "Ileum: maltase, sucrase, lactase, peptidase. End products: **monosaccharides, amino acids, fatty acids + glycerol**.",
+      "Absorption: **villi** and microvilli; fatty acids and glycerol into **lacteals**. Excess glucose → **glycogen** in the liver.",
+      "Large intestine (1.5 m) absorbs **water**. Diseases: gastritis, constipation, typhoid, diarrhoea (dehydration)."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G11/ch06/g11c6_digestion.png",
+       "caption": "Digestion along the gut"
+      }
+     ]
+    },
+    {
+     "heading": "2. Respiration",
+     "points": [
+      "Breathing in: intercostal muscles and **diaphragm contract**, chest volume up, air in. Breathing out: they relax.",
+      "Nose warms, moistens and filters air (mucus, **cilia**). Gas exchange by **diffusion** in the **alveoli** (thin, moist, large area, many capillaries).",
+      "Aerobic: complete breakdown, much energy, stored as **ATP**. Yeast: **alcohol fermentation**. Muscles: **lactic acid** (cramp).",
+      "Diseases: cold (virus), pneumonia, asthma (allergens), bronchitis, **tuberculosis** (bacterium), silicosis, asbestosis. Smoking: **CO** blocks haemoglobin; nicotine raises heart rate."
+     ],
+     "equations": [
+      {
+       "lhs": "Aerobic",
+       "rhs": "C6H12O6 + 6O2 → 6CO2 + 6H2O + energy"
+      }
+     ],
+     "images": []
+    },
+    {
+     "heading": "3. Excretion",
+     "points": [
+      "**Excretion** removes metabolic wastes (CO2, urea, uric acid, salts, water). Faeces are not excretory (undigested food).",
+      "Urinary system: kidneys → ureters → bladder → urethra. Unit: **[[nephron]]** (about 1 million per kidney).",
+      "**Ultrafiltration** in the glomerulus (efferent arteriole narrower → high pressure); no proteins or cells in filtrate.",
+      "**Selective reabsorption**: all glucose, amino acids, vitamins, about 90% of water. **Secretion**: H+, K+, NH4+, creatinine, drugs.",
+      "Disorders: renal failure (**dialysis**, transplant), nephritis, kidney stones (calcium oxalate; **lithotripsy**)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "4. Blood",
+     "points": [
+      "**Plasma** (92% water) + corpuscles. **RBC**: no nucleus, biconcave, **haemoglobin**, 5 million per mm^{3}, live 120 days.",
+      "**WBC**: 4 000–11 000 per mm^{3}; phagocytosis and antibodies. **Platelets**: 150 000–400 000 per mm^{3}; clotting (fall in dengue).",
+      "All are made in **red bone marrow**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "5. Heart and Circulation",
+     "points": [
+      "Four chambers; **left ventricle** has the thickest wall. Valves keep one-way flow ('lub' = AV valves close, 'dup' = semilunar valves close).",
+      "**Double circulation**: pulmonary (heart–lungs) and systemic (heart–body).",
+      "Heart rate about **72 per minute**; **ECG** records heart activity; normal BP about **120/80 mmHg**.",
+      "**Lymphatic system** returns tissue fluid; lymph nodes destroy pathogens.",
+      "Disorders: **atheroma** (LDL), angina, **hypertension**, hypotension, **thrombosis** (stroke, heart attack)."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G11/ch06/g11c6_circulation.png",
+       "caption": "Double circulation"
+      }
+     ]
+    },
+    {
+     "heading": "6. Nervous Coordination",
+     "points": [
+      "Stimulus → **receptor** → nerves → **effector** (muscle or gland) → response.",
+      "CNS = brain + spinal cord, protected by skull, vertebrae, meninges and **cerebrospinal fluid**.",
+      "**Cerebrum**: thinking, senses, voluntary movement. **Cerebellum**: balance and coordination. **Medulla**: heartbeat, breathing, coughing, vomiting.",
+      "**Reflex action**: fast and automatic; sensory → relay → motor neuron. Autonomic: **sympathetic** (fight or flight) vs parasympathetic."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G11/ch06/g11c6_reflex.png",
+       "caption": "The reflex arc"
+      }
+     ]
+    },
+    {
+     "heading": "7. Hormones and Homeostasis",
+     "points": [
+      "Endocrine (ductless) glands release **hormones** into blood; small amounts act on target organs.",
+      "Blood glucose 80–120 mg/100 ml: **insulin** (beta cells) lowers it; **glucagon** (alpha cells) raises it. Lack of insulin → **diabetes**.",
+      "Body temperature 37 °C, controlled by the **hypothalamus**: cold → vessels narrow, less sweat, hair erect, shivering; hot → vessels dilate, more sweat.",
+      "Water balance: low water → pituitary releases **ADH** → more water reabsorbed in the kidney."
+     ],
+     "equations": [],
+     "images": []
+    }
+   ]
+  },
+  "activities": [
+   {
+    "title": "Starch Digestion in the Mouth",
+    "aim": "To show that saliva begins the digestion of starch.",
+    "materials": [
+     "a piece of bread or a little cooked rice",
+     "two test tubes",
+     "starch solution",
+     "iodine solution",
+     "saliva (diluted)",
+     "warm water bath"
+    ],
+    "steps": [
+     "Chew bread or rice for a few minutes and notice the taste.",
+     "Put equal starch solution in two tubes; add diluted saliva to one and water to the other.",
+     "Keep both in warm water for 15 minutes and then add iodine to each."
+    ],
+    "observation": "The food becomes sweet on chewing. The tube with water turns blue-black; the tube with saliva shows little or no blue-black colour.",
+    "conclusion": "Salivary amylase digests starch into maltose, which tastes sweet; digestion starts in the mouth.",
+    "setup_image": "images/SCI/G11/ch06/setup_two_tubes.png"
+   },
+   {
+    "title": "Activity 6.1 — Model of Breathing (Bell Jar)",
+    "aim": "To demonstrate how air enters and leaves the lungs.",
+    "materials": [
+     "small bell jar",
+     "Y-shaped glass tube",
+     "cork with a bore",
+     "two balloons",
+     "rubber sheet",
+     "rubber bands"
+    ],
+    "steps": [
+     "Fix the balloons to the Y-tube, pass it through the cork and fit it into the bell jar.",
+     "Tie the rubber sheet across the open base.",
+     "Pull the sheet down, then release it, and observe the balloons."
+    ],
+    "observation": "When the sheet is pulled down the balloons inflate; when it is released they deflate.",
+    "conclusion": "Increasing the volume of the chest lowers the pressure and air enters the lungs (inhalation); decreasing it pushes air out (exhalation). The sheet acts like the diaphragm.",
+    "setup_image": "images/SCI/G11/ch06/setup_lung_model.png"
+   },
+   {
+    "title": "Activity 6.2 — Internal Structure of a Kidney",
+    "aim": "To identify the parts of a kidney.",
+    "materials": [
+     "a goat or cow kidney (or a model)",
+     "dissecting tray",
+     "scalpel (teacher)",
+     "hand lens"
+    ],
+    "steps": [
+     "Observe the external shape and the renal artery, renal vein and ureter.",
+     "With the teacher's help, cut the kidney lengthwise.",
+     "Identify the cortex, medulla, pyramids and pelvis."
+    ],
+    "observation": "An outer darker cortex, an inner medulla with cone-shaped pyramids, and a hollow pelvis leading to the ureter are seen.",
+    "conclusion": "Nephrons in the cortex and medulla filter blood; urine collects in the pelvis and passes down the ureter.",
+    "setup_image": "images/SCI/G11/ch06/setup_specimen.png"
+   },
+   {
+    "title": "Activity 6.3 — Blood Flow in Capillaries",
+    "aim": "To observe blood moving through capillaries.",
+    "materials": [
+     "a small live fish or tadpole",
+     "glass slide",
+     "wet cotton wool",
+     "light microscope"
+    ],
+    "steps": [
+     "Place the fish on the slide and cover the gills with wet cotton wool.",
+     "Observe the thin tail fin under the low power of the microscope.",
+     "Return the fish to water quickly."
+    ],
+    "observation": "Blood cells are seen moving in single file through very fine vessels.",
+    "conclusion": "Blood flows continuously through capillaries, where exchange with the tissues takes place.",
+    "setup_image": "images/SCI/G11/ch06/setup_fish_slide.png"
+   },
+   {
+    "title": "Activity 6.4 — Structure of the Heart",
+    "aim": "To observe the external and internal structure of a mammalian heart.",
+    "materials": [
+     "a goat heart or a model",
+     "dissecting tray",
+     "scalpel (teacher)"
+    ],
+    "steps": [
+     "Identify the aorta, pulmonary artery, vena cava and pulmonary veins.",
+     "Cut open the heart (teacher) and identify the four chambers and the valves.",
+     "Compare the thickness of the walls of the atria and ventricles."
+    ],
+    "observation": "There are two thin-walled atria and two thick-walled ventricles; the left ventricle wall is the thickest; bicuspid and tricuspid valves lie between atria and ventricles.",
+    "conclusion": "The left ventricle has the thickest muscle because it pumps blood to the whole body; valves keep blood flowing one way.",
+    "setup_image": "images/SCI/G11/ch06/setup_specimen.png"
+   }
+  ],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G11.C06.Q001": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q002": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q003": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q004": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q005": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q006": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q007": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q008": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q009": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q010": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q011": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q012": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q013": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q014": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q015": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q016": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q017": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q018": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q019": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q020": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q021": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q022": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q023": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q024": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q025": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q026": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q027": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q028": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q029": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q030": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q031": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q032": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q033": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q034": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q035": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q036": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q037": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q038": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q039": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q040": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q041": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q042": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q043": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q044": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q045": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q046": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q047": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q048": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q049": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q050": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q051": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q052": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q053": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q054": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q055": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q056": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q057": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q058": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q059": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q060": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q061": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q062": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q063": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q064": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q065": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q066": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q067": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q068": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q069": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q070": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q071": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q072": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q073": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q074": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q075": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q076": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q077": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q078": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q079": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q080": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q081": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q082": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q083": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q084": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q085": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q086": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q087": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q088": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q089": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q090": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q091": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q092": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q093": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q094": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q095": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q096": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q097": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q098": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q099": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q100": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q101": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q102": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q103": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q104": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q105": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q106": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q107": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q108": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q109": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q110": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q111": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q112": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q113": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q114": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q115": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q116": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q117": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.Q118": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C06.W001": {
+   "correct_text": "Salivary amylase (ptyalin)"
+  },
+  "SL_OL.SCI.G11.C06.W002": {
+   "correct_text": "Peristalsis"
+  },
+  "SL_OL.SCI.G11.C06.W003": {
+   "correct_text": "Epiglottis"
+  },
+  "SL_OL.SCI.G11.C06.W004": {
+   "correct_text": "Emulsification"
+  },
+  "SL_OL.SCI.G11.C06.W005": {
+   "correct_text": "Villi"
+  },
+  "SL_OL.SCI.G11.C06.W006": {
+   "correct_text": "Lacteal"
+  },
+  "SL_OL.SCI.G11.C06.W007": {
+   "correct_text": "Alveoli"
+  },
+  "SL_OL.SCI.G11.C06.W008": {
+   "correct_text": "Lactic acid"
+  },
+  "SL_OL.SCI.G11.C06.W009": {
+   "correct_text": "ATP"
+  },
+  "SL_OL.SCI.G11.C06.W010": {
+   "correct_text": "Carbon monoxide"
+  },
+  "SL_OL.SCI.G11.C06.W011": {
+   "correct_text": "Nephron"
+  },
+  "SL_OL.SCI.G11.C06.W012": {
+   "correct_text": "Ultrafiltration"
+  },
+  "SL_OL.SCI.G11.C06.W013": {
+   "correct_text": "Dialysis"
+  },
+  "SL_OL.SCI.G11.C06.W014": {
+   "correct_text": "Haemoglobin"
+  },
+  "SL_OL.SCI.G11.C06.W015": {
+   "correct_text": "Platelets"
+  },
+  "SL_OL.SCI.G11.C06.W016": {
+   "correct_text": "Left ventricle"
+  },
+  "SL_OL.SCI.G11.C06.W017": {
+   "correct_text": "Double circulation"
+  },
+  "SL_OL.SCI.G11.C06.W018": {
+   "correct_text": "Atheroma"
+  },
+  "SL_OL.SCI.G11.C06.W019": {
+   "correct_text": "Cerebellum"
+  },
+  "SL_OL.SCI.G11.C06.W020": {
+   "correct_text": "Medulla oblongata"
+  },
+  "SL_OL.SCI.G11.C06.W021": {
+   "correct_text": "Reflex action"
+  },
+  "SL_OL.SCI.G11.C06.W022": {
+   "correct_text": "Homeostasis"
+  },
+  "SL_OL.SCI.G11.C06.W023": {
+   "correct_text": "Insulin"
+  },
+  "SL_OL.SCI.G11.C06.W024": {
+   "correct_text": "ADH (antidiuretic hormone)"
+  },
+  "SL_OL.SCI.G11.C06.S001": {
+   "correct_text": "(a) Salivary glands: salivary amylase. (b) Stomach wall: pepsin (and HCl; rennin in infants). (c) Pancreas: trypsin, amylase, lipase."
+  },
+  "SL_OL.SCI.G11.C06.S002": {
+   "correct_text": "Circular folds; many villi; microvilli on epithelial cells; thin epithelium; rich blood supply and lacteals; great length (about 7 m)."
+  },
+  "SL_OL.SCI.G11.C06.S003": {
+   "correct_text": "Bell jar = chest cavity; rubber sheet = diaphragm; balloons = lungs; tube = trachea. Pulling the sheet down increases the volume, pressure falls and air enters the balloons (inhalation); releasing it reverses the process (exhalation)."
+  },
+  "SL_OL.SCI.G11.C06.S004": {
+   "correct_text": "Aerobic: needs oxygen; products CO2, water and much energy (complete breakdown). Anaerobic in muscle: no oxygen; product lactic acid; little energy (incomplete breakdown)."
+  },
+  "SL_OL.SCI.G11.C06.S005": {
+   "correct_text": "Ultrafiltration: small molecules forced from the glomerulus into Bowman's capsule under high pressure. Selective reabsorption: glucose, amino acids, most water and salts return to blood. Secretion: H+, K+, NH4+, creatinine and drugs move from blood into the tubule."
+  },
+  "SL_OL.SCI.G11.C06.S006": {
+   "correct_text": "RBC: carry oxygen (haemoglobin). WBC: defence by phagocytosis and antibodies. Platelets: blood clotting. Plasma: transports nutrients, wastes, hormones, CO2 and heat."
+  },
+  "SL_OL.SCI.G11.C06.S007": {
+   "correct_text": "It raises LDL cholesterol, which forms atheroma in coronary arteries; the lumen narrows (angina, hypertension) and a clot (coronary thrombosis) can block blood flow to the heart muscle, causing a heart attack."
+  },
+  "SL_OL.SCI.G11.C06.S008": {
+   "correct_text": "Stimulus (thorn) → receptor in skin → sensory neuron → relay neuron in the spinal cord → motor neuron → effector (leg muscles) → response (leg lifted)."
+  },
+  "SL_OL.SCI.G11.C06.S009": {
+   "correct_text": "High glucose: beta cells secrete insulin, which converts glucose to glycogen in the liver (and to fat). Low glucose: alpha cells secrete glucagon, which converts glycogen to glucose."
+  },
+  "SL_OL.SCI.G11.C06.S010": {
+   "correct_text": "The hypothalamus causes skin blood vessels to dilate (more heat lost) and sweat glands to secrete more sweat; evaporation of sweat removes heat."
+  }
+ }
+}

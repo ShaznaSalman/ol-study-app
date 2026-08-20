@@ -1,0 +1,2473 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G11.C05",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G11",
+  "part": "I",
+  "number": 5,
+  "title": "Geometrical Optics",
+  "strands": "Physics",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 5.1–5.4: luminous and non-luminous objects; reflection and plane mirrors; concave and convex mirrors, focal length and ray diagrams; refraction, laws of refraction and refractive index; critical angle, total internal reflection, optical fibres and prisms; convex and concave lenses, images and uses.",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G11.C05.Q001",
+    "kind": "mcq",
+    "topic": "Light and Objects",
+    "difficulty": 1,
+    "stem": "Objects that give out their own light, such as a candle flame, are,",
+    "options": [
+     "luminous",
+     "opaque",
+     "translucent",
+     "non-luminous"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q002",
+    "kind": "mcq",
+    "topic": "Light and Objects",
+    "difficulty": 1,
+    "stem": "We see a non-luminous object because,",
+    "options": [
+     "it reflects light that enters our eyes",
+     "it absorbs all light",
+     "it emits its own light",
+     "our eyes emit light"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q003",
+    "kind": "mcq",
+    "topic": "Light and Objects",
+    "difficulty": 1,
+    "stem": "A material through which light passes clearly, such as glass, is,",
+    "options": [
+     "transparent",
+     "opaque",
+     "luminous",
+     "translucent"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q004",
+    "kind": "mcq",
+    "topic": "Light and Objects",
+    "difficulty": 1,
+    "stem": "Tissue paper and oil paper, through which objects are seen unclearly, are,",
+    "options": [
+     "luminous",
+     "opaque",
+     "transparent",
+     "translucent"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q005",
+    "kind": "mcq",
+    "topic": "Light and Objects",
+    "difficulty": 1,
+    "stem": "Bricks and stones, through which no light passes, are,",
+    "options": [
+     "luminous",
+     "transparent",
+     "translucent",
+     "opaque"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q006",
+    "kind": "mcq",
+    "topic": "Light and Objects",
+    "difficulty": 1,
+    "stem": "A bundle of rays that meet at a point is a,",
+    "options": [
+     "divergent beam",
+     "parallel beam",
+     "convergent beam",
+     "single ray"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q007",
+    "kind": "mcq",
+    "topic": "Light and Objects",
+    "difficulty": 1,
+    "stem": "A light ray is drawn as a straight line with an arrow head to show its,",
+    "options": [
+     "intensity",
+     "colour",
+     "speed",
+     "direction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q008",
+    "kind": "mcq",
+    "topic": "Reflection by a Plane Mirror",
+    "difficulty": 1,
+    "stem": "The imaginary line drawn perpendicular to a mirror at the point of incidence is the,",
+    "options": [
+     "focal line",
+     "incident ray",
+     "normal",
+     "principal axis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q009",
+    "kind": "mcq",
+    "topic": "Reflection by a Plane Mirror",
+    "difficulty": 1,
+    "stem": "The angle between the incident ray and the normal is the,",
+    "options": [
+     "angle of incidence",
+     "angle of reflection",
+     "angle of refraction",
+     "critical angle"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q010",
+    "kind": "mcq",
+    "topic": "Reflection by a Plane Mirror",
+    "difficulty": 1,
+    "stem": "The second law of reflection states that,",
+    "options": [
+     "angles of incidence and reflection add up to 90°",
+     "the reflected ray is always perpendicular to the mirror",
+     "the incident ray is parallel to the mirror",
+     "the angle of incidence equals the angle of reflection"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q011",
+    "kind": "mcq",
+    "topic": "Reflection by a Plane Mirror",
+    "difficulty": 1,
+    "stem": "A ray strikes a plane mirror with an angle of incidence of 35°. The angle of reflection is,",
+    "options": [
+     "90°",
+     "35°",
+     "55°",
+     "70°"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q012",
+    "kind": "mcq",
+    "topic": "Reflection by a Plane Mirror",
+    "difficulty": 1,
+    "stem": "A ray makes an angle of 30° with the surface of a plane mirror. The angle of reflection is,",
+    "options": [
+     "30°",
+     "120°",
+     "60°",
+     "90°"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q013",
+    "kind": "mcq",
+    "topic": "Reflection by a Plane Mirror",
+    "difficulty": 1,
+    "stem": "A ray incident perpendicularly on a plane mirror,",
+    "options": [
+     "is reflected back along the same path",
+     "passes through the mirror",
+     "is reflected at 45°",
+     "is absorbed"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q014",
+    "kind": "mcq",
+    "topic": "Reflection by a Plane Mirror",
+    "difficulty": 1,
+    "stem": "The image formed by a plane mirror is,",
+    "options": [
+     "virtual and the same size as the object",
+     "real and inverted",
+     "real and enlarged",
+     "virtual and diminished"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q015",
+    "kind": "mcq",
+    "topic": "Reflection by a Plane Mirror",
+    "difficulty": 1,
+    "stem": "An image that cannot be formed on a screen is called,",
+    "options": [
+     "a real image",
+     "an inverted image",
+     "a magnified image",
+     "a virtual image"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q016",
+    "kind": "mcq",
+    "topic": "Reflection by a Plane Mirror",
+    "difficulty": 1,
+    "stem": "In a plane mirror, the distance of the image behind the mirror is,",
+    "options": [
+     "zero",
+     "equal to the distance of the object in front",
+     "twice the object distance",
+     "half the object distance"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q017",
+    "kind": "mcq",
+    "topic": "Reflection by a Plane Mirror",
+    "difficulty": 1,
+    "stem": "AMBULANCE is written reversed on the front of ambulances because plane mirror images show,",
+    "options": [
+     "lateral inversion",
+     "magnification",
+     "total internal reflection",
+     "refraction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q018",
+    "kind": "mcq",
+    "topic": "Spherical Mirrors",
+    "difficulty": 1,
+    "stem": "A mirror whose reflecting surface curves inward is a,",
+    "options": [
+     "plano mirror",
+     "plane mirror",
+     "convex mirror",
+     "concave mirror"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q019",
+    "kind": "mcq",
+    "topic": "Spherical Mirrors",
+    "difficulty": 1,
+    "stem": "Convex mirrors are used as rear-view mirrors in vehicles because they,",
+    "options": [
+     "focus sunlight",
+     "give enlarged images",
+     "form real images",
+     "give a small upright image of a wide area"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q020",
+    "kind": "mcq",
+    "topic": "Spherical Mirrors",
+    "difficulty": 1,
+    "stem": "Dentists use concave mirrors because they,",
+    "options": [
+     "form no image",
+     "give diminished images",
+     "show a wide area",
+     "give enlarged images of the teeth"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q021",
+    "kind": "mcq",
+    "topic": "Spherical Mirrors",
+    "difficulty": 1,
+    "stem": "The centre point of a spherical mirror's surface is called the,",
+    "options": [
+     "pole",
+     "optical centre",
+     "centre of curvature",
+     "focus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q022",
+    "kind": "mcq",
+    "topic": "Spherical Mirrors",
+    "difficulty": 1,
+    "stem": "The centre of the sphere of which a spherical mirror is a part is the,",
+    "options": [
+     "principal focus",
+     "centre of curvature",
+     "focal point",
+     "pole"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q023",
+    "kind": "mcq",
+    "topic": "Spherical Mirrors",
+    "difficulty": 1,
+    "stem": "The line joining the pole and the centre of curvature is the,",
+    "options": [
+     "normal",
+     "principal axis",
+     "focal length",
+     "radius"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q024",
+    "kind": "mcq",
+    "topic": "Spherical Mirrors",
+    "difficulty": 1,
+    "stem": "Rays parallel to the principal axis of a concave mirror, after reflection,",
+    "options": [
+     "pass through the focal point",
+     "pass through the centre of curvature",
+     "travel parallel to the axis",
+     "diverge from the pole"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q025",
+    "kind": "mcq",
+    "topic": "Spherical Mirrors",
+    "difficulty": 1,
+    "stem": "Rays parallel to the principal axis of a convex mirror, after reflection,",
+    "options": [
+     "return along the axis",
+     "converge at the focal point in front",
+     "pass through the centre of curvature",
+     "diverge as if coming from the focal point behind the mirror"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q026",
+    "kind": "mcq",
+    "topic": "Spherical Mirrors",
+    "difficulty": 1,
+    "stem": "The focal point of a spherical mirror lies,",
+    "options": [
+     "twice as far as the centre of curvature",
+     "at the centre of curvature",
+     "midway between the pole and the centre of curvature",
+     "at the pole"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q027",
+    "kind": "mcq",
+    "topic": "Spherical Mirrors",
+    "difficulty": 1,
+    "stem": "A concave mirror has a radius of curvature of 40 cm. Its focal length is,",
+    "options": [
+     "10 cm",
+     "40 cm",
+     "80 cm",
+     "20 cm"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q028",
+    "kind": "mcq",
+    "topic": "Spherical Mirrors",
+    "difficulty": 1,
+    "stem": "The relationship between radius of curvature (r) and focal length (f) is,",
+    "options": [
+     "r = f/2",
+     "r = f",
+     "f = 2r",
+     "r = 2f"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q029",
+    "kind": "mcq",
+    "topic": "Spherical Mirrors",
+    "difficulty": 1,
+    "stem": "A ray passing through the centre of curvature of a concave mirror is,",
+    "options": [
+     "reflected through the focus",
+     "absorbed",
+     "reflected back along its own path",
+     "reflected parallel to the axis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q030",
+    "kind": "mcq",
+    "topic": "Spherical Mirrors",
+    "difficulty": 1,
+    "stem": "A ray passing through the focal point towards a concave mirror is reflected,",
+    "options": [
+     "towards the pole",
+     "parallel to the principal axis",
+     "through the centre of curvature",
+     "back along its own path"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q031",
+    "kind": "mcq",
+    "topic": "Images by Concave Mirrors",
+    "difficulty": 1,
+    "stem": "To find the focal length of a concave mirror roughly, you form a clear image of,",
+    "options": [
+     "a plane mirror",
+     "a candle placed at the pole",
+     "your face held very close",
+     "a distant object (scene outside a window) on a screen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q032",
+    "kind": "mcq",
+    "topic": "Images by Concave Mirrors",
+    "difficulty": 1,
+    "stem": "An object placed between the pole and focal point of a concave mirror gives an image that is,",
+    "options": [
+     "virtual, upright and diminished",
+     "real, inverted and diminished",
+     "real, inverted and enlarged",
+     "virtual, upright and enlarged"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q033",
+    "kind": "mcq",
+    "topic": "Images by Concave Mirrors",
+    "difficulty": 1,
+    "stem": "An object placed at the focal point of a concave mirror forms its image,",
+    "options": [
+     "at the pole",
+     "at the focal point",
+     "at the centre of curvature",
+     "at infinity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q034",
+    "kind": "mcq",
+    "topic": "Images by Concave Mirrors",
+    "difficulty": 1,
+    "stem": "An object between F and C of a concave mirror gives an image that is,",
+    "options": [
+     "real, inverted, diminished between F and C",
+     "at infinity",
+     "virtual, upright and enlarged",
+     "real, inverted, enlarged and beyond C"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q035",
+    "kind": "mcq",
+    "topic": "Images by Concave Mirrors",
+    "difficulty": 1,
+    "stem": "An object placed at the centre of curvature of a concave mirror gives an image that is,",
+    "options": [
+     "virtual and enlarged",
+     "real, inverted, same size and at C",
+     "real and diminished at F",
+     "at infinity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q036",
+    "kind": "mcq",
+    "topic": "Images by Concave Mirrors",
+    "difficulty": 1,
+    "stem": "An object beyond C of a concave mirror gives an image that is,",
+    "options": [
+     "virtual, upright, enlarged",
+     "real, inverted, enlarged beyond C",
+     "real, inverted, diminished, between F and C",
+     "at the pole"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q037",
+    "kind": "mcq",
+    "topic": "Images by Concave Mirrors",
+    "difficulty": 1,
+    "stem": "The image of a very distant object formed by a concave mirror is,",
+    "options": [
+     "at infinity",
+     "at C and the same size",
+     "real, inverted, very small and at F",
+     "virtual and upright"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q038",
+    "kind": "mcq",
+    "topic": "Images by Concave Mirrors",
+    "difficulty": 1,
+    "stem": "A shaving mirror is used with the face placed,",
+    "options": [
+     "between the pole and the focal point",
+     "at the focal point",
+     "at the centre of curvature",
+     "beyond the centre of curvature"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q039",
+    "kind": "mcq",
+    "topic": "Images by Convex Mirrors",
+    "difficulty": 1,
+    "stem": "Whatever the position of the object, a convex mirror always gives an image that is,",
+    "options": [
+     "real, inverted and enlarged",
+     "virtual and enlarged",
+     "virtual, upright and diminished",
+     "real and the same size"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q040",
+    "kind": "mcq",
+    "topic": "Images by Convex Mirrors",
+    "difficulty": 1,
+    "stem": "Convex mirrors are used in shops for security because they,",
+    "options": [
+     "form real images on screens",
+     "magnify objects",
+     "focus light on thieves",
+     "show a large area in a small image"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q041",
+    "kind": "mcq",
+    "topic": "Images by Convex Mirrors",
+    "difficulty": 1,
+    "stem": "A ray directed towards the centre of curvature of a convex mirror is,",
+    "options": [
+     "reflected through the focus",
+     "reflected parallel to the axis",
+     "reflected back along its own path",
+     "transmitted through"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q042",
+    "kind": "mcq",
+    "topic": "Refraction of Light",
+    "difficulty": 1,
+    "stem": "The bending of light when it passes from one medium into another is,",
+    "options": [
+     "dispersion",
+     "total internal reflection",
+     "reflection",
+     "refraction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q043",
+    "kind": "mcq",
+    "topic": "Refraction of Light",
+    "difficulty": 1,
+    "stem": "A pencil dipped in water appears bent because of,",
+    "options": [
+     "refraction",
+     "absorption",
+     "diffraction",
+     "reflection"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q044",
+    "kind": "mcq",
+    "topic": "Refraction of Light",
+    "difficulty": 1,
+    "stem": "Refraction occurs because,",
+    "options": [
+     "the speed of light differs in different media",
+     "the medium vibrates",
+     "light changes colour",
+     "light is absorbed"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q045",
+    "kind": "mcq",
+    "topic": "Refraction of Light",
+    "difficulty": 1,
+    "stem": "A ray incident at 90° to the surface (along the normal),",
+    "options": [
+     "bends towards the surface",
+     "passes straight through without bending",
+     "is totally reflected",
+     "bends away from the normal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q046",
+    "kind": "mcq",
+    "topic": "Refraction of Light",
+    "difficulty": 1,
+    "stem": "A medium in which light travels more slowly is called,",
+    "options": [
+     "opaque",
+     "optically rarer",
+     "luminous",
+     "optically denser"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q047",
+    "kind": "mcq",
+    "topic": "Refraction of Light",
+    "difficulty": 1,
+    "stem": "When light passes from air into glass, it bends,",
+    "options": [
+     "towards the normal",
+     "back into air",
+     "along the surface",
+     "away from the normal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q048",
+    "kind": "mcq",
+    "topic": "Refraction of Light",
+    "difficulty": 1,
+    "stem": "When light passes from glass into air, it bends,",
+    "options": [
+     "into the glass again",
+     "towards the normal",
+     "away from the normal",
+     "along the normal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q049",
+    "kind": "mcq",
+    "topic": "Refraction of Light",
+    "difficulty": 1,
+    "stem": "The speed of light in water is about,",
+    "options": [
+     "124 000 km s^{-1}",
+     "300 000 km s^{-1}",
+     "225 000 km s^{-1}",
+     "330 m s^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q050",
+    "kind": "mcq",
+    "topic": "Refraction of Light",
+    "difficulty": 1,
+    "stem": "In which medium does light travel slowest?",
+    "options": [
+     "air",
+     "water",
+     "diamond",
+     "glass"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q051",
+    "kind": "mcq",
+    "topic": "Refraction of Light",
+    "difficulty": 1,
+    "stem": "A coin at the bottom of a bucket of water appears,",
+    "options": [
+     "deeper than it is",
+     "invisible",
+     "at its true depth",
+     "raised (apparent depth less than real depth)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q052",
+    "kind": "mcq",
+    "topic": "Refraction of Light",
+    "difficulty": 1,
+    "stem": "In the glass block experiment, the ray leaving the block is called the,",
+    "options": [
+     "incident ray",
+     "normal",
+     "refracted ray",
+     "emergent ray"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q053",
+    "kind": "mcq",
+    "topic": "Refraction of Light",
+    "difficulty": 1,
+    "stem": "For a rectangular glass block, the emergent ray is,",
+    "options": [
+     "along the normal",
+     "parallel to the incident ray",
+     "totally reflected",
+     "perpendicular to the incident ray"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q054",
+    "kind": "mcq",
+    "topic": "Refraction of Light",
+    "difficulty": 1,
+    "stem": "The first law of refraction states that the incident ray, the refracted ray and the normal,",
+    "options": [
+     "are perpendicular to each other",
+     "meet at the focus",
+     "lie in the same plane",
+     "are parallel"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q055",
+    "kind": "mcq",
+    "topic": "Refraction of Light",
+    "difficulty": 1,
+    "stem": "Snell's law states that, for two given media,",
+    "options": [
+     "i + r = 90°",
+     "sin i x sin r is constant",
+     "sin i / sin r is constant",
+     "i = r"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q056",
+    "kind": "mcq",
+    "topic": "Refraction of Light",
+    "difficulty": 1,
+    "stem": "The refractive index of glass relative to air is about,",
+    "options": [
+     "1.5",
+     "1.33",
+     "1.0",
+     "2.4"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q057",
+    "kind": "mcq",
+    "topic": "Refraction of Light",
+    "difficulty": 1,
+    "stem": "The refractive index of water relative to air is about,",
+    "options": [
+     "1.5",
+     "1.33",
+     "3.0",
+     "0.75"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q058",
+    "kind": "mcq",
+    "topic": "Refraction of Light",
+    "difficulty": 1,
+    "stem": "Refractive index has,",
+    "options": [
+     "the unit m s^{-1}",
+     "the unit degree",
+     "the unit m",
+     "no unit"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q059",
+    "kind": "mcq",
+    "topic": "Refraction of Light",
+    "difficulty": 1,
+    "stem": "A ray in air strikes glass with sin i = 0.6. If n = 1.5, sin r is,",
+    "options": [
+     "0.4",
+     "0.9",
+     "1.5",
+     "0.6"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q060",
+    "kind": "mcq",
+    "topic": "Total Internal Reflection",
+    "difficulty": 1,
+    "stem": "Total internal reflection can occur only when light travels,",
+    "options": [
+     "along the normal",
+     "from a rarer to a denser medium",
+     "from a denser to a rarer medium",
+     "through a vacuum"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q061",
+    "kind": "mcq",
+    "topic": "Total Internal Reflection",
+    "difficulty": 1,
+    "stem": "The angle of incidence in the denser medium for which the angle of refraction is 90° is the,",
+    "options": [
+     "angle of deviation",
+     "critical angle",
+     "angle of reflection",
+     "angle of emergence"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q062",
+    "kind": "mcq",
+    "topic": "Total Internal Reflection",
+    "difficulty": 1,
+    "stem": "When the angle of incidence in the denser medium is greater than the critical angle, the light,",
+    "options": [
+     "is absorbed",
+     "travels along the boundary",
+     "passes into the rarer medium",
+     "is totally reflected back into the denser medium"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q063",
+    "kind": "mcq",
+    "topic": "Total Internal Reflection",
+    "difficulty": 1,
+    "stem": "The critical angle of water is about,",
+    "options": [
+     "49°",
+     "24°",
+     "90°",
+     "42°"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q064",
+    "kind": "mcq",
+    "topic": "Total Internal Reflection",
+    "difficulty": 1,
+    "stem": "Which material has the smallest critical angle?",
+    "options": [
+     "glass",
+     "water",
+     "air",
+     "diamond"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q065",
+    "kind": "mcq",
+    "topic": "Total Internal Reflection",
+    "difficulty": 1,
+    "stem": "Light travels long distances through an optical fibre by,",
+    "options": [
+     "repeated total internal reflection",
+     "refraction only",
+     "absorption",
+     "diffraction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q066",
+    "kind": "mcq",
+    "topic": "Total Internal Reflection",
+    "difficulty": 1,
+    "stem": "The medical instrument that uses optical fibres to view internal organs is the,",
+    "options": [
+     "endoscope",
+     "microscope",
+     "oscilloscope",
+     "stethoscope"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q067",
+    "kind": "mcq",
+    "topic": "Total Internal Reflection",
+    "difficulty": 1,
+    "stem": "A 45°-90°-45° prism turns a ray through 90° because,",
+    "options": [
+     "the prism is a mirror coated with silver",
+     "the 45° angle of incidence inside the glass is greater than the critical angle",
+     "glass absorbs light",
+     "the ray refracts at every face"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q068",
+    "kind": "mcq",
+    "topic": "Total Internal Reflection",
+    "difficulty": 1,
+    "stem": "Prisms using total internal reflection are used in,",
+    "options": [
+     "thermometers",
+     "microwave ovens",
+     "loudspeakers",
+     "binoculars, cameras and telescopes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q069",
+    "kind": "mcq",
+    "topic": "Total Internal Reflection",
+    "difficulty": 1,
+    "stem": "Optical fibres are now widely used in,",
+    "options": [
+     "measuring temperature",
+     "weighing",
+     "telephone and Internet communication",
+     "cooking"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q070",
+    "kind": "mcq",
+    "topic": "Lenses",
+    "difficulty": 1,
+    "stem": "A lens changes the direction of light by,",
+    "options": [
+     "reflection",
+     "refraction",
+     "absorption",
+     "total internal reflection only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q071",
+    "kind": "mcq",
+    "topic": "Lenses",
+    "difficulty": 1,
+    "stem": "A lens with two outward-curved surfaces is,",
+    "options": [
+     "bi-convex",
+     "plano-convex",
+     "plano-concave",
+     "bi-concave"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q072",
+    "kind": "mcq",
+    "topic": "Lenses",
+    "difficulty": 1,
+    "stem": "A lens with one flat surface and one inward-curved surface is,",
+    "options": [
+     "plano-convex",
+     "bi-concave",
+     "plano-concave",
+     "bi-convex"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q073",
+    "kind": "mcq",
+    "topic": "Lenses",
+    "difficulty": 1,
+    "stem": "A ray passing through the optical centre of a lens,",
+    "options": [
+     "is reflected back",
+     "passes through the focus",
+     "goes straight without bending",
+     "becomes parallel to the axis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q074",
+    "kind": "mcq",
+    "topic": "Lenses",
+    "difficulty": 1,
+    "stem": "Parallel rays from the sun passing through a convex lens,",
+    "options": [
+     "are reflected",
+     "diverge",
+     "converge to a point (the focus)",
+     "stay parallel"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q075",
+    "kind": "mcq",
+    "topic": "Lenses",
+    "difficulty": 1,
+    "stem": "A convex lens is also called a,",
+    "options": [
+     "converging lens",
+     "diverging lens",
+     "plane lens",
+     "prism"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q076",
+    "kind": "mcq",
+    "topic": "Lenses",
+    "difficulty": 1,
+    "stem": "A concave lens makes parallel rays,",
+    "options": [
+     "converge to the focal point",
+     "stay parallel",
+     "reflect back",
+     "diverge as if from the focal point"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q077",
+    "kind": "mcq",
+    "topic": "Lenses",
+    "difficulty": 1,
+    "stem": "The distance from the optical centre to the focal point of a lens is the,",
+    "options": [
+     "focal length",
+     "object distance",
+     "radius of curvature",
+     "principal axis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q078",
+    "kind": "mcq",
+    "topic": "Lenses",
+    "difficulty": 1,
+    "stem": "To find the focal length of a convex lens quickly, you focus,",
+    "options": [
+     "the lens on a plane mirror only",
+     "your eye",
+     "a clear image of a distant scene on a screen and measure the distance",
+     "a candle at the optical centre"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q079",
+    "kind": "mcq",
+    "topic": "Lenses",
+    "difficulty": 1,
+    "stem": "A ray parallel to the principal axis of a convex lens, after refraction,",
+    "options": [
+     "passes through the focal point on the other side",
+     "passes through the optical centre",
+     "returns along its path",
+     "goes straight"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q080",
+    "kind": "mcq",
+    "topic": "Lenses",
+    "difficulty": 1,
+    "stem": "A ray that passes through the focal point before a convex lens emerges,",
+    "options": [
+     "towards the optical centre",
+     "along its own path",
+     "through the other focus",
+     "parallel to the principal axis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q081",
+    "kind": "mcq",
+    "topic": "Images by Lenses",
+    "difficulty": 1,
+    "stem": "An object placed between the optical centre and F of a convex lens gives an image that is,",
+    "options": [
+     "real, inverted and diminished",
+     "virtual, upright and magnified",
+     "real, inverted and magnified",
+     "virtual and diminished"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q082",
+    "kind": "mcq",
+    "topic": "Images by Lenses",
+    "difficulty": 1,
+    "stem": "An object placed at F of a convex lens forms its image,",
+    "options": [
+     "at F on the same side",
+     "at 2F",
+     "at the optical centre",
+     "at infinity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q083",
+    "kind": "mcq",
+    "topic": "Images by Lenses",
+    "difficulty": 1,
+    "stem": "An object between F and 2F of a convex lens gives an image that is,",
+    "options": [
+     "real, inverted, diminished between F and 2F",
+     "the same size at 2F",
+     "real, inverted, magnified and beyond 2F",
+     "virtual and upright"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q084",
+    "kind": "mcq",
+    "topic": "Images by Lenses",
+    "difficulty": 1,
+    "stem": "An object at 2F of a convex lens gives an image that is,",
+    "options": [
+     "virtual and enlarged",
+     "real, inverted, same size at 2F on the other side",
+     "diminished at F",
+     "at infinity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q085",
+    "kind": "mcq",
+    "topic": "Images by Lenses",
+    "difficulty": 1,
+    "stem": "An object beyond 2F of a convex lens gives an image that is,",
+    "options": [
+     "virtual, upright, magnified",
+     "at infinity",
+     "real, inverted, diminished, between F and 2F",
+     "real, inverted, enlarged beyond 2F"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q086",
+    "kind": "mcq",
+    "topic": "Images by Lenses",
+    "difficulty": 1,
+    "stem": "A convex lens of focal length 10 cm. An object at 20 cm gives an image at,",
+    "options": [
+     "10 cm",
+     "40 cm, magnified",
+     "20 cm on the other side, same size",
+     "infinity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q087",
+    "kind": "mcq",
+    "topic": "Images by Lenses",
+    "difficulty": 1,
+    "stem": "The largest real image from a convex lens is obtained when the object is placed,",
+    "options": [
+     "just beyond F",
+     "between the lens and F",
+     "at 2F",
+     "far away"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q088",
+    "kind": "mcq",
+    "topic": "Images by Lenses",
+    "difficulty": 1,
+    "stem": "A concave lens always forms an image that is,",
+    "options": [
+     "real and magnified",
+     "real and inverted",
+     "virtual, upright and diminished",
+     "virtual and magnified"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q089",
+    "kind": "mcq",
+    "topic": "Images by Lenses",
+    "difficulty": 1,
+    "stem": "A hand lens (simple microscope) is used with the object placed,",
+    "options": [
+     "closer to the lens than F",
+     "at infinity",
+     "beyond 2F",
+     "at 2F"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q090",
+    "kind": "mcq",
+    "topic": "Images by Lenses",
+    "difficulty": 1,
+    "stem": "In a camera, the image on the film is,",
+    "options": [
+     "real and magnified",
+     "virtual and magnified",
+     "virtual and upright",
+     "real, inverted and diminished"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q091",
+    "kind": "mcq",
+    "topic": "Images by Lenses",
+    "difficulty": 1,
+    "stem": "The image formed on the retina of the eye is,",
+    "options": [
+     "real and inverted",
+     "real and upright",
+     "virtual and upright",
+     "virtual and inverted"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q092",
+    "kind": "mcq",
+    "topic": "Images by Lenses",
+    "difficulty": 1,
+    "stem": "The compound microscope uses two lenses called the,",
+    "options": [
+     "convex and concave mirrors",
+     "objective and eyepiece",
+     "pole and focus",
+     "prism and fibre"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q093",
+    "kind": "mcq",
+    "topic": "Images by Lenses",
+    "difficulty": 1,
+    "stem": "If the direction of a light ray is reversed, it retraces its path. This is the principle of,",
+    "options": [
+     "lateral inversion",
+     "total internal reflection",
+     "reversibility of light",
+     "rectilinear propagation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q094",
+    "kind": "mcq",
+    "topic": "Images by Lenses",
+    "difficulty": 1,
+    "stem": "A bag has convex lenses of focal lengths 10 cm, 20 cm and 25 cm. A simple way to identify them is to,",
+    "options": [
+     "focus a distant object on a screen with each and measure the distance",
+     "look at their colour",
+     "weigh them",
+     "drop them in water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q095",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "A convex lens has a focal length of 15 cm. To use it as a magnifying glass, the object must be placed,",
+    "options": [
+     "exactly 30 cm from the lens",
+     "less than 15 cm from the lens",
+     "more than 30 cm from the lens",
+     "at 15 cm from the lens"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q096",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "When light passes from water into glass, it bends towards the normal because glass is,",
+    "options": [
+     "optically denser than water",
+     "optically rarer than water",
+     "opaque",
+     "a mirror"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q097",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "The image seen in a plane mirror cannot be caught on a screen because,",
+    "options": [
+     "the reflected rays do not actually meet there",
+     "the mirror absorbs the light",
+     "it is inverted",
+     "it is too small"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q098",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Which statement about a real image is correct?",
+    "options": [
+     "it can be formed on a screen",
+     "it is always upright",
+     "it is always larger than the object",
+     "it is formed only by plane mirrors"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q099",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "A projector forms a large image on a screen. The slide must be placed,",
+    "options": [
+     "between F and 2F of the convex lens",
+     "beyond 2F",
+     "at the optical centre",
+     "inside F"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q100",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Diamonds sparkle mainly because their small critical angle causes,",
+    "options": [
+     "absorption of light",
+     "dispersion only by mirrors",
+     "lateral inversion",
+     "much total internal reflection"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.Q101",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "A ray from air strikes water at an angle of incidence of 0°. The angle of refraction is,",
+    "options": [
+     "0°",
+     "45°",
+     "49°",
+     "90°"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.W001",
+    "kind": "one_word",
+    "topic": "Light",
+    "difficulty": 1,
+    "stem": "Object that emits its own light.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.W002",
+    "kind": "one_word",
+    "topic": "Light",
+    "difficulty": 1,
+    "stem": "Material through which light passes but objects look unclear.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.W003",
+    "kind": "one_word",
+    "topic": "Light",
+    "difficulty": 1,
+    "stem": "Line perpendicular to a surface at the point of incidence.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.W004",
+    "kind": "one_word",
+    "topic": "Light",
+    "difficulty": 1,
+    "stem": "Image that cannot be formed on a screen.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.W005",
+    "kind": "one_word",
+    "topic": "Light",
+    "difficulty": 1,
+    "stem": "Left-right reversal of a plane mirror image.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.W006",
+    "kind": "one_word",
+    "topic": "Mirrors",
+    "difficulty": 1,
+    "stem": "Centre point of the surface of a spherical mirror.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.W007",
+    "kind": "one_word",
+    "topic": "Mirrors",
+    "difficulty": 1,
+    "stem": "Centre of the sphere of which the mirror is a part.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.W008",
+    "kind": "one_word",
+    "topic": "Mirrors",
+    "difficulty": 1,
+    "stem": "Point where reflected parallel rays meet for a concave mirror.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.W009",
+    "kind": "one_word",
+    "topic": "Mirrors",
+    "difficulty": 1,
+    "stem": "Mirror used as a vehicle rear-view mirror.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.W010",
+    "kind": "one_word",
+    "topic": "Mirrors",
+    "difficulty": 1,
+    "stem": "Mirror used by dentists and for shaving.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.W011",
+    "kind": "one_word",
+    "topic": "Refraction",
+    "difficulty": 1,
+    "stem": "Bending of light passing from one medium to another.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.W012",
+    "kind": "one_word",
+    "topic": "Refraction",
+    "difficulty": 1,
+    "stem": "Ray that leaves a glass block.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.W013",
+    "kind": "one_word",
+    "topic": "Refraction",
+    "difficulty": 1,
+    "stem": "Law stating sin i / sin r is constant.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.W014",
+    "kind": "one_word",
+    "topic": "Refraction",
+    "difficulty": 1,
+    "stem": "Constant sin i / sin r for two media.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.W015",
+    "kind": "one_word",
+    "topic": "Refraction",
+    "difficulty": 1,
+    "stem": "Angle of incidence giving an angle of refraction of 90°.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.W016",
+    "kind": "one_word",
+    "topic": "Refraction",
+    "difficulty": 1,
+    "stem": "Reflection of all light back into the denser medium.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.W017",
+    "kind": "one_word",
+    "topic": "Refraction",
+    "difficulty": 1,
+    "stem": "Thin glass thread carrying light by total internal reflection.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.W018",
+    "kind": "one_word",
+    "topic": "Refraction",
+    "difficulty": 1,
+    "stem": "Instrument using optical fibres to see inside the body.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.W019",
+    "kind": "one_word",
+    "topic": "Lenses",
+    "difficulty": 1,
+    "stem": "Point through which rays pass undeviated in a lens.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.W020",
+    "kind": "one_word",
+    "topic": "Lenses",
+    "difficulty": 1,
+    "stem": "Lens that converges parallel rays.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.W021",
+    "kind": "one_word",
+    "topic": "Lenses",
+    "difficulty": 1,
+    "stem": "Lens that always gives virtual, upright, diminished images.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.W022",
+    "kind": "one_word",
+    "topic": "Lenses",
+    "difficulty": 1,
+    "stem": "Convex lens with a handle used to magnify.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.W023",
+    "kind": "one_word",
+    "topic": "Lenses",
+    "difficulty": 1,
+    "stem": "Two lenses of a compound microscope.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.W024",
+    "kind": "one_word",
+    "topic": "Lenses",
+    "difficulty": 1,
+    "stem": "Principle that a reversed ray retraces its path.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.S001",
+    "kind": "structured",
+    "topic": "Calculations",
+    "difficulty": 2,
+    "section_title": "Ray Problems & Activities",
+    "stem": "A concave mirror has a radius of curvature of 30 cm. Find its focal length.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.S002",
+    "kind": "structured",
+    "topic": "Calculations",
+    "difficulty": 2,
+    "section_title": "Ray Problems & Activities",
+    "stem": "A ray passes from air into glass with angle of incidence 30° (sin 30° = 0.5). The refractive index of glass is 1.5. Find sin r.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.S003",
+    "kind": "structured",
+    "topic": "Calculations",
+    "difficulty": 2,
+    "section_title": "Ray Problems & Activities",
+    "stem": "In an experiment, sin i = 0.8 and sin r = 0.6 for light entering water from air. Find the refractive index of water.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.S004",
+    "kind": "structured",
+    "topic": "Ray diagrams",
+    "difficulty": 2,
+    "section_title": "Ray Problems & Activities",
+    "stem": "Draw a ray diagram for an object placed beyond C of a concave mirror and state the nature of the image.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.S005",
+    "kind": "structured",
+    "topic": "Ray diagrams",
+    "difficulty": 2,
+    "section_title": "Ray Problems & Activities",
+    "stem": "Draw a ray diagram for an object between F and the lens of a convex lens. Describe the image.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.S006",
+    "kind": "structured",
+    "topic": "Ray diagrams",
+    "difficulty": 2,
+    "section_title": "Ray Problems & Activities",
+    "stem": "Complete ray diagrams for light in water striking the surface at (a) less than, (b) equal to and (c) greater than the critical angle.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.S007",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Ray Problems & Activities",
+    "stem": "Describe how to find the approximate focal length of a concave mirror.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.S008",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Ray Problems & Activities",
+    "stem": "Describe the glass block (pin) experiment and state what it shows.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.S009",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Ray Problems & Activities",
+    "stem": "How can you show that a convex mirror and a concave lens do not form real images?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C05.S010",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Ray Problems & Activities",
+    "stem": "Explain why a fish in a pond appears higher to a man standing on the bank.",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "We see **luminous** objects by their own light and **non-luminous** objects by reflected light. Light travels in straight lines and changes direction by **[[reflection]]** at mirrors and **[[refraction]]** at boundaries and lenses.",
+   "sections": [
+    {
+     "heading": "1. Light and Plane Mirrors",
+     "points": [
+      "**Transparent** (glass), **translucent** (tissue paper), **opaque** (brick). Beams: parallel, convergent, divergent.",
+      "Laws of reflection: incident ray, reflected ray and **normal** lie in one plane; **angle i = angle r**.",
+      "Plane mirror image: **virtual**, upright, same size, as far behind as the object is in front, **laterally inverted** (AMBULANCE)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "2. Spherical Mirrors",
+     "points": [
+      "**Concave** (curves inward, converging) and **convex** (curves outward, diverging).",
+      "**Pole (P)**, **centre of curvature (C)**, **principal axis**, **focus (F)** midway between P and C.",
+      "Rays parallel to the axis → through F (concave) or appear to come from F (convex). Through F → parallel. Through C → back along the same path.",
+      "Uses: concave — dentist's and shaving mirrors; convex — vehicle rear-view and shop security mirrors."
+     ],
+     "equations": [
+      {
+       "lhs": "radius of curvature r",
+       "rhs": "2f"
+      }
+     ],
+     "images": []
+    },
+    {
+     "heading": "3. Images by a Concave Mirror",
+     "points": [
+      "Inside F: **virtual, upright, enlarged** (shaving mirror).",
+      "At F: image at **infinity**.",
+      "Between F and C: **real, inverted, enlarged**, beyond C.",
+      "At C: **real, inverted, same size**, at C.",
+      "Beyond C: **real, inverted, smaller**, between F and C. Very far: tiny, at F.",
+      "A **convex mirror** always gives a **virtual, upright, diminished** image."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G11/ch05/g11c5_mirror.png",
+       "caption": "Ray diagram: object between F and C"
+      }
+     ]
+    },
+    {
+     "heading": "4. Refraction",
+     "points": [
+      "**[[Refraction]]** is bending of light between media because its **speed changes** (air 300 000, water 225 000, glass 197 000, diamond 124 000 km/s).",
+      "Rarer → denser: bends **towards** the normal; denser → rarer: bends **away**. Along the normal: no bending.",
+      "Glass block: emergent ray is **parallel** to the incident ray. Objects in water appear **raised** (apparent depth < real depth).",
+      "Laws: rays and normal in one plane; **Snell's law** sin i / sin r = constant = **refractive index** (glass 1.5, water 1.33; no unit)."
+     ],
+     "equations": [
+      {
+       "lhs": "n",
+       "num": "sin i",
+       "den": "sin r"
+      }
+     ],
+     "images": [
+      {
+       "path": "images/SCI/G11/ch05/g11c5_block.png",
+       "caption": "Refraction through a glass block"
+      }
+     ]
+    },
+    {
+     "heading": "5. Total Internal Reflection",
+     "points": [
+      "Only from **denser to rarer**. At the **[[critical angle]]** the refracted ray grazes the surface (r = 90°).",
+      "Angle of incidence > critical angle → all light reflects back into the denser medium.",
+      "Critical angles: water 49°, glass about 42°, diamond 24°.",
+      "Uses: **optical fibres** (telephone, Internet, **endoscope**, decorations) and **45°-90°-45° prisms** in binoculars, cameras, telescopes."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "6. Lenses",
+     "points": [
+      "**Convex** (bi-convex, plano-convex) converge light; **concave** (bi-concave, plano-concave) diverge light.",
+      "Ray through the **optical centre** goes straight; parallel ray → through F (convex) or as if from F (concave); ray through F → parallel.",
+      "Focal length found by focusing a distant scene (or the sun) on a screen."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "7. Images by a Convex Lens",
+     "points": [
+      "Inside F: **virtual, upright, magnified** — hand lens / simple microscope.",
+      "At F: image at infinity. Between F and 2F: **real, inverted, magnified**, beyond 2F (projector).",
+      "At 2F: real, inverted, **same size** at 2F. Beyond 2F: **real, inverted, smaller** between F and 2F (camera, eye).",
+      "A **concave lens** always gives a **virtual, upright, diminished** image.",
+      "**Reversibility of light**: a reversed ray retraces its path. Compound microscope: **objective + eyepiece**."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G11/ch05/g11c5_lens.png",
+       "caption": "Ray diagram: object beyond 2F of a convex lens"
+      }
+     ]
+    }
+   ]
+  },
+  "activities": [
+   {
+    "title": "Activity 5.1 — Focal Length of a Concave Mirror",
+    "aim": "To find the approximate focal length of a concave mirror.",
+    "materials": [
+     "a concave mirror",
+     "a white screen or paper",
+     "a metre rule",
+     "an open window"
+    ],
+    "steps": [
+     "Turn the concave mirror towards a distant scene through the window.",
+     "Hold the screen in front of the mirror and move it until a sharp image of the scene forms.",
+     "Measure the distance from the mirror to the screen."
+    ],
+    "observation": "A small, sharp, upside-down image of the distant scene forms on the screen.",
+    "conclusion": "Rays from a distant object are almost parallel and meet at the focus, so the measured distance is about the focal length. The image is real.",
+    "setup_image": "images/SCI/G11/ch05/setup_mirror_screen.png"
+   },
+   {
+    "title": "Activity 5.2 — Images Formed by a Concave Mirror",
+    "aim": "To study how the image changes as an object moves towards a concave mirror.",
+    "materials": [
+     "concave mirror on a stand",
+     "lighted candle",
+     "white screen",
+     "metre rule"
+    ],
+    "steps": [
+     "Find the focal length as in Activity 5.1.",
+     "Place the candle about five focal lengths from the mirror and move the screen to get a sharp image.",
+     "Move the candle closer step by step, finding the image each time.",
+     "Try to get an image when the candle is closer than the focal point."
+    ],
+    "observation": "Far away: small inverted image near F. At C: same-size inverted image. Between F and C: larger inverted image beyond C. Closer than F: no image on the screen, but an enlarged upright image is seen in the mirror.",
+    "conclusion": "The nature, size and position of the image depend on the object distance; inside F the image is virtual, upright and enlarged.",
+    "setup_image": "images/SCI/G11/ch05/setup_mirror_screen.png"
+   },
+   {
+    "title": "Activity 5.3 — Images Formed by a Convex Mirror",
+    "aim": "To show that a convex mirror does not form real images.",
+    "materials": [
+     "convex mirror",
+     "lighted candle",
+     "white screen"
+    ],
+    "steps": [
+     "Repeat Activity 5.2 with a convex mirror.",
+     "Look into the mirror at the candle from different distances."
+    ],
+    "observation": "No image forms on the screen at any distance; looking into the mirror shows a small upright image.",
+    "conclusion": "A convex mirror always forms a virtual, upright, diminished image.",
+    "setup_image": "images/SCI/G11/ch05/setup_mirror_screen.png"
+   },
+   {
+    "title": "Activity 5.4 — Refraction through a Glass Block",
+    "aim": "To trace the path of a ray through a rectangular glass block.",
+    "materials": [
+     "rectangular glass block",
+     "white paper on a drawing board",
+     "four pins",
+     "protractor",
+     "pencil and ruler"
+    ],
+    "steps": [
+     "Place the block on the paper and draw its outline PQRS.",
+     "Fix pin A some distance from face PQ and pin B touching PQ.",
+     "Looking through face SR, fix pin C touching SR and pin D further away so that A, B, C and D appear in a line.",
+     "Remove the block, join AB, BC and CD, and draw the normals at B and C. Measure i, r and e."
+    ],
+    "observation": "The ray bends towards the normal entering the glass and away from the normal leaving it; CD is parallel to AB, so the angle of emergence equals the angle of incidence.",
+    "conclusion": "Light travelling from a rarer to a denser medium bends towards the normal and from denser to rarer bends away from the normal.",
+    "setup_image": "images/SCI/G11/ch05/setup_glass_block_pins.png"
+   },
+   {
+    "title": "Activities 5.5 and 5.6 — Focal Length of a Convex Lens",
+    "aim": "To show that a convex lens converges parallel light and to measure its focal length.",
+    "materials": [
+     "convex lens",
+     "white paper or screen",
+     "metre rule"
+    ],
+    "steps": [
+     "Hold the lens in bright sunlight and move the paper until the smallest, brightest spot forms.",
+     "Form a sharp image of a distant scene through a window on a screen.",
+     "Measure the distance from the lens to the screen."
+    ],
+    "observation": "Sunlight converges to a tiny bright spot; a sharp, inverted image of the distant scene forms on the screen.",
+    "conclusion": "Parallel rays converge at the principal focus; the measured distance is the focal length. The image is real.",
+    "setup_image": "images/SCI/G11/ch05/setup_candle_lens.png"
+   },
+   {
+    "title": "Activity 5.7 — Images Formed by a Concave Lens",
+    "aim": "To find the kind of image formed by a concave lens.",
+    "materials": [
+     "concave lens",
+     "lighted candle",
+     "screen"
+    ],
+    "steps": [
+     "Place the candle in front of the lens and try to form an image on a screen on the other side at different distances.",
+     "Look at the candle through the lens."
+    ],
+    "observation": "No image forms on the screen; looking through the lens shows a smaller upright image.",
+    "conclusion": "A concave lens always forms a virtual, upright, diminished image.",
+    "setup_image": "images/SCI/G11/ch05/setup_candle_lens.png"
+   }
+  ],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G11.C05.Q001": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q002": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q003": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q004": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q005": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q006": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q007": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q008": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q009": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q010": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q011": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q012": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q013": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q014": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q015": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q016": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q017": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q018": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q019": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q020": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q021": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q022": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q023": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q024": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q025": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q026": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q027": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q028": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q029": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q030": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q031": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q032": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q033": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q034": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q035": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q036": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q037": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q038": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q039": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q040": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q041": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q042": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q043": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q044": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q045": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q046": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q047": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q048": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q049": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q050": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q051": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q052": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q053": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q054": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q055": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q056": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q057": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q058": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q059": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q060": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q061": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q062": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q063": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q064": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q065": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q066": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q067": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q068": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q069": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q070": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q071": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q072": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q073": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q074": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q075": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q076": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q077": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q078": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q079": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q080": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q081": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q082": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q083": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q084": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q085": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q086": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q087": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q088": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q089": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q090": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q091": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q092": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q093": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q094": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q095": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q096": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q097": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q098": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q099": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q100": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.Q101": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C05.W001": {
+   "correct_text": "Luminous object"
+  },
+  "SL_OL.SCI.G11.C05.W002": {
+   "correct_text": "Translucent"
+  },
+  "SL_OL.SCI.G11.C05.W003": {
+   "correct_text": "Normal"
+  },
+  "SL_OL.SCI.G11.C05.W004": {
+   "correct_text": "Virtual image"
+  },
+  "SL_OL.SCI.G11.C05.W005": {
+   "correct_text": "Lateral inversion"
+  },
+  "SL_OL.SCI.G11.C05.W006": {
+   "correct_text": "Pole"
+  },
+  "SL_OL.SCI.G11.C05.W007": {
+   "correct_text": "Centre of curvature"
+  },
+  "SL_OL.SCI.G11.C05.W008": {
+   "correct_text": "Principal focus (focal point)"
+  },
+  "SL_OL.SCI.G11.C05.W009": {
+   "correct_text": "Convex mirror"
+  },
+  "SL_OL.SCI.G11.C05.W010": {
+   "correct_text": "Concave mirror"
+  },
+  "SL_OL.SCI.G11.C05.W011": {
+   "correct_text": "Refraction"
+  },
+  "SL_OL.SCI.G11.C05.W012": {
+   "correct_text": "Emergent ray"
+  },
+  "SL_OL.SCI.G11.C05.W013": {
+   "correct_text": "Snell's law"
+  },
+  "SL_OL.SCI.G11.C05.W014": {
+   "correct_text": "Refractive index"
+  },
+  "SL_OL.SCI.G11.C05.W015": {
+   "correct_text": "Critical angle"
+  },
+  "SL_OL.SCI.G11.C05.W016": {
+   "correct_text": "Total internal reflection"
+  },
+  "SL_OL.SCI.G11.C05.W017": {
+   "correct_text": "Optical fibre"
+  },
+  "SL_OL.SCI.G11.C05.W018": {
+   "correct_text": "Endoscope"
+  },
+  "SL_OL.SCI.G11.C05.W019": {
+   "correct_text": "Optical centre"
+  },
+  "SL_OL.SCI.G11.C05.W020": {
+   "correct_text": "Convex lens"
+  },
+  "SL_OL.SCI.G11.C05.W021": {
+   "correct_text": "Concave lens"
+  },
+  "SL_OL.SCI.G11.C05.W022": {
+   "correct_text": "Hand lens (simple microscope)"
+  },
+  "SL_OL.SCI.G11.C05.W023": {
+   "correct_text": "Objective and eyepiece"
+  },
+  "SL_OL.SCI.G11.C05.W024": {
+   "correct_text": "Principle of reversibility of light"
+  },
+  "SL_OL.SCI.G11.C05.S001": {
+   "correct_text": "f = r/2 = 30/2 = 15 cm"
+  },
+  "SL_OL.SCI.G11.C05.S002": {
+   "correct_text": "n = sin i / sin r, so sin r = sin i / n = 0.5/1.5 = 0.33 (r is about 19.5°)"
+  },
+  "SL_OL.SCI.G11.C05.S003": {
+   "correct_text": "n = sin i / sin r = 0.8/0.6 = 1.33"
+  },
+  "SL_OL.SCI.G11.C05.S004": {
+   "correct_text": "Use a ray parallel to the axis (reflects through F) and one through C (reflects back). Image: real, inverted, diminished, between F and C."
+  },
+  "SL_OL.SCI.G11.C05.S005": {
+   "correct_text": "Ray parallel to axis refracts through F; ray through the optical centre goes straight; extend backwards. Image: virtual, upright, magnified, on the same side as the object."
+  },
+  "SL_OL.SCI.G11.C05.S006": {
+   "correct_text": "(a) refracts into air, bending away from the normal; (b) refracted ray grazes along the surface (r = 90°); (c) totally internally reflected back into the water with i = r."
+  },
+  "SL_OL.SCI.G11.C05.S007": {
+   "correct_text": "Point the mirror at a distant scene through a window; move a screen until a sharp inverted image forms; the mirror-to-screen distance is approximately the focal length."
+  },
+  "SL_OL.SCI.G11.C05.S008": {
+   "correct_text": "Trace the block; place pins A and B on one side and C and D on the other in line with them; remove the block and join the points; draw normals. The ray bends towards the normal entering glass and away from it leaving; the emergent ray is parallel to the incident ray."
+  },
+  "SL_OL.SCI.G11.C05.S009": {
+   "correct_text": "Try to catch the image of a candle on a screen at any distance: no image forms. The image is seen only by looking into the mirror or through the lens: virtual, upright and diminished."
+  },
+  "SL_OL.SCI.G11.C05.S010": {
+   "correct_text": "Light from the fish bends away from the normal as it leaves water into air; the eye traces the rays back in straight lines, so the fish appears at a shallower (apparent) depth."
+  }
+ }
+}
