@@ -1,0 +1,2431 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G11.C07",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G11",
+  "part": "I",
+  "number": 7,
+  "title": "Acids, Bases and Salts",
+  "strands": "Chemistry",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 7.1–7.4: acids (ionisation, strong and weak, properties, uses); bases and alkalis (strong and weak, properties, uses); indicators and the pH scale; salts and their uses; neutralisation and its applications.",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G11.C07.Q001",
+    "kind": "mcq",
+    "topic": "Acids in Daily Life",
+    "difficulty": 1,
+    "stem": "Which of these substances is acidic?",
+    "options": [
+     "lime (calcium hydroxide)",
+     "soap",
+     "milk of magnesia",
+     "lime juice"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q002",
+    "kind": "mcq",
+    "topic": "Acids in Daily Life",
+    "difficulty": 1,
+    "stem": "Vinegar contains,",
+    "options": [
+     "hydrochloric acid",
+     "acetic acid",
+     "sulphuric acid",
+     "nitric acid"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q003",
+    "kind": "mcq",
+    "topic": "Acids in Daily Life",
+    "difficulty": 1,
+    "stem": "Three acids commonly used in the laboratory are,",
+    "options": [
+     "CH4, CO2 and H2O",
+     "NaOH, KOH and NH4OH",
+     "HCl, HNO3 and H2SO4",
+     "NaCl, KCl and CuSO4"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q004",
+    "kind": "mcq",
+    "topic": "Acids in Daily Life",
+    "difficulty": 1,
+    "stem": "The element present in all acids is,",
+    "options": [
+     "oxygen",
+     "chlorine",
+     "hydrogen",
+     "sulphur"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q005",
+    "kind": "mcq",
+    "topic": "Acids in Daily Life",
+    "difficulty": 1,
+    "stem": "An acid is a compound that, in water, releases,",
+    "options": [
+     "electrons",
+     "hydrogen ions (H+)",
+     "hydroxide ions (OH-)",
+     "sodium ions"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q006",
+    "kind": "mcq",
+    "topic": "Acids in Daily Life",
+    "difficulty": 1,
+    "stem": "Hydrochloric acid ionises in water as,",
+    "options": [
+     "HCl → H+ + Cl-",
+     "HCl → H- + Cl+",
+     "HCl → OH- + Cl+",
+     "HCl → H2 + Cl2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q007",
+    "kind": "mcq",
+    "topic": "Strong and Weak Acids",
+    "difficulty": 1,
+    "stem": "An acid that ionises completely in water is a,",
+    "options": [
+     "strong acid",
+     "weak acid",
+     "salt",
+     "base"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q008",
+    "kind": "mcq",
+    "topic": "Strong and Weak Acids",
+    "difficulty": 1,
+    "stem": "Which is a strong acid?",
+    "options": [
+     "carbonic acid",
+     "acetic acid",
+     "sulphuric acid",
+     "phosphoric acid"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q009",
+    "kind": "mcq",
+    "topic": "Strong and Weak Acids",
+    "difficulty": 1,
+    "stem": "Which is a weak acid?",
+    "options": [
+     "acetic acid",
+     "hydrochloric acid",
+     "sulphuric acid",
+     "nitric acid"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q010",
+    "kind": "mcq",
+    "topic": "Strong and Weak Acids",
+    "difficulty": 1,
+    "stem": "In a dilute solution of hydrochloric acid, there are,",
+    "options": [
+     "OH- ions only",
+     "only H+ and Cl- ions (no HCl molecules)",
+     "mostly HCl molecules",
+     "Na+ ions"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q011",
+    "kind": "mcq",
+    "topic": "Strong and Weak Acids",
+    "difficulty": 1,
+    "stem": "In a solution of a weak acid,",
+    "options": [
+     "only some molecules are ionised; the rest remain as molecules",
+     "all molecules are ionised",
+     "no ions are present",
+     "only OH- ions are present"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q012",
+    "kind": "mcq",
+    "topic": "Strong and Weak Acids",
+    "difficulty": 1,
+    "stem": "Carbonic acid has the formula,",
+    "options": [
+     "CH3COOH",
+     "H3PO4",
+     "HCl",
+     "H2CO3"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q013",
+    "kind": "mcq",
+    "topic": "Strong and Weak Acids",
+    "difficulty": 1,
+    "stem": "An acid of low concentration is called a,",
+    "options": [
+     "weak acid",
+     "dilute acid",
+     "strong acid",
+     "base"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q014",
+    "kind": "mcq",
+    "topic": "Properties of Acids",
+    "difficulty": 1,
+    "stem": "The warning symbol on bottles of concentrated acid shows that acids are,",
+    "options": [
+     "poisonous gases",
+     "radioactive",
+     "explosive",
+     "corrosive"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q015",
+    "kind": "mcq",
+    "topic": "Properties of Acids",
+    "difficulty": 1,
+    "stem": "A common taste of acids is,",
+    "options": [
+     "sour",
+     "bitter",
+     "salty",
+     "sweet"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q016",
+    "kind": "mcq",
+    "topic": "Properties of Acids",
+    "difficulty": 1,
+    "stem": "Dilute acids react with metals above hydrogen in the activity series to give,",
+    "options": [
+     "carbon dioxide only",
+     "a base and water",
+     "a salt and oxygen",
+     "a salt and hydrogen gas"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q017",
+    "kind": "mcq",
+    "topic": "Properties of Acids",
+    "difficulty": 1,
+    "stem": "Magnesium reacts with dilute hydrochloric acid to form,",
+    "options": [
+     "magnesium hydroxide",
+     "magnesium chloride and hydrogen",
+     "magnesium oxide and chlorine",
+     "magnesium carbonate and water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q018",
+    "kind": "mcq",
+    "topic": "Properties of Acids",
+    "difficulty": 1,
+    "stem": "Which metal does NOT give hydrogen with dilute hydrochloric acid?",
+    "options": [
+     "zinc",
+     "copper",
+     "magnesium",
+     "iron"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q019",
+    "kind": "mcq",
+    "topic": "Properties of Acids",
+    "difficulty": 1,
+    "stem": "Acids react with carbonates and bicarbonates to give,",
+    "options": [
+     "a base and oxygen",
+     "a salt, water and carbon dioxide",
+     "only water",
+     "a salt and hydrogen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q020",
+    "kind": "mcq",
+    "topic": "Properties of Acids",
+    "difficulty": 1,
+    "stem": "Calcium carbonate reacts with dilute HCl to form CaCl2, H2O and,",
+    "options": [
+     "CO2",
+     "Cl2",
+     "O2",
+     "H2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q021",
+    "kind": "mcq",
+    "topic": "Properties of Acids",
+    "difficulty": 1,
+    "stem": "Acids turn blue litmus,",
+    "options": [
+     "blue",
+     "red",
+     "green",
+     "colourless"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q022",
+    "kind": "mcq",
+    "topic": "Properties of Acids",
+    "difficulty": 1,
+    "stem": "The gas produced when an acid reacts with a carbonate turns lime water,",
+    "options": [
+     "red",
+     "blue",
+     "clear",
+     "milky"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q023",
+    "kind": "mcq",
+    "topic": "Uses of Acids",
+    "difficulty": 1,
+    "stem": "Aqua regia, which dissolves gold and platinum, is a mixture of concentrated,",
+    "options": [
+     "sulphuric acid and water",
+     "hydrochloric acid and sodium hydroxide",
+     "nitric acid and hydrochloric acid in the ratio 1 : 3",
+     "acetic acid and nitric acid"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q024",
+    "kind": "mcq",
+    "topic": "Uses of Acids",
+    "difficulty": 1,
+    "stem": "Battery acid is dilute,",
+    "options": [
+     "acetic acid",
+     "hydrochloric acid",
+     "nitric acid",
+     "sulphuric acid"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q025",
+    "kind": "mcq",
+    "topic": "Uses of Acids",
+    "difficulty": 1,
+    "stem": "Concentrated sulphuric acid is used to dry gases because it is a,",
+    "options": [
+     "salt",
+     "base",
+     "reducing agent",
+     "dehydrating agent"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q026",
+    "kind": "mcq",
+    "topic": "Uses of Acids",
+    "difficulty": 1,
+    "stem": "Rubber latex is coagulated using,",
+    "options": [
+     "salt water",
+     "ammonia",
+     "an acid (e.g. formic or acetic acid)",
+     "a base"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q027",
+    "kind": "mcq",
+    "topic": "Uses of Acids",
+    "difficulty": 1,
+    "stem": "Acids are used in the manufacture of fertilisers such as,",
+    "options": [
+     "ammonium sulphate and triple superphosphate",
+     "calcium hydroxide",
+     "potassium chloride only",
+     "urea only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q028",
+    "kind": "mcq",
+    "topic": "Uses of Acids",
+    "difficulty": 1,
+    "stem": "Rust is removed from steel objects using,",
+    "options": [
+     "an acid",
+     "an indicator",
+     "a base",
+     "a salt"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q029",
+    "kind": "mcq",
+    "topic": "Bases and Alkalis",
+    "difficulty": 1,
+    "stem": "A base is a compound that, in water, increases the concentration of,",
+    "options": [
+     "carbonate ions",
+     "chloride ions",
+     "hydroxide ions (OH-)",
+     "hydrogen ions (H+)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q030",
+    "kind": "mcq",
+    "topic": "Bases and Alkalis",
+    "difficulty": 1,
+    "stem": "Which substance is a base?",
+    "options": [
+     "milk of magnesia",
+     "vitamin C",
+     "vinegar",
+     "lime juice"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q031",
+    "kind": "mcq",
+    "topic": "Bases and Alkalis",
+    "difficulty": 1,
+    "stem": "A gas that shows basic properties is,",
+    "options": [
+     "hydrogen chloride",
+     "sulphur dioxide",
+     "carbon dioxide",
+     "ammonia"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q032",
+    "kind": "mcq",
+    "topic": "Bases and Alkalis",
+    "difficulty": 1,
+    "stem": "Sodium hydroxide ionises in water as,",
+    "options": [
+     "NaOH → Na- + OH+",
+     "NaOH → NaO + H+",
+     "NaOH → Na + H2O",
+     "NaOH → Na+ + OH-"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q033",
+    "kind": "mcq",
+    "topic": "Bases and Alkalis",
+    "difficulty": 1,
+    "stem": "Which is a strong base?",
+    "options": [
+     "magnesium hydroxide suspension",
+     "ammonia solution",
+     "acetic acid",
+     "potassium hydroxide"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q034",
+    "kind": "mcq",
+    "topic": "Bases and Alkalis",
+    "difficulty": 1,
+    "stem": "Ammonia solution (NH4OH) is a,",
+    "options": [
+     "strong base",
+     "strong acid",
+     "neutral salt",
+     "weak base"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q035",
+    "kind": "mcq",
+    "topic": "Bases and Alkalis",
+    "difficulty": 1,
+    "stem": "Bases that dissolve readily in water are called,",
+    "options": [
+     "indicators",
+     "salts",
+     "alkalis",
+     "oxides"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q036",
+    "kind": "mcq",
+    "topic": "Bases and Alkalis",
+    "difficulty": 1,
+    "stem": "Bases have a texture that feels,",
+    "options": [
+     "sandy",
+     "rough",
+     "slimy or soapy",
+     "sticky like glue"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q037",
+    "kind": "mcq",
+    "topic": "Bases and Alkalis",
+    "difficulty": 1,
+    "stem": "Bases turn red litmus,",
+    "options": [
+     "red",
+     "yellow",
+     "colourless",
+     "blue"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q038",
+    "kind": "mcq",
+    "topic": "Bases and Alkalis",
+    "difficulty": 1,
+    "stem": "Bases react with acids to give,",
+    "options": [
+     "oxygen",
+     "a salt and water",
+     "hydrogen gas",
+     "carbon dioxide"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q039",
+    "kind": "mcq",
+    "topic": "Bases and Alkalis",
+    "difficulty": 1,
+    "stem": "Milk of magnesia, used as an antacid, is a suspension of,",
+    "options": [
+     "calcium carbonate",
+     "sodium hydroxide",
+     "magnesium chloride",
+     "magnesium hydroxide"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q040",
+    "kind": "mcq",
+    "topic": "Bases and Alkalis",
+    "difficulty": 1,
+    "stem": "Sodium hydroxide is used in the production of,",
+    "options": [
+     "soap, paper and artificial silk",
+     "fertiliser only",
+     "aqua regia",
+     "glass only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q041",
+    "kind": "mcq",
+    "topic": "Indicators",
+    "difficulty": 1,
+    "stem": "Substances that show whether a solution is acidic or basic by a colour change are,",
+    "options": [
+     "electrolytes",
+     "catalysts",
+     "indicators",
+     "salts"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q042",
+    "kind": "mcq",
+    "topic": "Indicators",
+    "difficulty": 1,
+    "stem": "Methyl orange in an acidic solution is,",
+    "options": [
+     "pink",
+     "red",
+     "colourless",
+     "yellow"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q043",
+    "kind": "mcq",
+    "topic": "Indicators",
+    "difficulty": 1,
+    "stem": "Methyl orange in a basic solution is,",
+    "options": [
+     "yellow",
+     "pink",
+     "red",
+     "blue"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q044",
+    "kind": "mcq",
+    "topic": "Indicators",
+    "difficulty": 1,
+    "stem": "Phenolphthalein in a basic solution is,",
+    "options": [
+     "colourless",
+     "red",
+     "pink",
+     "yellow"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q045",
+    "kind": "mcq",
+    "topic": "Indicators",
+    "difficulty": 1,
+    "stem": "Phenolphthalein in an acidic solution is,",
+    "options": [
+     "pink",
+     "yellow",
+     "blue",
+     "colourless"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q046",
+    "kind": "mcq",
+    "topic": "Indicators",
+    "difficulty": 1,
+    "stem": "A solution turns red litmus blue. The solution is,",
+    "options": [
+     "a salt solution",
+     "basic",
+     "acidic",
+     "neutral"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q047",
+    "kind": "mcq",
+    "topic": "Indicators",
+    "difficulty": 1,
+    "stem": "Soap solution added to phenolphthalein turns,",
+    "options": [
+     "green",
+     "pink",
+     "red",
+     "colourless"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q048",
+    "kind": "mcq",
+    "topic": "Indicators",
+    "difficulty": 1,
+    "stem": "A limitation of indicators like litmus is that they,",
+    "options": [
+     "never change colour",
+     "do not show how strong an acid or base is",
+     "are always poisonous",
+     "work only with salts"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q049",
+    "kind": "mcq",
+    "topic": "The pH Scale",
+    "difficulty": 1,
+    "stem": "The pH scale usually runs from,",
+    "options": [
+     "0 to 14",
+     "0 to 100",
+     "1 to 7",
+     "7 to 14"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q050",
+    "kind": "mcq",
+    "topic": "The pH Scale",
+    "difficulty": 1,
+    "stem": "The pH of pure water is,",
+    "options": [
+     "7",
+     "14",
+     "1",
+     "0"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q051",
+    "kind": "mcq",
+    "topic": "The pH Scale",
+    "difficulty": 1,
+    "stem": "A solution with pH 2 is,",
+    "options": [
+     "strongly acidic",
+     "weakly acidic",
+     "neutral",
+     "strongly basic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q052",
+    "kind": "mcq",
+    "topic": "The pH Scale",
+    "difficulty": 1,
+    "stem": "A solution with pH 13 is,",
+    "options": [
+     "strongly acidic",
+     "neutral",
+     "strongly basic",
+     "weakly basic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q053",
+    "kind": "mcq",
+    "topic": "The pH Scale",
+    "difficulty": 1,
+    "stem": "A solution with pH 8 is,",
+    "options": [
+     "strongly basic",
+     "weakly basic",
+     "strongly acidic",
+     "neutral"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q054",
+    "kind": "mcq",
+    "topic": "The pH Scale",
+    "difficulty": 1,
+    "stem": "As the pH decreases from 6 to 1, the solution becomes,",
+    "options": [
+     "less acidic",
+     "more basic",
+     "more acidic",
+     "neutral"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q055",
+    "kind": "mcq",
+    "topic": "The pH Scale",
+    "difficulty": 1,
+    "stem": "Universal indicator (pH) paper is made by,",
+    "options": [
+     "soaking paper in salt",
+     "using litmus only",
+     "coating paper with acid",
+     "mixing several indicators"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q056",
+    "kind": "mcq",
+    "topic": "The pH Scale",
+    "difficulty": 1,
+    "stem": "Arranged in ascending order of pH, which is correct?",
+    "options": [
+     "water, vinegar, sulphuric acid, sodium hydroxide",
+     "vinegar, sulphuric acid, sodium hydroxide, water",
+     "sulphuric acid, vinegar, water, sodium hydroxide",
+     "sodium hydroxide, water, vinegar, sulphuric acid"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q057",
+    "kind": "mcq",
+    "topic": "The pH Scale",
+    "difficulty": 1,
+    "stem": "Lime juice has a pH of about 2. Soap solution has a pH of about,",
+    "options": [
+     "0",
+     "7",
+     "2",
+     "10"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q058",
+    "kind": "mcq",
+    "topic": "Salts",
+    "difficulty": 1,
+    "stem": "Common salt is,",
+    "options": [
+     "sodium nitrate",
+     "sodium hydroxide",
+     "sodium carbonate",
+     "sodium chloride"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q059",
+    "kind": "mcq",
+    "topic": "Salts",
+    "difficulty": 1,
+    "stem": "Jeewani solution and saline used for patients contain,",
+    "options": [
+     "strong bases",
+     "strong acids",
+     "salts",
+     "indicators"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q060",
+    "kind": "mcq",
+    "topic": "Salts",
+    "difficulty": 1,
+    "stem": "NaOH reacts with HCl to form,",
+    "options": [
+     "NaH and HClO",
+     "Na2O and HCl",
+     "NaCl and H2O",
+     "NaCl and H2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q061",
+    "kind": "mcq",
+    "topic": "Salts",
+    "difficulty": 1,
+    "stem": "KOH reacts with HCl to give the salt,",
+    "options": [
+     "potassium hydroxide",
+     "potassium sulphate",
+     "potassium chloride",
+     "potassium nitrate"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q062",
+    "kind": "mcq",
+    "topic": "Salts",
+    "difficulty": 1,
+    "stem": "Magnesium hydroxide reacts with nitric acid to form,",
+    "options": [
+     "magnesium chloride and hydrogen",
+     "magnesium oxide",
+     "magnesium nitrate and water",
+     "magnesium sulphate and water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q063",
+    "kind": "mcq",
+    "topic": "Salts",
+    "difficulty": 1,
+    "stem": "Sulphuric acid reacts with sodium hydroxide to give,",
+    "options": [
+     "sodium sulphate and water",
+     "sodium chloride and water",
+     "sodium nitrate",
+     "sodium carbonate and CO2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q064",
+    "kind": "mcq",
+    "topic": "Salts",
+    "difficulty": 1,
+    "stem": "The salt formed from a strong acid and a strong base is,",
+    "options": [
+     "acidic",
+     "always insoluble",
+     "neutral",
+     "basic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q065",
+    "kind": "mcq",
+    "topic": "Salts",
+    "difficulty": 1,
+    "stem": "Calcium sulphate can be formed by reacting,",
+    "options": [
+     "calcium hydroxide with sulphuric acid",
+     "sodium hydroxide with sulphuric acid",
+     "calcium hydroxide with hydrochloric acid",
+     "calcium with nitric acid"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q066",
+    "kind": "mcq",
+    "topic": "Salts",
+    "difficulty": 1,
+    "stem": "Salts are generally,",
+    "options": [
+     "gases",
+     "soft waxes",
+     "liquids at room temperature",
+     "crystalline solids with high melting points"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q067",
+    "kind": "mcq",
+    "topic": "Salts",
+    "difficulty": 1,
+    "stem": "Copper sulphate is used,",
+    "options": [
+     "as a fungicide and in electroplating",
+     "as a food flavour",
+     "to make aqua regia",
+     "as an antacid"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q068",
+    "kind": "mcq",
+    "topic": "Salts",
+    "difficulty": 1,
+    "stem": "Benedict's and Fehling's reagents contain,",
+    "options": [
+     "sodium chloride",
+     "potassium nitrate",
+     "copper sulphate",
+     "calcium carbonate"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q069",
+    "kind": "mcq",
+    "topic": "Salts",
+    "difficulty": 1,
+    "stem": "Sodium chloride is used to make sodium carbonate by the,",
+    "options": [
+     "Solvay process",
+     "Haber process",
+     "contact process",
+     "blast furnace"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q070",
+    "kind": "mcq",
+    "topic": "Salts",
+    "difficulty": 1,
+    "stem": "Sodium chloride is used as a,",
+    "options": [
+     "food preservative and flavour",
+     "dehydrating agent",
+     "fertiliser only",
+     "fungicide"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q071",
+    "kind": "mcq",
+    "topic": "Neutralisation",
+    "difficulty": 1,
+    "stem": "The combination of H+ ions from an acid with OH- ions from a base to form water is,",
+    "options": [
+     "dilution",
+     "ionisation",
+     "electrolysis",
+     "neutralisation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q072",
+    "kind": "mcq",
+    "topic": "Neutralisation",
+    "difficulty": 1,
+    "stem": "The ionic equation for neutralisation is,",
+    "options": [
+     "H+ + Cl- → HCl",
+     "Na+ + Cl- → NaCl",
+     "H2 + O2 → H2O",
+     "H+ + OH- → H2O"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q073",
+    "kind": "mcq",
+    "topic": "Neutralisation",
+    "difficulty": 1,
+    "stem": "After complete neutralisation, the solution is,",
+    "options": [
+     "strongly basic",
+     "strongly acidic",
+     "neither acidic nor basic (if a strong acid and strong base)",
+     "an indicator"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q074",
+    "kind": "mcq",
+    "topic": "Neutralisation",
+    "difficulty": 1,
+    "stem": "Antacid tablets relieve stomach acidity because they contain,",
+    "options": [
+     "a salt of copper",
+     "a strong acid",
+     "an indicator",
+     "a weak base"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q075",
+    "kind": "mcq",
+    "topic": "Neutralisation",
+    "difficulty": 1,
+    "stem": "Farmers add quicklime or ash to soil to,",
+    "options": [
+     "add nitrogen",
+     "neutralise acidity",
+     "kill earthworms",
+     "make the soil more acidic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q076",
+    "kind": "mcq",
+    "topic": "Neutralisation",
+    "difficulty": 1,
+    "stem": "A bee sting is acidic. A suitable treatment is,",
+    "options": [
+     "baking soda (sodium bicarbonate)",
+     "vinegar",
+     "dilute hydrochloric acid",
+     "lime juice"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q077",
+    "kind": "mcq",
+    "topic": "Neutralisation",
+    "difficulty": 1,
+    "stem": "A wasp sting is basic. A suitable treatment is,",
+    "options": [
+     "baking soda",
+     "vinegar or lime juice",
+     "soap",
+     "ammonia"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q078",
+    "kind": "mcq",
+    "topic": "Neutralisation",
+    "difficulty": 1,
+    "stem": "The itching from kahambiliya is due to formic acid. A suitable remedy is,",
+    "options": [
+     "hydrochloric acid",
+     "lime juice",
+     "vinegar",
+     "a weak base such as baking soda"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q079",
+    "kind": "mcq",
+    "topic": "Neutralisation",
+    "difficulty": 1,
+    "stem": "Baking soda has the formula,",
+    "options": [
+     "NaHCO3",
+     "NaOH",
+     "Na2CO3",
+     "NaCl"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q080",
+    "kind": "mcq",
+    "topic": "Neutralisation",
+    "difficulty": 1,
+    "stem": "Three unlabelled solutions are NaOH, dilute HCl and NaCl, and only blue litmus is given. The solution that turns blue litmus red is,",
+    "options": [
+     "HCl",
+     "NaOH",
+     "none of them",
+     "NaCl"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q081",
+    "kind": "mcq",
+    "topic": "Neutralisation",
+    "difficulty": 1,
+    "stem": "Continuing the test, red litmus (made in the previous step) turns blue with,",
+    "options": [
+     "HCl",
+     "NaCl",
+     "water only",
+     "NaOH"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q082",
+    "kind": "mcq",
+    "topic": "Neutralisation",
+    "difficulty": 1,
+    "stem": "Which of these will NOT react with sodium carbonate?",
+    "options": [
+     "dilute sodium hydroxide",
+     "acetic acid",
+     "dilute hydrochloric acid",
+     "dilute sulphuric acid"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q083",
+    "kind": "mcq",
+    "topic": "Neutralisation",
+    "difficulty": 1,
+    "stem": "Which pair both turn red litmus blue?",
+    "options": [
+     "HCl and H2SO4",
+     "acetic acid and ammonia",
+     "ammonia solution and calcium hydroxide solution",
+     "water and vinegar"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q084",
+    "kind": "mcq",
+    "topic": "Neutralisation",
+    "difficulty": 1,
+    "stem": "Which pair both have pH greater than 7?",
+    "options": [
+     "CH3COOH and H2O",
+     "NH3 (aq) and Ca(OH)2 (aq)",
+     "HCl and H2O",
+     "H2SO4 and HCl"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q085",
+    "kind": "mcq",
+    "topic": "Neutralisation",
+    "difficulty": 1,
+    "stem": "When a concentrated acid is diluted, you must,",
+    "options": [
+     "add a base first",
+     "add water quickly to the acid",
+     "add the acid slowly to water",
+     "heat the acid"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q086",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Nitric acid ionises in water to give,",
+    "options": [
+     "H2 and NO2",
+     "N and O2",
+     "OH- and NO3+ ions",
+     "H+ and NO3- ions"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q087",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Phosphoric acid has the formula,",
+    "options": [
+     "H3PO4",
+     "H2CO3",
+     "H2SO4",
+     "HNO3"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q088",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Which of these is a property of BOTH acids and bases?",
+    "options": [
+     "they change the colour of indicators",
+     "they taste sour",
+     "they feel slimy",
+     "they release hydrogen with all metals"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q089",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Zinc reacts with dilute sulphuric acid to form,",
+    "options": [
+     "zinc oxide and water",
+     "zinc sulphate and hydrogen",
+     "zinc hydroxide",
+     "zinc sulphide and oxygen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q090",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Sodium carbonate reacts with dilute HCl to produce,",
+    "options": [
+     "NaCl and H2",
+     "NaCl, H2O and CO2",
+     "NaOH and CO2",
+     "Na2O and HCl"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q091",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Potassium hydroxide reacts with sulphuric acid to form,",
+    "options": [
+     "potassium chloride and water",
+     "potassium nitrate",
+     "potassium sulphate and water",
+     "potassium oxide and hydrogen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q092",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "The pH of a solution changes from 4 to 6 when water is added. The solution has become,",
+    "options": [
+     "neutral exactly",
+     "less acidic",
+     "basic",
+     "more acidic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q093",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Limewater is a solution of,",
+    "options": [
+     "calcium chloride",
+     "calcium sulphate",
+     "calcium carbonate",
+     "calcium hydroxide"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q094",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Which statement about a weak acid is correct?",
+    "options": [
+     "it does not react with bases",
+     "it ionises completely",
+     "its solution contains both ions and un-ionised molecules",
+     "it has a pH above 7"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q095",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Which solution would have the lowest pH?",
+    "options": [
+     "1 mol dm^{-3} acetic acid",
+     "soap solution",
+     "1 mol dm^{-3} hydrochloric acid",
+     "pure water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q096",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Which substance would you use to neutralise spilled acid on a laboratory bench?",
+    "options": [
+     "dilute hydrochloric acid",
+     "sodium bicarbonate",
+     "sodium chloride",
+     "vinegar"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q097",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Formic acid is the irritant in,",
+    "options": [
+     "vinegar",
+     "lime juice",
+     "kahambiliya and ant stings",
+     "soap"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q098",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Toothpaste is slightly basic so that it,",
+    "options": [
+     "adds acid to the mouth",
+     "neutralises acids produced by bacteria in the mouth",
+     "dissolves teeth",
+     "kills all bacteria by burning"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q099",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Vinegar is used in food processing because it is,",
+    "options": [
+     "a strong base",
+     "a weak acid that preserves food",
+     "an indicator",
+     "a neutral salt"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q100",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Acids are used in the textile industry to make,",
+    "options": [
+     "soap",
+     "synthetic threads",
+     "cement",
+     "glass"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q101",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Which ion is responsible for acidic properties?",
+    "options": [
+     "Na+",
+     "Cl-",
+     "OH-",
+     "H+"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.Q102",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Which ion is responsible for basic properties?",
+    "options": [
+     "H+",
+     "OH-",
+     "NO3-",
+     "SO4 2-"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.W001",
+    "kind": "one_word",
+    "topic": "Acids and bases",
+    "difficulty": 1,
+    "stem": "Ion released by an acid in water.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.W002",
+    "kind": "one_word",
+    "topic": "Acids and bases",
+    "difficulty": 1,
+    "stem": "Ion whose concentration a base increases in water.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.W003",
+    "kind": "one_word",
+    "topic": "Acids and bases",
+    "difficulty": 1,
+    "stem": "Acid that ionises completely in water.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.W004",
+    "kind": "one_word",
+    "topic": "Acids and bases",
+    "difficulty": 1,
+    "stem": "Acid in vinegar.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.W005",
+    "kind": "one_word",
+    "topic": "Acids and bases",
+    "difficulty": 1,
+    "stem": "Mixture of concentrated HNO3 and HCl (1 : 3).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.W006",
+    "kind": "one_word",
+    "topic": "Acids and bases",
+    "difficulty": 1,
+    "stem": "Acid used in car batteries.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.W007",
+    "kind": "one_word",
+    "topic": "Acids and bases",
+    "difficulty": 1,
+    "stem": "Gas given off when an acid reacts with a metal.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.W008",
+    "kind": "one_word",
+    "topic": "Acids and bases",
+    "difficulty": 1,
+    "stem": "Gas given off when an acid reacts with a carbonate.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.W009",
+    "kind": "one_word",
+    "topic": "Acids and bases",
+    "difficulty": 1,
+    "stem": "Base that dissolves readily in water.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.W010",
+    "kind": "one_word",
+    "topic": "Acids and bases",
+    "difficulty": 1,
+    "stem": "A weak base used in the laboratory.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.W011",
+    "kind": "one_word",
+    "topic": "Acids and bases",
+    "difficulty": 1,
+    "stem": "Antacid suspension of magnesium hydroxide.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.W012",
+    "kind": "one_word",
+    "topic": "Indicators and pH",
+    "difficulty": 1,
+    "stem": "Colour of litmus in acid.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.W013",
+    "kind": "one_word",
+    "topic": "Indicators and pH",
+    "difficulty": 1,
+    "stem": "Colour of phenolphthalein in a base.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.W014",
+    "kind": "one_word",
+    "topic": "Indicators and pH",
+    "difficulty": 1,
+    "stem": "Colour of methyl orange in an acid.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.W015",
+    "kind": "one_word",
+    "topic": "Indicators and pH",
+    "difficulty": 1,
+    "stem": "pH of a neutral solution.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.W016",
+    "kind": "one_word",
+    "topic": "Indicators and pH",
+    "difficulty": 1,
+    "stem": "Paper made of several indicators that gives a pH value.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.W017",
+    "kind": "one_word",
+    "topic": "Salts and neutralisation",
+    "difficulty": 1,
+    "stem": "Products of an acid reacting with a base.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.W018",
+    "kind": "one_word",
+    "topic": "Salts and neutralisation",
+    "difficulty": 1,
+    "stem": "Type of salt formed by a strong acid and a strong base.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.W019",
+    "kind": "one_word",
+    "topic": "Salts and neutralisation",
+    "difficulty": 1,
+    "stem": "H+ + OH- → H2O.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.W020",
+    "kind": "one_word",
+    "topic": "Salts and neutralisation",
+    "difficulty": 1,
+    "stem": "Salt used as a fungicide and in electroplating.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.W021",
+    "kind": "one_word",
+    "topic": "Salts and neutralisation",
+    "difficulty": 1,
+    "stem": "Process using NaCl to make sodium carbonate.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.W022",
+    "kind": "one_word",
+    "topic": "Salts and neutralisation",
+    "difficulty": 1,
+    "stem": "Substance applied to a bee sting.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.W023",
+    "kind": "one_word",
+    "topic": "Salts and neutralisation",
+    "difficulty": 1,
+    "stem": "Substance applied to a wasp sting.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.S001",
+    "kind": "structured",
+    "topic": "Equations",
+    "difficulty": 2,
+    "section_title": "Equations, Tests & Activities",
+    "stem": "Write balanced equations for: (a) magnesium with dilute hydrochloric acid; (b) calcium carbonate with dilute hydrochloric acid.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.S002",
+    "kind": "structured",
+    "topic": "Equations",
+    "difficulty": 2,
+    "section_title": "Equations, Tests & Activities",
+    "stem": "Write balanced equations for: (a) sodium hydroxide with sulphuric acid; (b) magnesium hydroxide with nitric acid.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.S003",
+    "kind": "structured",
+    "topic": "Equations",
+    "difficulty": 2,
+    "section_title": "Equations, Tests & Activities",
+    "stem": "Show how HCl and NaOH ionise in water and write the ionic equation for their neutralisation.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.S004",
+    "kind": "structured",
+    "topic": "Tests",
+    "difficulty": 2,
+    "section_title": "Equations, Tests & Activities",
+    "stem": "How would you test the gas produced when zinc reacts with dilute acid?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.S005",
+    "kind": "structured",
+    "topic": "Tests",
+    "difficulty": 2,
+    "section_title": "Equations, Tests & Activities",
+    "stem": "How would you test the gas from an acid and a carbonate?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.S006",
+    "kind": "structured",
+    "topic": "Tests",
+    "difficulty": 2,
+    "section_title": "Equations, Tests & Activities",
+    "stem": "You have NaOH, dilute HCl and NaCl solutions and only blue litmus. How do you identify them?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.S007",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Equations, Tests & Activities",
+    "stem": "Describe how to classify lime juice, vinegar, soap solution and dilute NaOH using phenolphthalein and methyl orange.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.S008",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Equations, Tests & Activities",
+    "stem": "Arrange in ascending order of pH and give approximate values: sodium hydroxide, sulphuric acid, water, vinegar.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.S009",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Equations, Tests & Activities",
+    "stem": "Explain why ash or quicklime is added to acidic paddy soil.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C07.S010",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Equations, Tests & Activities",
+    "stem": "Explain, with the reaction type, why an antacid relieves heartburn.",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "An **[[acid]]** releases **H+ ions** in water; a **[[base]]** increases the **OH- ion** concentration. Acids and bases react to form a **salt and water** (**neutralisation**).",
+   "sections": [
+    {
+     "heading": "1. Acids",
+     "points": [
+      "Laboratory acids: **HCl, HNO3, H2SO4**; everyday: lime juice, vinegar (acetic acid), vitamin C.",
+      "**Strong acids** ionise **completely** (HCl, H2SO4, HNO3); **weak acids** ionise **partly** (CH3COOH, H2CO3, H3PO4).",
+      "Properties: **sour**, **corrosive**, turn **blue litmus red**.",
+      "Metal (above H) + acid → salt + **hydrogen**: Mg + 2HCl → MgCl2 + H2.",
+      "Carbonate + acid → salt + water + **CO2**: CaCO3 + 2HCl → CaCl2 + H2O + CO2.",
+      "Uses: rust removal, fertilisers, battery acid (H2SO4), **aqua regia** (conc. HNO3 : HCl = 1 : 3) dissolves gold, drying gases, coagulating latex."
+     ],
+     "equations": [
+      {
+       "lhs": "Strong acid",
+       "rhs": "HCl → H+ + Cl-"
+      }
+     ],
+     "images": []
+    },
+    {
+     "heading": "2. Bases and Alkalis",
+     "points": [
+      "Examples: NaOH, KOH, NH4OH, milk of magnesia, soap, lime.",
+      "**Strong bases** ionise completely (NaOH, KOH); **weak bases** partly (ammonia solution).",
+      "**[[Alkalis]]** are bases that dissolve readily in water.",
+      "Properties: **slimy** to touch, turn **red litmus blue**, react with acids to give salt + water.",
+      "Uses: soap, paper and artificial silk (NaOH); antacid (Mg(OH)2); refining petroleum; purifying molasses."
+     ],
+     "equations": [
+      {
+       "lhs": "Strong base",
+       "rhs": "NaOH → Na+ + OH-"
+      }
+     ],
+     "images": []
+    },
+    {
+     "heading": "3. Indicators and pH",
+     "points": [
+      "Litmus: acid **red**, base **blue**. Methyl orange: acid **red**, base **yellow**. Phenolphthalein: acid **colourless**, base **pink**.",
+      "**[[pH scale]]** 0–14: below 7 acidic, **7 neutral**, above 7 basic. **pH paper** is a mixture of indicators and shows strength."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G11/ch07/g11c7_ph.png",
+       "caption": "The pH scale"
+      }
+     ]
+    },
+    {
+     "heading": "4. Salts",
+     "points": [
+      "Acid + base → **salt + water**: NaOH + HCl → NaCl + H2O; 2NaOH + H2SO4 → Na2SO4 + 2H2O; Mg(OH)2 + 2HNO3 → Mg(NO3)2 + 2H2O.",
+      "Strong acid + strong base → **neutral salt**; salts may also be acidic or basic depending on the acid and base.",
+      "Salts are **crystalline solids**, mostly soluble, with high melting points.",
+      "**NaCl**: flavour, preservative, making Cl2, HCl, NaOH, Na2CO3 (**Solvay process**). **CuSO4**: fungicide, Benedict's and Fehling's reagents, electroplating, paints."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "5. Neutralisation",
+     "points": [
+      "**[[Neutralisation]]**: H+ from the acid combines with OH- from the base to form water; acidic and basic properties disappear.",
+      "Antacids (weak bases) treat stomach acidity; **quicklime or ash** corrects acidic soil.",
+      "**Bee sting** (acidic): apply baking soda NaHCO3 or CaCO3. **Wasp sting** (basic): apply vinegar or lime juice.",
+      "Safety: never taste or touch laboratory acids and bases; always **add acid to water**."
+     ],
+     "equations": [
+      {
+       "lhs": "Neutralisation",
+       "rhs": "H+ + OH- → H2O"
+      }
+     ],
+     "images": []
+    }
+   ]
+  },
+  "activities": [
+   {
+    "title": "Activity 7.1 — Identifying Acids and Bases with Indicators",
+    "aim": "To classify solutions as acidic or basic using indicators.",
+    "materials": [
+     "blue and red litmus",
+     "methyl orange",
+     "phenolphthalein",
+     "lime juice",
+     "vinegar",
+     "dilute HCl",
+     "dilute H2SO4",
+     "dilute NaOH",
+     "soap solution",
+     "test tubes or a white tile"
+    ],
+    "steps": [
+     "Put a small amount of each solution in separate tubes or on a white tile.",
+     "Test each with blue and red litmus.",
+     "Add a drop of methyl orange to one sample and phenolphthalein to another.",
+     "Record the colours in a table."
+    ],
+    "observation": "Lime juice, vinegar, HCl and H2SO4 turn blue litmus red, methyl orange red, phenolphthalein colourless. NaOH and soap turn red litmus blue, methyl orange yellow and phenolphthalein pink.",
+    "conclusion": "Indicators change colour to show whether a solution is acidic or basic, but they do not show how strong it is.",
+    "setup_image": "images/SCI/G11/ch07/setup_tile_test.png"
+   },
+   {
+    "title": "Measuring pH with Universal Indicator Paper",
+    "aim": "To find the approximate pH of common solutions.",
+    "materials": [
+     "pH paper and colour chart",
+     "glass rod",
+     "lime juice",
+     "vinegar",
+     "tap water",
+     "soap solution",
+     "dilute NaOH"
+    ],
+    "steps": [
+     "Dip a clean glass rod in a solution and touch it on a strip of pH paper.",
+     "Compare the colour with the chart and record the pH.",
+     "Clean the rod and repeat for each solution."
+    ],
+    "observation": "Lime juice about 2, vinegar about 3, water about 7, soap about 10, NaOH about 13.",
+    "conclusion": "pH below 7 is acidic, 7 is neutral and above 7 is basic; the further from 7, the stronger the acid or base.",
+    "setup_image": "images/SCI/G11/ch07/setup_tile_test.png"
+   },
+   {
+    "title": "Reactions of Acids with Metals and Carbonates",
+    "aim": "To show that acids give hydrogen with metals and carbon dioxide with carbonates.",
+    "materials": [
+     "dilute HCl",
+     "magnesium ribbon or zinc granules",
+     "marble chips (CaCO3)",
+     "test tubes",
+     "splinter",
+     "lime water"
+    ],
+    "steps": [
+     "Add magnesium to dilute HCl and test the gas with a burning splinter.",
+     "Add marble chips to dilute HCl and pass the gas into lime water."
+    ],
+    "observation": "Magnesium fizzes; the gas burns with a 'pop'. Marble chips fizz; the gas turns lime water milky.",
+    "conclusion": "Acid + metal → salt + hydrogen; acid + carbonate → salt + water + carbon dioxide.",
+    "setup_image": "images/SCI/G11/ch07/setup_two_tubes.png"
+   },
+   {
+    "title": "Neutralisation of an Acid by a Base",
+    "aim": "To show that an acid and a base neutralise each other.",
+    "materials": [
+     "dilute NaOH",
+     "dilute HCl",
+     "phenolphthalein",
+     "dropper",
+     "beaker",
+     "glass rod",
+     "evaporating dish"
+    ],
+    "steps": [
+     "Put dilute NaOH in a beaker and add two drops of phenolphthalein.",
+     "Add dilute HCl drop by drop with stirring until the pink colour just disappears.",
+     "Evaporate a little of the solution in a dish."
+    ],
+    "observation": "The pink colour disappears at the neutral point; white crystals (sodium chloride) remain after evaporation.",
+    "conclusion": "H+ from the acid combines with OH- from the base to form water; the salt NaCl is left. NaOH + HCl → NaCl + H2O.",
+    "setup_image": "images/SCI/G11/ch07/setup_beaker_stir.png"
+   }
+  ],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G11.C07.Q001": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q002": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q003": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q004": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q005": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q006": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q007": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q008": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q009": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q010": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q011": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q012": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q013": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q014": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q015": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q016": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q017": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q018": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q019": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q020": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q021": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q022": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q023": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q024": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q025": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q026": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q027": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q028": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q029": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q030": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q031": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q032": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q033": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q034": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q035": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q036": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q037": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q038": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q039": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q040": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q041": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q042": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q043": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q044": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q045": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q046": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q047": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q048": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q049": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q050": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q051": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q052": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q053": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q054": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q055": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q056": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q057": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q058": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q059": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q060": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q061": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q062": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q063": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q064": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q065": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q066": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q067": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q068": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q069": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q070": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q071": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q072": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q073": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q074": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q075": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q076": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q077": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q078": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q079": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q080": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q081": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q082": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q083": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q084": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q085": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q086": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q087": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q088": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q089": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q090": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q091": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q092": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q093": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q094": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q095": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q096": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q097": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q098": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q099": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q100": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q101": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.Q102": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C07.W001": {
+   "correct_text": "Hydrogen ion (H+)"
+  },
+  "SL_OL.SCI.G11.C07.W002": {
+   "correct_text": "Hydroxide ion (OH-)"
+  },
+  "SL_OL.SCI.G11.C07.W003": {
+   "correct_text": "Strong acid"
+  },
+  "SL_OL.SCI.G11.C07.W004": {
+   "correct_text": "Acetic acid"
+  },
+  "SL_OL.SCI.G11.C07.W005": {
+   "correct_text": "Aqua regia"
+  },
+  "SL_OL.SCI.G11.C07.W006": {
+   "correct_text": "Sulphuric acid"
+  },
+  "SL_OL.SCI.G11.C07.W007": {
+   "correct_text": "Hydrogen"
+  },
+  "SL_OL.SCI.G11.C07.W008": {
+   "correct_text": "Carbon dioxide"
+  },
+  "SL_OL.SCI.G11.C07.W009": {
+   "correct_text": "Alkali"
+  },
+  "SL_OL.SCI.G11.C07.W010": {
+   "correct_text": "Ammonia solution (NH4OH)"
+  },
+  "SL_OL.SCI.G11.C07.W011": {
+   "correct_text": "Milk of magnesia"
+  },
+  "SL_OL.SCI.G11.C07.W012": {
+   "correct_text": "Red"
+  },
+  "SL_OL.SCI.G11.C07.W013": {
+   "correct_text": "Pink"
+  },
+  "SL_OL.SCI.G11.C07.W014": {
+   "correct_text": "Red"
+  },
+  "SL_OL.SCI.G11.C07.W015": {
+   "correct_text": "7"
+  },
+  "SL_OL.SCI.G11.C07.W016": {
+   "correct_text": "Universal indicator (pH) paper"
+  },
+  "SL_OL.SCI.G11.C07.W017": {
+   "correct_text": "Salt and water"
+  },
+  "SL_OL.SCI.G11.C07.W018": {
+   "correct_text": "Neutral salt"
+  },
+  "SL_OL.SCI.G11.C07.W019": {
+   "correct_text": "Neutralisation"
+  },
+  "SL_OL.SCI.G11.C07.W020": {
+   "correct_text": "Copper sulphate"
+  },
+  "SL_OL.SCI.G11.C07.W021": {
+   "correct_text": "Solvay process"
+  },
+  "SL_OL.SCI.G11.C07.W022": {
+   "correct_text": "Baking soda (sodium bicarbonate)"
+  },
+  "SL_OL.SCI.G11.C07.W023": {
+   "correct_text": "Vinegar (or lime juice)"
+  },
+  "SL_OL.SCI.G11.C07.S001": {
+   "correct_text": "(a) Mg + 2HCl → MgCl2 + H2. (b) CaCO3 + 2HCl → CaCl2 + H2O + CO2."
+  },
+  "SL_OL.SCI.G11.C07.S002": {
+   "correct_text": "(a) 2NaOH + H2SO4 → Na2SO4 + 2H2O. (b) Mg(OH)2 + 2HNO3 → Mg(NO3)2 + 2H2O."
+  },
+  "SL_OL.SCI.G11.C07.S003": {
+   "correct_text": "HCl → H+ + Cl-; NaOH → Na+ + OH-; neutralisation: H+ + OH- → H2O (Na+ and Cl- remain as the salt NaCl)."
+  },
+  "SL_OL.SCI.G11.C07.S004": {
+   "correct_text": "Bring a burning splinter to the mouth of the tube: the gas burns with a 'pop' sound, showing hydrogen."
+  },
+  "SL_OL.SCI.G11.C07.S005": {
+   "correct_text": "Bubble it through lime water: it turns milky, showing carbon dioxide."
+  },
+  "SL_OL.SCI.G11.C07.S006": {
+   "correct_text": "The one turning blue litmus red is HCl. Dip that red litmus in the other two: the one turning it blue is NaOH; no change in either test is NaCl."
+  },
+  "SL_OL.SCI.G11.C07.S007": {
+   "correct_text": "Methyl orange: red in acids (lime juice, vinegar), yellow in bases (soap, NaOH). Phenolphthalein: colourless in acids, pink in bases."
+  },
+  "SL_OL.SCI.G11.C07.S008": {
+   "correct_text": "Sulphuric acid (about 1) < vinegar (about 3) < water (7) < sodium hydroxide (about 13)."
+  },
+  "SL_OL.SCI.G11.C07.S009": {
+   "correct_text": "They are basic and neutralise the acid in the soil, raising the pH to a level suitable for crops."
+  },
+  "SL_OL.SCI.G11.C07.S010": {
+   "correct_text": "Heartburn is caused by excess hydrochloric acid in the stomach; the antacid (a weak base such as magnesium hydroxide) neutralises it, forming a salt and water."
+  }
+ }
+}

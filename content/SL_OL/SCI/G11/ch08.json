@@ -1,0 +1,2332 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G11.C08",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G11",
+  "part": "I",
+  "number": 8,
+  "title": "Heat Changes in Chemical Reactions",
+  "strands": "Chemistry",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers heat changes when substances dissolve and react; exothermic and endothermic reactions and energy level diagrams; measuring the heat change with Q = mcθ (NaOH + HCl experiment) and calculating heat per mole; everyday exothermic and endothermic processes.",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G11.C08.Q001",
+    "kind": "mcq",
+    "topic": "Evidence of a Heat Change",
+    "difficulty": 1,
+    "stem": "When solid sodium hydroxide dissolves in water, the temperature of the water,",
+    "options": [
+     "rises",
+     "first falls then rises",
+     "falls",
+     "stays the same"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q002",
+    "kind": "mcq",
+    "topic": "Evidence of a Heat Change",
+    "difficulty": 1,
+    "stem": "When solid ammonium chloride dissolves in water, the temperature,",
+    "options": [
+     "stays the same",
+     "falls",
+     "rises sharply",
+     "rises"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q003",
+    "kind": "mcq",
+    "topic": "Evidence of a Heat Change",
+    "difficulty": 1,
+    "stem": "A rise in temperature of the mixture during a reaction shows that heat is,",
+    "options": [
+     "released (given out)",
+     "not involved",
+     "absorbed (taken in)",
+     "destroyed"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q004",
+    "kind": "mcq",
+    "topic": "Evidence of a Heat Change",
+    "difficulty": 1,
+    "stem": "A fall in temperature of the mixture during a reaction shows that heat is,",
+    "options": [
+     "not involved",
+     "absorbed from the surroundings",
+     "created",
+     "released to the surroundings"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q005",
+    "kind": "mcq",
+    "topic": "Evidence of a Heat Change",
+    "difficulty": 1,
+    "stem": "The temperature change in a reaction can be used as a measure of,",
+    "options": [
+     "the speed of light",
+     "the pH",
+     "the mass of the products",
+     "the amount of heat evolved or absorbed"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q006",
+    "kind": "mcq",
+    "topic": "Evidence of a Heat Change",
+    "difficulty": 1,
+    "stem": "Every chemical reaction is accompanied by,",
+    "options": [
+     "a colour change",
+     "a precipitate",
+     "a heat (energy) change",
+     "a gas being given off"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q007",
+    "kind": "mcq",
+    "topic": "Exothermic Reactions",
+    "difficulty": 1,
+    "stem": "A reaction in which heat is given out to the surroundings is,",
+    "options": [
+     "exothermic",
+     "photochemical",
+     "reversible",
+     "endothermic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q008",
+    "kind": "mcq",
+    "topic": "Exothermic Reactions",
+    "difficulty": 1,
+    "stem": "When magnesium reacts with dilute hydrochloric acid, the temperature,",
+    "options": [
+     "decreases, so the reaction is endothermic",
+     "first increases then falls to below room temperature",
+     "does not change",
+     "increases, so the reaction is exothermic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q009",
+    "kind": "mcq",
+    "topic": "Exothermic Reactions",
+    "difficulty": 1,
+    "stem": "The products of Mg + 2HCl are,",
+    "options": [
+     "MgO and Cl2",
+     "Mg(OH)2 and H2",
+     "MgH2 and Cl2",
+     "MgCl2 and H2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q010",
+    "kind": "mcq",
+    "topic": "Exothermic Reactions",
+    "difficulty": 1,
+    "stem": "In an exothermic reaction, the energy content of the products is,",
+    "options": [
+     "zero",
+     "less than that of the reactants",
+     "equal to that of the reactants",
+     "greater than that of the reactants"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q011",
+    "kind": "mcq",
+    "topic": "Exothermic Reactions",
+    "difficulty": 1,
+    "stem": "In an energy level diagram for an exothermic reaction, the products are drawn,",
+    "options": [
+     "higher than the reactants",
+     "at the same level",
+     "lower than the reactants",
+     "above the activation line only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q012",
+    "kind": "mcq",
+    "topic": "Exothermic Reactions",
+    "difficulty": 1,
+    "stem": "Which of these is an exothermic process?",
+    "options": [
+     "decomposing limestone",
+     "burning petrol",
+     "dissolving ammonium chloride",
+     "photosynthesis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q013",
+    "kind": "mcq",
+    "topic": "Exothermic Reactions",
+    "difficulty": 1,
+    "stem": "Combustion of fuels such as coal, biogas (methane) and petrol is,",
+    "options": [
+     "exothermic",
+     "only exothermic in sunlight",
+     "neither",
+     "endothermic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q014",
+    "kind": "mcq",
+    "topic": "Exothermic Reactions",
+    "difficulty": 1,
+    "stem": "Neutralisation of an acid by a base is,",
+    "options": [
+     "endothermic",
+     "always without heat change",
+     "exothermic",
+     "photochemical"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q015",
+    "kind": "mcq",
+    "topic": "Exothermic Reactions",
+    "difficulty": 1,
+    "stem": "Cellular respiration in living things is,",
+    "options": [
+     "endothermic",
+     "exothermic",
+     "a physical change",
+     "photosynthesis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q016",
+    "kind": "mcq",
+    "topic": "Exothermic Reactions",
+    "difficulty": 1,
+    "stem": "Adding water to quicklime to make slaked lime,",
+    "options": [
+     "absorbs a lot of heat",
+     "releases a lot of heat",
+     "freezes the water",
+     "has no heat change"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q017",
+    "kind": "mcq",
+    "topic": "Exothermic Reactions",
+    "difficulty": 1,
+    "stem": "Putting a piece of sodium into water is,",
+    "options": [
+     "exothermic",
+     "endothermic",
+     "no reaction",
+     "a physical change only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q018",
+    "kind": "mcq",
+    "topic": "Exothermic Reactions",
+    "difficulty": 1,
+    "stem": "Biogas consists mainly of,",
+    "options": [
+     "hydrogen",
+     "carbon monoxide",
+     "ethanol",
+     "methane"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q019",
+    "kind": "mcq",
+    "topic": "Endothermic Reactions",
+    "difficulty": 1,
+    "stem": "A reaction in which heat is absorbed from the surroundings is,",
+    "options": [
+     "neutralisation",
+     "combustion",
+     "endothermic",
+     "exothermic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q020",
+    "kind": "mcq",
+    "topic": "Endothermic Reactions",
+    "difficulty": 1,
+    "stem": "When citric acid solution is mixed with sodium bicarbonate solution, the temperature,",
+    "options": [
+     "falls, so the reaction is endothermic",
+     "rises, so the reaction is exothermic",
+     "rises then explodes",
+     "stays constant"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q021",
+    "kind": "mcq",
+    "topic": "Endothermic Reactions",
+    "difficulty": 1,
+    "stem": "In an endothermic reaction, the energy content of the products is,",
+    "options": [
+     "greater than that of the reactants",
+     "zero",
+     "the same as the reactants",
+     "less than that of the reactants"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q022",
+    "kind": "mcq",
+    "topic": "Endothermic Reactions",
+    "difficulty": 1,
+    "stem": "In an energy level diagram for an endothermic reaction, the products are drawn,",
+    "options": [
+     "higher than the reactants",
+     "lower than the reactants",
+     "below the axis",
+     "at the same level"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q023",
+    "kind": "mcq",
+    "topic": "Endothermic Reactions",
+    "difficulty": 1,
+    "stem": "Photosynthesis is endothermic because it,",
+    "options": [
+     "absorbs solar energy to make sugars",
+     "releases oxygen",
+     "gives out heat",
+     "takes place at night"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q024",
+    "kind": "mcq",
+    "topic": "Endothermic Reactions",
+    "difficulty": 1,
+    "stem": "Producing quicklime by heating limestone is,",
+    "options": [
+     "exothermic",
+     "neutralisation",
+     "endothermic (thermal decomposition)",
+     "combustion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q025",
+    "kind": "mcq",
+    "topic": "Endothermic Reactions",
+    "difficulty": 1,
+    "stem": "Thermal decomposition of compounds is usually,",
+    "options": [
+     "a physical change",
+     "endothermic",
+     "exothermic",
+     "neither"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q026",
+    "kind": "mcq",
+    "topic": "Endothermic Reactions",
+    "difficulty": 1,
+    "stem": "Dissolving the fertiliser urea in water makes the water feel cold. This process is,",
+    "options": [
+     "neutralisation",
+     "endothermic",
+     "combustion",
+     "exothermic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q027",
+    "kind": "mcq",
+    "topic": "Endothermic Reactions",
+    "difficulty": 1,
+    "stem": "Which is endothermic?",
+    "options": [
+     "burning coal",
+     "neutralising HCl with NaOH",
+     "dissolving sodium hydroxide in water",
+     "dissolving ammonium chloride in water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q028",
+    "kind": "mcq",
+    "topic": "Endothermic Reactions",
+    "difficulty": 1,
+    "stem": "CaCO3 → CaO + CO2 requires,",
+    "options": [
+     "no energy",
+     "light only",
+     "heat to be supplied",
+     "heat to be removed"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q029",
+    "kind": "mcq",
+    "topic": "Measuring Heat Change: Q = mcθ",
+    "difficulty": 1,
+    "stem": "The heat change in a reaction in solution is calculated using,",
+    "options": [
+     "Q = mcθ",
+     "Q = m/c",
+     "Q = c/θ",
+     "Q = mc/θ"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q030",
+    "kind": "mcq",
+    "topic": "Measuring Heat Change: Q = mcθ",
+    "difficulty": 1,
+    "stem": "In Q = mcθ, the symbol c stands for,",
+    "options": [
+     "specific heat capacity",
+     "concentration",
+     "number of moles",
+     "speed of light"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q031",
+    "kind": "mcq",
+    "topic": "Measuring Heat Change: Q = mcθ",
+    "difficulty": 1,
+    "stem": "In Q = mcθ, θ is,",
+    "options": [
+     "the time taken",
+     "the temperature change",
+     "the mass of the cup",
+     "the initial temperature"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q032",
+    "kind": "mcq",
+    "topic": "Measuring Heat Change: Q = mcθ",
+    "difficulty": 1,
+    "stem": "The specific heat capacity of water is,",
+    "options": [
+     "100 J kg^{-1} °C^{-1}",
+     "420 J kg^{-1} °C^{-1}",
+     "4200 J kg^{-1} °C^{-1}",
+     "1000 J kg^{-1} °C^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q033",
+    "kind": "mcq",
+    "topic": "Measuring Heat Change: Q = mcθ",
+    "difficulty": 1,
+    "stem": "The mass of 100 cm^{3} of a dilute aqueous solution is taken as,",
+    "options": [
+     "0.01 kg",
+     "100 kg",
+     "0.1 kg",
+     "1 kg"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q034",
+    "kind": "mcq",
+    "topic": "Measuring Heat Change: Q = mcθ",
+    "difficulty": 1,
+    "stem": "The density of water used in these calculations is,",
+    "options": [
+     "1 kg m^{-3}",
+     "100 kg m^{-3}",
+     "4200 kg m^{-3}",
+     "1000 kg m^{-3} (1 g cm^{-3})"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q035",
+    "kind": "mcq",
+    "topic": "Measuring Heat Change: Q = mcθ",
+    "difficulty": 1,
+    "stem": "A polystyrene cup is used in the experiment because,",
+    "options": [
+     "it absorbs heat quickly",
+     "it is a good heat insulator and reduces heat loss",
+     "it is heavy",
+     "it reacts with the acid"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q036",
+    "kind": "mcq",
+    "topic": "Measuring Heat Change: Q = mcθ",
+    "difficulty": 1,
+    "stem": "The mixture is stirred during the experiment to,",
+    "options": [
+     "speed up evaporation",
+     "keep the temperature uniform",
+     "cool it down",
+     "add air"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q037",
+    "kind": "mcq",
+    "topic": "Measuring Heat Change: Q = mcθ",
+    "difficulty": 1,
+    "stem": "If the acid and base solutions start at different temperatures, the initial temperature used is,",
+    "options": [
+     "their mean",
+     "the higher one",
+     "the lower one",
+     "room temperature always"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q038",
+    "kind": "mcq",
+    "topic": "Measuring Heat Change: Q = mcθ",
+    "difficulty": 1,
+    "stem": "An assumption made in the NaOH + HCl experiment is that,",
+    "options": [
+     "the thermometer gains all the heat",
+     "no heat is released",
+     "the cup absorbs all the heat",
+     "the specific heat capacity and density of the solution equal those of water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q039",
+    "kind": "mcq",
+    "topic": "Measuring Heat Change: Q = mcθ",
+    "difficulty": 1,
+    "stem": "Neglecting heat lost to the surroundings makes the measured heat change,",
+    "options": [
+     "larger than the true value",
+     "negative",
+     "smaller than the true value",
+     "exactly correct"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q040",
+    "kind": "mcq",
+    "topic": "Measuring Heat Change: Q = mcθ",
+    "difficulty": 1,
+    "stem": "50 cm^{3} of 2 mol dm^{-3} NaOH contains,",
+    "options": [
+     "2 mol",
+     "0.05 mol",
+     "0.1 mol",
+     "1 mol"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q041",
+    "kind": "mcq",
+    "topic": "Measuring Heat Change: Q = mcθ",
+    "difficulty": 1,
+    "stem": "100 cm^{3} of solution rises by 10 °C. The heat released is (c = 4200 J kg^{-1} °C^{-1}),",
+    "options": [
+     "4200 J",
+     "420 J",
+     "4.2 J",
+     "42 000 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q042",
+    "kind": "mcq",
+    "topic": "Measuring Heat Change: Q = mcθ",
+    "difficulty": 1,
+    "stem": "If 4200 J is released when 0.1 mol NaOH reacts with 0.1 mol HCl, the heat released per mole is,",
+    "options": [
+     "4200 J",
+     "420 kJ",
+     "42 000 J (42 kJ)",
+     "420 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q043",
+    "kind": "mcq",
+    "topic": "Measuring Heat Change: Q = mcθ",
+    "difficulty": 1,
+    "stem": "The heat change when 1 mol of reactants react as in the equation is called the,",
+    "options": [
+     "activation energy",
+     "specific heat capacity",
+     "latent heat",
+     "heat of reaction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q044",
+    "kind": "mcq",
+    "topic": "Measuring Heat Change: Q = mcθ",
+    "difficulty": 1,
+    "stem": "The unit of heat of reaction is usually,",
+    "options": [
+     "kJ mol^{-1}",
+     "°C",
+     "J kg^{-1}",
+     "mol dm^{-3}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q045",
+    "kind": "mcq",
+    "topic": "Measuring Heat Change: Q = mcθ",
+    "difficulty": 1,
+    "stem": "The heat change of NaOH(s) + HCl(aq) differs from NaOH(aq) + HCl(aq) because,",
+    "options": [
+     "HCl changes",
+     "the cup is different",
+     "solid NaOH does not react",
+     "dissolving solid NaOH also releases heat"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q046",
+    "kind": "mcq",
+    "topic": "Measuring Heat Change: Q = mcθ",
+    "difficulty": 1,
+    "stem": "When writing the heat change of a reaction, you must state,",
+    "options": [
+     "the size of the beaker",
+     "the physical states of reactants and products",
+     "the time of day",
+     "the colour of the reactants"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q047",
+    "kind": "mcq",
+    "topic": "Measuring Heat Change: Q = mcθ",
+    "difficulty": 1,
+    "stem": "40 cm^{3} of vinegar is mixed with 60 cm^{3} of lime water and the temperature rises by 10 °C. The heat released is,",
+    "options": [
+     "1680 J",
+     "42 000 J",
+     "4200 J",
+     "2520 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q048",
+    "kind": "mcq",
+    "topic": "Measuring Heat Change: Q = mcθ",
+    "difficulty": 1,
+    "stem": "In the vinegar and lime water experiment, the reaction is,",
+    "options": [
+     "endothermic",
+     "decomposition",
+     "exothermic (neutralisation)",
+     "combustion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q049",
+    "kind": "mcq",
+    "topic": "Measuring Heat Change: Q = mcθ",
+    "difficulty": 1,
+    "stem": "50 g of water is heated from 25 °C to 35 °C. The heat absorbed is,",
+    "options": [
+     "2100 J",
+     "210 J",
+     "4200 J",
+     "21 000 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q050",
+    "kind": "mcq",
+    "topic": "Measuring Heat Change: Q = mcθ",
+    "difficulty": 1,
+    "stem": "If 8400 J heats 0.2 kg of water, the temperature rise is,",
+    "options": [
+     "10 °C",
+     "5 °C",
+     "40 °C",
+     "20 °C"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q051",
+    "kind": "mcq",
+    "topic": "Measuring Heat Change: Q = mcθ",
+    "difficulty": 1,
+    "stem": "Which instrument measures the temperature change in the experiment?",
+    "options": [
+     "a barometer",
+     "a hydrometer",
+     "a voltmeter",
+     "a thermometer (0 to 100 °C)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q052",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "We meet our energy needs for vehicles and machines mainly by,",
+    "options": [
+     "endothermic reactions",
+     "dissolving salts",
+     "exothermic combustion of fuels",
+     "photosynthesis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q053",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "Self-cooling (instant cold) packs work using,",
+    "options": [
+     "an endothermic dissolving process",
+     "an exothermic reaction",
+     "neutralisation",
+     "combustion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q054",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "Hand warmers that heat up when activated use,",
+    "options": [
+     "an exothermic reaction",
+     "an endothermic reaction",
+     "photosynthesis",
+     "evaporation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q055",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "The reaction C(s) + O2(g) → CO2(g) releases heat. It is,",
+    "options": [
+     "exothermic",
+     "photochemical",
+     "neither",
+     "endothermic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q056",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "If 822 kJ mol^{-1} of heat is evolved in a reaction, its energy level diagram shows,",
+    "options": [
+     "products 822 kJ below the reactants",
+     "reactants and products at the same level",
+     "products 822 kJ above the reactants",
+     "no products"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q057",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "A reaction absorbs 50 kJ of heat. The products have,",
+    "options": [
+     "no energy",
+     "50 kJ more energy than the reactants",
+     "50 kJ less energy than the reactants",
+     "the same energy as the reactants"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q058",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "A thermometer placed in a reacting mixture reads 28 °C at the start and 22 °C at the end. The reaction is,",
+    "options": [
+     "impossible",
+     "exothermic",
+     "neutral",
+     "endothermic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q059",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "A thermometer reads 26 °C at the start and 35 °C at the end. The reaction is,",
+    "options": [
+     "endothermic",
+     "a physical change only",
+     "exothermic",
+     "neither"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q060",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "Which statement is correct?",
+    "options": [
+     "in endothermic reactions energy is transferred to the surroundings",
+     "exothermic reactions make the surroundings colder",
+     "endothermic reactions make the surroundings warmer",
+     "in exothermic reactions energy is transferred to the surroundings"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q061",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "Respiration is exothermic and photosynthesis is endothermic because,",
+    "options": [
+     "photosynthesis happens only at night",
+     "both release energy",
+     "both absorb energy",
+     "respiration releases energy from glucose; photosynthesis stores light energy in glucose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q062",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "Heat of neutralisation of a strong acid and strong base is about,",
+    "options": [
+     "57 kJ mol^{-1} of water formed",
+     "0 kJ mol^{-1}",
+     "570 kJ mol^{-1}",
+     "5.7 J mol^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q063",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "Which change would give a bigger temperature rise in the NaOH + HCl experiment (same volumes)?",
+    "options": [
+     "using more concentrated solutions",
+     "using a metal cup",
+     "not stirring",
+     "using more dilute solutions"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q064",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "Using a metal can instead of a polystyrene cup would make the measured temperature rise,",
+    "options": [
+     "smaller, because the metal conducts heat away",
+     "larger",
+     "negative",
+     "exactly the same"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q065",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "When 100 cm^{3} of solution is used, the mass m in Q = mcθ is calculated from,",
+    "options": [
+     "mass of the cup",
+     "volume / density",
+     "volume x density",
+     "concentration x volume"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q066",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "If the temperature rises by 5 °C in 200 cm^{3} of solution, the heat released is,",
+    "options": [
+     "8400 J",
+     "4200 J",
+     "2100 J",
+     "1000 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q067",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "Dissolving solid sodium hydroxide in water is,",
+    "options": [
+     "a chemical decomposition",
+     "exothermic",
+     "neither",
+     "endothermic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q068",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "Ammonium nitrate dissolving in water lowers the temperature. This is used in,",
+    "options": [
+     "fuels",
+     "batteries",
+     "cold packs",
+     "hand warmers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q069",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "An energy level diagram shows energy on the y-axis and,",
+    "options": [
+     "temperature on the x-axis",
+     "time in hours",
+     "mass on the x-axis",
+     "the progress of the reaction on the x-axis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q070",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "The difference in height between reactants and products on an energy level diagram shows,",
+    "options": [
+     "the heat change of the reaction",
+     "the pH",
+     "the rate of the reaction",
+     "the mass of products"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q071",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "Burning 1 mol of methane releases about 890 kJ. The reaction is described as,",
+    "options": [
+     "neither",
+     "endothermic, with products higher in energy",
+     "endothermic, with products lower in energy",
+     "exothermic, with products lower in energy"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q072",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "Heating copper carbonate to form copper oxide and carbon dioxide is,",
+    "options": [
+     "combustion",
+     "endothermic",
+     "exothermic",
+     "neutralisation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q073",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "A student mixed 50 cm^{3} of 1 mol dm^{-3} HCl with 50 cm^{3} of 1 mol dm^{-3} NaOH. The amount of each reacting is,",
+    "options": [
+     "1 mol",
+     "0.1 mol",
+     "0.05 mol",
+     "0.5 mol"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q074",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "Q = 2100 J is released when 0.05 mol reacts. The heat per mole is,",
+    "options": [
+     "2.1 kJ mol^{-1}",
+     "21 kJ mol^{-1}",
+     "42 kJ mol^{-1}",
+     "105 kJ mol^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q075",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "Which is the correct unit of specific heat capacity?",
+    "options": [
+     "J kg",
+     "J mol^{-1}",
+     "kg °C",
+     "J kg^{-1} °C^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q076",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "Which quantity is NOT needed to calculate Q in the solution experiment?",
+    "options": [
+     "the temperature change",
+     "the colour of the solution",
+     "the specific heat capacity",
+     "the mass of solution"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q077",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "Melting ice absorbs heat from its surroundings. This change is,",
+    "options": [
+     "neutralisation",
+     "combustion",
+     "endothermic",
+     "exothermic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q078",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "Condensation of steam gives out heat. This change is,",
+    "options": [
+     "endothermic",
+     "exothermic",
+     "decomposition",
+     "neither"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q079",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "A reaction mixture becomes hot to touch. Energy has moved,",
+    "options": [
+     "from the surroundings into the chemicals",
+     "nowhere",
+     "into the thermometer only",
+     "from the reacting chemicals to the surroundings"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q080",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "In the citric acid and sodium bicarbonate reaction, the gas produced is,",
+    "options": [
+     "hydrogen",
+     "carbon dioxide",
+     "chlorine",
+     "oxygen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q081",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "The temperature recorded at the end of a neutralisation experiment should be the,",
+    "options": [
+     "maximum temperature reached",
+     "room temperature",
+     "lowest temperature",
+     "temperature after 1 hour"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q082",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "Which of these reactions is endothermic?",
+    "options": [
+     "respiration",
+     "neutralisation",
+     "photosynthesis",
+     "burning wood"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q083",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "Which of these is exothermic?",
+    "options": [
+     "thermal decomposition of limestone",
+     "melting ice",
+     "photosynthesis",
+     "respiration"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q084",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "The heat released per mole from a measured experiment is an,",
+    "options": [
+     "exact theoretical value",
+     "experimental value that may be lower than the true value due to heat losses",
+     "always zero",
+     "always larger than the true value"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q085",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "Quicklime is,",
+    "options": [
+     "calcium carbonate",
+     "calcium hydroxide",
+     "calcium oxide",
+     "calcium chloride"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q086",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "Slaked lime is,",
+    "options": [
+     "calcium hydroxide",
+     "calcium sulphate",
+     "calcium oxide",
+     "calcium carbonate"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q087",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "Limestone is mainly,",
+    "options": [
+     "calcium carbonate",
+     "calcium oxide",
+     "magnesium chloride",
+     "calcium hydroxide"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q088",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "In Q = mcθ, if m doubles and θ stays the same, Q,",
+    "options": [
+     "doubles",
+     "stays the same",
+     "halves",
+     "becomes zero"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q089",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "Heat flows from a hotter body to a colder body. In an exothermic reaction in a beaker, heat flows,",
+    "options": [
+     "from the air into the mixture",
+     "from the reaction mixture to the beaker and air",
+     "nowhere",
+     "into the reactants"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q090",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "Which statement about endothermic reactions is true?",
+    "options": [
+     "they release energy as light",
+     "they always happen explosively",
+     "they warm the surroundings",
+     "they need a continuous supply of energy to proceed"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q091",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "A fuel is chosen partly because its combustion,",
+    "options": [
+     "is endothermic",
+     "releases a large amount of heat per gram",
+     "absorbs heat",
+     "produces no products"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q092",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "Two reactions release 30 kJ and 60 kJ per mole. The more exothermic one is the one releasing,",
+    "options": [
+     "60 kJ",
+     "cannot tell",
+     "30 kJ",
+     "both equal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q093",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "When a thermometer is moved from the alkali to the acid in the experiment, it should be,",
+    "options": [
+     "left unwashed",
+     "washed first",
+     "dried by heating",
+     "cooled in ice"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q094",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "Starting temperatures 26 °C (acid) and 28 °C (base); maximum 37 °C. The temperature change is,",
+    "options": [
+     "37 °C",
+     "11 °C",
+     "9 °C",
+     "10 °C"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q095",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "The energy stored in fuels and food originally came from,",
+    "options": [
+     "the moon",
+     "the soil",
+     "the oceans",
+     "the sun, through photosynthesis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q096",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "The main reason exothermic reactions release energy is that,",
+    "options": [
+     "the reactants are cold",
+     "atoms are destroyed",
+     "mass increases",
+     "more energy is released forming new bonds than is used breaking old ones"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q097",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "Which will reduce errors in the heat-change experiment?",
+    "options": [
+     "using a thermometer with a 0 to 360 °C range",
+     "covering the cup with a lid",
+     "using a glass beaker on a metal bench",
+     "leaving the mixture unstirred"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q098",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "A burning candle gives out heat and light. Burning wax is,",
+    "options": [
+     "neither",
+     "a physical change only",
+     "exothermic",
+     "endothermic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q099",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "Cooking an egg requires a continuous supply of heat. The changes in the egg are,",
+    "options": [
+     "endothermic",
+     "neutralisation",
+     "exothermic",
+     "combustion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q100",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "Water evaporating from the skin cools the body because evaporation,",
+    "options": [
+     "creates cold",
+     "releases heat",
+     "absorbs heat (endothermic)",
+     "is a chemical reaction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.Q101",
+    "kind": "mcq",
+    "topic": "Applications and Mixed",
+    "difficulty": 1,
+    "stem": "A mixture of 100 cm^{3} cools by 4 °C during a reaction. The heat absorbed is,",
+    "options": [
+     "4200 J",
+     "1680 J",
+     "16 800 J",
+     "420 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.W001",
+    "kind": "one_word",
+    "topic": "Terms",
+    "difficulty": 1,
+    "stem": "Reaction that gives out heat to the surroundings.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.W002",
+    "kind": "one_word",
+    "topic": "Terms",
+    "difficulty": 1,
+    "stem": "Reaction that absorbs heat from the surroundings.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.W003",
+    "kind": "one_word",
+    "topic": "Terms",
+    "difficulty": 1,
+    "stem": "Diagram showing the energy of reactants and products.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.W004",
+    "kind": "one_word",
+    "topic": "Terms",
+    "difficulty": 1,
+    "stem": "Equation used to calculate a heat change.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.W005",
+    "kind": "one_word",
+    "topic": "Terms",
+    "difficulty": 1,
+    "stem": "Heat needed to raise 1 kg of a substance by 1 °C.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.W006",
+    "kind": "one_word",
+    "topic": "Terms",
+    "difficulty": 1,
+    "stem": "Specific heat capacity of water.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.W007",
+    "kind": "one_word",
+    "topic": "Terms",
+    "difficulty": 1,
+    "stem": "Heat change when the amounts of moles in the equation react.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.W008",
+    "kind": "one_word",
+    "topic": "Terms",
+    "difficulty": 1,
+    "stem": "Unit of heat of reaction.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.W009",
+    "kind": "one_word",
+    "topic": "Terms",
+    "difficulty": 1,
+    "stem": "Container used to reduce heat loss in the experiment.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.W010",
+    "kind": "one_word",
+    "topic": "Examples",
+    "difficulty": 1,
+    "stem": "Temperature change when NaOH(s) dissolves in water.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.W011",
+    "kind": "one_word",
+    "topic": "Examples",
+    "difficulty": 1,
+    "stem": "Temperature change when NH4Cl dissolves in water.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.W012",
+    "kind": "one_word",
+    "topic": "Examples",
+    "difficulty": 1,
+    "stem": "Reaction of magnesium with dilute HCl (exo/endo).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.W013",
+    "kind": "one_word",
+    "topic": "Examples",
+    "difficulty": 1,
+    "stem": "Reaction of citric acid with sodium bicarbonate (exo/endo).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.W014",
+    "kind": "one_word",
+    "topic": "Examples",
+    "difficulty": 1,
+    "stem": "Plant process that absorbs solar energy.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.W015",
+    "kind": "one_word",
+    "topic": "Examples",
+    "difficulty": 1,
+    "stem": "Adding water to quicklime (exo/endo).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.W016",
+    "kind": "one_word",
+    "topic": "Examples",
+    "difficulty": 1,
+    "stem": "Heating limestone to make quicklime (exo/endo).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.W017",
+    "kind": "one_word",
+    "topic": "Examples",
+    "difficulty": 1,
+    "stem": "Main gas in biogas.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.W018",
+    "kind": "one_word",
+    "topic": "Examples",
+    "difficulty": 1,
+    "stem": "Type of reaction: acid + base (exo/endo).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.S001",
+    "kind": "structured",
+    "topic": "Calculations",
+    "difficulty": 2,
+    "section_title": "Calculations & Activities",
+    "stem": "50 cm^{3} of 2 mol dm^{-3} NaOH and 50 cm^{3} of 2 mol dm^{-3} HCl are mixed; the temperature rises by 10 °C. Find (a) the heat released, (b) the heat released per mole.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.S002",
+    "kind": "structured",
+    "topic": "Calculations",
+    "difficulty": 2,
+    "section_title": "Calculations & Activities",
+    "stem": "40 cm^{3} of vinegar is mixed with 60 cm^{3} of lime water and the temperature rises by 10 °C. Calculate the heat change and state two assumptions.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.S003",
+    "kind": "structured",
+    "topic": "Calculations",
+    "difficulty": 2,
+    "section_title": "Calculations & Activities",
+    "stem": "200 cm^{3} of water is heated from 24 °C to 39 °C. Find the heat absorbed.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.S004",
+    "kind": "structured",
+    "topic": "Calculations",
+    "difficulty": 2,
+    "section_title": "Calculations & Activities",
+    "stem": "A reaction in 150 cm^{3} of solution releases 6300 J. Find the temperature rise.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.S005",
+    "kind": "structured",
+    "topic": "Energy level diagrams",
+    "difficulty": 2,
+    "section_title": "Calculations & Activities",
+    "stem": "Draw energy level diagrams for (a) an exothermic and (b) an endothermic reaction.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.S006",
+    "kind": "structured",
+    "topic": "Energy level diagrams",
+    "difficulty": 2,
+    "section_title": "Calculations & Activities",
+    "stem": "C(s) + O2(g) → CO2(g) releases 394 kJ mol^{-1}. Show this on an energy level diagram.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.S007",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Calculations & Activities",
+    "stem": "Describe how to show that dissolving NaOH is exothermic and dissolving NH4Cl is endothermic.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.S008",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Calculations & Activities",
+    "stem": "Why is a polystyrene cup used and the mixture stirred in the heat of neutralisation experiment?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.S009",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Calculations & Activities",
+    "stem": "Classify as exothermic or endothermic: (a) sodium in water, (b) dissolving urea, (c) burning petrol, (d) photosynthesis.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C08.S010",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Calculations & Activities",
+    "stem": "Why does the experimental heat of neutralisation usually come out lower than the accepted value?",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "Every chemical reaction involves a **heat change**. A temperature rise means heat is **released**; a fall means heat is **absorbed**. The temperature change is a measure of the heat change.",
+   "sections": [
+    {
+     "heading": "1. Exothermic Reactions",
+     "points": [
+      "**[[Exothermic]]**: heat is given out to the surroundings; the mixture gets **warmer**.",
+      "Products have **less energy** than reactants.",
+      "Examples: Mg + 2HCl → MgCl2 + H2 + heat; dissolving NaOH; **combustion** of coal, biogas (methane), petrol; **neutralisation**; **respiration**; quicklime + water → slaked lime; sodium + water."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "2. Endothermic Reactions",
+     "points": [
+      "**[[Endothermic]]**: heat is absorbed from the surroundings; the mixture gets **colder**.",
+      "Products have **more energy** than reactants.",
+      "Examples: citric acid + sodium bicarbonate; dissolving NH4Cl or urea; **photosynthesis**; **thermal decomposition** (limestone → quicklime + CO2)."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G11/ch08/g11c8_levels.png",
+       "caption": "Energy level diagrams"
+      }
+     ]
+    },
+    {
+     "heading": "3. Measuring the Heat Change",
+     "points": [
+      "m = mass of solution (100 cm^{3} ≈ **0.1 kg**); c = specific heat capacity (water **4200 J kg^{-1} °C^{-1}**); θ = temperature change.",
+      "Use a **polystyrene cup** (insulator) and **stir**; if starting temperatures differ, use their **mean**.",
+      "Assumptions: solution has the density and specific heat capacity of water; no heat is lost."
+     ],
+     "equations": [
+      {
+       "lhs": "Q",
+       "rhs": "m × c × θ"
+      },
+      {
+       "lhs": "Heat per mole",
+       "num": "Q",
+       "den": "moles reacted"
+      }
+     ],
+     "images": []
+    },
+    {
+     "heading": "4. Worked Example: NaOH + HCl",
+     "points": [
+      "50 cm^{3} of 2 mol dm^{-3} NaOH + 50 cm^{3} of 2 mol dm^{-3} HCl; θ = 10 °C.",
+      "Q = 0.1 × 4200 × 10 = **4200 J**.",
+      "Moles = 2 × 0.05 = **0.1 mol**, so heat of reaction = 4200 / 0.1 = **42 kJ mol^{-1}** (experimental; heat losses make it low).",
+      "The **physical states** must be stated: NaOH(s) gives a different value from NaOH(aq)."
+     ],
+     "equations": [
+      {
+       "lhs": "n",
+       "rhs": "C × V",
+       "trail": "(mol dm^{-3} × dm^{3})"
+      }
+     ],
+     "images": []
+    }
+   ]
+  },
+  "activities": [
+   {
+    "title": "Activity 8.1 — Heat Changes on Dissolving",
+    "aim": "To show that dissolving can release or absorb heat.",
+    "materials": [
+     "two 100 cm^{3} beakers",
+     "thermometer",
+     "glass rod",
+     "solid sodium hydroxide",
+     "solid ammonium chloride",
+     "water"
+    ],
+    "steps": [
+     "Half fill a beaker with water and record its temperature.",
+     "Add a little solid NaOH, stir and record the temperature again.",
+     "Repeat with fresh water and solid NH4Cl."
+    ],
+    "observation": "The temperature rises with NaOH and falls with NH4Cl.",
+    "conclusion": "Dissolving NaOH releases heat (exothermic); dissolving NH4Cl absorbs heat (endothermic).",
+    "setup_image": "images/SCI/G11/ch08/setup_beaker_stir.png"
+   },
+   {
+    "title": "Activity 8.2 — Magnesium and Hydrochloric Acid",
+    "aim": "To find whether the reaction of magnesium with dilute acid is exothermic or endothermic.",
+    "materials": [
+     "small beaker",
+     "about 10 cm^{3} dilute HCl",
+     "2 cm magnesium ribbon",
+     "thermometer"
+    ],
+    "steps": [
+     "Record the temperature of the acid.",
+     "Add the magnesium ribbon.",
+     "Record the temperature when the reaction stops."
+    ],
+    "observation": "The magnesium fizzes and the temperature rises.",
+    "conclusion": "Mg + 2HCl → MgCl2 + H2 + heat; the reaction is exothermic (products have less energy than reactants).",
+    "setup_image": "images/SCI/G11/ch08/setup_beaker_stir.png"
+   },
+   {
+    "title": "Activity 8.3 — Citric Acid and Sodium Bicarbonate",
+    "aim": "To observe an endothermic reaction.",
+    "materials": [
+     "citric acid solution",
+     "sodium bicarbonate solution",
+     "small beaker",
+     "thermometer",
+     "glass rod"
+    ],
+    "steps": [
+     "Record the temperatures of both solutions.",
+     "Mix about 10 cm^{3} of each in the beaker and stir.",
+     "Record the lowest temperature reached."
+    ],
+    "observation": "The mixture fizzes (CO2) and the temperature falls.",
+    "conclusion": "The reaction absorbs heat from the surroundings: it is endothermic (products have more energy than reactants).",
+    "setup_image": "images/SCI/G11/ch08/setup_two_beakers.png"
+   },
+   {
+    "title": "Activity 8.4 — Heat of Neutralisation of NaOH and HCl",
+    "aim": "To determine the heat released per mole when NaOH reacts with HCl.",
+    "materials": [
+     "50 cm^{3} of 2 mol dm^{-3} NaOH",
+     "50 cm^{3} of 2 mol dm^{-3} HCl",
+     "two 100 cm^{3} beakers",
+     "measuring cylinder",
+     "thermometer (0 to 100 °C)",
+     "polystyrene cup",
+     "glass rod"
+    ],
+    "steps": [
+     "Measure the two solutions into separate beakers and record their temperatures (wash the thermometer between them).",
+     "Pour both into the polystyrene cup, stir and record the maximum temperature.",
+     "Find θ = maximum temperature - mean initial temperature.",
+     "Calculate Q = mcθ with m = 0.1 kg and c = 4200 J kg^{-1} °C^{-1}; divide by 0.1 mol to get the heat per mole."
+    ],
+    "observation": "The temperature rises, for example by about 10 to 13 °C.",
+    "conclusion": "Neutralisation is exothermic. Example: θ = 10 °C gives Q = 4200 J for 0.1 mol, that is 42 kJ mol^{-1} (lower than the true value because of heat losses).",
+    "setup_image": "images/SCI/G11/ch08/setup_beaker_stir.png"
+   }
+  ],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G11.C08.Q001": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q002": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q003": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q004": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q005": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q006": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q007": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q008": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q009": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q010": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q011": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q012": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q013": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q014": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q015": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q016": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q017": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q018": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q019": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q020": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q021": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q022": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q023": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q024": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q025": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q026": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q027": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q028": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q029": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q030": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q031": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q032": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q033": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q034": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q035": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q036": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q037": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q038": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q039": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q040": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q041": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q042": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q043": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q044": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q045": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q046": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q047": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q048": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q049": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q050": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q051": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q052": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q053": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q054": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q055": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q056": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q057": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q058": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q059": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q060": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q061": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q062": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q063": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q064": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q065": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q066": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q067": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q068": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q069": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q070": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q071": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q072": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q073": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q074": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q075": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q076": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q077": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q078": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q079": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q080": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q081": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q082": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q083": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q084": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q085": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q086": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q087": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q088": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q089": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q090": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q091": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q092": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q093": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q094": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q095": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q096": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q097": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q098": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q099": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q100": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.Q101": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C08.W001": {
+   "correct_text": "Exothermic reaction"
+  },
+  "SL_OL.SCI.G11.C08.W002": {
+   "correct_text": "Endothermic reaction"
+  },
+  "SL_OL.SCI.G11.C08.W003": {
+   "correct_text": "Energy level diagram"
+  },
+  "SL_OL.SCI.G11.C08.W004": {
+   "correct_text": "Q = mcθ"
+  },
+  "SL_OL.SCI.G11.C08.W005": {
+   "correct_text": "Specific heat capacity"
+  },
+  "SL_OL.SCI.G11.C08.W006": {
+   "correct_text": "4200 J kg^{-1} °C^{-1}"
+  },
+  "SL_OL.SCI.G11.C08.W007": {
+   "correct_text": "Heat of reaction"
+  },
+  "SL_OL.SCI.G11.C08.W008": {
+   "correct_text": "kJ mol^{-1}"
+  },
+  "SL_OL.SCI.G11.C08.W009": {
+   "correct_text": "Polystyrene cup"
+  },
+  "SL_OL.SCI.G11.C08.W010": {
+   "correct_text": "Rises (exothermic)"
+  },
+  "SL_OL.SCI.G11.C08.W011": {
+   "correct_text": "Falls (endothermic)"
+  },
+  "SL_OL.SCI.G11.C08.W012": {
+   "correct_text": "Exothermic"
+  },
+  "SL_OL.SCI.G11.C08.W013": {
+   "correct_text": "Endothermic"
+  },
+  "SL_OL.SCI.G11.C08.W014": {
+   "correct_text": "Photosynthesis"
+  },
+  "SL_OL.SCI.G11.C08.W015": {
+   "correct_text": "Exothermic"
+  },
+  "SL_OL.SCI.G11.C08.W016": {
+   "correct_text": "Endothermic"
+  },
+  "SL_OL.SCI.G11.C08.W017": {
+   "correct_text": "Methane"
+  },
+  "SL_OL.SCI.G11.C08.W018": {
+   "correct_text": "Exothermic (neutralisation)"
+  },
+  "SL_OL.SCI.G11.C08.S001": {
+   "correct_text": "(a) m = 100 cm^{3} = 0.1 kg; Q = 0.1 x 4200 x 10 = 4200 J. (b) moles of NaOH = 2 x 0.05 = 0.1 mol; per mole = 4200 / 0.1 = 42 000 J = 42 kJ mol^{-1}."
+  },
+  "SL_OL.SCI.G11.C08.S002": {
+   "correct_text": "m = 100 cm^{3} = 0.1 kg; Q = 0.1 x 4200 x 10 = 4200 J (released; exothermic). Assumptions: density and specific heat capacity of the mixture equal those of water; no heat lost to the surroundings or container."
+  },
+  "SL_OL.SCI.G11.C08.S003": {
+   "correct_text": "m = 0.2 kg, θ = 15 °C; Q = 0.2 x 4200 x 15 = 12 600 J"
+  },
+  "SL_OL.SCI.G11.C08.S004": {
+   "correct_text": "θ = Q / (mc) = 6300 / (0.15 x 4200) = 10 °C"
+  },
+  "SL_OL.SCI.G11.C08.S005": {
+   "correct_text": "(a) Reactants on a higher level, products lower; downward arrow labelled heat released. (b) Products higher than reactants; upward arrow labelled heat absorbed."
+  },
+  "SL_OL.SCI.G11.C08.S006": {
+   "correct_text": "Draw C(s) + O2(g) at the higher level and CO2(g) 394 kJ lower, with an arrow downwards labelled 394 kJ mol^{-1} released."
+  },
+  "SL_OL.SCI.G11.C08.S007": {
+   "correct_text": "Measure the temperature of water in two beakers; add solid NaOH to one and NH4Cl to the other, stir and measure again. NaOH: temperature rises (heat released). NH4Cl: temperature falls (heat absorbed)."
+  },
+  "SL_OL.SCI.G11.C08.S008": {
+   "correct_text": "Polystyrene is a good insulator, reducing heat loss to the surroundings; stirring keeps the temperature uniform so the true maximum is read."
+  },
+  "SL_OL.SCI.G11.C08.S009": {
+   "correct_text": "(a) exothermic, (b) endothermic, (c) exothermic, (d) endothermic."
+  },
+  "SL_OL.SCI.G11.C08.S010": {
+   "correct_text": "Some heat is lost to the air and absorbed by the cup and thermometer, so the measured temperature rise, and therefore Q, is smaller."
+  }
+ }
+}
