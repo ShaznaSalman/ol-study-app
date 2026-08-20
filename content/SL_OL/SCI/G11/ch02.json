@@ -1,0 +1,2366 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G11.C02",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G11",
+  "part": "I",
+  "number": 2,
+  "title": "Photosynthesis",
+  "strands": "Biology",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 2.1–2.3: the factors affecting photosynthesis (light, CO2, water, chlorophyll); how water & CO2 reach the leaf; the products (glucose, starch, sucrose, oxygen) and equation; experiments (starch test; need for light, CO2 & chlorophyll; oxygen release); and the importance of photosynthesis.",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G11.C02.Q001",
+    "kind": "mcq",
+    "topic": "Factors Affecting Photosynthesis",
+    "difficulty": 1,
+    "stem": "The four factors needed for photosynthesis are light, water, carbon dioxide and,",
+    "options": [
+     "oxygen",
+     "starch",
+     "chlorophyll",
+     "nitrogen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q002",
+    "kind": "mcq",
+    "topic": "Factors Affecting Photosynthesis",
+    "difficulty": 1,
+    "stem": "The green pigment that absorbs light energy for photosynthesis is,",
+    "options": [
+     "melanin",
+     "carotene",
+     "haemoglobin",
+     "chlorophyll"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q003",
+    "kind": "mcq",
+    "topic": "Factors Affecting Photosynthesis",
+    "difficulty": 1,
+    "stem": "Chlorophyll is found inside the,",
+    "options": [
+     "mitochondria",
+     "vacuole",
+     "chloroplasts",
+     "nucleus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q004",
+    "kind": "mcq",
+    "topic": "Factors Affecting Photosynthesis",
+    "difficulty": 1,
+    "stem": "Which colours of light do plants mainly absorb for photosynthesis?",
+    "options": [
+     "red and blue",
+     "only white",
+     "only green",
+     "green and yellow"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q005",
+    "kind": "mcq",
+    "topic": "Getting Water & CO2",
+    "difficulty": 1,
+    "stem": "Water for photosynthesis is absorbed from the soil by the,",
+    "options": [
+     "leaves",
+     "stomata",
+     "root hairs (by osmosis)",
+     "flowers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q006",
+    "kind": "mcq",
+    "topic": "Getting Water & CO2",
+    "difficulty": 1,
+    "stem": "Absorbed water travels up to the leaves through the,",
+    "options": [
+     "phloem",
+     "cortex only",
+     "stomata",
+     "xylem"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q007",
+    "kind": "mcq",
+    "topic": "Getting Water & CO2",
+    "difficulty": 1,
+    "stem": "Carbon dioxide enters the leaf through the,",
+    "options": [
+     "root hairs",
+     "phloem",
+     "xylem",
+     "stomata"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q008",
+    "kind": "mcq",
+    "topic": "Getting Water & CO2",
+    "difficulty": 1,
+    "stem": "Inside the leaf, CO2 reaches the mesophyll cells via the,",
+    "options": [
+     "intercellular spaces",
+     "xylem",
+     "veins",
+     "phloem"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q009",
+    "kind": "mcq",
+    "topic": "Products of Photosynthesis",
+    "difficulty": 1,
+    "stem": "The main product of photosynthesis is,",
+    "options": [
+     "oxygen",
+     "starch",
+     "sucrose",
+     "glucose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q010",
+    "kind": "mcq",
+    "topic": "Products of Photosynthesis",
+    "difficulty": 1,
+    "stem": "The chemical formula of glucose is,",
+    "options": [
+     "H2O",
+     "CO2",
+     "C6H12O6",
+     "C12H22O11"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q011",
+    "kind": "mcq",
+    "topic": "Products of Photosynthesis",
+    "difficulty": 1,
+    "stem": "Glucose is temporarily stored in the leaf as,",
+    "options": [
+     "oxygen",
+     "cellulose",
+     "starch",
+     "sucrose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q012",
+    "kind": "mcq",
+    "topic": "Products of Photosynthesis",
+    "difficulty": 1,
+    "stem": "For transport through the phloem, starch is converted to,",
+    "options": [
+     "oxygen",
+     "glucose",
+     "water",
+     "sucrose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q013",
+    "kind": "mcq",
+    "topic": "Products of Photosynthesis",
+    "difficulty": 1,
+    "stem": "The food translocated to storing organs is,",
+    "options": [
+     "glucose",
+     "starch",
+     "sucrose",
+     "cellulose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q014",
+    "kind": "mcq",
+    "topic": "Products of Photosynthesis",
+    "difficulty": 1,
+    "stem": "Products are translocated to storing organs through the,",
+    "options": [
+     "parenchyma",
+     "xylem",
+     "collenchyma",
+     "phloem"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q015",
+    "kind": "mcq",
+    "topic": "Products of Photosynthesis",
+    "difficulty": 1,
+    "stem": "The by-product (waste) of photosynthesis is,",
+    "options": [
+     "oxygen",
+     "water",
+     "carbon dioxide",
+     "glucose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q016",
+    "kind": "mcq",
+    "topic": "Products of Photosynthesis",
+    "difficulty": 1,
+    "stem": "The oxygen produced leaves the leaf through the,",
+    "options": [
+     "xylem",
+     "root hairs",
+     "stomata",
+     "phloem"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q017",
+    "kind": "mcq",
+    "topic": "The Equation",
+    "difficulty": 1,
+    "stem": "In photosynthesis, light energy is converted into ___ energy.",
+    "options": [
+     "sound",
+     "heat",
+     "potential",
+     "chemical"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q018",
+    "kind": "mcq",
+    "topic": "The Equation",
+    "difficulty": 1,
+    "stem": "The balanced equation is 6CO2 + 6H2O → ___ + 6O2.",
+    "options": [
+     "CH4",
+     "C6H12O6",
+     "CaCO3",
+     "C12H22O11"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q019",
+    "kind": "mcq",
+    "topic": "The Equation",
+    "difficulty": 1,
+    "stem": "In the photosynthesis equation, what is needed besides CO2 and water?",
+    "options": [
+     "soil",
+     "only heat",
+     "light energy and chlorophyll",
+     "nitrogen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q020",
+    "kind": "mcq",
+    "topic": "Starch Test",
+    "difficulty": 1,
+    "stem": "To test whether a leaf has photosynthesised, we test it for,",
+    "options": [
+     "oxygen",
+     "starch",
+     "protein",
+     "sugar"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q021",
+    "kind": "mcq",
+    "topic": "Starch Test",
+    "difficulty": 1,
+    "stem": "A leaf is boiled in alcohol (in a water bath) in order to,",
+    "options": [
+     "add starch",
+     "kill it",
+     "add iodine",
+     "remove the chlorophyll (decolourise it)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q022",
+    "kind": "mcq",
+    "topic": "Starch Test",
+    "difficulty": 1,
+    "stem": "Alcohol is heated in a WATER BATH (not directly) because it is,",
+    "options": [
+     "green",
+     "cold",
+     "heavy",
+     "highly flammable"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q023",
+    "kind": "mcq",
+    "topic": "Starch Test",
+    "difficulty": 1,
+    "stem": "Iodine solution turns a leaf ___ if starch is present.",
+    "options": [
+     "yellow",
+     "blue-black / dark purple",
+     "red",
+     "white"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q024",
+    "kind": "mcq",
+    "topic": "Starch Test",
+    "difficulty": 1,
+    "stem": "Before testing the need for light or CO2, a plant is kept in the dark for 48 hours to,",
+    "options": [
+     "remove (destarch) the stored starch",
+     "add starch",
+     "kill it",
+     "add chlorophyll"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q025",
+    "kind": "mcq",
+    "topic": "Starch Test",
+    "difficulty": 1,
+    "stem": "A leaf is first boiled in water in the starch test to,",
+    "options": [
+     "add starch",
+     "soften it and stop reactions (increase permeability)",
+     "remove chlorophyll",
+     "add iodine"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q026",
+    "kind": "mcq",
+    "topic": "Need for Light",
+    "difficulty": 1,
+    "stem": "In the light experiment, the part of the leaf covered with BLACK polythene,",
+    "options": [
+     "shows no colour change (no starch)",
+     "turns red",
+     "dies",
+     "turns blue (starch)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q027",
+    "kind": "mcq",
+    "topic": "Need for Light",
+    "difficulty": 1,
+    "stem": "The part covered with COLOURLESS polythene turns blue-black because it,",
+    "options": [
+     "received light and made starch",
+     "got no light",
+     "had no CO2",
+     "had no chlorophyll"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q028",
+    "kind": "mcq",
+    "topic": "Need for Light",
+    "difficulty": 1,
+    "stem": "This experiment shows that ___ is needed for photosynthesis.",
+    "options": [
+     "soil",
+     "light",
+     "chlorophyll",
+     "CO2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q029",
+    "kind": "mcq",
+    "topic": "Need for CO2",
+    "difficulty": 1,
+    "stem": "In the CO2 experiment, the chemical placed in the bag to ABSORB CO2 is,",
+    "options": [
+     "water",
+     "alcohol",
+     "iodine",
+     "potassium hydroxide (KOH)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q030",
+    "kind": "mcq",
+    "topic": "Need for CO2",
+    "difficulty": 1,
+    "stem": "The leaf in the bag with KOH shows,",
+    "options": [
+     "a blue-black colour",
+     "a red colour",
+     "nothing happens to the control",
+     "no colour change (no starch)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q031",
+    "kind": "mcq",
+    "topic": "Need for CO2",
+    "difficulty": 1,
+    "stem": "The leaf in the bag with water makes starch, proving that ___ is needed.",
+    "options": [
+     "oxygen",
+     "carbon dioxide",
+     "light",
+     "chlorophyll"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q032",
+    "kind": "mcq",
+    "topic": "Need for Chlorophyll",
+    "difficulty": 1,
+    "stem": "The need for chlorophyll is shown using a ___ (variegated) leaf.",
+    "options": [
+     "dead",
+     "yellow only",
+     "boiled",
+     "mosaic / variegated"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q033",
+    "kind": "mcq",
+    "topic": "Need for Chlorophyll",
+    "difficulty": 1,
+    "stem": "In a variegated leaf, which parts turn blue-black with iodine?",
+    "options": [
+     "all parts",
+     "the white parts",
+     "the green parts (which have chlorophyll)",
+     "no parts"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q034",
+    "kind": "mcq",
+    "topic": "Need for Chlorophyll",
+    "difficulty": 1,
+    "stem": "The white parts of a variegated leaf show no starch because they lack,",
+    "options": [
+     "CO2",
+     "chlorophyll",
+     "water",
+     "light"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q035",
+    "kind": "mcq",
+    "topic": "Need for Water & O2",
+    "difficulty": 1,
+    "stem": "The need for water cannot be shown by a normal lab experiment because,",
+    "options": [
+     "water has no effect",
+     "water is expensive",
+     "it is illegal",
+     "a plant without water (the control) dies"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q036",
+    "kind": "mcq",
+    "topic": "Need for Water & O2",
+    "difficulty": 1,
+    "stem": "The need for water was proved using water containing the ___ isotope.",
+    "options": [
+     "nitrogen-15",
+     "hydrogen-3",
+     "oxygen-18",
+     "carbon-14"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q037",
+    "kind": "mcq",
+    "topic": "Need for Water & O2",
+    "difficulty": 1,
+    "stem": "In the oxygen experiment, the gas is collected from an ___ plant.",
+    "options": [
+     "desert",
+     "aquatic (Hydrilla)",
+     "flowering only",
+     "dead"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q038",
+    "kind": "mcq",
+    "topic": "Need for Water & O2",
+    "difficulty": 1,
+    "stem": "The gas collected is tested with a glowing splinter; if it is oxygen the splinter,",
+    "options": [
+     "goes out",
+     "relights with a bright flame",
+     "explodes",
+     "turns blue"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q039",
+    "kind": "mcq",
+    "topic": "Need for Water & O2",
+    "difficulty": 1,
+    "stem": "The first scientist to show that green plants release oxygen in sunlight was,",
+    "options": [
+     "Newton",
+     "Lavoisier",
+     "Mendel",
+     "Darwin"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q040",
+    "kind": "mcq",
+    "topic": "Importance of Photosynthesis",
+    "difficulty": 1,
+    "stem": "Photosynthesis is vital because it provides ___ for (almost) all organisms.",
+    "options": [
+     "water",
+     "food",
+     "minerals",
+     "soil"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q041",
+    "kind": "mcq",
+    "topic": "Importance of Photosynthesis",
+    "difficulty": 1,
+    "stem": "Photosynthesis releases the ___ needed for aerobic respiration and burning.",
+    "options": [
+     "oxygen",
+     "nitrogen",
+     "hydrogen",
+     "carbon dioxide"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q042",
+    "kind": "mcq",
+    "topic": "Importance of Photosynthesis",
+    "difficulty": 1,
+    "stem": "Photosynthesis helps keep the balance of ___ in the atmosphere.",
+    "options": [
+     "O2 and CO2",
+     "nitrogen and argon",
+     "water and salt",
+     "heat"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q043",
+    "kind": "mcq",
+    "topic": "Importance of Photosynthesis",
+    "difficulty": 1,
+    "stem": "Photosynthesis helps maintain the ___ cycle.",
+    "options": [
+     "carbon",
+     "nitrogen",
+     "water",
+     "rock"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q044",
+    "kind": "mcq",
+    "topic": "Importance of Photosynthesis",
+    "difficulty": 1,
+    "stem": "Can photosynthesis be done artificially (by humans)?",
+    "options": [
+     "only in winter",
+     "only at night",
+     "yes, easily",
+     "no"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q045",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which tissue carries water TO the leaf for photosynthesis?",
+    "options": [
+     "phloem",
+     "xylem",
+     "epidermis",
+     "cortex"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q046",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which tissue carries sugar AWAY from the leaf?",
+    "options": [
+     "xylem",
+     "phloem",
+     "collenchyma",
+     "sclerenchyma"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q047",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Photosynthesis takes place mainly in the ___ of the leaf.",
+    "options": [
+     "epidermis",
+     "mesophyll (chloroplasts)",
+     "xylem",
+     "stomata"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q048",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which gas is USED UP in photosynthesis?",
+    "options": [
+     "oxygen",
+     "carbon dioxide",
+     "nitrogen",
+     "hydrogen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q049",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which gas is GIVEN OUT in photosynthesis?",
+    "options": [
+     "carbon dioxide",
+     "CO",
+     "nitrogen",
+     "oxygen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q050",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Chloroplasts move towards the ___ for efficient photosynthesis.",
+    "options": [
+     "light",
+     "root",
+     "soil",
+     "phloem"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q051",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Sucrose stored in a storing organ (e.g. a yam) is changed back to,",
+    "options": [
+     "starch",
+     "oxygen",
+     "glucose",
+     "water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q052",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which is a product of photosynthesis stored as a long-term store in roots/yams?",
+    "options": [
+     "starch",
+     "oxygen",
+     "CO2",
+     "water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q053",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "If a destarched leaf is tested for starch straight away, it shows,",
+    "options": [
+     "blue-black",
+     "no colour change",
+     "red",
+     "yellow"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q054",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The energy source for photosynthesis is,",
+    "options": [
+     "chemicals in soil",
+     "sunlight",
+     "the wind",
+     "heat from the soil"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q055",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Oxygen released by plants is important for the ___ of materials (burning).",
+    "options": [
+     "freezing",
+     "dissolving",
+     "combustion",
+     "cooling"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q056",
+    "kind": "mcq",
+    "topic": "More Factors & Pathway",
+    "difficulty": 1,
+    "stem": "Terrestrial plants obtain water for photosynthesis from the,",
+    "options": [
+     "soil",
+     "leaves",
+     "flowers",
+     "air"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q057",
+    "kind": "mcq",
+    "topic": "More Factors & Pathway",
+    "difficulty": 1,
+    "stem": "Water passes from the root hairs through the cortex and then the,",
+    "options": [
+     "phloem",
+     "stomata",
+     "epidermis only",
+     "endodermis to the root xylem"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q058",
+    "kind": "mcq",
+    "topic": "More Factors & Pathway",
+    "difficulty": 1,
+    "stem": "The network of veins in a leaf mainly serves to,",
+    "options": [
+     "distribute water throughout the leaf",
+     "make food",
+     "absorb CO2",
+     "release oxygen only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q059",
+    "kind": "mcq",
+    "topic": "More Factors & Pathway",
+    "difficulty": 1,
+    "stem": "Chlorophyll's job in photosynthesis is to,",
+    "options": [
+     "absorb light energy",
+     "transport water",
+     "store food",
+     "release CO2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q060",
+    "kind": "mcq",
+    "topic": "More Factors & Pathway",
+    "difficulty": 1,
+    "stem": "CO2 for photosynthesis comes from the,",
+    "options": [
+     "soil",
+     "roots",
+     "atmosphere",
+     "phloem"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q061",
+    "kind": "mcq",
+    "topic": "More Products",
+    "difficulty": 1,
+    "stem": "The formula of sucrose is,",
+    "options": [
+     "CO2",
+     "C6H12O6",
+     "C12H22O11",
+     "C2H5OH"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q062",
+    "kind": "mcq",
+    "topic": "More Products",
+    "difficulty": 1,
+    "stem": "Glucose made in the leaf is first stored there as,",
+    "options": [
+     "sucrose",
+     "oxygen",
+     "protein",
+     "starch"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q063",
+    "kind": "mcq",
+    "topic": "More Products",
+    "difficulty": 1,
+    "stem": "Which is NOT produced by photosynthesis?",
+    "options": [
+     "starch (stored)",
+     "oxygen",
+     "glucose",
+     "carbon dioxide"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q064",
+    "kind": "mcq",
+    "topic": "More Products",
+    "difficulty": 1,
+    "stem": "Examples of organs that store food from photosynthesis are fruits, roots and,",
+    "options": [
+     "root hairs",
+     "yams / tubers",
+     "stomata",
+     "xylem"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q065",
+    "kind": "mcq",
+    "topic": "More Products",
+    "difficulty": 1,
+    "stem": "Oxygen is released as a ___ of photosynthesis.",
+    "options": [
+     "catalyst",
+     "by-product",
+     "main product",
+     "reactant"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q066",
+    "kind": "mcq",
+    "topic": "More Equation & Energy",
+    "difficulty": 1,
+    "stem": "In 6CO2 + 6H2O → C6H12O6 + 6O2, how many molecules of CO2 are used?",
+    "options": [
+     "12",
+     "1",
+     "6",
+     "2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q067",
+    "kind": "mcq",
+    "topic": "More Equation & Energy",
+    "difficulty": 1,
+    "stem": "In the equation, how many molecules of oxygen are produced?",
+    "options": [
+     "3",
+     "12",
+     "6",
+     "1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q068",
+    "kind": "mcq",
+    "topic": "More Equation & Energy",
+    "difficulty": 1,
+    "stem": "The reactants of photosynthesis are,",
+    "options": [
+     "oxygen and water",
+     "carbon dioxide and water",
+     "glucose and oxygen",
+     "starch and sucrose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q069",
+    "kind": "mcq",
+    "topic": "More Equation & Energy",
+    "difficulty": 1,
+    "stem": "The source of energy that drives photosynthesis is,",
+    "options": [
+     "heat",
+     "sound",
+     "light (solar) energy",
+     "electrical energy"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q070",
+    "kind": "mcq",
+    "topic": "More Starch Test",
+    "difficulty": 1,
+    "stem": "After boiling in alcohol, the alcohol becomes ___ in colour.",
+    "options": [
+     "blue",
+     "clear",
+     "red",
+     "green"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q071",
+    "kind": "mcq",
+    "topic": "More Starch Test",
+    "difficulty": 1,
+    "stem": "After the chlorophyll is removed, the leaf becomes ___ in colour.",
+    "options": [
+     "pale",
+     "black",
+     "dark green",
+     "red"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q072",
+    "kind": "mcq",
+    "topic": "More Starch Test",
+    "difficulty": 1,
+    "stem": "A leaf turning dark purple/blue with iodine shows the presence of,",
+    "options": [
+     "sugar",
+     "oxygen",
+     "starch",
+     "chlorophyll"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q073",
+    "kind": "mcq",
+    "topic": "More Starch Test",
+    "difficulty": 1,
+    "stem": "A destarched leaf is one that has been,",
+    "options": [
+     "frozen",
+     "boiled",
+     "painted",
+     "kept in the dark to remove its starch"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q074",
+    "kind": "mcq",
+    "topic": "More Experiments",
+    "difficulty": 1,
+    "stem": "In the light experiment, the two covers used are black polythene and,",
+    "options": [
+     "cloth",
+     "aluminium foil",
+     "paper",
+     "colourless polythene"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q075",
+    "kind": "mcq",
+    "topic": "More Experiments",
+    "difficulty": 1,
+    "stem": "In the CO2 experiment, leaf C (with water) acts as the,",
+    "options": [
+     "variegated leaf",
+     "dead leaf",
+     "test with no CO2",
+     "control"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q076",
+    "kind": "mcq",
+    "topic": "More Experiments",
+    "difficulty": 1,
+    "stem": "KOH in the CO2 experiment removes ___ from the air in the bag.",
+    "options": [
+     "oxygen",
+     "carbon dioxide",
+     "nitrogen",
+     "water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q077",
+    "kind": "mcq",
+    "topic": "More Experiments",
+    "difficulty": 1,
+    "stem": "In a variegated leaf, the white areas lack,",
+    "options": [
+     "cells",
+     "a cell wall",
+     "water",
+     "chlorophyll"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q078",
+    "kind": "mcq",
+    "topic": "More Experiments",
+    "difficulty": 1,
+    "stem": "Gas from the aquatic-plant experiment collects at the ___ of the inverted tube.",
+    "options": [
+     "bottom",
+     "top",
+     "funnel",
+     "side"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q079",
+    "kind": "mcq",
+    "topic": "More Experiments",
+    "difficulty": 1,
+    "stem": "The variegated-leaf experiment proves the need for,",
+    "options": [
+     "CO2",
+     "chlorophyll",
+     "light",
+     "water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q080",
+    "kind": "mcq",
+    "topic": "More Experiments",
+    "difficulty": 1,
+    "stem": "The black/colourless polythene experiment proves the need for,",
+    "options": [
+     "CO2",
+     "light",
+     "chlorophyll",
+     "oxygen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q081",
+    "kind": "mcq",
+    "topic": "More Experiments",
+    "difficulty": 1,
+    "stem": "The KOH experiment proves the need for,",
+    "options": [
+     "light",
+     "carbon dioxide",
+     "chlorophyll",
+     "water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q082",
+    "kind": "mcq",
+    "topic": "More Importance & Review",
+    "difficulty": 1,
+    "stem": "Nearly all life on Earth depends, directly or indirectly, on ___ for food.",
+    "options": [
+     "respiration",
+     "photosynthesis",
+     "evaporation",
+     "combustion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q083",
+    "kind": "mcq",
+    "topic": "More Importance & Review",
+    "difficulty": 1,
+    "stem": "Photosynthesis removes ___ added to the air by respiration and burning.",
+    "options": [
+     "water",
+     "oxygen",
+     "carbon dioxide",
+     "nitrogen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q084",
+    "kind": "mcq",
+    "topic": "More Importance & Review",
+    "difficulty": 1,
+    "stem": "Which process is the opposite of photosynthesis in terms of gases used/released?",
+    "options": [
+     "growth",
+     "excretion",
+     "respiration",
+     "digestion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q085",
+    "kind": "mcq",
+    "topic": "More Importance & Review",
+    "difficulty": 1,
+    "stem": "Starch is insoluble, which makes it a good ___ form of food in the leaf.",
+    "options": [
+     "waste",
+     "gas",
+     "transport",
+     "storage"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q086",
+    "kind": "mcq",
+    "topic": "More Importance & Review",
+    "difficulty": 1,
+    "stem": "Sucrose is used for transport because it is,",
+    "options": [
+     "coloured",
+     "a gas",
+     "insoluble",
+     "soluble"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q087",
+    "kind": "mcq",
+    "topic": "More Importance & Review",
+    "difficulty": 1,
+    "stem": "Which organelle must be present for a cell to photosynthesise?",
+    "options": [
+     "ribosome",
+     "mitochondrion",
+     "chloroplast",
+     "vacuole"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q088",
+    "kind": "mcq",
+    "topic": "More Importance & Review",
+    "difficulty": 1,
+    "stem": "A plant kept in continuous darkness will eventually have ___ starch in its leaves.",
+    "options": [
+     "more",
+     "the same",
+     "no",
+     "blue"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q089",
+    "kind": "mcq",
+    "topic": "More Importance & Review",
+    "difficulty": 1,
+    "stem": "Photosynthesis is essential because it,",
+    "options": [
+     "cannot be done artificially and makes all food/oxygen",
+     "uses oxygen",
+     "releases CO2",
+     "can be done artificially"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q090",
+    "kind": "mcq",
+    "topic": "More Importance & Review",
+    "difficulty": 1,
+    "stem": "Which part of the leaf contains most chloroplasts?",
+    "options": [
+     "the veins (xylem)",
+     "the mesophyll",
+     "the stomata",
+     "the epidermis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q091",
+    "kind": "mcq",
+    "topic": "More Importance & Review",
+    "difficulty": 1,
+    "stem": "The gas that relights a glowing splinter in the O2 experiment is,",
+    "options": [
+     "nitrogen",
+     "hydrogen",
+     "carbon dioxide",
+     "oxygen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q092",
+    "kind": "mcq",
+    "topic": "More Importance & Review",
+    "difficulty": 1,
+    "stem": "Which colour of the spectrum is LEAST absorbed (reflected) by leaves?",
+    "options": [
+     "violet",
+     "red",
+     "green",
+     "blue"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q093",
+    "kind": "mcq",
+    "topic": "More Importance & Review",
+    "difficulty": 1,
+    "stem": "Why do leaves look green?",
+    "options": [
+     "of the soil",
+     "they absorb green light",
+     "they make green dye",
+     "chlorophyll reflects green light"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q094",
+    "kind": "mcq",
+    "topic": "More Importance & Review",
+    "difficulty": 1,
+    "stem": "The word equation is: carbon dioxide + water → glucose + ___.",
+    "options": [
+     "CO2",
+     "starch",
+     "oxygen",
+     "sucrose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q095",
+    "kind": "mcq",
+    "topic": "More Importance & Review",
+    "difficulty": 1,
+    "stem": "In which organelle is light energy captured?",
+    "options": [
+     "chloroplast",
+     "vacuole",
+     "nucleus",
+     "mitochondrion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q096",
+    "kind": "mcq",
+    "topic": "More Importance & Review",
+    "difficulty": 1,
+    "stem": "Oxygen for aerobic respiration of animals is supplied mainly by,",
+    "options": [
+     "combustion",
+     "photosynthesis",
+     "volcanoes",
+     "the soil"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q097",
+    "kind": "mcq",
+    "topic": "More Importance & Review",
+    "difficulty": 1,
+    "stem": "Which pair is correctly matched?",
+    "options": [
+     "xylem – carries water",
+     "phloem – carries water",
+     "xylem – carries sucrose",
+     "stomata – absorb water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q098",
+    "kind": "mcq",
+    "topic": "More Importance & Review",
+    "difficulty": 1,
+    "stem": "The product tested in a leaf to confirm photosynthesis has occurred is,",
+    "options": [
+     "oxygen",
+     "chlorophyll",
+     "starch",
+     "carbon dioxide"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q099",
+    "kind": "mcq",
+    "topic": "More Importance & Review",
+    "difficulty": 1,
+    "stem": "A leaf must receive all four factors — light, CO2, water and ___ — to photosynthesise.",
+    "options": [
+     "chlorophyll",
+     "soil",
+     "heat",
+     "oxygen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.Q100",
+    "kind": "mcq",
+    "topic": "More Importance & Review",
+    "difficulty": 1,
+    "stem": "Which gas is taken in by a leaf during photosynthesis?",
+    "options": [
+     "oxygen",
+     "carbon dioxide",
+     "nitrogen",
+     "hydrogen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.W001",
+    "kind": "one_word",
+    "topic": "Factors & Materials",
+    "difficulty": 1,
+    "stem": "The four factors needed for photosynthesis.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.W002",
+    "kind": "one_word",
+    "topic": "Factors & Materials",
+    "difficulty": 1,
+    "stem": "Green pigment that absorbs light.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.W003",
+    "kind": "one_word",
+    "topic": "Factors & Materials",
+    "difficulty": 1,
+    "stem": "Organelle where photosynthesis occurs.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.W004",
+    "kind": "one_word",
+    "topic": "Factors & Materials",
+    "difficulty": 1,
+    "stem": "How water is absorbed by root hairs.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.W005",
+    "kind": "one_word",
+    "topic": "Factors & Materials",
+    "difficulty": 1,
+    "stem": "Openings through which CO2 enters the leaf.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.W006",
+    "kind": "one_word",
+    "topic": "Factors & Materials",
+    "difficulty": 1,
+    "stem": "Colours of light mainly absorbed by plants.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.W007",
+    "kind": "one_word",
+    "topic": "Products",
+    "difficulty": 1,
+    "stem": "Main product of photosynthesis.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.W008",
+    "kind": "one_word",
+    "topic": "Products",
+    "difficulty": 1,
+    "stem": "How glucose is temporarily stored in the leaf.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.W009",
+    "kind": "one_word",
+    "topic": "Products",
+    "difficulty": 1,
+    "stem": "Sugar that is translocated in the phloem.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.W010",
+    "kind": "one_word",
+    "topic": "Products",
+    "difficulty": 1,
+    "stem": "By-product of photosynthesis.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.W011",
+    "kind": "one_word",
+    "topic": "Experiments",
+    "difficulty": 1,
+    "stem": "Substance tested for to show photosynthesis.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.W012",
+    "kind": "one_word",
+    "topic": "Experiments",
+    "difficulty": 1,
+    "stem": "Liquid used to remove chlorophyll from a leaf.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.W013",
+    "kind": "one_word",
+    "topic": "Experiments",
+    "difficulty": 1,
+    "stem": "Reagent that turns starch blue-black.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.W014",
+    "kind": "one_word",
+    "topic": "Experiments",
+    "difficulty": 1,
+    "stem": "Keeping a plant in the dark before an experiment.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.W015",
+    "kind": "one_word",
+    "topic": "Experiments",
+    "difficulty": 1,
+    "stem": "Chemical used to absorb CO2 in the CO2 experiment.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.W016",
+    "kind": "one_word",
+    "topic": "Experiments",
+    "difficulty": 1,
+    "stem": "Leaf type used to test the need for chlorophyll.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.W017",
+    "kind": "one_word",
+    "topic": "Experiments",
+    "difficulty": 1,
+    "stem": "Test for the oxygen gas collected.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.W018",
+    "kind": "one_word",
+    "topic": "Importance",
+    "difficulty": 1,
+    "stem": "Energy conversion in photosynthesis.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.W019",
+    "kind": "one_word",
+    "topic": "Importance",
+    "difficulty": 1,
+    "stem": "Atmospheric balance maintained by photosynthesis.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.W020",
+    "kind": "one_word",
+    "topic": "Importance",
+    "difficulty": 1,
+    "stem": "Scientist who first showed plants release O2.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.S001",
+    "kind": "structured",
+    "topic": "Starch Test (Activity 2.2)",
+    "difficulty": 2,
+    "section_title": "Experiments & Activities",
+    "stem": "Describe the steps of testing a leaf for starch.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.S002",
+    "kind": "structured",
+    "topic": "Starch Test (Activity 2.2)",
+    "difficulty": 2,
+    "section_title": "Experiments & Activities",
+    "stem": "Why is the alcohol heated in a water bath and not over a direct flame?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.S003",
+    "kind": "structured",
+    "topic": "Need for Light (Activity 2.3)",
+    "difficulty": 2,
+    "section_title": "Experiments & Activities",
+    "stem": "How is it shown that light is needed for photosynthesis?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.S004",
+    "kind": "structured",
+    "topic": "Need for CO2 (Activity 2.4)",
+    "difficulty": 2,
+    "section_title": "Experiments & Activities",
+    "stem": "How is it shown that CO2 is needed?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.S005",
+    "kind": "structured",
+    "topic": "Need for Chlorophyll (Activity 2.5)",
+    "difficulty": 2,
+    "section_title": "Experiments & Activities",
+    "stem": "How does a variegated leaf show chlorophyll is needed?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.S006",
+    "kind": "structured",
+    "topic": "Need for Chlorophyll (Activity 2.5)",
+    "difficulty": 2,
+    "section_title": "Experiments & Activities",
+    "stem": "Why can't the need for water be shown by an ordinary experiment?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.S007",
+    "kind": "structured",
+    "topic": "Oxygen Release (Activity 2.6)",
+    "difficulty": 2,
+    "section_title": "Experiments & Activities",
+    "stem": "Describe how to show that oxygen is produced in photosynthesis.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.S008",
+    "kind": "structured",
+    "topic": "Equation & Importance",
+    "difficulty": 2,
+    "section_title": "Experiments & Activities",
+    "stem": "Write the balanced equation for photosynthesis.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.S009",
+    "kind": "structured",
+    "topic": "Equation & Importance",
+    "difficulty": 2,
+    "section_title": "Experiments & Activities",
+    "stem": "State two global importances of photosynthesis.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C02.S010",
+    "kind": "structured",
+    "topic": "Equation & Importance",
+    "difficulty": 2,
+    "section_title": "Experiments & Activities",
+    "stem": "Why is photosynthesis described as converting light to chemical energy?",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "**[[Photosynthesis]]** is the process by which green plants make their own food (glucose) from **carbon dioxide and water**, using **light energy** absorbed by **chlorophyll**.",
+   "sections": [
+    {
+     "heading": "1. Factors Needed",
+     "points": [
+      "**[[Light]]** — mainly **red and blue** light is absorbed; energy is converted to **chemical energy**.",
+      "**[[Chlorophyll]]** — the green pigment inside **chloroplasts**.",
+      "**[[Carbon dioxide]]** — enters the leaf through the **stomata**, then spreads through **intercellular spaces** to the mesophyll cells.",
+      "**[[Water]]** — absorbed by **root hairs (osmosis)** and carried up by the **xylem**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "2. The Equation",
+     "points": [
+      "Light energy is changed to **chemical energy** stored in glucose.",
+      "**Glucose** is the main product; **oxygen** is the by-product, released through the **stomata**."
+     ],
+     "equations": [
+      {
+       "lhs": "Overall",
+       "rhs": "6CO2 + 6H2O → C6H12O6 + 6O2"
+      }
+     ],
+     "images": [
+      {
+       "path": "images/SCI/G11/ch02/g11c2_overview.png",
+       "caption": "Inputs and outputs of photosynthesis"
+      }
+     ]
+    },
+    {
+     "heading": "3. Fate of the Products",
+     "points": [
+      "Glucose is stored temporarily in the leaf as **[[starch]]**.",
+      "For transport, starch is changed to **sucrose**, carried by the **phloem** to storing organs.",
+      "Oxygen leaves through the stomata."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "4. Starch Test",
+     "points": [
+      "1. **Boil** the leaf in water — softens it.",
+      "2. Boil in **alcohol in a water bath** — removes chlorophyll (**water bath** because alcohol is **flammable**).",
+      "3. Wash, add **iodine** — **blue-black** = starch present.",
+      "Before experiments, **destarch** the plant by keeping it in the **dark for 48 hours**."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G11/ch02/g11c2_starch.png",
+       "caption": "Starch test set-up"
+      }
+     ]
+    },
+    {
+     "heading": "5. Experiments",
+     "points": [
+      "**Light needed** — part covered with black polythene shows **no colour change**; uncovered part turns **blue-black**.",
+      "**CO2 needed** — leaf in bag with **KOH** (absorbs CO2) shows **no starch**; leaf with water shows starch.",
+      "**Chlorophyll needed** — **variegated leaf**: only green parts turn blue-black.",
+      "**Oxygen produced** — aquatic plant (Hydrilla) under funnel in sunlight; gas collected **relights a glowing splinter**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "6. Importance",
+     "points": [
+      "Source of **food** and **oxygen** for almost all living things.",
+      "Converts **light energy to chemical energy**; removes CO2 from the air."
+     ],
+     "equations": [],
+     "images": []
+    }
+   ]
+  },
+  "activities": [
+   {
+    "title": "Activity 2.2 — Testing a Leaf for Starch",
+    "aim": "To test whether photosynthesis has taken place by testing for starch.",
+    "materials": [
+     "a leaf from a plant kept in sunlight",
+     "a beaker, test tube, tripod, Bunsen burner",
+     "water",
+     "alcohol",
+     "iodine solution"
+    ],
+    "steps": [
+     "Boil the leaf in water for a few minutes (to soften it).",
+     "Put the leaf in a boiling tube with alcohol and boil it in a WATER BATH to remove the chlorophyll.",
+     "Wash the pale leaf and add a few drops of iodine solution.",
+     "Observe the colour change."
+    ],
+    "observation": "The alcohol turns green, the leaf turns pale, and with iodine the leaf turns blue-black / dark purple.",
+    "conclusion": "A blue-black colour shows starch is present — so photosynthesis has taken place. (Alcohol is heated in a water bath because it is flammable.)",
+    "setup_image": "images/SCI/G11/ch02/setup_waterbath.png"
+   },
+   {
+    "title": "Activity 2.3 — Light is Needed",
+    "aim": "To show that light is needed for photosynthesis.",
+    "materials": [
+     "a potted plant destarched (kept in the dark 48 h)",
+     "black polythene",
+     "colourless polythene",
+     "starch-test materials"
+    ],
+    "steps": [
+     "Cover part of leaf A with black polythene and part of leaf B with colourless polythene.",
+     "Keep the plant in sunlight for 3–5 hours.",
+     "Carry out the starch test on both leaves."
+    ],
+    "observation": "The area under black polythene shows no colour change; the area under colourless polythene turns blue-black.",
+    "conclusion": "Only the part that received light made starch — so light is needed for photosynthesis.",
+    "setup_image": "images/SCI/G11/ch02/setup_observe.png"
+   },
+   {
+    "title": "Activity 2.4 — Carbon Dioxide is Needed",
+    "aim": "To show that carbon dioxide is needed for photosynthesis.",
+    "materials": [
+     "a destarched potted plant",
+     "two transparent polythene bags",
+     "potassium hydroxide (KOH)",
+     "water",
+     "starch-test materials"
+    ],
+    "steps": [
+     "Enclose leaf D in a bag with KOH (which absorbs CO2) and leaf C in a bag with water.",
+     "Make both bags airtight and keep the plant in sunlight for 3–5 hours.",
+     "Do the starch test on both leaves."
+    ],
+    "observation": "Leaf D (with KOH) shows no colour change; leaf C (with water) turns blue-black.",
+    "conclusion": "Only the leaf that received CO2 made starch — so carbon dioxide is needed for photosynthesis.",
+    "setup_image": "images/SCI/G11/ch02/setup_two_tubes.png"
+   },
+   {
+    "title": "Activity 2.5 — Chlorophyll is Needed",
+    "aim": "To show that chlorophyll is needed for photosynthesis.",
+    "materials": [
+     "a variegated (mosaic) leaf (e.g. Croton/Hibiscus)",
+     "white paper",
+     "starch-test materials"
+    ],
+    "steps": [
+     "Sketch the leaf, marking its green and white areas.",
+     "Carry out the starch test on the whole leaf.",
+     "Compare the colour change in the green and white areas."
+    ],
+    "observation": "The GREEN areas turn blue-black; the white areas show no colour change.",
+    "conclusion": "Only the parts with chlorophyll (green areas) made starch — so chlorophyll is needed for photosynthesis.",
+    "setup_image": "images/SCI/G11/ch02/setup_observe.png"
+   },
+   {
+    "title": "Activity 2.6 — Oxygen is Produced",
+    "aim": "To show that oxygen is released during photosynthesis.",
+    "materials": [
+     "a trough of water",
+     "a glass funnel",
+     "a boiling tube",
+     "an aquatic plant (Hydrilla / Vallisneria)"
+    ],
+    "steps": [
+     "Place the aquatic plant under the funnel in the water trough.",
+     "Fill a boiling tube with water and invert it over the funnel stem.",
+     "Place the set-up in sunlight and let gas collect in the tube.",
+     "When about 3/4 full, remove the tube and insert a glowing splinter."
+    ],
+    "observation": "Gas bubbles rise and collect in the tube; a glowing splinter relights with a bright flame.",
+    "conclusion": "The gas given off in photosynthesis is oxygen (it relights a glowing splinter).",
+    "setup_image": "images/SCI/G11/ch02/setup_aquatic_o2.png"
+   }
+  ],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G11.C02.Q001": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q002": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q003": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q004": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q005": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q006": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q007": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q008": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q009": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q010": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q011": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q012": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q013": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q014": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q015": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q016": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q017": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q018": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q019": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q020": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q021": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q022": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q023": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q024": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q025": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q026": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q027": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q028": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q029": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q030": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q031": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q032": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q033": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q034": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q035": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q036": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q037": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q038": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q039": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q040": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q041": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q042": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q043": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q044": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q045": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q046": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q047": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q048": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q049": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q050": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q051": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q052": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q053": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q054": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q055": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q056": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q057": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q058": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q059": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q060": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q061": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q062": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q063": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q064": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q065": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q066": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q067": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q068": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q069": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q070": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q071": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q072": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q073": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q074": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q075": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q076": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q077": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q078": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q079": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q080": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q081": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q082": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q083": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q084": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q085": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q086": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q087": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q088": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q089": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q090": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q091": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q092": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q093": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q094": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q095": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q096": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q097": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q098": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q099": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.Q100": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C02.W001": {
+   "correct_text": "Light, water, CO2, chlorophyll"
+  },
+  "SL_OL.SCI.G11.C02.W002": {
+   "correct_text": "Chlorophyll"
+  },
+  "SL_OL.SCI.G11.C02.W003": {
+   "correct_text": "Chloroplast"
+  },
+  "SL_OL.SCI.G11.C02.W004": {
+   "correct_text": "Osmosis"
+  },
+  "SL_OL.SCI.G11.C02.W005": {
+   "correct_text": "Stomata"
+  },
+  "SL_OL.SCI.G11.C02.W006": {
+   "correct_text": "Red and blue"
+  },
+  "SL_OL.SCI.G11.C02.W007": {
+   "correct_text": "Glucose"
+  },
+  "SL_OL.SCI.G11.C02.W008": {
+   "correct_text": "As starch"
+  },
+  "SL_OL.SCI.G11.C02.W009": {
+   "correct_text": "Sucrose"
+  },
+  "SL_OL.SCI.G11.C02.W010": {
+   "correct_text": "Oxygen"
+  },
+  "SL_OL.SCI.G11.C02.W011": {
+   "correct_text": "Starch"
+  },
+  "SL_OL.SCI.G11.C02.W012": {
+   "correct_text": "Alcohol"
+  },
+  "SL_OL.SCI.G11.C02.W013": {
+   "correct_text": "Iodine solution"
+  },
+  "SL_OL.SCI.G11.C02.W014": {
+   "correct_text": "Destarching (48 hours)"
+  },
+  "SL_OL.SCI.G11.C02.W015": {
+   "correct_text": "Potassium hydroxide (KOH)"
+  },
+  "SL_OL.SCI.G11.C02.W016": {
+   "correct_text": "Variegated (mosaic) leaf"
+  },
+  "SL_OL.SCI.G11.C02.W017": {
+   "correct_text": "A glowing splinter relights"
+  },
+  "SL_OL.SCI.G11.C02.W018": {
+   "correct_text": "Light energy → chemical energy"
+  },
+  "SL_OL.SCI.G11.C02.W019": {
+   "correct_text": "O2 : CO2 balance"
+  },
+  "SL_OL.SCI.G11.C02.W020": {
+   "correct_text": "Lavoisier"
+  },
+  "SL_OL.SCI.G11.C02.S001": {
+   "correct_text": "Boil the leaf in water; boil it in alcohol in a water bath to remove the chlorophyll; wash it; add iodine — a blue-black colour shows starch."
+  },
+  "SL_OL.SCI.G11.C02.S002": {
+   "correct_text": "Alcohol is highly flammable, so direct heating is dangerous; the water bath heats it safely."
+  },
+  "SL_OL.SCI.G11.C02.S003": {
+   "correct_text": "Part of a destarched leaf is covered with black polythene; after sunlight and the starch test only the uncovered (lit) part turns blue-black."
+  },
+  "SL_OL.SCI.G11.C02.S004": {
+   "correct_text": "One leaf is enclosed with KOH (which absorbs CO2) and another with water; after the starch test only the leaf with CO2 (water bag) makes starch."
+  },
+  "SL_OL.SCI.G11.C02.S005": {
+   "correct_text": "After the starch test, only the GREEN areas (with chlorophyll) turn blue-black; the white areas show no starch."
+  },
+  "SL_OL.SCI.G11.C02.S006": {
+   "correct_text": "A plant deprived of water (the control) would die; scientists used oxygen-18-labelled water instead, and the oxygen released contained oxygen-18."
+  },
+  "SL_OL.SCI.G11.C02.S007": {
+   "correct_text": "An aquatic plant (Hydrilla) under a funnel in water in sunlight gives off gas collected in an inverted tube; a glowing splinter relights, showing oxygen."
+  },
+  "SL_OL.SCI.G11.C02.S008": {
+   "correct_text": "6CO2 + 6H2O → (light, chlorophyll) → C6H12O6 + 6O2"
+  },
+  "SL_OL.SCI.G11.C02.S009": {
+   "correct_text": "Any two: provides food for all organisms, releases oxygen, removes CO2 / maintains the O2:CO2 balance, maintains the carbon cycle."
+  },
+  "SL_OL.SCI.G11.C02.S010": {
+   "correct_text": "Chlorophyll captures light energy and uses it to build glucose (a chemical store of energy) from CO2 and water."
+  }
+ }
+}

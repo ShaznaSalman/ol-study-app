@@ -1,0 +1,2353 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G11.C01",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G11",
+  "part": "I",
+  "number": 1,
+  "title": "Living Tissues",
+  "strands": "Biology",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 1.1–1.2: plant tissues (meristematic & permanent — parenchyma, collenchyma, sclerenchyma, xylem, phloem) and animal tissues (epithelial, connective, muscle & nervous).",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G11.C01.Q001",
+    "kind": "mcq",
+    "topic": "What is a Tissue?",
+    "difficulty": 1,
+    "stem": "A group of cells with a common origin, modified to perform a particular function, is a,",
+    "options": [
+     "cell",
+     "system",
+     "tissue",
+     "organ"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q002",
+    "kind": "mcq",
+    "topic": "What is a Tissue?",
+    "difficulty": 1,
+    "stem": "The human body is made up of about how many different cell types?",
+    "options": [
+     "21000",
+     "2100",
+     "21",
+     "210"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q003",
+    "kind": "mcq",
+    "topic": "What is a Tissue?",
+    "difficulty": 1,
+    "stem": "Plant tissues are divided by their ability to divide into meristematic and,",
+    "options": [
+     "nervous tissues",
+     "epithelial tissues",
+     "muscle tissues",
+     "permanent tissues"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q004",
+    "kind": "mcq",
+    "topic": "Meristematic Tissue",
+    "difficulty": 1,
+    "stem": "Tissue whose cells actively divide by mitosis to make new cells is,",
+    "options": [
+     "meristematic tissue",
+     "parenchyma",
+     "permanent tissue",
+     "xylem"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q005",
+    "kind": "mcq",
+    "topic": "Meristematic Tissue",
+    "difficulty": 1,
+    "stem": "Plant growth takes place mainly due to the activity of,",
+    "options": [
+     "phloem",
+     "meristematic tissue",
+     "permanent tissue",
+     "sclerenchyma"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q006",
+    "kind": "mcq",
+    "topic": "Meristematic Tissue",
+    "difficulty": 1,
+    "stem": "Which is a feature of meristematic cells?",
+    "options": [
+     "no chloroplasts, small living cells",
+     "large central vacuole",
+     "lignified walls",
+     "dead cells"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q007",
+    "kind": "mcq",
+    "topic": "Meristematic Tissue",
+    "difficulty": 1,
+    "stem": "Meristem found at the shoot apex and root apex, increasing height, is the,",
+    "options": [
+     "intercalary meristem",
+     "lateral meristem",
+     "cambium",
+     "apical meristem"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q008",
+    "kind": "mcq",
+    "topic": "Meristematic Tissue",
+    "difficulty": 1,
+    "stem": "Meristem found at nodes (e.g. in grasses), increasing internode length, is the,",
+    "options": [
+     "cambium",
+     "intercalary meristem",
+     "apical meristem",
+     "lateral meristem"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q009",
+    "kind": "mcq",
+    "topic": "Meristematic Tissue",
+    "difficulty": 1,
+    "stem": "Meristem that increases the diameter of the plant (e.g. cambium) is the,",
+    "options": [
+     "phloem",
+     "intercalary meristem",
+     "lateral meristem",
+     "apical meristem"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q010",
+    "kind": "mcq",
+    "topic": "Meristematic Tissue",
+    "difficulty": 1,
+    "stem": "The cambium of dicots is an example of a ___ meristem.",
+    "options": [
+     "permanent",
+     "apical",
+     "lateral",
+     "intercalary"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q011",
+    "kind": "mcq",
+    "topic": "Permanent Tissue — Simple",
+    "difficulty": 1,
+    "stem": "A tissue that has lost the ability to divide and is specialised is a,",
+    "options": [
+     "permanent tissue",
+     "embryonic tissue",
+     "apical tissue",
+     "meristematic tissue"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q012",
+    "kind": "mcq",
+    "topic": "Permanent Tissue — Simple",
+    "difficulty": 1,
+    "stem": "A simple permanent tissue is made of,",
+    "options": [
+     "only dividing cells",
+     "one type of cell",
+     "different types of cells",
+     "only dead cells"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q013",
+    "kind": "mcq",
+    "topic": "Permanent Tissue — Simple",
+    "difficulty": 1,
+    "stem": "The three simple permanent tissues are parenchyma, collenchyma and,",
+    "options": [
+     "epithelium",
+     "phloem",
+     "sclerenchyma",
+     "xylem"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q014",
+    "kind": "mcq",
+    "topic": "Permanent Tissue — Simple",
+    "difficulty": 1,
+    "stem": "The most abundant tissue forming the soft parts of a plant is,",
+    "options": [
+     "parenchyma",
+     "xylem",
+     "sclerenchyma",
+     "collenchyma"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q015",
+    "kind": "mcq",
+    "topic": "Permanent Tissue — Simple",
+    "difficulty": 1,
+    "stem": "Which is a feature of parenchyma?",
+    "options": [
+     "lignified walls",
+     "dead cells",
+     "living cells with a large central vacuole",
+     "thickened corners"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q016",
+    "kind": "mcq",
+    "topic": "Permanent Tissue — Simple",
+    "difficulty": 1,
+    "stem": "Photosynthesis in a leaf takes place in ___ cells (mesophyll).",
+    "options": [
+     "phloem",
+     "xylem",
+     "sclerenchyma",
+     "parenchyma"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q017",
+    "kind": "mcq",
+    "topic": "Permanent Tissue — Simple",
+    "difficulty": 1,
+    "stem": "Food stored in a potato tuber is held in ___ tissue.",
+    "options": [
+     "sclerenchyma",
+     "parenchyma",
+     "collenchyma",
+     "xylem"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q018",
+    "kind": "mcq",
+    "topic": "Permanent Tissue — Simple",
+    "difficulty": 1,
+    "stem": "Collenchyma cells are recognised by their,",
+    "options": [
+     "evenly thick walls",
+     "thickened corners",
+     "dissolved cross walls",
+     "lignin"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q019",
+    "kind": "mcq",
+    "topic": "Permanent Tissue — Simple",
+    "difficulty": 1,
+    "stem": "Collenchyma mainly provides ___ to young dicot stems.",
+    "options": [
+     "photosynthesis only",
+     "water transport",
+     "mechanical support",
+     "food transport"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q020",
+    "kind": "mcq",
+    "topic": "Permanent Tissue — Simple",
+    "difficulty": 1,
+    "stem": "Sclerenchyma tissue is made of,",
+    "options": [
+     "living cells",
+     "dividing cells",
+     "dead cells",
+     "nerve cells"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q021",
+    "kind": "mcq",
+    "topic": "Permanent Tissue — Simple",
+    "difficulty": 1,
+    "stem": "The substance deposited on the cellulose wall of sclerenchyma is,",
+    "options": [
+     "starch",
+     "cellulose",
+     "lignin",
+     "chlorophyll"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q022",
+    "kind": "mcq",
+    "topic": "Permanent Tissue — Simple",
+    "difficulty": 1,
+    "stem": "The two cell types of sclerenchyma are sclereids and,",
+    "options": [
+     "tracheids",
+     "sclerenchyma fibres",
+     "companion cells",
+     "sieve tubes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q023",
+    "kind": "mcq",
+    "topic": "Permanent Tissue — Simple",
+    "difficulty": 1,
+    "stem": "Coconut fibre, agave fibre and cotton are made of ___ tissue.",
+    "options": [
+     "parenchyma",
+     "phloem",
+     "sclerenchyma",
+     "collenchyma"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q024",
+    "kind": "mcq",
+    "topic": "Permanent Tissue — Simple",
+    "difficulty": 1,
+    "stem": "The main function of sclerenchyma is,",
+    "options": [
+     "gas exchange",
+     "mechanical support",
+     "photosynthesis",
+     "food storage"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q025",
+    "kind": "mcq",
+    "topic": "Complex Tissue — Xylem & Phloem",
+    "difficulty": 1,
+    "stem": "A complex permanent tissue is made of,",
+    "options": [
+     "only dead cells",
+     "different cell types",
+     "one cell type",
+     "only living cells"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q026",
+    "kind": "mcq",
+    "topic": "Complex Tissue — Xylem & Phloem",
+    "difficulty": 1,
+    "stem": "The two complex permanent tissues are xylem and,",
+    "options": [
+     "sclerenchyma",
+     "collenchyma",
+     "phloem",
+     "parenchyma"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q027",
+    "kind": "mcq",
+    "topic": "Complex Tissue — Xylem & Phloem",
+    "difficulty": 1,
+    "stem": "Xylem mainly transports,",
+    "options": [
+     "oxygen",
+     "hormones",
+     "water and minerals",
+     "food"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q028",
+    "kind": "mcq",
+    "topic": "Complex Tissue — Xylem & Phloem",
+    "difficulty": 1,
+    "stem": "Which is NOT a cell type of xylem?",
+    "options": [
+     "vessel element",
+     "sieve tube element",
+     "tracheid",
+     "xylem fibre"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q029",
+    "kind": "mcq",
+    "topic": "Complex Tissue — Xylem & Phloem",
+    "difficulty": 1,
+    "stem": "Water is transported through continuous tubes formed by ___ in xylem.",
+    "options": [
+     "vessel elements",
+     "companion cells",
+     "sclereids",
+     "sieve tubes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q030",
+    "kind": "mcq",
+    "topic": "Complex Tissue — Xylem & Phloem",
+    "difficulty": 1,
+    "stem": "Phloem mainly transports (translocates),",
+    "options": [
+     "minerals",
+     "oxygen",
+     "food (mainly sucrose)",
+     "water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q031",
+    "kind": "mcq",
+    "topic": "Complex Tissue — Xylem & Phloem",
+    "difficulty": 1,
+    "stem": "The cross walls between sieve tube elements are the,",
+    "options": [
+     "basement membranes",
+     "intercalated discs",
+     "sieve plates",
+     "nodes of Ranvier"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q032",
+    "kind": "mcq",
+    "topic": "Complex Tissue — Xylem & Phloem",
+    "difficulty": 1,
+    "stem": "The cell that controls a sieve tube element (which lacks a nucleus) is the,",
+    "options": [
+     "fibre",
+     "tracheid",
+     "companion cell",
+     "sclereid"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q033",
+    "kind": "mcq",
+    "topic": "Complex Tissue — Xylem & Phloem",
+    "difficulty": 1,
+    "stem": "Movement of food made in the leaves to the rest of the plant is called,",
+    "options": [
+     "transpiration",
+     "diffusion",
+     "translocation",
+     "respiration"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q034",
+    "kind": "mcq",
+    "topic": "Animal Tissues",
+    "difficulty": 1,
+    "stem": "The four main animal tissues are epithelial, connective, muscle and,",
+    "options": [
+     "xylem",
+     "parenchyma",
+     "nervous",
+     "phloem"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q035",
+    "kind": "mcq",
+    "topic": "Animal Tissues",
+    "difficulty": 1,
+    "stem": "The tissue that lines the free surfaces of the body is,",
+    "options": [
+     "nervous tissue",
+     "epithelial tissue",
+     "muscle tissue",
+     "connective tissue"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q036",
+    "kind": "mcq",
+    "topic": "Animal Tissues",
+    "difficulty": 1,
+    "stem": "Epithelial cells rest on a,",
+    "options": [
+     "basement membrane",
+     "matrix",
+     "myelin sheath",
+     "sieve plate"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q037",
+    "kind": "mcq",
+    "topic": "Animal Tissues",
+    "difficulty": 1,
+    "stem": "Epithelial tissue has a nerve supply but NO,",
+    "options": [
+     "surface",
+     "blood supply",
+     "cells",
+     "nucleus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q038",
+    "kind": "mcq",
+    "topic": "Animal Tissues",
+    "difficulty": 1,
+    "stem": "Which is a function of epithelial tissue?",
+    "options": [
+     "lining & protection / absorption",
+     "transporting water",
+     "transmitting impulses",
+     "contraction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q039",
+    "kind": "mcq",
+    "topic": "Connective Tissue",
+    "difficulty": 1,
+    "stem": "A tissue of cells and fibres embedded in a matrix is,",
+    "options": [
+     "nervous tissue",
+     "connective tissue",
+     "muscle tissue",
+     "epithelial tissue"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q040",
+    "kind": "mcq",
+    "topic": "Connective Tissue",
+    "difficulty": 1,
+    "stem": "Which is a connective tissue?",
+    "options": [
+     "cardiac muscle",
+     "blood and bone",
+     "skin epidermis",
+     "neuron"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q041",
+    "kind": "mcq",
+    "topic": "Connective Tissue",
+    "difficulty": 1,
+    "stem": "Blood is a special connective tissue with a fluid matrix called,",
+    "options": [
+     "plasma",
+     "serum only",
+     "cytoplasm",
+     "lymph"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q042",
+    "kind": "mcq",
+    "topic": "Connective Tissue",
+    "difficulty": 1,
+    "stem": "Red blood cells are also called,",
+    "options": [
+     "neurons",
+     "leucocytes",
+     "platelets",
+     "erythrocytes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q043",
+    "kind": "mcq",
+    "topic": "Connective Tissue",
+    "difficulty": 1,
+    "stem": "White blood cells protect the body by phagocytosis and by producing,",
+    "options": [
+     "hormones",
+     "platelets",
+     "antibodies",
+     "plasma"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q044",
+    "kind": "mcq",
+    "topic": "Connective Tissue",
+    "difficulty": 1,
+    "stem": "Cell fragments involved in blood clotting are,",
+    "options": [
+     "leucocytes",
+     "neurons",
+     "erythrocytes",
+     "platelets"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q045",
+    "kind": "mcq",
+    "topic": "Muscle Tissue",
+    "difficulty": 1,
+    "stem": "Muscle tissue is special because its fibres can,",
+    "options": [
+     "contract and relax",
+     "divide",
+     "transmit impulses",
+     "photosynthesise"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q046",
+    "kind": "mcq",
+    "topic": "Muscle Tissue",
+    "difficulty": 1,
+    "stem": "The three types of muscle tissue are smooth, skeletal and,",
+    "options": [
+     "connective",
+     "striated",
+     "cardiac",
+     "epithelial"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q047",
+    "kind": "mcq",
+    "topic": "Muscle Tissue",
+    "difficulty": 1,
+    "stem": "Muscle found in the walls of the gut, bladder and blood vessels is,",
+    "options": [
+     "smooth muscle",
+     "nervous tissue",
+     "skeletal muscle",
+     "cardiac muscle"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q048",
+    "kind": "mcq",
+    "topic": "Muscle Tissue",
+    "difficulty": 1,
+    "stem": "Smooth muscle is spindle-shaped, has one nucleus and is,",
+    "options": [
+     "multinucleate",
+     "voluntary",
+     "striated",
+     "involuntary"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q049",
+    "kind": "mcq",
+    "topic": "Muscle Tissue",
+    "difficulty": 1,
+    "stem": "Muscle attached to the skeleton for movement is,",
+    "options": [
+     "nervous tissue",
+     "skeletal muscle",
+     "smooth muscle",
+     "cardiac muscle"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q050",
+    "kind": "mcq",
+    "topic": "Muscle Tissue",
+    "difficulty": 1,
+    "stem": "Skeletal muscle fibres are long, striated, multinucleate and,",
+    "options": [
+     "voluntary (fatigue easily)",
+     "involuntary",
+     "never tire",
+     "spindle-shaped"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q051",
+    "kind": "mcq",
+    "topic": "Muscle Tissue",
+    "difficulty": 1,
+    "stem": "Muscle found only in the heart is,",
+    "options": [
+     "smooth muscle",
+     "skeletal muscle",
+     "cardiac muscle",
+     "epithelium"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q052",
+    "kind": "mcq",
+    "topic": "Muscle Tissue",
+    "difficulty": 1,
+    "stem": "Cardiac muscle cells are joined by,",
+    "options": [
+     "intercalated discs",
+     "basement membranes",
+     "nodes of Ranvier",
+     "sieve plates"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q053",
+    "kind": "mcq",
+    "topic": "Muscle Tissue",
+    "difficulty": 1,
+    "stem": "Which muscle never becomes fatigued and contracts rhythmically?",
+    "options": [
+     "skeletal",
+     "smooth",
+     "cardiac",
+     "none"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q054",
+    "kind": "mcq",
+    "topic": "Nervous Tissue",
+    "difficulty": 1,
+    "stem": "The structural unit of nervous tissue is the,",
+    "options": [
+     "sarcomere",
+     "nephron",
+     "neuron",
+     "sieve tube"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q055",
+    "kind": "mcq",
+    "topic": "Nervous Tissue",
+    "difficulty": 1,
+    "stem": "A neuron is specialised to,",
+    "options": [
+     "contract",
+     "transmit impulses",
+     "store food",
+     "secrete mucus"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q056",
+    "kind": "mcq",
+    "topic": "Nervous Tissue",
+    "difficulty": 1,
+    "stem": "The long process that carries impulses AWAY from the cell body is the,",
+    "options": [
+     "synapse",
+     "dendrite",
+     "node",
+     "axon"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q057",
+    "kind": "mcq",
+    "topic": "Nervous Tissue",
+    "difficulty": 1,
+    "stem": "Short processes that receive stimuli and carry impulses TO the cell body are,",
+    "options": [
+     "sieve plates",
+     "dendrites",
+     "fibres",
+     "axons"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q058",
+    "kind": "mcq",
+    "topic": "Nervous Tissue",
+    "difficulty": 1,
+    "stem": "The fatty covering that speeds up impulse transmission along an axon is the,",
+    "options": [
+     "sieve plate",
+     "myelin sheath",
+     "basement membrane",
+     "intercalated disc"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q059",
+    "kind": "mcq",
+    "topic": "Nervous Tissue",
+    "difficulty": 1,
+    "stem": "The gaps in the myelin sheath are called,",
+    "options": [
+     "intercalated discs",
+     "synapses",
+     "nodes of Ranvier",
+     "sieve plates"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q060",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which tissue is made of DEAD cells?",
+    "options": [
+     "sclerenchyma",
+     "collenchyma",
+     "parenchyma",
+     "epithelium"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q061",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Xylem and phloem are found in the ___ system of the plant.",
+    "options": [
+     "epidermal",
+     "vascular",
+     "nervous",
+     "muscular"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q062",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which animal tissue has a good blood supply and acts as an effector?",
+    "options": [
+     "epithelial",
+     "muscle",
+     "nervous only",
+     "none"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q063",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which tissue provides the plant with growth in length at the tips?",
+    "options": [
+     "sclerenchyma",
+     "lateral meristem",
+     "phloem",
+     "apical meristem"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q064",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Bone and blood are examples of ___ tissue.",
+    "options": [
+     "nervous",
+     "epithelial",
+     "connective",
+     "muscle"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q065",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Striated, voluntary muscle that tires easily is,",
+    "options": [
+     "nervous tissue",
+     "cardiac muscle",
+     "skeletal muscle",
+     "smooth muscle"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q066",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "The tissue that forms the lining (epidermis) of the skin is,",
+    "options": [
+     "epithelial",
+     "muscle",
+     "nervous",
+     "connective"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q067",
+    "kind": "mcq",
+    "topic": "Review",
+    "difficulty": 1,
+    "stem": "Which carries out translocation of food in a plant?",
+    "options": [
+     "phloem",
+     "sclerenchyma",
+     "collenchyma",
+     "xylem"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q068",
+    "kind": "mcq",
+    "topic": "More Plant Tissues",
+    "difficulty": 1,
+    "stem": "Meristematic cells are described as ___ (not specialised).",
+    "options": [
+     "undifferentiated",
+     "dead",
+     "differentiated",
+     "lignified"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q069",
+    "kind": "mcq",
+    "topic": "More Plant Tissues",
+    "difficulty": 1,
+    "stem": "Which organelle is ABSENT in meristematic cells?",
+    "options": [
+     "mitochondria",
+     "vacuole (small)",
+     "nucleus",
+     "chloroplast"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q070",
+    "kind": "mcq",
+    "topic": "More Plant Tissues",
+    "difficulty": 1,
+    "stem": "Parenchyma cells are described as ___ in shape.",
+    "options": [
+     "star",
+     "flat",
+     "isodiametric (spherical)",
+     "spindle"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q071",
+    "kind": "mcq",
+    "topic": "More Plant Tissues",
+    "difficulty": 1,
+    "stem": "Xerophytic plants like Aloe and Cactus store water in ___ tissue.",
+    "options": [
+     "xylem",
+     "sclerenchyma",
+     "parenchyma",
+     "phloem"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q072",
+    "kind": "mcq",
+    "topic": "More Plant Tissues",
+    "difficulty": 1,
+    "stem": "Turgid parenchyma cells provide ___ to herbaceous plants.",
+    "options": [
+     "mechanical support",
+     "food",
+     "water transport",
+     "impulses"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q073",
+    "kind": "mcq",
+    "topic": "More Plant Tissues",
+    "difficulty": 1,
+    "stem": "Collenchyma is a modified form of which tissue?",
+    "options": [
+     "phloem",
+     "xylem",
+     "sclerenchyma",
+     "parenchyma"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q074",
+    "kind": "mcq",
+    "topic": "More Plant Tissues",
+    "difficulty": 1,
+    "stem": "Sclereids are found in the stone of ___ fruits.",
+    "options": [
+     "mango / guava (gritty)",
+     "grape",
+     "tomato",
+     "banana"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q075",
+    "kind": "mcq",
+    "topic": "More Plant Tissues",
+    "difficulty": 1,
+    "stem": "Xylem vessels and tracheids become dead because of,",
+    "options": [
+     "lack of water",
+     "photosynthesis",
+     "lignification of their walls",
+     "no nucleus at birth"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q076",
+    "kind": "mcq",
+    "topic": "More Plant Tissues",
+    "difficulty": 1,
+    "stem": "Which xylem cells are living?",
+    "options": [
+     "tracheids",
+     "xylem parenchyma",
+     "fibres",
+     "vessel elements"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q077",
+    "kind": "mcq",
+    "topic": "More Plant Tissues",
+    "difficulty": 1,
+    "stem": "The food transported by phloem is mainly,",
+    "options": [
+     "glucose only",
+     "sucrose",
+     "starch",
+     "protein"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q078",
+    "kind": "mcq",
+    "topic": "More Plant Tissues",
+    "difficulty": 1,
+    "stem": "Tracheids are ___ shaped cells.",
+    "options": [
+     "elongated, spindle",
+     "flat",
+     "spherical",
+     "cubic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q079",
+    "kind": "mcq",
+    "topic": "More Animal Tissues",
+    "difficulty": 1,
+    "stem": "Epithelial tissue may be a single layer or,",
+    "options": [
+     "only matrix",
+     "only fibres",
+     "several cell layers",
+     "no layers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q080",
+    "kind": "mcq",
+    "topic": "More Animal Tissues",
+    "difficulty": 1,
+    "stem": "The filtering epithelium in the kidney is found in the,",
+    "options": [
+     "tongue",
+     "Bowman's capsule of the nephron",
+     "bladder",
+     "skin"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q081",
+    "kind": "mcq",
+    "topic": "More Animal Tissues",
+    "difficulty": 1,
+    "stem": "Mucus is secreted by the lining epithelium of the,",
+    "options": [
+     "muscle",
+     "heart",
+     "respiratory tract",
+     "bone"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q082",
+    "kind": "mcq",
+    "topic": "More Animal Tissues",
+    "difficulty": 1,
+    "stem": "Taste and smell are detected by the epithelium of the,",
+    "options": [
+     "tongue and nose",
+     "liver",
+     "heart and lung",
+     "skin and bone"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q083",
+    "kind": "mcq",
+    "topic": "More Animal Tissues",
+    "difficulty": 1,
+    "stem": "In connective tissue, cells and fibres are embedded in a,",
+    "options": [
+     "matrix",
+     "sieve plate",
+     "myelin sheath",
+     "basement membrane"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q084",
+    "kind": "mcq",
+    "topic": "More Animal Tissues",
+    "difficulty": 1,
+    "stem": "The matrix (plasma) of blood is special because it is,",
+    "options": [
+     "solid",
+     "dead",
+     "made of lignin",
+     "not secreted by the blood cells"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q085",
+    "kind": "mcq",
+    "topic": "More Animal Tissues",
+    "difficulty": 1,
+    "stem": "White blood cells (leucocytes) mainly provide,",
+    "options": [
+     "transport of oxygen",
+     "clotting",
+     "support",
+     "protection against microbes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q086",
+    "kind": "mcq",
+    "topic": "More Animal Tissues",
+    "difficulty": 1,
+    "stem": "Blood transports respiratory gases, nutrients, wastes and,",
+    "options": [
+     "chlorophyll",
+     "lignin",
+     "hormones",
+     "sucrose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q087",
+    "kind": "mcq",
+    "topic": "More Muscle & Nerve",
+    "difficulty": 1,
+    "stem": "Smooth muscle cells are controlled,",
+    "options": [
+     "by the skeleton",
+     "by light",
+     "involuntarily",
+     "voluntarily"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q088",
+    "kind": "mcq",
+    "topic": "More Muscle & Nerve",
+    "difficulty": 1,
+    "stem": "Skeletal muscle is attached mostly to the,",
+    "options": [
+     "gut",
+     "skeletal system (bones)",
+     "heart",
+     "blood vessels"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q089",
+    "kind": "mcq",
+    "topic": "More Muscle & Nerve",
+    "difficulty": 1,
+    "stem": "Which muscle has striations and is multinucleate?",
+    "options": [
+     "none",
+     "cardiac is uninucleate",
+     "skeletal",
+     "smooth"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q090",
+    "kind": "mcq",
+    "topic": "More Muscle & Nerve",
+    "difficulty": 1,
+    "stem": "Cardiac muscle cells are,",
+    "options": [
+     "dead",
+     "spindle and smooth",
+     "uninucleate, striated and short",
+     "multinucleate and long"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q091",
+    "kind": "mcq",
+    "topic": "More Muscle & Nerve",
+    "difficulty": 1,
+    "stem": "Bicep and tricep muscles are examples of ___ muscle.",
+    "options": [
+     "cardiac",
+     "smooth",
+     "skeletal",
+     "involuntary"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q092",
+    "kind": "mcq",
+    "topic": "More Muscle & Nerve",
+    "difficulty": 1,
+    "stem": "The cell body of a neuron contains the nucleus, mitochondria and,",
+    "options": [
+     "chlorophyll",
+     "lignin",
+     "Golgi body & endoplasmic reticulum",
+     "myelin only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q093",
+    "kind": "mcq",
+    "topic": "More Muscle & Nerve",
+    "difficulty": 1,
+    "stem": "A neuron receives information from receptors or another neuron and passes it to,",
+    "options": [
+     "the matrix",
+     "the plasma",
+     "an effector (e.g. muscle) or another neuron",
+     "the sieve tube"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q094",
+    "kind": "mcq",
+    "topic": "More Muscle & Nerve",
+    "difficulty": 1,
+    "stem": "Which part of a neuron may be myelinated in chordates?",
+    "options": [
+     "the nucleus",
+     "the cell body only",
+     "the axon",
+     "the dendrite tips"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q095",
+    "kind": "mcq",
+    "topic": "More Review",
+    "difficulty": 1,
+    "stem": "Which is a simple permanent tissue?",
+    "options": [
+     "parenchyma",
+     "phloem",
+     "nervous tissue",
+     "xylem"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q096",
+    "kind": "mcq",
+    "topic": "More Review",
+    "difficulty": 1,
+    "stem": "Which plant tissue divides to produce all new cells?",
+    "options": [
+     "parenchyma",
+     "meristematic",
+     "permanent",
+     "sclerenchyma"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q097",
+    "kind": "mcq",
+    "topic": "More Review",
+    "difficulty": 1,
+    "stem": "Which animal tissue transmits impulses?",
+    "options": [
+     "nervous",
+     "connective",
+     "muscle",
+     "epithelial"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q098",
+    "kind": "mcq",
+    "topic": "More Review",
+    "difficulty": 1,
+    "stem": "Which tissue in dicot leaves' veins gives support (collenchyma)?",
+    "options": [
+     "xylem",
+     "sclerenchyma",
+     "epithelium",
+     "collenchyma"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q099",
+    "kind": "mcq",
+    "topic": "More Review",
+    "difficulty": 1,
+    "stem": "Cambium increases the ___ of a dicot plant.",
+    "options": [
+     "height",
+     "width/diameter",
+     "root depth",
+     "leaf number"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.Q100",
+    "kind": "mcq",
+    "topic": "More Review",
+    "difficulty": 1,
+    "stem": "Which pairing is correct?",
+    "options": [
+     "phloem – water transport",
+     "xylem – food transport",
+     "phloem – support only",
+     "xylem – water transport"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.W001",
+    "kind": "one_word",
+    "topic": "Plant Tissues",
+    "difficulty": 1,
+    "stem": "Group of cells of common origin doing a function.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.W002",
+    "kind": "one_word",
+    "topic": "Plant Tissues",
+    "difficulty": 1,
+    "stem": "Tissue whose cells actively divide (growth).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.W003",
+    "kind": "one_word",
+    "topic": "Plant Tissues",
+    "difficulty": 1,
+    "stem": "Meristem at shoot/root tips (increases height).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.W004",
+    "kind": "one_word",
+    "topic": "Plant Tissues",
+    "difficulty": 1,
+    "stem": "Meristem that increases plant diameter (cambium).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.W005",
+    "kind": "one_word",
+    "topic": "Plant Tissues",
+    "difficulty": 1,
+    "stem": "Most abundant soft tissue of a plant.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.W006",
+    "kind": "one_word",
+    "topic": "Plant Tissues",
+    "difficulty": 1,
+    "stem": "Simple tissue with thickened cell-wall corners.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.W007",
+    "kind": "one_word",
+    "topic": "Plant Tissues",
+    "difficulty": 1,
+    "stem": "Dead simple tissue with lignified walls.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.W008",
+    "kind": "one_word",
+    "topic": "Complex Tissues",
+    "difficulty": 1,
+    "stem": "Complex tissue that carries water & minerals.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.W009",
+    "kind": "one_word",
+    "topic": "Complex Tissues",
+    "difficulty": 1,
+    "stem": "Complex tissue that carries food (translocation).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.W010",
+    "kind": "one_word",
+    "topic": "Complex Tissues",
+    "difficulty": 1,
+    "stem": "Cross walls between sieve tube elements.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.W011",
+    "kind": "one_word",
+    "topic": "Complex Tissues",
+    "difficulty": 1,
+    "stem": "Cell that controls a sieve tube element.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.W012",
+    "kind": "one_word",
+    "topic": "Animal Tissues",
+    "difficulty": 1,
+    "stem": "The four main animal tissues.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.W013",
+    "kind": "one_word",
+    "topic": "Animal Tissues",
+    "difficulty": 1,
+    "stem": "Tissue lining the free surfaces of the body.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.W014",
+    "kind": "one_word",
+    "topic": "Animal Tissues",
+    "difficulty": 1,
+    "stem": "Special connective tissue with a fluid matrix.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.W015",
+    "kind": "one_word",
+    "topic": "Animal Tissues",
+    "difficulty": 1,
+    "stem": "Fluid matrix of blood.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.W016",
+    "kind": "one_word",
+    "topic": "Animal Tissues",
+    "difficulty": 1,
+    "stem": "Red blood cells / white blood cells (names).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.W017",
+    "kind": "one_word",
+    "topic": "Muscle & Nerve",
+    "difficulty": 1,
+    "stem": "Involuntary muscle in gut and bladder walls.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.W018",
+    "kind": "one_word",
+    "topic": "Muscle & Nerve",
+    "difficulty": 1,
+    "stem": "Voluntary striated muscle for movement.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.W019",
+    "kind": "one_word",
+    "topic": "Muscle & Nerve",
+    "difficulty": 1,
+    "stem": "Muscle found only in the heart.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.W020",
+    "kind": "one_word",
+    "topic": "Muscle & Nerve",
+    "difficulty": 1,
+    "stem": "Joints between cardiac muscle cells.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.W021",
+    "kind": "one_word",
+    "topic": "Muscle & Nerve",
+    "difficulty": 1,
+    "stem": "Structural unit of nervous tissue.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.W022",
+    "kind": "one_word",
+    "topic": "Muscle & Nerve",
+    "difficulty": 1,
+    "stem": "Process carrying impulses away from the cell body.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.W023",
+    "kind": "one_word",
+    "topic": "Muscle & Nerve",
+    "difficulty": 1,
+    "stem": "Gaps in the myelin sheath.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.S001",
+    "kind": "structured",
+    "topic": "Activity 1.1 — Plant Tissues",
+    "difficulty": 2,
+    "section_title": "Activities & Experiments",
+    "stem": "How do you prepare and observe plant tissues in Activity 1.1?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.S002",
+    "kind": "structured",
+    "topic": "Activity 1.2 — Root Tip",
+    "difficulty": 2,
+    "section_title": "Activities & Experiments",
+    "stem": "What is seen at the growing tip of a root, and why does it differ from the mature part?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.S003",
+    "kind": "structured",
+    "topic": "Activity 1.3 — Stem Section",
+    "difficulty": 2,
+    "section_title": "Activities & Experiments",
+    "stem": "What is observed in a cross-section of a dicot stem (Activity 1.3)?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.S004",
+    "kind": "structured",
+    "topic": "Comparisons",
+    "difficulty": 2,
+    "section_title": "Activities & Experiments",
+    "stem": "State two differences between meristematic and permanent tissue.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.S005",
+    "kind": "structured",
+    "topic": "Comparisons",
+    "difficulty": 2,
+    "section_title": "Activities & Experiments",
+    "stem": "Compare xylem and phloem by function.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.S006",
+    "kind": "structured",
+    "topic": "Comparisons",
+    "difficulty": 2,
+    "section_title": "Activities & Experiments",
+    "stem": "State two differences between smooth and skeletal muscle.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.S007",
+    "kind": "structured",
+    "topic": "Comparisons",
+    "difficulty": 2,
+    "section_title": "Activities & Experiments",
+    "stem": "Give one function each of epithelial, connective, muscle and nervous tissue.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.S008",
+    "kind": "structured",
+    "topic": "Comparisons",
+    "difficulty": 2,
+    "section_title": "Activities & Experiments",
+    "stem": "Why does epithelial tissue have no blood supply but muscle tissue does?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.S009",
+    "kind": "structured",
+    "topic": "Comparisons",
+    "difficulty": 2,
+    "section_title": "Activities & Experiments",
+    "stem": "Name the three types of simple permanent tissue and one feature of each.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C01.S010",
+    "kind": "structured",
+    "topic": "Comparisons",
+    "difficulty": 2,
+    "section_title": "Activities & Experiments",
+    "stem": "How does the myelin sheath affect a neuron?",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "A **tissue** is a group of cells of common origin modified for one function. This chapter covers the **plant tissues** and the four **animal tissues**.",
+   "sections": [
+    {
+     "heading": "1. Plant Tissues — Overview",
+     "points": [
+      "A **[[tissue]]** = cells of common origin doing a particular function.",
+      "By the ability to divide: **meristematic** (dividing) and **permanent** (specialised)."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G11/ch01/g11c1_plants.png",
+       "caption": "Classification of plant tissues"
+      }
+     ]
+    },
+    {
+     "heading": "2. Meristematic Tissue",
+     "points": [
+      "Cells **divide by mitosis** → responsible for **growth**; small, undifferentiated, **no chloroplasts**, no large vacuole.",
+      "**Apical** (tips — increase height), **intercalary** (nodes — internode length), **lateral** (**cambium** — increase diameter)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "3. Simple Permanent Tissues",
+     "points": [
+      "**Parenchyma** — living, large vacuole, **most abundant**; does **photosynthesis, food & water storage, support**.",
+      "**Collenchyma** — living, **thickened corners**; gives **support** to young dicot stems and leaf veins.",
+      "**Sclerenchyma** — **dead**, **lignified** walls (sclereids & fibres); gives **mechanical support** (coconut, agave fibres)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "4. Complex Permanent Tissues",
+     "points": [
+      "**[[Xylem]]** (vessel elements, tracheids, fibres, parenchyma) — carries **water & minerals** up + support; most cells **dead** (lignified).",
+      "**[[Phloem]]** (sieve tube elements, companion cells, fibres, parenchyma) — **translocates food (sucrose)**.",
+      "**Sieve plates** are the cross walls; a **companion cell** controls the (nucleus-less) sieve tube element."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "5. Animal Tissues",
+     "points": [
+      "Four types: **epithelial, connective, muscle, nervous**.",
+      "**Epithelial** — lines free surfaces; on a **basement membrane**, nerve but **no blood supply**; protection, absorption, secretion, filtration.",
+      "**Connective** — cells + fibres in a **matrix** (blood, bone); **blood** = plasma + **erythrocytes/leucocytes/platelets**; transport & protection."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "6. Muscle & Nervous Tissue",
+     "points": [
+      "**Smooth** — spindle, 1 nucleus, no striations, involuntary (gut, bladder).",
+      "**Skeletal** — long, striated, multinucleate, voluntary (movement). **Cardiac** — short, striated, **intercalated discs**, never tires, heart only.",
+      "**Nervous** — the **[[neuron]]**: **dendrites** (receive) → cell body → **axon** (sends); **myelin sheath** (gaps = **nodes of Ranvier**) speeds impulses."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G11/ch01/g11c1_neuron.png",
+       "caption": "Structure of a neuron"
+      }
+     ]
+    }
+   ]
+  },
+  "activities": [
+   {
+    "title": "Activity 1.1 — Observing Plant Tissues",
+    "aim": "To observe different plant tissues under the microscope.",
+    "materials": [
+     "thin lower-epidermis peel of a betel leaf",
+     "a thin section of a potato tuber",
+     "a thin cross-section of a Balsam stem",
+     "slides, cover slips",
+     "a microscope"
+    ],
+    "steps": [
+     "Prepare temporary slides of each plant material.",
+     "Observe each slide under the microscope.",
+     "Identify the tissues formed by the cells with your teacher's help."
+    ],
+    "observation": "Plant tissues appear in different forms — groups of similar cells arranged together.",
+    "conclusion": "A tissue is a group of cells of common origin modified for a particular function; plants have several tissue types.",
+    "setup_image": "images/SCI/G11/ch01/setup_microscope.png"
+   },
+   {
+    "title": "Activity 1.2 — Growing Tip of a Root",
+    "aim": "To relate the appearance of a root tip to its tissues.",
+    "materials": [
+     "a prop/stilt root (e.g. Banyan, Pandanus or Rampe)",
+     "a hand lens"
+    ],
+    "steps": [
+     "Observe the external view of the growing tip of the root.",
+     "Use a hand lens to look closely.",
+     "Compare the soft, light-coloured tip with the rough, dark mature region."
+    ],
+    "observation": "The growing tip is soft and light-coloured; the mature part is rough and dark.",
+    "conclusion": "The soft tip contains dividing meristematic tissue; the mature region contains permanent tissue.",
+    "setup_image": "images/SCI/G11/ch01/setup_observe.png"
+   },
+   {
+    "title": "Activity 1.3 — Tissues in a Dicot Stem",
+    "aim": "To identify the different tissues in a plant stem.",
+    "materials": [
+     "a Pumpkin or Tridax plant stem",
+     "a glass slide",
+     "a microscope"
+    ],
+    "steps": [
+     "Cut a thin cross-section of the stem.",
+     "Observe it under the microscope.",
+     "Identify the tissue types present."
+    ],
+    "observation": "Parenchyma, collenchyma and sclerenchyma are seen, along with the vascular tissues xylem and phloem.",
+    "conclusion": "A stem contains simple permanent tissues (parenchyma, collenchyma, sclerenchyma) and complex tissues (xylem, phloem).",
+    "setup_image": "images/SCI/G11/ch01/setup_microscope.png"
+   }
+  ],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G11.C01.Q001": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q002": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q003": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q004": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q005": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q006": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q007": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q008": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q009": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q010": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q011": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q012": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q013": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q014": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q015": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q016": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q017": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q018": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q019": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q020": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q021": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q022": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q023": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q024": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q025": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q026": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q027": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q028": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q029": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q030": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q031": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q032": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q033": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q034": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q035": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q036": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q037": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q038": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q039": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q040": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q041": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q042": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q043": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q044": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q045": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q046": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q047": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q048": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q049": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q050": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q051": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q052": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q053": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q054": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q055": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q056": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q057": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q058": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q059": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q060": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q061": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q062": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q063": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q064": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q065": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q066": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q067": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q068": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q069": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q070": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q071": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q072": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q073": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q074": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q075": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q076": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q077": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q078": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q079": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q080": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q081": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q082": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q083": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q084": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q085": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q086": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q087": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q088": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q089": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q090": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q091": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q092": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q093": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q094": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q095": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q096": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q097": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q098": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q099": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.Q100": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C01.W001": {
+   "correct_text": "Tissue"
+  },
+  "SL_OL.SCI.G11.C01.W002": {
+   "correct_text": "Meristematic tissue"
+  },
+  "SL_OL.SCI.G11.C01.W003": {
+   "correct_text": "Apical meristem"
+  },
+  "SL_OL.SCI.G11.C01.W004": {
+   "correct_text": "Lateral meristem"
+  },
+  "SL_OL.SCI.G11.C01.W005": {
+   "correct_text": "Parenchyma"
+  },
+  "SL_OL.SCI.G11.C01.W006": {
+   "correct_text": "Collenchyma"
+  },
+  "SL_OL.SCI.G11.C01.W007": {
+   "correct_text": "Sclerenchyma"
+  },
+  "SL_OL.SCI.G11.C01.W008": {
+   "correct_text": "Xylem"
+  },
+  "SL_OL.SCI.G11.C01.W009": {
+   "correct_text": "Phloem"
+  },
+  "SL_OL.SCI.G11.C01.W010": {
+   "correct_text": "Sieve plates"
+  },
+  "SL_OL.SCI.G11.C01.W011": {
+   "correct_text": "Companion cell"
+  },
+  "SL_OL.SCI.G11.C01.W012": {
+   "correct_text": "Epithelial, connective, muscle, nervous"
+  },
+  "SL_OL.SCI.G11.C01.W013": {
+   "correct_text": "Epithelial tissue"
+  },
+  "SL_OL.SCI.G11.C01.W014": {
+   "correct_text": "Blood"
+  },
+  "SL_OL.SCI.G11.C01.W015": {
+   "correct_text": "Plasma"
+  },
+  "SL_OL.SCI.G11.C01.W016": {
+   "correct_text": "Erythrocytes / leucocytes"
+  },
+  "SL_OL.SCI.G11.C01.W017": {
+   "correct_text": "Smooth muscle"
+  },
+  "SL_OL.SCI.G11.C01.W018": {
+   "correct_text": "Skeletal muscle"
+  },
+  "SL_OL.SCI.G11.C01.W019": {
+   "correct_text": "Cardiac muscle"
+  },
+  "SL_OL.SCI.G11.C01.W020": {
+   "correct_text": "Intercalated discs"
+  },
+  "SL_OL.SCI.G11.C01.W021": {
+   "correct_text": "Neuron"
+  },
+  "SL_OL.SCI.G11.C01.W022": {
+   "correct_text": "Axon"
+  },
+  "SL_OL.SCI.G11.C01.W023": {
+   "correct_text": "Nodes of Ranvier"
+  },
+  "SL_OL.SCI.G11.C01.S001": {
+   "correct_text": "Make temporary slides of thin material (betel leaf lower epidermis, potato section, Balsam stem section) and observe them under the microscope to identify the tissues."
+  },
+  "SL_OL.SCI.G11.C01.S002": {
+   "correct_text": "The growing tip is soft and light-coloured (meristematic tissue that divides); the mature part is rough and dark (permanent tissue)."
+  },
+  "SL_OL.SCI.G11.C01.S003": {
+   "correct_text": "Different tissue types — parenchyma, collenchyma, sclerenchyma and the vascular tissues xylem and phloem."
+  },
+  "SL_OL.SCI.G11.C01.S004": {
+   "correct_text": "Meristematic cells divide actively, are small/undifferentiated with no large vacuole; permanent cells do not divide and are specialised."
+  },
+  "SL_OL.SCI.G11.C01.S005": {
+   "correct_text": "Xylem carries water & minerals upward (and supports); phloem translocates food (sucrose) made in the leaves throughout the plant."
+  },
+  "SL_OL.SCI.G11.C01.S006": {
+   "correct_text": "Smooth: spindle-shaped, 1 nucleus, no striations, involuntary. Skeletal: long, striated, multinucleate, voluntary (tires easily)."
+  },
+  "SL_OL.SCI.G11.C01.S007": {
+   "correct_text": "Epithelial – lining/protection; connective – support/connection (transport in blood); muscle – contraction/movement; nervous – transmitting impulses."
+  },
+  "SL_OL.SCI.G11.C01.S008": {
+   "correct_text": "Epithelium is nourished by diffusion from underlying tissue; muscle needs a rich blood supply to deliver oxygen and nutrients for contraction."
+  },
+  "SL_OL.SCI.G11.C01.S009": {
+   "correct_text": "Parenchyma (living, large vacuole), collenchyma (thick corners), sclerenchyma (dead, lignified)."
+  },
+  "SL_OL.SCI.G11.C01.S010": {
+   "correct_text": "It is not continuous (gaps = nodes of Ranvier) and increases the speed of impulse transmission along the axon."
+  }
+ }
+}
