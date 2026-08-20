@@ -1,0 +1,2539 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G11.C04",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G11",
+  "part": "I",
+  "number": 4,
+  "title": "Mechanical Waves",
+  "strands": "Physics",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 4.1–4.3: mechanical waves (transverse and longitudinal); amplitude, wavelength, period, frequency and v = fλ; electromagnetic waves, the spectrum and uses; sound, its propagation and speed; pitch, loudness and quality; hearing range, infrasound and ultrasound; musical instruments.",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G11.C04.Q001",
+    "kind": "mcq",
+    "topic": "Mechanical Waves",
+    "difficulty": 1,
+    "stem": "Waves that need a material medium to travel are called,",
+    "options": [
+     "radio waves",
+     "light waves",
+     "electromagnetic waves",
+     "mechanical waves"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q002",
+    "kind": "mcq",
+    "topic": "Mechanical Waves",
+    "difficulty": 1,
+    "stem": "A slinky is,",
+    "options": [
+     "a stretched rubber band",
+     "a tuning fork",
+     "a metal rod",
+     "a coil made of steel wire"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q003",
+    "kind": "mcq",
+    "topic": "Mechanical Waves",
+    "difficulty": 1,
+    "stem": "Which of the following is NOT a mechanical wave?",
+    "options": [
+     "a wave on a guitar string",
+     "a water wave",
+     "light",
+     "a sound wave"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q004",
+    "kind": "mcq",
+    "topic": "Mechanical Waves",
+    "difficulty": 1,
+    "stem": "For a mechanical wave to propagate, the particles of the medium,",
+    "options": [
+     "must be absent",
+     "must travel with the wave to the end",
+     "must be electrically charged",
+     "must take part in the motion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q005",
+    "kind": "mcq",
+    "topic": "Mechanical Waves",
+    "difficulty": 1,
+    "stem": "Mechanical waves are divided into two types according to the direction of particle motion. They are,",
+    "options": [
+     "radio and micro",
+     "compression and rarefaction",
+     "infrared and ultraviolet",
+     "transverse and longitudinal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q006",
+    "kind": "mcq",
+    "topic": "Transverse Waves",
+    "difficulty": 1,
+    "stem": "In a transverse wave the particles of the medium move,",
+    "options": [
+     "with the wave to the end of the medium",
+     "perpendicular to the direction of the wave",
+     "in circles only",
+     "parallel to the direction of the wave"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q007",
+    "kind": "mcq",
+    "topic": "Transverse Waves",
+    "difficulty": 1,
+    "stem": "When a slinky on a table is shaken left and right, the ribbons tied to it move,",
+    "options": [
+     "in the direction of the fixed end only",
+     "not at all",
+     "perpendicular to the direction the wave travels",
+     "along the direction the wave travels"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q008",
+    "kind": "mcq",
+    "topic": "Transverse Waves",
+    "difficulty": 1,
+    "stem": "A ball floating on a pond moves up and down when ripples pass. This shows that water waves are,",
+    "options": [
+     "transverse",
+     "stationary",
+     "longitudinal",
+     "electromagnetic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q009",
+    "kind": "mcq",
+    "topic": "Transverse Waves",
+    "difficulty": 1,
+    "stem": "Points on a wave where particles have the maximum upward displacement are called,",
+    "options": [
+     "rarefactions",
+     "compressions",
+     "troughs",
+     "crests"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q010",
+    "kind": "mcq",
+    "topic": "Transverse Waves",
+    "difficulty": 1,
+    "stem": "Points on a wave where particles have the maximum downward displacement are called,",
+    "options": [
+     "nodes",
+     "rarefactions",
+     "troughs",
+     "crests"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q011",
+    "kind": "mcq",
+    "topic": "Transverse Waves",
+    "difficulty": 1,
+    "stem": "A wave on a string with one end tied to a post and the other shaken up and down is,",
+    "options": [
+     "an electromagnetic wave",
+     "a longitudinal wave",
+     "a transverse wave",
+     "a sound wave"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q012",
+    "kind": "mcq",
+    "topic": "Longitudinal Waves",
+    "difficulty": 1,
+    "stem": "In a longitudinal wave the particles of the medium vibrate,",
+    "options": [
+     "in circles",
+     "parallel to the direction of the wave",
+     "perpendicular to the direction of the wave",
+     "only upward"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q013",
+    "kind": "mcq",
+    "topic": "Longitudinal Waves",
+    "difficulty": 1,
+    "stem": "When the free end of a slinky is pushed forward, the coils bunch up. This region is a,",
+    "options": [
+     "rarefaction",
+     "crest",
+     "compression",
+     "trough"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q014",
+    "kind": "mcq",
+    "topic": "Longitudinal Waves",
+    "difficulty": 1,
+    "stem": "When the free end of a slinky is pulled back, the coils spread out. This region is a,",
+    "options": [
+     "amplitude",
+     "compression",
+     "rarefaction",
+     "crest"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q015",
+    "kind": "mcq",
+    "topic": "Longitudinal Waves",
+    "difficulty": 1,
+    "stem": "Sound waves in air are,",
+    "options": [
+     "longitudinal waves",
+     "transverse waves",
+     "surface waves only",
+     "electromagnetic waves"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q016",
+    "kind": "mcq",
+    "topic": "Longitudinal Waves",
+    "difficulty": 1,
+    "stem": "Longitudinal waves can travel through,",
+    "options": [
+     "a vacuum only",
+     "solids, liquids and gases",
+     "liquid surfaces only",
+     "solids only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q017",
+    "kind": "mcq",
+    "topic": "Longitudinal Waves",
+    "difficulty": 1,
+    "stem": "Transverse mechanical waves mainly travel,",
+    "options": [
+     "through a vacuum",
+     "through gases only",
+     "along the surfaces of solids and liquids or along strings",
+     "only inside the earth"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q018",
+    "kind": "mcq",
+    "topic": "Longitudinal Waves",
+    "difficulty": 1,
+    "stem": "When you touch a sounding tuning fork with your finger, you feel,",
+    "options": [
+     "vibrations of its arms",
+     "nothing",
+     "heat",
+     "an electric shock"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q019",
+    "kind": "mcq",
+    "topic": "Quantities of Wave Motion",
+    "difficulty": 1,
+    "stem": "The maximum displacement of a particle from its central position in a wave is the,",
+    "options": [
+     "period",
+     "amplitude",
+     "frequency",
+     "wavelength"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q020",
+    "kind": "mcq",
+    "topic": "Quantities of Wave Motion",
+    "difficulty": 1,
+    "stem": "The distance between two consecutive crests is the,",
+    "options": [
+     "period",
+     "wavelength",
+     "frequency",
+     "amplitude"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q021",
+    "kind": "mcq",
+    "topic": "Quantities of Wave Motion",
+    "difficulty": 1,
+    "stem": "The symbol used for wavelength is,",
+    "options": [
+     "T",
+     "f",
+     "λ (lambda)",
+     "v"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q022",
+    "kind": "mcq",
+    "topic": "Quantities of Wave Motion",
+    "difficulty": 1,
+    "stem": "The time taken by a particle to make one complete oscillation is the,",
+    "options": [
+     "frequency",
+     "wavelength",
+     "period",
+     "amplitude"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q023",
+    "kind": "mcq",
+    "topic": "Quantities of Wave Motion",
+    "difficulty": 1,
+    "stem": "The number of oscillations made by a particle in one second is the,",
+    "options": [
+     "period",
+     "frequency",
+     "speed",
+     "amplitude"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q024",
+    "kind": "mcq",
+    "topic": "Quantities of Wave Motion",
+    "difficulty": 1,
+    "stem": "The unit of frequency is the,",
+    "options": [
+     "hertz (Hz)",
+     "metre (m)",
+     "newton (N)",
+     "second (s)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q025",
+    "kind": "mcq",
+    "topic": "Quantities of Wave Motion",
+    "difficulty": 1,
+    "stem": "Frequency and period are related by,",
+    "options": [
+     "f = T/2",
+     "f = 1/T",
+     "f = T",
+     "f = 2T"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q026",
+    "kind": "mcq",
+    "topic": "Quantities of Wave Motion",
+    "difficulty": 1,
+    "stem": "The speed of a wave is given by,",
+    "options": [
+     "v = f / λ",
+     "v = λ / f",
+     "v = f λ",
+     "v = f + λ"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q027",
+    "kind": "mcq",
+    "topic": "Quantities of Wave Motion",
+    "difficulty": 1,
+    "stem": "A wave has a period of 0.02 s. Its frequency is,",
+    "options": [
+     "20 Hz",
+     "200 Hz",
+     "0.02 Hz",
+     "50 Hz"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q028",
+    "kind": "mcq",
+    "topic": "Quantities of Wave Motion",
+    "difficulty": 1,
+    "stem": "A wave has frequency 50 Hz and wavelength 2 m. Its speed is,",
+    "options": [
+     "0.04 m s^{-1}",
+     "100 m s^{-1}",
+     "25 m s^{-1}",
+     "52 m s^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q029",
+    "kind": "mcq",
+    "topic": "Quantities of Wave Motion",
+    "difficulty": 1,
+    "stem": "A sound of frequency 330 Hz travels at 330 m s^{-1}. Its wavelength is,",
+    "options": [
+     "660 m",
+     "330 m",
+     "1 m",
+     "0.5 m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q030",
+    "kind": "mcq",
+    "topic": "Quantities of Wave Motion",
+    "difficulty": 1,
+    "stem": "A metal blade makes 50 vibrations in 5 s. Its frequency is,",
+    "options": [
+     "55 Hz",
+     "0.1 Hz",
+     "10 Hz",
+     "250 Hz"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q031",
+    "kind": "mcq",
+    "topic": "Quantities of Wave Motion",
+    "difficulty": 1,
+    "stem": "A slow back-and-forth motion is called an oscillation; a fast one is called a,",
+    "options": [
+     "rarefaction",
+     "vibration",
+     "wavelength",
+     "crest"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q032",
+    "kind": "mcq",
+    "topic": "Quantities of Wave Motion",
+    "difficulty": 1,
+    "stem": "The distance between two consecutive compressions of a sound wave is equal to the,",
+    "options": [
+     "frequency",
+     "wavelength",
+     "amplitude",
+     "period"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q033",
+    "kind": "mcq",
+    "topic": "Quantities of Wave Motion",
+    "difficulty": 1,
+    "stem": "The time taken by a wave to travel one wavelength is equal to the,",
+    "options": [
+     "frequency",
+     "amplitude",
+     "period",
+     "speed"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q034",
+    "kind": "mcq",
+    "topic": "Electromagnetic Waves",
+    "difficulty": 1,
+    "stem": "Electromagnetic waves,",
+    "options": [
+     "are longitudinal",
+     "need air to travel",
+     "travel only through solids",
+     "do not need a material medium"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q035",
+    "kind": "mcq",
+    "topic": "Electromagnetic Waves",
+    "difficulty": 1,
+    "stem": "In an electromagnetic wave, the electric and magnetic fields are,",
+    "options": [
+     "perpendicular to each other and to the direction of the wave",
+     "absent in a vacuum",
+     "parallel to the direction of the wave",
+     "parallel to each other"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q036",
+    "kind": "mcq",
+    "topic": "Electromagnetic Waves",
+    "difficulty": 1,
+    "stem": "Electromagnetic waves belong to the class of,",
+    "options": [
+     "mechanical waves",
+     "sound waves",
+     "longitudinal waves",
+     "transverse waves"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q037",
+    "kind": "mcq",
+    "topic": "Electromagnetic Waves",
+    "difficulty": 1,
+    "stem": "The speed of electromagnetic waves in a vacuum, used in calculations, is,",
+    "options": [
+     "3 x 10^{8} m s^{-1}",
+     "330 m s^{-1}",
+     "1400 m s^{-1}",
+     "3 x 10^{5} m s^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q038",
+    "kind": "mcq",
+    "topic": "Electromagnetic Waves",
+    "difficulty": 1,
+    "stem": "The speed of electromagnetic waves in a material medium compared with a vacuum is,",
+    "options": [
+     "less",
+     "greater",
+     "the same",
+     "zero"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q039",
+    "kind": "mcq",
+    "topic": "Electromagnetic Waves",
+    "difficulty": 1,
+    "stem": "Electromagnetic waves are,",
+    "options": [
+     "not affected by external electric or magnetic fields",
+     "only produced by the sun",
+     "stopped by electric fields",
+     "bent by magnets"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q040",
+    "kind": "mcq",
+    "topic": "Electromagnetic Waves",
+    "difficulty": 1,
+    "stem": "A radio station broadcasts at 3 x 10^{6} Hz. The wavelength of its waves is,",
+    "options": [
+     "100 m",
+     "1000 m",
+     "10 m",
+     "9 x 10^{14} m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q041",
+    "kind": "mcq",
+    "topic": "Electromagnetic Waves",
+    "difficulty": 1,
+    "stem": "The equation c = f λ is used for,",
+    "options": [
+     "longitudinal waves only",
+     "water waves only",
+     "sound waves only",
+     "electromagnetic waves"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q042",
+    "kind": "mcq",
+    "topic": "Electromagnetic Spectrum",
+    "difficulty": 1,
+    "stem": "Which electromagnetic waves have the highest frequency?",
+    "options": [
+     "radio waves",
+     "gamma rays",
+     "infrared rays",
+     "microwaves"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q043",
+    "kind": "mcq",
+    "topic": "Electromagnetic Spectrum",
+    "difficulty": 1,
+    "stem": "Which electromagnetic waves have the longest wavelength?",
+    "options": [
+     "ultraviolet rays",
+     "X-rays",
+     "gamma rays",
+     "radio waves"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q044",
+    "kind": "mcq",
+    "topic": "Electromagnetic Spectrum",
+    "difficulty": 1,
+    "stem": "Arranged from low to high frequency, which order is correct?",
+    "options": [
+     "visible, infrared, microwave, radio",
+     "gamma, X-ray, radio, visible",
+     "infrared, radio, visible, microwave",
+     "radio, microwave, infrared, visible"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q045",
+    "kind": "mcq",
+    "topic": "Electromagnetic Spectrum",
+    "difficulty": 1,
+    "stem": "The narrow band of the spectrum that our eyes can detect is,",
+    "options": [
+     "infrared",
+     "ultraviolet",
+     "visible light",
+     "microwaves"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q046",
+    "kind": "mcq",
+    "topic": "Electromagnetic Spectrum",
+    "difficulty": 1,
+    "stem": "The wavelength range of visible light is about,",
+    "options": [
+     "1 m to 10 m",
+     "400 nm to 690 nm",
+     "0.01 nm to 1 nm",
+     "1 mm to 1 cm"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q047",
+    "kind": "mcq",
+    "topic": "Electromagnetic Spectrum",
+    "difficulty": 1,
+    "stem": "In visible light, the colour with the highest frequency (shortest wavelength) is,",
+    "options": [
+     "red",
+     "yellow",
+     "green",
+     "violet"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q048",
+    "kind": "mcq",
+    "topic": "Electromagnetic Spectrum",
+    "difficulty": 1,
+    "stem": "In visible light, the colour with the lowest frequency is,",
+    "options": [
+     "indigo",
+     "blue",
+     "red",
+     "violet"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q049",
+    "kind": "mcq",
+    "topic": "Uses of Electromagnetic Waves",
+    "difficulty": 1,
+    "stem": "Waves emitted by radioactive elements that can penetrate thick steel and are used to kill cancer cells are,",
+    "options": [
+     "infrared rays",
+     "microwaves",
+     "radio waves",
+     "gamma rays"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q050",
+    "kind": "mcq",
+    "topic": "Uses of Electromagnetic Waves",
+    "difficulty": 1,
+    "stem": "Gamma rays are also used to,",
+    "options": [
+     "cook food",
+     "take heat photographs",
+     "sterilise surgical instruments and food utensils",
+     "send TV remote signals"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q051",
+    "kind": "mcq",
+    "topic": "Uses of Electromagnetic Waves",
+    "difficulty": 1,
+    "stem": "Rays that pass easily through soft tissue but are absorbed by bone, used to photograph bones, are,",
+    "options": [
+     "X-rays",
+     "infrared rays",
+     "radio waves",
+     "microwaves"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q052",
+    "kind": "mcq",
+    "topic": "Uses of Electromagnetic Waves",
+    "difficulty": 1,
+    "stem": "X-rays are produced by,",
+    "options": [
+     "heated bodies",
+     "radioactive decay only",
+     "high-speed electrons striking a metal target",
+     "a magnetron"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q053",
+    "kind": "mcq",
+    "topic": "Uses of Electromagnetic Waves",
+    "difficulty": 1,
+    "stem": "Checking airline baggage without opening it uses,",
+    "options": [
+     "ultraviolet rays",
+     "X-rays",
+     "radio waves",
+     "infrared rays"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q054",
+    "kind": "mcq",
+    "topic": "Uses of Electromagnetic Waves",
+    "difficulty": 1,
+    "stem": "Rays that help the body produce vitamin D but can cause skin cancer and cataract are,",
+    "options": [
+     "infrared rays",
+     "ultraviolet rays",
+     "microwaves",
+     "radio waves"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q055",
+    "kind": "mcq",
+    "topic": "Uses of Electromagnetic Waves",
+    "difficulty": 1,
+    "stem": "Hidden marks on currency notes are checked in banks using,",
+    "options": [
+     "ultraviolet rays",
+     "gamma rays",
+     "radio waves",
+     "X-rays"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q056",
+    "kind": "mcq",
+    "topic": "Uses of Electromagnetic Waves",
+    "difficulty": 1,
+    "stem": "Which animals can detect ultraviolet rays?",
+    "options": [
+     "dogs",
+     "frogs",
+     "elephants",
+     "bees"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q057",
+    "kind": "mcq",
+    "topic": "Uses of Electromagnetic Waves",
+    "difficulty": 1,
+    "stem": "Radiation emitted by heated bodies and felt as warmth on the skin is,",
+    "options": [
+     "infrared",
+     "ultraviolet",
+     "gamma",
+     "X-ray"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q058",
+    "kind": "mcq",
+    "topic": "Uses of Electromagnetic Waves",
+    "difficulty": 1,
+    "stem": "A television remote control uses,",
+    "options": [
+     "gamma rays",
+     "ultraviolet radiation",
+     "X-rays",
+     "infrared radiation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q059",
+    "kind": "mcq",
+    "topic": "Uses of Electromagnetic Waves",
+    "difficulty": 1,
+    "stem": "Heat photographs that help identify certain diseases use,",
+    "options": [
+     "infrared rays",
+     "ultraviolet rays",
+     "radio waves",
+     "gamma rays"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q060",
+    "kind": "mcq",
+    "topic": "Uses of Electromagnetic Waves",
+    "difficulty": 1,
+    "stem": "Microwave ovens heat food because microwaves are absorbed by,",
+    "options": [
+     "water and fat in the food",
+     "the metal walls",
+     "the air inside",
+     "the glass plate"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q061",
+    "kind": "mcq",
+    "topic": "Uses of Electromagnetic Waves",
+    "difficulty": 1,
+    "stem": "The device that produces microwaves in an oven or radar is the,",
+    "options": [
+     "tuning fork",
+     "magnetron",
+     "transformer",
+     "antenna"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q062",
+    "kind": "mcq",
+    "topic": "Uses of Electromagnetic Waves",
+    "difficulty": 1,
+    "stem": "RADAR systems and mobile telephones use,",
+    "options": [
+     "X-rays",
+     "gamma rays",
+     "microwaves",
+     "ultraviolet rays"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q063",
+    "kind": "mcq",
+    "topic": "Uses of Electromagnetic Waves",
+    "difficulty": 1,
+    "stem": "Long-distance radio communication uses radio waves whose amplitude or frequency is changed to carry information. Radio waves are sent and received by,",
+    "options": [
+     "antennas (aerials)",
+     "microphones",
+     "X-ray tubes",
+     "magnetrons"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q064",
+    "kind": "mcq",
+    "topic": "Sound and its Propagation",
+    "difficulty": 1,
+    "stem": "The energy that produces the sensation of hearing is,",
+    "options": [
+     "heat energy",
+     "acoustic (sound) energy",
+     "light energy",
+     "electric energy"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q065",
+    "kind": "mcq",
+    "topic": "Sound and its Propagation",
+    "difficulty": 1,
+    "stem": "All sounds are produced by,",
+    "options": [
+     "vibrating objects",
+     "electric charges only",
+     "light",
+     "magnets"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q066",
+    "kind": "mcq",
+    "topic": "Sound and its Propagation",
+    "difficulty": 1,
+    "stem": "A loudspeaker produces sound by,",
+    "options": [
+     "heating the air",
+     "vibrating a membrane that creates compressions and rarefactions",
+     "producing radio waves",
+     "emitting light"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q067",
+    "kind": "mcq",
+    "topic": "Sound and its Propagation",
+    "difficulty": 1,
+    "stem": "As a sound wave travels through air, each air molecule,",
+    "options": [
+     "travels with the wave to the listener",
+     "vibrates back and forth about a mean position",
+     "moves in a circle",
+     "stays perfectly still"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q068",
+    "kind": "mcq",
+    "topic": "Sound and its Propagation",
+    "difficulty": 1,
+    "stem": "When air is pumped out of a bell jar containing a ringing bell, the sound,",
+    "options": [
+     "becomes louder",
+     "becomes fainter and finally cannot be heard",
+     "does not change",
+     "changes pitch only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q069",
+    "kind": "mcq",
+    "topic": "Sound and its Propagation",
+    "difficulty": 1,
+    "stem": "The bell-jar experiment shows that sound,",
+    "options": [
+     "needs a medium and cannot travel through a vacuum",
+     "is an electromagnetic wave",
+     "travels only in solids",
+     "travels faster in a vacuum"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q070",
+    "kind": "mcq",
+    "topic": "Sound and its Propagation",
+    "difficulty": 1,
+    "stem": "Sound travels fastest through,",
+    "options": [
+     "air",
+     "water",
+     "a vacuum",
+     "steel"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q071",
+    "kind": "mcq",
+    "topic": "Sound and its Propagation",
+    "difficulty": 1,
+    "stem": "The approximate speed of sound in water is,",
+    "options": [
+     "5000 m s^{-1}",
+     "1400 m s^{-1}",
+     "3 x 10^{8} m s^{-1}",
+     "330 m s^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q072",
+    "kind": "mcq",
+    "topic": "Sound and its Propagation",
+    "difficulty": 1,
+    "stem": "The speed of sound in dry air at 0 °C is about,",
+    "options": [
+     "3 x 10^{8} m s^{-1}",
+     "1400 m s^{-1}",
+     "330 m s^{-1}",
+     "350 m s^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q073",
+    "kind": "mcq",
+    "topic": "Sound and its Propagation",
+    "difficulty": 1,
+    "stem": "When the temperature of air rises from 0 °C to 30 °C, the speed of sound,",
+    "options": [
+     "stays the same",
+     "decreases",
+     "increases from about 330 to 350 m s^{-1}",
+     "becomes zero"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q074",
+    "kind": "mcq",
+    "topic": "Sound and its Propagation",
+    "difficulty": 1,
+    "stem": "We see lightning before we hear thunder because,",
+    "options": [
+     "thunder happens later",
+     "the eye is closer to the lightning",
+     "light travels much faster than sound",
+     "sound travels faster than light"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q075",
+    "kind": "mcq",
+    "topic": "Sound and its Propagation",
+    "difficulty": 1,
+    "stem": "A snake detects the footsteps of its prey through,",
+    "options": [
+     "vibrations in the ground passed through its jaw bones",
+     "its ears in the air",
+     "infrared rays",
+     "its eyes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q076",
+    "kind": "mcq",
+    "topic": "Sound and its Propagation",
+    "difficulty": 1,
+    "stem": "Whales communicate over long distances using,",
+    "options": [
+     "infrared",
+     "light",
+     "radio waves",
+     "sound waves in water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q077",
+    "kind": "mcq",
+    "topic": "Characteristics of Sound",
+    "difficulty": 1,
+    "stem": "The three main characteristics of sound are,",
+    "options": [
+     "pitch, loudness and quality",
+     "volume, length and tension",
+     "frequency, period and mass",
+     "speed, amplitude and colour"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q078",
+    "kind": "mcq",
+    "topic": "Characteristics of Sound",
+    "difficulty": 1,
+    "stem": "Pitch depends on the,",
+    "options": [
+     "speed",
+     "frequency",
+     "wave form",
+     "amplitude"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q079",
+    "kind": "mcq",
+    "topic": "Characteristics of Sound",
+    "difficulty": 1,
+    "stem": "Loudness depends on the,",
+    "options": [
+     "amplitude (energy carried)",
+     "wavelength only",
+     "frequency",
+     "wave form"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q080",
+    "kind": "mcq",
+    "topic": "Characteristics of Sound",
+    "difficulty": 1,
+    "stem": "Quality of sound depends on the,",
+    "options": [
+     "wave form",
+     "speed",
+     "frequency",
+     "amplitude"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q081",
+    "kind": "mcq",
+    "topic": "Characteristics of Sound",
+    "difficulty": 1,
+    "stem": "When the length of a vibrating hacksaw blade sticking out is increased, the pitch,",
+    "options": [
+     "decreases",
+     "becomes infinite",
+     "increases",
+     "stays the same"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q082",
+    "kind": "mcq",
+    "topic": "Characteristics of Sound",
+    "difficulty": 1,
+    "stem": "Middle C has a frequency of 256 Hz. Higher C has a frequency of,",
+    "options": [
+     "128 Hz",
+     "1024 Hz",
+     "512 Hz",
+     "256 Hz"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q083",
+    "kind": "mcq",
+    "topic": "Characteristics of Sound",
+    "difficulty": 1,
+    "stem": "The instrument that displays the wave form of a sound picked up by a microphone is the,",
+    "options": [
+     "cathode ray oscilloscope",
+     "voltmeter",
+     "spectroscope",
+     "ammeter"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q084",
+    "kind": "mcq",
+    "topic": "Characteristics of Sound",
+    "difficulty": 1,
+    "stem": "A piano and a violin playing the same note at the same loudness can still be told apart because of,",
+    "options": [
+     "pitch",
+     "loudness",
+     "quality (different wave forms)",
+     "speed"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q085",
+    "kind": "mcq",
+    "topic": "Characteristics of Sound",
+    "difficulty": 1,
+    "stem": "Plucking a guitar string harder makes the sound louder because,",
+    "options": [
+     "the wavelength decreases",
+     "the frequency increases",
+     "the amplitude increases",
+     "the string becomes shorter"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q086",
+    "kind": "mcq",
+    "topic": "Characteristics of Sound",
+    "difficulty": 1,
+    "stem": "On an oscilloscope, a higher-pitched sound shows,",
+    "options": [
+     "taller waves only",
+     "a flat line",
+     "fewer waves on the screen",
+     "more waves on the screen (shorter period)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q087",
+    "kind": "mcq",
+    "topic": "Hearing Range and Ultrasound",
+    "difficulty": 1,
+    "stem": "The hearing range of the human ear is about,",
+    "options": [
+     "20 kHz to 40 kHz",
+     "2 Hz to 2000 Hz",
+     "200 Hz to 200 000 Hz",
+     "20 Hz to 20 000 Hz"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q088",
+    "kind": "mcq",
+    "topic": "Hearing Range and Ultrasound",
+    "difficulty": 1,
+    "stem": "Sound with a frequency below 20 Hz is called,",
+    "options": [
+     "ultrasound",
+     "infrasound",
+     "audio",
+     "supersonic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q089",
+    "kind": "mcq",
+    "topic": "Hearing Range and Ultrasound",
+    "difficulty": 1,
+    "stem": "Sound with a frequency above 20 000 Hz is called,",
+    "options": [
+     "ultrasound",
+     "infrasound",
+     "noise",
+     "radio"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q090",
+    "kind": "mcq",
+    "topic": "Hearing Range and Ultrasound",
+    "difficulty": 1,
+    "stem": "Elephants can hear,",
+    "options": [
+     "infrasound",
+     "gamma rays",
+     "nothing below 1000 Hz",
+     "only ultrasound"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q091",
+    "kind": "mcq",
+    "topic": "Hearing Range and Ultrasound",
+    "difficulty": 1,
+    "stem": "Dogs can hear sounds up to about,",
+    "options": [
+     "2000 Hz",
+     "40 000 Hz",
+     "200 Hz",
+     "20 Hz"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q092",
+    "kind": "mcq",
+    "topic": "Hearing Range and Ultrasound",
+    "difficulty": 1,
+    "stem": "Bats fly in the dark avoiding obstacles by,",
+    "options": [
+     "hearing infrasound from walls",
+     "seeing infrared",
+     "using radio waves",
+     "emitting ultrasound and detecting the echoes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q093",
+    "kind": "mcq",
+    "topic": "Hearing Range and Ultrasound",
+    "difficulty": 1,
+    "stem": "SONAR stands for,",
+    "options": [
+     "Solar Navigation and Radar",
+     "Sound Network and Radio",
+     "Sound Navigation and Ranging",
+     "Signal Over Noise And Range"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q094",
+    "kind": "mcq",
+    "topic": "Hearing Range and Ultrasound",
+    "difficulty": 1,
+    "stem": "A ship's ultrasound pulse returns from the sea bed after 4 s. Speed of sound in sea water is 1500 m s^{-1}. The depth is,",
+    "options": [
+     "1500 m",
+     "6000 m",
+     "375 m",
+     "3000 m"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q095",
+    "kind": "mcq",
+    "topic": "Hearing Range and Ultrasound",
+    "difficulty": 1,
+    "stem": "Breaking bladder stones with ultrasound is called,",
+    "options": [
+     "radiotherapy",
+     "sonar",
+     "lithotripsy",
+     "sterilisation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q096",
+    "kind": "mcq",
+    "topic": "Hearing Range and Ultrasound",
+    "difficulty": 1,
+    "stem": "Ultrasound can detect dangerous air gaps and cracks in aircraft parts because,",
+    "options": [
+     "it is absorbed by metals",
+     "it does not pass from a solid into an air gap",
+     "it passes easily through air",
+     "it travels faster in air"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q097",
+    "kind": "mcq",
+    "topic": "Hearing Range and Ultrasound",
+    "difficulty": 1,
+    "stem": "Ultrasound scanning is used to,",
+    "options": [
+     "observe a fetus in the womb and examine the heart",
+     "kill cancer cells",
+     "take heat photographs",
+     "sterilise food"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q098",
+    "kind": "mcq",
+    "topic": "Musical Instruments",
+    "difficulty": 1,
+    "stem": "Musical sounds differ from noise because musical sounds,",
+    "options": [
+     "have a regular repeating wave form",
+     "travel faster",
+     "have no frequency",
+     "are always louder"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q099",
+    "kind": "mcq",
+    "topic": "Musical Instruments",
+    "difficulty": 1,
+    "stem": "The violin, sitar and guitar are,",
+    "options": [
+     "wind instruments",
+     "percussion instruments",
+     "string instruments",
+     "electronic instruments"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q100",
+    "kind": "mcq",
+    "topic": "Musical Instruments",
+    "difficulty": 1,
+    "stem": "Which factor does NOT affect the frequency of a string instrument?",
+    "options": [
+     "the mass per unit length of the string",
+     "the colour of the string",
+     "the tension of the string",
+     "the length of the vibrating string"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q101",
+    "kind": "mcq",
+    "topic": "Musical Instruments",
+    "difficulty": 1,
+    "stem": "The thabla, rabana and dawula are,",
+    "options": [
+     "keyboard instruments",
+     "string instruments",
+     "percussion instruments",
+     "wind instruments"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q102",
+    "kind": "mcq",
+    "topic": "Musical Instruments",
+    "difficulty": 1,
+    "stem": "In percussion instruments, the pitch depends on,",
+    "options": [
+     "the player's height",
+     "the area and tension of the membrane or plate",
+     "the length of an air column",
+     "the colour of the drum"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q103",
+    "kind": "mcq",
+    "topic": "Musical Instruments",
+    "difficulty": 1,
+    "stem": "The flute, trumpet and clarinet produce sound by vibrating,",
+    "options": [
+     "membranes",
+     "strings",
+     "air columns",
+     "metal plates"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q104",
+    "kind": "mcq",
+    "topic": "Musical Instruments",
+    "difficulty": 1,
+    "stem": "When the holes of a flute are opened one by one, the pitch changes because,",
+    "options": [
+     "the membrane area changes",
+     "the tension of the string changes",
+     "the length of the vibrating air column changes",
+     "the flute gets heavier"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.Q105",
+    "kind": "mcq",
+    "topic": "Musical Instruments",
+    "difficulty": 1,
+    "stem": "A ringing bell stops when held by hand because,",
+    "options": [
+     "the pitch becomes too high",
+     "the hand absorbs light",
+     "air is removed",
+     "the vibrations are stopped"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.W001",
+    "kind": "one_word",
+    "topic": "Wave terms",
+    "difficulty": 1,
+    "stem": "Wave that needs a material medium.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.W002",
+    "kind": "one_word",
+    "topic": "Wave terms",
+    "difficulty": 1,
+    "stem": "Wave in which particles move perpendicular to the wave direction.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.W003",
+    "kind": "one_word",
+    "topic": "Wave terms",
+    "difficulty": 1,
+    "stem": "Wave in which particles move parallel to the wave direction.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.W004",
+    "kind": "one_word",
+    "topic": "Wave terms",
+    "difficulty": 1,
+    "stem": "Region where the coils of a slinky are bunched together.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.W005",
+    "kind": "one_word",
+    "topic": "Wave terms",
+    "difficulty": 1,
+    "stem": "Region where the coils of a slinky are spread apart.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.W006",
+    "kind": "one_word",
+    "topic": "Wave terms",
+    "difficulty": 1,
+    "stem": "Maximum displacement of a particle from its mean position.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.W007",
+    "kind": "one_word",
+    "topic": "Wave terms",
+    "difficulty": 1,
+    "stem": "Distance between two consecutive crests.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.W008",
+    "kind": "one_word",
+    "topic": "Wave terms",
+    "difficulty": 1,
+    "stem": "Time for one complete oscillation.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.W009",
+    "kind": "one_word",
+    "topic": "Wave terms",
+    "difficulty": 1,
+    "stem": "Number of oscillations per second.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.W010",
+    "kind": "one_word",
+    "topic": "Wave terms",
+    "difficulty": 1,
+    "stem": "Unit of frequency.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.W011",
+    "kind": "one_word",
+    "topic": "Electromagnetic waves",
+    "difficulty": 1,
+    "stem": "Electromagnetic waves used to kill cancer cells.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.W012",
+    "kind": "one_word",
+    "topic": "Electromagnetic waves",
+    "difficulty": 1,
+    "stem": "Rays used to photograph bones.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.W013",
+    "kind": "one_word",
+    "topic": "Electromagnetic waves",
+    "difficulty": 1,
+    "stem": "Rays that help produce vitamin D in the skin.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.W014",
+    "kind": "one_word",
+    "topic": "Electromagnetic waves",
+    "difficulty": 1,
+    "stem": "Radiation used by a TV remote control.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.W015",
+    "kind": "one_word",
+    "topic": "Electromagnetic waves",
+    "difficulty": 1,
+    "stem": "Device that generates microwaves in an oven.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.W016",
+    "kind": "one_word",
+    "topic": "Electromagnetic waves",
+    "difficulty": 1,
+    "stem": "Waves with the longest wavelength in the spectrum.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.W017",
+    "kind": "one_word",
+    "topic": "Sound",
+    "difficulty": 1,
+    "stem": "Sound characteristic that depends on frequency.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.W018",
+    "kind": "one_word",
+    "topic": "Sound",
+    "difficulty": 1,
+    "stem": "Sound characteristic that depends on amplitude.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.W019",
+    "kind": "one_word",
+    "topic": "Sound",
+    "difficulty": 1,
+    "stem": "Sound characteristic that depends on wave form.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.W020",
+    "kind": "one_word",
+    "topic": "Sound",
+    "difficulty": 1,
+    "stem": "Instrument that displays a sound's wave form.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.W021",
+    "kind": "one_word",
+    "topic": "Sound",
+    "difficulty": 1,
+    "stem": "Sound with frequency below 20 Hz.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.W022",
+    "kind": "one_word",
+    "topic": "Sound",
+    "difficulty": 1,
+    "stem": "Sound with frequency above 20 000 Hz.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.W023",
+    "kind": "one_word",
+    "topic": "Sound",
+    "difficulty": 1,
+    "stem": "System used to find the depth of the sea with ultrasound.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.W024",
+    "kind": "one_word",
+    "topic": "Sound",
+    "difficulty": 1,
+    "stem": "Breaking kidney or bladder stones with ultrasound.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.S001",
+    "kind": "structured",
+    "topic": "Numerical problems",
+    "difficulty": 2,
+    "section_title": "Numerical Problems & Activities",
+    "stem": "A wave has a frequency of 25 Hz and a wavelength of 4 m. Find its speed and period.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.S002",
+    "kind": "structured",
+    "topic": "Numerical problems",
+    "difficulty": 2,
+    "section_title": "Numerical Problems & Activities",
+    "stem": "A tuning fork of frequency 512 Hz produces sound in air at 340 m s^{-1}. Find the wavelength.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.S003",
+    "kind": "structured",
+    "topic": "Numerical problems",
+    "difficulty": 2,
+    "section_title": "Numerical Problems & Activities",
+    "stem": "Find the wavelength of a radio station transmitting at 100 MHz (1 x 10^{8} Hz).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.S004",
+    "kind": "structured",
+    "topic": "Numerical problems",
+    "difficulty": 2,
+    "section_title": "Numerical Problems & Activities",
+    "stem": "A ship's echo from the sea bed returns after 2 s. The speed of sound in sea water is 1500 m s^{-1}. Find the depth.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.S005",
+    "kind": "structured",
+    "topic": "Numerical problems",
+    "difficulty": 2,
+    "section_title": "Numerical Problems & Activities",
+    "stem": "Thunder is heard 3 s after lightning is seen. Taking the speed of sound as 340 m s^{-1}, how far away was the lightning?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.S006",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Numerical Problems & Activities",
+    "stem": "How would you show the difference between transverse and longitudinal waves using a slinky?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.S007",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Numerical Problems & Activities",
+    "stem": "Describe the bell-jar experiment and its conclusion.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.S008",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Numerical Problems & Activities",
+    "stem": "How does the pitch of a hacksaw blade clamped at one end change as the free length increases? Explain.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.S009",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Numerical Problems & Activities",
+    "stem": "Sketch and label the wave forms on an oscilloscope for (a) a loud and a soft note of the same pitch, (b) a high and a low note of the same loudness.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C04.S010",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Numerical Problems & Activities",
+    "stem": "Name the three types of musical instruments, give one example of each and state what controls the pitch.",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "A **wave** is a disturbance that carries **energy** from place to place without carrying the medium with it. **[[Mechanical waves]]** need a material medium; **electromagnetic waves** do not.",
+   "sections": [
+    {
+     "heading": "1. Transverse and Longitudinal Waves",
+     "points": [
+      "**[[Transverse]]** — particles move **perpendicular** to the wave (water waves, waves on a string). Highest points = **crests**, lowest = **troughs**.",
+      "**[[Longitudinal]]** — particles move **parallel** to the wave, forming **compressions** and **rarefactions** (sound in air, a slinky pushed and pulled).",
+      "Transverse mechanical waves travel along surfaces and strings; longitudinal waves travel through solids, liquids and gases."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "2. Quantities of a Wave",
+     "points": [
+      "**Amplitude** — maximum displacement from the central position.",
+      "**[[Wavelength]] (λ)** — distance between two consecutive crests (or compressions).",
+      "**Period (T)** — time for one oscillation; **frequency (f)** — oscillations per second, unit **hertz (Hz)**.",
+      "Example: f = 50 Hz, λ = 2 m gives v = 100 m s^{-1}."
+     ],
+     "equations": [
+      {
+       "lhs": "f",
+       "num": "1",
+       "den": "T"
+      },
+      {
+       "lhs": "v",
+       "rhs": "f × λ",
+       "trail": "(m s^{-1} = Hz × m)"
+      }
+     ],
+     "images": [
+      {
+       "path": "images/SCI/G11/ch04/g11c4_wave.png",
+       "caption": "Amplitude, wavelength, crest and trough"
+      }
+     ]
+    },
+    {
+     "heading": "3. Electromagnetic Waves",
+     "points": [
+      "Electric and magnetic fields oscillate **perpendicular** to each other and to the direction of travel, so they are **transverse**.",
+      "Need **no medium**; speed in a vacuum **c = 3 × 10^{8} m s^{-1}** (slower in materials); not affected by electric or magnetic fields.",
+      "c = fλ; e.g. f = 3 × 10^{6} Hz gives λ = 100 m."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G11/ch04/g11c4_spectrum.png",
+       "caption": "The electromagnetic spectrum"
+      }
+     ]
+    },
+    {
+     "heading": "4. Uses of the Spectrum",
+     "points": [
+      "**Gamma** — from radioactive elements; kill cancer cells, sterilise instruments.",
+      "**X-rays** — electrons hit a metal target; bone images, baggage checks; overexposure causes cancer.",
+      "**Ultraviolet** — vitamin D, kills germs, checks currency notes; causes skin cancer and cataract.",
+      "**Visible** — 400 to 690 nm; violet (highest f) to red (lowest f).",
+      "**Infrared** — heat rays; remote controls, heat photographs, physiotherapy.",
+      "**Microwaves** — RADAR, mobile phones, ovens (absorbed by water and fat; made by a **magnetron**).",
+      "**Radio** — longest λ; long-distance communication through antennas."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "5. Sound",
+     "points": [
+      "Produced by **vibrations**; travels as **longitudinal** waves; air molecules only vibrate about a mean position.",
+      "Needs a medium — a ringing bell in an evacuated **bell jar** becomes silent.",
+      "Speed: air **330 m s^{-1}** at 0 °C (350 at 30 °C), water **1400 m s^{-1}**, steel **5000 m s^{-1}**.",
+      "Lightning is seen before thunder is heard because light is much faster."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "6. Characteristics of Sound",
+     "points": [
+      "**[[Pitch]]** depends on **frequency** (middle C 256 Hz, higher C 512 Hz).",
+      "**[[Loudness]]** depends on **amplitude** (energy carried).",
+      "**[[Quality]]** depends on the **wave form**; it lets us tell a piano from a violin playing the same note.",
+      "Wave forms are seen on a **cathode ray oscilloscope**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "7. Hearing Range and Ultrasound",
+     "points": [
+      "Human hearing **20 Hz to 20 000 Hz**; below = **infrasound** (elephants), above = **ultrasound** (bats, dolphins; dogs up to 40 000 Hz).",
+      "**SONAR** finds the depth of the sea from the echo time.",
+      "Ultrasound scanning (fetus, heart), **lithotripsy** (bladder stones), crack detection in aircraft parts, welding metals, aids for the blind."
+     ],
+     "equations": [
+      {
+       "lhs": "depth",
+       "num": "speed × echo time",
+       "den": "2"
+      }
+     ],
+     "images": []
+    },
+    {
+     "heading": "8. Musical Instruments",
+     "points": [
+      "Musical sounds have **regular, repeating** wave forms; noise is irregular.",
+      "**String** (violin, sitar, guitar): pitch depends on **length, tension and mass per unit length**.",
+      "**Percussion** (thabla, rabana, xylophone): pitch depends on **area and tension** of the membrane or plate.",
+      "**Wind** (flute, trumpet): pitch depends on the **length of the air column**."
+     ],
+     "equations": [],
+     "images": []
+    }
+   ]
+  },
+  "activities": [
+   {
+    "title": "Activities 4.1 and 4.2 — Transverse Waves on a Slinky",
+    "aim": "To produce a wave on a slinky and find how the particles move compared with the wave.",
+    "materials": [
+     "a slinky",
+     "a few pieces of ribbon",
+     "a smooth table"
+    ],
+    "steps": [
+     "Tie pieces of ribbon at several places on the slinky and lay it on the table, fixing the far end.",
+     "Hold the free end and shake it quickly left and right in the plane of the table.",
+     "Watch the wave travel and observe how each ribbon moves."
+    ],
+    "observation": "A wave travels along the slinky to the fixed end; each ribbon moves only sideways, at right angles to the wave, and returns.",
+    "conclusion": "The particles move perpendicular to the direction of the wave: a transverse wave. A medium is needed, so it is a mechanical wave.",
+    "setup_image": "images/SCI/G11/ch04/setup_slinky.png"
+   },
+   {
+    "title": "Activity 4.3 — Longitudinal Waves on a Slinky",
+    "aim": "To produce compressions and rarefactions and identify a longitudinal wave.",
+    "materials": [
+     "a slinky",
+     "a piece of ribbon"
+    ],
+    "steps": [
+     "Fix one end of the slinky and tie a ribbon on one coil.",
+     "Push the free end forward and pull it back repeatedly along the length of the slinky.",
+     "Observe the coils and the ribbon."
+    ],
+    "observation": "Bunched-up coils (compressions) and spread-out coils (rarefactions) travel along the slinky; the ribbon moves back and forth along the slinky.",
+    "conclusion": "The particles vibrate parallel to the direction of the wave: a longitudinal wave. Sound in air travels in the same way.",
+    "setup_image": "images/SCI/G11/ch04/setup_slinky.png"
+   },
+   {
+    "title": "Sound Needs a Medium — the Bell-Jar Experiment",
+    "aim": "To show that sound cannot travel through a vacuum.",
+    "materials": [
+     "an electric bell",
+     "a bell jar on a plate",
+     "a vacuum pump",
+     "a power supply and switch"
+    ],
+    "steps": [
+     "Place the bell in the bell jar and connect it to the supply outside.",
+     "Switch on the bell and listen.",
+     "Start the vacuum pump to remove the air from the jar, watching the bell's hammer."
+    ],
+    "observation": "The hammer keeps striking but the sound becomes fainter and finally cannot be heard.",
+    "conclusion": "Sound waves need a material medium; they cannot travel through a vacuum (the bell can still be seen, because light needs no medium).",
+    "setup_image": "images/SCI/G11/ch04/setup_bell_jar.png"
+   },
+   {
+    "title": "Activity 4.4 — Pitch and Frequency with a Hacksaw Blade",
+    "aim": "To find how the length of a vibrating blade affects pitch.",
+    "materials": [
+     "a hacksaw blade",
+     "two blocks of wood",
+     "a clamp",
+     "a ruler"
+    ],
+    "steps": [
+     "Clamp the blade between the blocks so that 10 cm sticks out.",
+     "Pluck the free end and listen.",
+     "Increase the free length in steps of 5 cm, plucking and listening each time."
+    ],
+    "observation": "The sound becomes lower as the free length increases; the blade vibrates more slowly.",
+    "conclusion": "A longer blade vibrates with a lower frequency, giving a lower pitch. Pitch depends on frequency.",
+    "setup_image": "images/SCI/G11/ch04/setup_blade.png"
+   },
+   {
+    "title": "Loudness, Pitch and Quality on an Oscilloscope",
+    "aim": "To compare the wave forms of different sounds.",
+    "materials": [
+     "tuning forks of different frequencies",
+     "rubber stopper",
+     "microphone",
+     "cathode ray oscilloscope",
+     "a musical instrument"
+    ],
+    "steps": [
+     "Connect the microphone to the oscilloscope.",
+     "Strike a tuning fork gently and then hard, and compare the traces.",
+     "Use a higher-frequency fork and compare.",
+     "Play the same note on an instrument and compare it with the tuning fork."
+    ],
+    "observation": "Striking harder gives taller waves; a higher fork gives more waves on the screen; an instrument gives a different shape for the same note.",
+    "conclusion": "Loudness depends on amplitude, pitch on frequency, and quality on the wave form.",
+    "setup_image": "images/SCI/G11/ch04/setup_oscilloscope.png"
+   }
+  ],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G11.C04.Q001": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q002": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q003": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q004": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q005": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q006": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q007": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q008": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q009": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q010": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q011": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q012": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q013": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q014": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q015": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q016": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q017": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q018": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q019": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q020": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q021": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q022": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q023": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q024": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q025": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q026": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q027": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q028": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q029": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q030": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q031": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q032": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q033": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q034": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q035": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q036": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q037": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q038": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q039": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q040": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q041": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q042": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q043": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q044": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q045": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q046": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q047": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q048": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q049": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q050": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q051": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q052": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q053": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q054": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q055": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q056": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q057": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q058": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q059": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q060": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q061": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q062": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q063": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q064": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q065": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q066": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q067": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q068": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q069": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q070": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q071": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q072": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q073": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q074": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q075": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q076": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q077": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q078": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q079": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q080": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q081": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q082": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q083": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q084": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q085": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q086": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q087": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q088": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q089": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q090": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q091": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q092": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q093": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q094": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q095": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q096": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q097": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q098": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q099": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q100": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q101": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q102": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q103": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q104": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.Q105": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C04.W001": {
+   "correct_text": "Mechanical wave"
+  },
+  "SL_OL.SCI.G11.C04.W002": {
+   "correct_text": "Transverse wave"
+  },
+  "SL_OL.SCI.G11.C04.W003": {
+   "correct_text": "Longitudinal wave"
+  },
+  "SL_OL.SCI.G11.C04.W004": {
+   "correct_text": "Compression"
+  },
+  "SL_OL.SCI.G11.C04.W005": {
+   "correct_text": "Rarefaction"
+  },
+  "SL_OL.SCI.G11.C04.W006": {
+   "correct_text": "Amplitude"
+  },
+  "SL_OL.SCI.G11.C04.W007": {
+   "correct_text": "Wavelength (λ)"
+  },
+  "SL_OL.SCI.G11.C04.W008": {
+   "correct_text": "Period (T)"
+  },
+  "SL_OL.SCI.G11.C04.W009": {
+   "correct_text": "Frequency (f)"
+  },
+  "SL_OL.SCI.G11.C04.W010": {
+   "correct_text": "Hertz (Hz)"
+  },
+  "SL_OL.SCI.G11.C04.W011": {
+   "correct_text": "Gamma rays"
+  },
+  "SL_OL.SCI.G11.C04.W012": {
+   "correct_text": "X-rays"
+  },
+  "SL_OL.SCI.G11.C04.W013": {
+   "correct_text": "Ultraviolet rays"
+  },
+  "SL_OL.SCI.G11.C04.W014": {
+   "correct_text": "Infrared radiation"
+  },
+  "SL_OL.SCI.G11.C04.W015": {
+   "correct_text": "Magnetron"
+  },
+  "SL_OL.SCI.G11.C04.W016": {
+   "correct_text": "Radio waves"
+  },
+  "SL_OL.SCI.G11.C04.W017": {
+   "correct_text": "Pitch"
+  },
+  "SL_OL.SCI.G11.C04.W018": {
+   "correct_text": "Loudness"
+  },
+  "SL_OL.SCI.G11.C04.W019": {
+   "correct_text": "Quality (timbre)"
+  },
+  "SL_OL.SCI.G11.C04.W020": {
+   "correct_text": "Cathode ray oscilloscope"
+  },
+  "SL_OL.SCI.G11.C04.W021": {
+   "correct_text": "Infrasound"
+  },
+  "SL_OL.SCI.G11.C04.W022": {
+   "correct_text": "Ultrasound"
+  },
+  "SL_OL.SCI.G11.C04.W023": {
+   "correct_text": "SONAR"
+  },
+  "SL_OL.SCI.G11.C04.W024": {
+   "correct_text": "Lithotripsy"
+  },
+  "SL_OL.SCI.G11.C04.S001": {
+   "correct_text": "v = fλ = 25 x 4 = 100 m s^{-1}; T = 1/f = 1/25 = 0.04 s"
+  },
+  "SL_OL.SCI.G11.C04.S002": {
+   "correct_text": "λ = v/f = 340/512 = 0.66 m (about 0.66 m)"
+  },
+  "SL_OL.SCI.G11.C04.S003": {
+   "correct_text": "λ = c/f = 3 x 10^{8} / 1 x 10^{8} = 3 m"
+  },
+  "SL_OL.SCI.G11.C04.S004": {
+   "correct_text": "Distance travelled = 1500 x 2 = 3000 m (down and back); depth = 3000/2 = 1500 m"
+  },
+  "SL_OL.SCI.G11.C04.S005": {
+   "correct_text": "Distance = 340 x 3 = 1020 m (light arrives almost instantly)"
+  },
+  "SL_OL.SCI.G11.C04.S006": {
+   "correct_text": "Tie ribbons on the slinky. Shake one end sideways: ribbons move perpendicular to the wave (transverse). Push and pull the end along its length: ribbons move back and forth along the wave, forming compressions and rarefactions (longitudinal)."
+  },
+  "SL_OL.SCI.G11.C04.S007": {
+   "correct_text": "A ringing electric bell is placed in a bell jar connected to a vacuum pump. As air is pumped out the sound becomes fainter until it cannot be heard. Sound needs a medium and cannot travel through a vacuum."
+  },
+  "SL_OL.SCI.G11.C04.S008": {
+   "correct_text": "Pitch decreases, because a longer vibrating length vibrates with a lower frequency, and pitch depends on frequency."
+  },
+  "SL_OL.SCI.G11.C04.S009": {
+   "correct_text": "(a) Same number of waves, loud note has larger amplitude (taller). (b) Same height, high note has more waves across the screen (shorter period)."
+  },
+  "SL_OL.SCI.G11.C04.S010": {
+   "correct_text": "String (violin): length, tension and mass per unit length of the string. Percussion (thabla): area and tension of the membrane or plate. Wind (flute): length of the air column."
+  }
+ }
+}

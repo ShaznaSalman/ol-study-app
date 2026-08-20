@@ -1,0 +1,2680 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G11.C03",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G11",
+  "part": "I",
+  "number": 3,
+  "title": "Mixtures",
+  "strands": "Chemistry",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 3.1–3.3: types of mixtures (homogeneous, heterogeneous, by physical state); solute, solvent and solubility (factors, polarity, gases); composition as mass, volume and mole fractions, percentage, ppm, m/v and concentration; standard solutions and dilution; separation methods (mechanical, evaporation, filtration, crystallisation, recrystallisation, solvent extraction, distillation, chromatography); salt production and essential oils.",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G11.C03.Q001",
+    "kind": "mcq",
+    "topic": "What is a Mixture?",
+    "difficulty": 1,
+    "stem": "Matter that contains two or more substances which are not chemically combined is a,",
+    "options": [
+     "compound",
+     "element",
+     "pure substance",
+     "mixture"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q002",
+    "kind": "mcq",
+    "topic": "What is a Mixture?",
+    "difficulty": 1,
+    "stem": "Which of the following is a pure substance?",
+    "options": [
+     "soil",
+     "air",
+     "sea water",
+     "distilled water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q003",
+    "kind": "mcq",
+    "topic": "What is a Mixture?",
+    "difficulty": 1,
+    "stem": "The individual substances that make up a mixture are called its,",
+    "options": [
+     "products",
+     "solutes only",
+     "components",
+     "reactants"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q004",
+    "kind": "mcq",
+    "topic": "What is a Mixture?",
+    "difficulty": 1,
+    "stem": "When copper sulphate and naphthalene are ground together and water is added and filtered, the residue on the filter paper is,",
+    "options": [
+     "copper sulphate",
+     "naphthalene",
+     "water",
+     "a new compound"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q005",
+    "kind": "mcq",
+    "topic": "What is a Mixture?",
+    "difficulty": 1,
+    "stem": "The filtrate in the copper sulphate and naphthalene activity is blue because,",
+    "options": [
+     "naphthalene dissolved in the water",
+     "copper sulphate dissolved in the water",
+     "the filter paper is blue",
+     "a chemical reaction took place"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q006",
+    "kind": "mcq",
+    "topic": "What is a Mixture?",
+    "difficulty": 1,
+    "stem": "The activity with copper sulphate and naphthalene shows that the components of a mixture,",
+    "options": [
+     "lose their identity",
+     "react to form a compound",
+     "can be separated only chemically",
+     "keep their own chemical properties and can be separated physically"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q007",
+    "kind": "mcq",
+    "topic": "What is a Mixture?",
+    "difficulty": 1,
+    "stem": "Which is NOT a mixture?",
+    "options": [
+     "sodium chloride",
+     "cake",
+     "well water",
+     "cement mortar"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q008",
+    "kind": "mcq",
+    "topic": "What is a Mixture?",
+    "difficulty": 1,
+    "stem": "The components of cement mortar are,",
+    "options": [
+     "cement and gravel only",
+     "sand and gravel only",
+     "lime and clay",
+     "sand, cement and water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q009",
+    "kind": "mcq",
+    "topic": "What is a Mixture?",
+    "difficulty": 1,
+    "stem": "If the ingredients of a cake are not mixed well, the main problem is that,",
+    "options": [
+     "the cake becomes a compound",
+     "different parts taste and rise differently",
+     "the sugar turns into salt",
+     "the cake will not bake at all"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q010",
+    "kind": "mcq",
+    "topic": "Homogeneous and Heterogeneous Mixtures",
+    "difficulty": 1,
+    "stem": "A mixture in which the composition is uniform throughout is a,",
+    "options": [
+     "suspension",
+     "compound",
+     "homogeneous mixture",
+     "heterogeneous mixture"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q011",
+    "kind": "mcq",
+    "topic": "Homogeneous and Heterogeneous Mixtures",
+    "difficulty": 1,
+    "stem": "A homogeneous mixture is also called a,",
+    "options": [
+     "residue",
+     "colloid",
+     "solution",
+     "suspension"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q012",
+    "kind": "mcq",
+    "topic": "Homogeneous and Heterogeneous Mixtures",
+    "difficulty": 1,
+    "stem": "When clay is stirred in water and left to stand, the colour and transparency differ from place to place. This mixture is,",
+    "options": [
+     "homogeneous",
+     "a solution",
+     "heterogeneous",
+     "a pure substance"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q013",
+    "kind": "mcq",
+    "topic": "Homogeneous and Heterogeneous Mixtures",
+    "difficulty": 1,
+    "stem": "In a salt solution, the amount of salt in each unit volume is,",
+    "options": [
+     "greatest at the bottom",
+     "the same everywhere",
+     "zero after an hour",
+     "greatest at the top"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q014",
+    "kind": "mcq",
+    "topic": "Homogeneous and Heterogeneous Mixtures",
+    "difficulty": 1,
+    "stem": "Which of the following is a heterogeneous mixture?",
+    "options": [
+     "brass",
+     "salt solution",
+     "sugar solution",
+     "fruit salad"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q015",
+    "kind": "mcq",
+    "topic": "Homogeneous and Heterogeneous Mixtures",
+    "difficulty": 1,
+    "stem": "Which pair forms a liquid-liquid heterogeneous mixture?",
+    "options": [
+     "coconut oil and water",
+     "sugar and water",
+     "salt and water",
+     "ethyl alcohol and water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q016",
+    "kind": "mcq",
+    "topic": "Homogeneous and Heterogeneous Mixtures",
+    "difficulty": 1,
+    "stem": "Ethyl alcohol mixed with water forms a,",
+    "options": [
+     "gas-liquid heterogeneous mixture",
+     "liquid-liquid heterogeneous mixture",
+     "solid-liquid homogeneous mixture",
+     "liquid-liquid homogeneous mixture"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q017",
+    "kind": "mcq",
+    "topic": "Homogeneous and Heterogeneous Mixtures",
+    "difficulty": 1,
+    "stem": "Brass is an alloy of copper and zinc. It is a,",
+    "options": [
+     "compound of copper and zinc",
+     "solid-solid homogeneous mixture",
+     "solid-liquid mixture",
+     "solid-solid heterogeneous mixture"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q018",
+    "kind": "mcq",
+    "topic": "Homogeneous and Heterogeneous Mixtures",
+    "difficulty": 1,
+    "stem": "Approximately what percentage of brass is copper?",
+    "options": [
+     "35%",
+     "90%",
+     "50%",
+     "65%"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q019",
+    "kind": "mcq",
+    "topic": "Homogeneous and Heterogeneous Mixtures",
+    "difficulty": 1,
+    "stem": "Wheat flour stirred in water forms a,",
+    "options": [
+     "solid-liquid homogeneous mixture",
+     "liquid-liquid homogeneous mixture",
+     "solid-liquid heterogeneous mixture",
+     "pure substance"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q020",
+    "kind": "mcq",
+    "topic": "Homogeneous and Heterogeneous Mixtures",
+    "difficulty": 1,
+    "stem": "Sugar mixed with salt (both solids) forms a,",
+    "options": [
+     "solution",
+     "solid-solid homogeneous mixture",
+     "solid-solid heterogeneous mixture",
+     "compound"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q021",
+    "kind": "mcq",
+    "topic": "Solute, Solvent and Solubility",
+    "difficulty": 1,
+    "stem": "In a solution, the component present in the greatest amount is the,",
+    "options": [
+     "precipitate",
+     "residue",
+     "solvent",
+     "solute"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q022",
+    "kind": "mcq",
+    "topic": "Solute, Solvent and Solubility",
+    "difficulty": 1,
+    "stem": "In a sugar solution, sugar is the,",
+    "options": [
+     "solvent",
+     "filtrate",
+     "solute",
+     "residue"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q023",
+    "kind": "mcq",
+    "topic": "Solute, Solvent and Solubility",
+    "difficulty": 1,
+    "stem": "The solubility of a solute at a given temperature is the mass that dissolves in,",
+    "options": [
+     "1 g of the solvent",
+     "100 cm^{3} of the solution",
+     "100 g of the solvent",
+     "1 dm^{3} of the solution"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q024",
+    "kind": "mcq",
+    "topic": "Solute, Solvent and Solubility",
+    "difficulty": 1,
+    "stem": "At 25 °C the solubility of magnesium chloride in water is 53.0 g. This means 53.0 g dissolves in,",
+    "options": [
+     "1 dm^{3} of water",
+     "1 kg of water",
+     "100 g of water",
+     "53 g of water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q025",
+    "kind": "mcq",
+    "topic": "Solute, Solvent and Solubility",
+    "difficulty": 1,
+    "stem": "When the water used to dissolve salt is heated to about 80 °C, the mass of salt that dissolves,",
+    "options": [
+     "stays the same",
+     "becomes zero",
+     "decreases",
+     "increases"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q026",
+    "kind": "mcq",
+    "topic": "Solute, Solvent and Solubility",
+    "difficulty": 1,
+    "stem": "Equal volumes of water at the same temperature dissolve different masses of salt and sugar. This shows solubility depends on,",
+    "options": [
+     "the nature of the solvent only",
+     "the pressure",
+     "the colour of the beaker",
+     "the nature of the solute"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q027",
+    "kind": "mcq",
+    "topic": "Solute, Solvent and Solubility",
+    "difficulty": 1,
+    "stem": "Sugar dissolves in water but hardly dissolves in kerosene. This shows solubility depends on,",
+    "options": [
+     "the nature of the solvent",
+     "the stirring rod",
+     "the mass of the beaker",
+     "the temperature only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q028",
+    "kind": "mcq",
+    "topic": "Solute, Solvent and Solubility",
+    "difficulty": 1,
+    "stem": "The three factors that affect the solubility of a solid in a liquid are temperature, the nature of the solute and,",
+    "options": [
+     "the size of the beaker",
+     "the colour of the solute",
+     "the pressure",
+     "the nature of the solvent"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q029",
+    "kind": "mcq",
+    "topic": "Solute, Solvent and Solubility",
+    "difficulty": 1,
+    "stem": "The general rule for solubility based on polarity is,",
+    "options": [
+     "non-polar dissolves in polar",
+     "like dissolves like",
+     "all solids dissolve in water",
+     "polar dissolves in non-polar"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q030",
+    "kind": "mcq",
+    "topic": "Solute, Solvent and Solubility",
+    "difficulty": 1,
+    "stem": "Which is a polar organic solvent?",
+    "options": [
+     "benzene",
+     "carbon tetrachloride",
+     "hexane",
+     "alcohol (ethanol)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q031",
+    "kind": "mcq",
+    "topic": "Solute, Solvent and Solubility",
+    "difficulty": 1,
+    "stem": "Which is a non-polar organic solvent?",
+    "options": [
+     "ammonia",
+     "acetone",
+     "benzene",
+     "water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q032",
+    "kind": "mcq",
+    "topic": "Solute, Solvent and Solubility",
+    "difficulty": 1,
+    "stem": "Water, ammonia and hydrogen chloride are examples of,",
+    "options": [
+     "polar inorganic substances",
+     "non-polar inorganic substances",
+     "non-polar organic substances",
+     "polar organic substances"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q033",
+    "kind": "mcq",
+    "topic": "Solute, Solvent and Solubility",
+    "difficulty": 1,
+    "stem": "Grease dissolves in kerosene because,",
+    "options": [
+     "kerosene is an ionic compound",
+     "both are polar",
+     "both are non-polar",
+     "grease is polar and kerosene is non-polar"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q034",
+    "kind": "mcq",
+    "topic": "Solute, Solvent and Solubility",
+    "difficulty": 1,
+    "stem": "Ammonia dissolves readily in water because,",
+    "options": [
+     "water is non-polar",
+     "both ammonia and water are polar",
+     "ammonia is non-polar",
+     "ammonia reacts to form a solid"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q035",
+    "kind": "mcq",
+    "topic": "Solute, Solvent and Solubility",
+    "difficulty": 1,
+    "stem": "Jak glue (koholle) can be removed from the hands using,",
+    "options": [
+     "kerosene",
+     "vinegar",
+     "water",
+     "salt solution"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q036",
+    "kind": "mcq",
+    "topic": "Solubility of Gases",
+    "difficulty": 1,
+    "stem": "Bubbles appear on the walls of a beaker of water as it is heated because,",
+    "options": [
+     "air enters from outside",
+     "water is decomposing",
+     "the beaker is melting",
+     "dissolved gases are released as temperature rises"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q037",
+    "kind": "mcq",
+    "topic": "Solubility of Gases",
+    "difficulty": 1,
+    "stem": "As the temperature of water increases, the solubility of a gas in it,",
+    "options": [
+     "decreases",
+     "stays the same",
+     "doubles",
+     "increases"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q038",
+    "kind": "mcq",
+    "topic": "Solubility of Gases",
+    "difficulty": 1,
+    "stem": "In the production of soda water, carbon dioxide is dissolved in water under,",
+    "options": [
+     "high temperature",
+     "a vacuum",
+     "low pressure",
+     "high pressure"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q039",
+    "kind": "mcq",
+    "topic": "Solubility of Gases",
+    "difficulty": 1,
+    "stem": "An unopened bottle of soda water is hard to squeeze because,",
+    "options": [
+     "carbon dioxide above the liquid is under high pressure",
+     "the plastic is thicker",
+     "there is no gas in it",
+     "it is frozen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q040",
+    "kind": "mcq",
+    "topic": "Solubility of Gases",
+    "difficulty": 1,
+    "stem": "The two factors that affect the solubility of a gas in water are,",
+    "options": [
+     "colour and mass",
+     "temperature and pressure",
+     "polarity and colour",
+     "volume and density"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q041",
+    "kind": "mcq",
+    "topic": "Composition as Fractions",
+    "difficulty": 1,
+    "stem": "When 0.4 g of potassium permanganate is dissolved in 50 ml of water, the colour compared with 0.2 g in 50 ml is,",
+    "options": [
+     "a more intense purple",
+     "colourless",
+     "a lighter purple",
+     "the same"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q042",
+    "kind": "mcq",
+    "topic": "Composition as Fractions",
+    "difficulty": 1,
+    "stem": "Mass fraction of A in a mixture of A and B equals,",
+    "options": [
+     "mass of A x mass of B",
+     "mass of A / mass of B",
+     "mass of B / mass of A",
+     "mass of A / (mass of A + mass of B)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q043",
+    "kind": "mcq",
+    "topic": "Composition as Fractions",
+    "difficulty": 1,
+    "stem": "100 g of a solution contains 5 g of solute. The mass fraction of the solute is,",
+    "options": [
+     "0.05",
+     "5",
+     "20",
+     "0.5"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q044",
+    "kind": "mcq",
+    "topic": "Composition as Fractions",
+    "difficulty": 1,
+    "stem": "250 g of salt solution leaves 10 g of salt on evaporation. The mass fraction of salt is,",
+    "options": [
+     "0.04",
+     "25",
+     "0.25",
+     "0.4"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q045",
+    "kind": "mcq",
+    "topic": "Composition as Fractions",
+    "difficulty": 1,
+    "stem": "Volume fraction is used when the components of a mixture are,",
+    "options": [
+     "insoluble",
+     "both liquids or both gases",
+     "both solids",
+     "a solid and a gas"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q046",
+    "kind": "mcq",
+    "topic": "Composition as Fractions",
+    "difficulty": 1,
+    "stem": "25 cm^{3} of ethyl alcohol is made up to 250 cm^{3} with water. The volume fraction of ethyl alcohol is,",
+    "options": [
+     "1",
+     "10",
+     "0.1",
+     "0.25"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q047",
+    "kind": "mcq",
+    "topic": "Composition as Fractions",
+    "difficulty": 1,
+    "stem": "To make 500 cm^{3} of acetic acid solution of composition 1/25 (V/V), the volume of acetic acid needed is,",
+    "options": [
+     "20 cm^{3}",
+     "25 cm^{3}",
+     "12.5 cm^{3}",
+     "50 cm^{3}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q048",
+    "kind": "mcq",
+    "topic": "Composition as Fractions",
+    "difficulty": 1,
+    "stem": "40 g of NaOH is dissolved in 180 g of water. The amount of water is,",
+    "options": [
+     "180 mol",
+     "18 mol",
+     "1 mol",
+     "10 mol"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q049",
+    "kind": "mcq",
+    "topic": "Composition as Fractions",
+    "difficulty": 1,
+    "stem": "In the same solution (40 g NaOH in 180 g water), the mole fraction of NaOH is,",
+    "options": [
+     "10/11",
+     "40/220",
+     "1/11",
+     "1/10"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q050",
+    "kind": "mcq",
+    "topic": "Composition as Fractions",
+    "difficulty": 1,
+    "stem": "The sum of the mole fractions of all the components in a mixture is,",
+    "options": [
+     "100",
+     "1",
+     "it depends on the mixture",
+     "0"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q051",
+    "kind": "mcq",
+    "topic": "Composition as Fractions",
+    "difficulty": 1,
+    "stem": "Mass fractions, volume fractions and mole fractions have,",
+    "options": [
+     "units of mol",
+     "no units",
+     "units of g",
+     "units of dm^{3}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q052",
+    "kind": "mcq",
+    "topic": "Composition as Fractions",
+    "difficulty": 1,
+    "stem": "A composition expressed as a fraction is converted to a percentage by,",
+    "options": [
+     "multiplying by 100",
+     "adding 100",
+     "multiplying by 1 000 000",
+     "dividing by 100"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q053",
+    "kind": "mcq",
+    "topic": "Composition as Fractions",
+    "difficulty": 1,
+    "stem": "20 g of dolomite contains 12 g of magnesium carbonate. The percentage of magnesium carbonate is,",
+    "options": [
+     "60%",
+     "12%",
+     "0.6%",
+     "40%"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q054",
+    "kind": "mcq",
+    "topic": "Composition as Fractions",
+    "difficulty": 1,
+    "stem": "A mass fraction of 0.000005 expressed in parts per million (ppm) is,",
+    "options": [
+     "5 ppm",
+     "500 ppm",
+     "50 ppm",
+     "0.5 ppm"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q055",
+    "kind": "mcq",
+    "topic": "Mass/Volume and Concentration",
+    "difficulty": 1,
+    "stem": "1 dm^{3} of Jeewani solution contains 5 g of sodium chloride. Its composition in m/v is,",
+    "options": [
+     "5 mol dm^{-3}",
+     "5 g dm^{-3}",
+     "5 g",
+     "0.5 g dm^{-3}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q056",
+    "kind": "mcq",
+    "topic": "Mass/Volume and Concentration",
+    "difficulty": 1,
+    "stem": "The amount of moles of solute in a unit volume of solution is called the,",
+    "options": [
+     "mass fraction",
+     "solubility",
+     "concentration",
+     "volume fraction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q057",
+    "kind": "mcq",
+    "topic": "Mass/Volume and Concentration",
+    "difficulty": 1,
+    "stem": "The usual unit of concentration is,",
+    "options": [
+     "mol g^{-1}",
+     "g mol^{-1}",
+     "dm^{3} mol",
+     "mol dm^{-3}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q058",
+    "kind": "mcq",
+    "topic": "Mass/Volume and Concentration",
+    "difficulty": 1,
+    "stem": "2 dm^{3} of a solution contains 4 mol of NaOH. Its concentration is,",
+    "options": [
+     "2 mol dm^{-3}",
+     "8 mol dm^{-3}",
+     "4 mol dm^{-3}",
+     "0.5 mol dm^{-3}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q059",
+    "kind": "mcq",
+    "topic": "Mass/Volume and Concentration",
+    "difficulty": 1,
+    "stem": "The relationship between concentration (C), amount of moles (n) and volume (V) is,",
+    "options": [
+     "C = V / n",
+     "C = n / V",
+     "C = n + V",
+     "C = n x V"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q060",
+    "kind": "mcq",
+    "topic": "Mass/Volume and Concentration",
+    "difficulty": 1,
+    "stem": "The molar mass of glucose, C6H12O6, is (C=12, H=1, O=16),",
+    "options": [
+     "180 g mol^{-1}",
+     "29 g mol^{-1}",
+     "90 g mol^{-1}",
+     "342 g mol^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q061",
+    "kind": "mcq",
+    "topic": "Mass/Volume and Concentration",
+    "difficulty": 1,
+    "stem": "The mass of glucose needed to make 500 cm^{3} of a 1 mol dm^{-3} solution is,",
+    "options": [
+     "90 g",
+     "45 g",
+     "360 g",
+     "180 g"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q062",
+    "kind": "mcq",
+    "topic": "Mass/Volume and Concentration",
+    "difficulty": 1,
+    "stem": "The mass of NaCl needed for 500 cm^{3} of a 1 mol dm^{-3} solution (Na=23, Cl=35.5) is,",
+    "options": [
+     "58.5 g",
+     "29.25 g",
+     "117 g",
+     "11.7 g"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q063",
+    "kind": "mcq",
+    "topic": "Mass/Volume and Concentration",
+    "difficulty": 1,
+    "stem": "17 g of NaNO3 (M = 85 g mol^{-1}) is made up to 200 cm^{3}. The concentration is,",
+    "options": [
+     "0.1 mol dm^{-3}",
+     "1 mol dm^{-3}",
+     "5 mol dm^{-3}",
+     "0.2 mol dm^{-3}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q064",
+    "kind": "mcq",
+    "topic": "Mass/Volume and Concentration",
+    "difficulty": 1,
+    "stem": "12 g of urea (M = 60 g mol^{-1}) is dissolved to make 1 dm^{3} of solution. The concentration is,",
+    "options": [
+     "5 mol dm^{-3}",
+     "0.6 mol dm^{-3}",
+     "12 mol dm^{-3}",
+     "0.2 mol dm^{-3}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q065",
+    "kind": "mcq",
+    "topic": "Mass/Volume and Concentration",
+    "difficulty": 1,
+    "stem": "18 g of glucose is made up to 250 cm^{3}. The concentration is,",
+    "options": [
+     "0.1 mol dm^{-3}",
+     "0.072 mol dm^{-3}",
+     "0.4 mol dm^{-3}",
+     "4 mol dm^{-3}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q066",
+    "kind": "mcq",
+    "topic": "Mass/Volume and Concentration",
+    "difficulty": 1,
+    "stem": "The mass of K2CO3 (M = 138 g mol^{-1}) needed for 500 cm^{3} of a 1 mol dm^{-3} solution is,",
+    "options": [
+     "34.5 g",
+     "276 g",
+     "138 g",
+     "69 g"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q067",
+    "kind": "mcq",
+    "topic": "Mass/Volume and Concentration",
+    "difficulty": 1,
+    "stem": "1 dm^{3} is equal to,",
+    "options": [
+     "10 cm^{3}",
+     "1000 cm^{3}",
+     "100 cm^{3}",
+     "1 cm^{3}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q068",
+    "kind": "mcq",
+    "topic": "Standard Solutions and Dilution",
+    "difficulty": 1,
+    "stem": "A solution whose concentration is known very accurately is a,",
+    "options": [
+     "dilute solution",
+     "saturated solution",
+     "mother liquor",
+     "standard solution"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q069",
+    "kind": "mcq",
+    "topic": "Standard Solutions and Dilution",
+    "difficulty": 1,
+    "stem": "The glassware used to make a solution of exact final volume is a,",
+    "options": [
+     "beaker",
+     "test tube",
+     "volumetric flask",
+     "evaporating dish"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q070",
+    "kind": "mcq",
+    "topic": "Standard Solutions and Dilution",
+    "difficulty": 1,
+    "stem": "When making a standard solution, the solute stuck to the watch glass and funnel should be,",
+    "options": [
+     "washed into the flask with the wash bottle",
+     "weighed again",
+     "thrown away",
+     "dissolved in a separate beaker and discarded"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q071",
+    "kind": "mcq",
+    "topic": "Standard Solutions and Dilution",
+    "difficulty": 1,
+    "stem": "When filling a volumetric flask to the mark, the eye must be,",
+    "options": [
+     "looking at the bottom of the flask",
+     "above the mark",
+     "below the flask",
+     "level with the mark, stopping when the meniscus touches it"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q072",
+    "kind": "mcq",
+    "topic": "Standard Solutions and Dilution",
+    "difficulty": 1,
+    "stem": "Reducing the concentration of a solution by adding more solvent is called,",
+    "options": [
+     "dilution",
+     "distillation",
+     "saturation",
+     "crystallisation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q073",
+    "kind": "mcq",
+    "topic": "Standard Solutions and Dilution",
+    "difficulty": 1,
+    "stem": "When diluting a concentrated acid, you must always,",
+    "options": [
+     "add water to the acid",
+     "add the acid slowly to water",
+     "use a volumetric flask only",
+     "heat the acid first"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q074",
+    "kind": "mcq",
+    "topic": "Standard Solutions and Dilution",
+    "difficulty": 1,
+    "stem": "The reason for adding acid to water is that dilution of a concentrated acid is,",
+    "options": [
+     "highly endothermic",
+     "very slow",
+     "a physical change only",
+     "highly exothermic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q075",
+    "kind": "mcq",
+    "topic": "Mechanical Separation",
+    "difficulty": 1,
+    "stem": "Separating components using differences in density, particle size, shape or magnetism is,",
+    "options": [
+     "distillation",
+     "crystallisation",
+     "mechanical separation",
+     "chromatography"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q076",
+    "kind": "mcq",
+    "topic": "Mechanical Separation",
+    "difficulty": 1,
+    "stem": "Removing chaff from rice by winnowing is based on a difference in,",
+    "options": [
+     "solubility",
+     "density",
+     "boiling point",
+     "colour"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q077",
+    "kind": "mcq",
+    "topic": "Mechanical Separation",
+    "difficulty": 1,
+    "stem": "Removing gravel from sand by sieving is based on a difference in,",
+    "options": [
+     "boiling point",
+     "magnetism",
+     "particle size",
+     "density"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q078",
+    "kind": "mcq",
+    "topic": "Mechanical Separation",
+    "difficulty": 1,
+    "stem": "Dud seeds are removed from seed paddy by,",
+    "options": [
+     "floating on water",
+     "evaporation",
+     "sieving",
+     "magnetic separation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q079",
+    "kind": "mcq",
+    "topic": "Mechanical Separation",
+    "difficulty": 1,
+    "stem": "Certain minerals are separated from mineral sands using their,",
+    "options": [
+     "magnetic properties",
+     "colour",
+     "smell",
+     "solubility"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q080",
+    "kind": "mcq",
+    "topic": "Evaporation, Filtration and Crystallisation",
+    "difficulty": 1,
+    "stem": "When gold amalgam is heated, the mercury evaporates and leaves behind,",
+    "options": [
+     "mercury oxide",
+     "nothing",
+     "pure gold",
+     "gold oxide"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q081",
+    "kind": "mcq",
+    "topic": "Evaporation, Filtration and Crystallisation",
+    "difficulty": 1,
+    "stem": "The substance left on the filter paper after filtration is the,",
+    "options": [
+     "solvent",
+     "residue",
+     "filtrate",
+     "distillate"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q082",
+    "kind": "mcq",
+    "topic": "Evaporation, Filtration and Crystallisation",
+    "difficulty": 1,
+    "stem": "When soil and salt are mixed in water and filtered, the salt is found in the,",
+    "options": [
+     "filtrate",
+     "filter paper",
+     "residue",
+     "funnel"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q083",
+    "kind": "mcq",
+    "topic": "Evaporation, Filtration and Crystallisation",
+    "difficulty": 1,
+    "stem": "A solution that holds the maximum amount of solute at a given temperature is,",
+    "options": [
+     "heterogeneous",
+     "dilute",
+     "saturated",
+     "standard"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q084",
+    "kind": "mcq",
+    "topic": "Evaporation, Filtration and Crystallisation",
+    "difficulty": 1,
+    "stem": "Sugar from sugar-cane juice is obtained mainly by,",
+    "options": [
+     "crystallisation",
+     "sieving",
+     "filtration",
+     "chromatography"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q085",
+    "kind": "mcq",
+    "topic": "Evaporation, Filtration and Crystallisation",
+    "difficulty": 1,
+    "stem": "In recrystallisation, the hot saturated solution is filtered while hot in order to,",
+    "options": [
+     "increase the impurities",
+     "cool it faster",
+     "remove insoluble impurities",
+     "remove the solute"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q086",
+    "kind": "mcq",
+    "topic": "Evaporation, Filtration and Crystallisation",
+    "difficulty": 1,
+    "stem": "In recrystallisation, soluble impurities stay in solution on cooling because,",
+    "options": [
+     "the solution is not saturated with them",
+     "they react with the solvent",
+     "they are insoluble",
+     "they evaporate"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q087",
+    "kind": "mcq",
+    "topic": "Solvent Extraction",
+    "difficulty": 1,
+    "stem": "When carbon tetrachloride is shaken with aqueous iodine, the carbon tetrachloride layer becomes,",
+    "options": [
+     "green",
+     "blue-black",
+     "colourless",
+     "violet"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q088",
+    "kind": "mcq",
+    "topic": "Solvent Extraction",
+    "difficulty": 1,
+    "stem": "Solvent extraction requires the two solvents to be,",
+    "options": [
+     "completely miscible",
+     "immiscible with each other",
+     "both water",
+     "both solids"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q089",
+    "kind": "mcq",
+    "topic": "Solvent Extraction",
+    "difficulty": 1,
+    "stem": "Medicinal extracts with a higher concentration are prepared from plants using solvent extraction with,",
+    "options": [
+     "mercury",
+     "water only",
+     "ethanol",
+     "sea water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q090",
+    "kind": "mcq",
+    "topic": "Distillation",
+    "difficulty": 1,
+    "stem": "Separating components by boiling a mixture and condensing the vapour is,",
+    "options": [
+     "chromatography",
+     "distillation",
+     "sieving",
+     "filtration"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q091",
+    "kind": "mcq",
+    "topic": "Distillation",
+    "difficulty": 1,
+    "stem": "In a Liebig condenser, cold water is passed,",
+    "options": [
+     "into the receiver",
+     "into the distilling flask",
+     "through the vapour tube",
+     "around the inner tube to cool the vapour"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q092",
+    "kind": "mcq",
+    "topic": "Distillation",
+    "difficulty": 1,
+    "stem": "Distilled water is obtained from well water by,",
+    "options": [
+     "chromatography",
+     "fractional distillation",
+     "steam distillation",
+     "simple distillation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q093",
+    "kind": "mcq",
+    "topic": "Distillation",
+    "difficulty": 1,
+    "stem": "Fractional distillation is used to separate,",
+    "options": [
+     "several volatile components with different boiling points",
+     "magnetic minerals",
+     "an insoluble solid from a liquid",
+     "a volatile liquid from a dissolved salt"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q094",
+    "kind": "mcq",
+    "topic": "Distillation",
+    "difficulty": 1,
+    "stem": "In a crude-oil fractionating tower, the component collected at the TOP has,",
+    "options": [
+     "the highest boiling point",
+     "the largest molecules",
+     "the greatest density",
+     "the lowest boiling point"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q095",
+    "kind": "mcq",
+    "topic": "Distillation",
+    "difficulty": 1,
+    "stem": "The residue that collects at the bottom of the crude-oil fractionating tower is,",
+    "options": [
+     "kerosene",
+     "bitumen (asphalt)",
+     "refinery gases",
+     "petrol"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q096",
+    "kind": "mcq",
+    "topic": "Distillation",
+    "difficulty": 1,
+    "stem": "Nitrogen, oxygen and argon are obtained from liquefied air by,",
+    "options": [
+     "steam distillation",
+     "fractional distillation",
+     "crystallisation",
+     "filtration"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q097",
+    "kind": "mcq",
+    "topic": "Distillation",
+    "difficulty": 1,
+    "stem": "Essential oils such as cinnamon leaf oil are extracted mainly by,",
+    "options": [
+     "magnetic separation",
+     "steam distillation",
+     "simple filtration",
+     "sieving"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q098",
+    "kind": "mcq",
+    "topic": "Distillation",
+    "difficulty": 1,
+    "stem": "In steam distillation, an essential oil and water vaporise together at a temperature,",
+    "options": [
+     "below 100 °C",
+     "of 150 °C",
+     "exactly 0 °C",
+     "above 200 °C"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q099",
+    "kind": "mcq",
+    "topic": "Chromatography",
+    "difficulty": 1,
+    "stem": "In paper chromatography, the paper strip is the,",
+    "options": [
+     "solvent front",
+     "residue",
+     "mobile phase",
+     "stationary phase"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q100",
+    "kind": "mcq",
+    "topic": "Chromatography",
+    "difficulty": 1,
+    "stem": "A component strongly attracted to the paper in chromatography,",
+    "options": [
+     "does not dissolve at all",
+     "moves up slowly",
+     "moves up fastest",
+     "evaporates"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q101",
+    "kind": "mcq",
+    "topic": "Chromatography",
+    "difficulty": 1,
+    "stem": "Chromatography of a spinach extract shows that chlorophyll,",
+    "options": [
+     "is a gas",
+     "is insoluble in acetone",
+     "is a single pure substance",
+     "contains several coloured components"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q102",
+    "kind": "mcq",
+    "topic": "Salt Production",
+    "difficulty": 1,
+    "stem": "In a saltern, the first substance to crystallise out from sea water is,",
+    "options": [
+     "calcium sulphate",
+     "magnesium chloride",
+     "sodium chloride",
+     "calcium carbonate"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q103",
+    "kind": "mcq",
+    "topic": "Salt Production",
+    "difficulty": 1,
+    "stem": "Sodium chloride crystallises when sea water is concentrated to about,",
+    "options": [
+     "half its original concentration",
+     "twice its original concentration",
+     "ten times its original concentration",
+     "four times its original concentration"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q104",
+    "kind": "mcq",
+    "topic": "Salt Production",
+    "difficulty": 1,
+    "stem": "The liquid left after salt has crystallised in a saltern is called,",
+    "options": [
+     "distillate",
+     "filtrate",
+     "bittern (mother liquor)",
+     "brine"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q105",
+    "kind": "mcq",
+    "topic": "Salt Production",
+    "difficulty": 1,
+    "stem": "Salt is heaped and stored for about six months so that,",
+    "options": [
+     "it becomes more bitter",
+     "magnesium chloride and sulphate absorb moisture and drain away",
+     "it turns into calcium carbonate",
+     "it dries completely into crystals of MgCl2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.Q106",
+    "kind": "mcq",
+    "topic": "Salt Production",
+    "difficulty": 1,
+    "stem": "Which condition is NOT suitable for setting up a saltern?",
+    "options": [
+     "an area with heavy rainfall",
+     "dry, hot, windy and sunny climate",
+     "flat land near the coast",
+     "clayey soil with little percolation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.W001",
+    "kind": "one_word",
+    "topic": "Definitions",
+    "difficulty": 1,
+    "stem": "Matter of two or more components not chemically combined.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.W002",
+    "kind": "one_word",
+    "topic": "Definitions",
+    "difficulty": 1,
+    "stem": "A mixture with uniform composition throughout.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.W003",
+    "kind": "one_word",
+    "topic": "Definitions",
+    "difficulty": 1,
+    "stem": "A mixture whose composition varies from place to place.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.W004",
+    "kind": "one_word",
+    "topic": "Definitions",
+    "difficulty": 1,
+    "stem": "The component present in excess in a solution.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.W005",
+    "kind": "one_word",
+    "topic": "Definitions",
+    "difficulty": 1,
+    "stem": "Mass of solute that dissolves in 100 g of solvent at a given temperature.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.W006",
+    "kind": "one_word",
+    "topic": "Definitions",
+    "difficulty": 1,
+    "stem": "Rule describing which solutes dissolve in which solvents.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.W007",
+    "kind": "one_word",
+    "topic": "Definitions",
+    "difficulty": 1,
+    "stem": "Alloy of about 65% copper and 35% zinc.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.W008",
+    "kind": "one_word",
+    "topic": "Definitions",
+    "difficulty": 1,
+    "stem": "Amount of moles of solute in 1 dm^{3} of solution.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.W009",
+    "kind": "one_word",
+    "topic": "Definitions",
+    "difficulty": 1,
+    "stem": "Solution whose concentration is known accurately.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.W010",
+    "kind": "one_word",
+    "topic": "Definitions",
+    "difficulty": 1,
+    "stem": "Flask used to make a solution of exact volume.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.W011",
+    "kind": "one_word",
+    "topic": "Definitions",
+    "difficulty": 1,
+    "stem": "Lowering concentration by adding more solvent.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.W012",
+    "kind": "one_word",
+    "topic": "Separation",
+    "difficulty": 1,
+    "stem": "Separation by density, size, shape or magnetism.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.W013",
+    "kind": "one_word",
+    "topic": "Separation",
+    "difficulty": 1,
+    "stem": "Solid left on the filter paper.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.W014",
+    "kind": "one_word",
+    "topic": "Separation",
+    "difficulty": 1,
+    "stem": "Liquid that passes through the filter.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.W015",
+    "kind": "one_word",
+    "topic": "Separation",
+    "difficulty": 1,
+    "stem": "Solution containing the maximum dissolved solute at a temperature.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.W016",
+    "kind": "one_word",
+    "topic": "Separation",
+    "difficulty": 1,
+    "stem": "Purifying a crystalline solid by dissolving it hot and cooling.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.W017",
+    "kind": "one_word",
+    "topic": "Separation",
+    "difficulty": 1,
+    "stem": "Solution of a metal in mercury.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.W018",
+    "kind": "one_word",
+    "topic": "Separation",
+    "difficulty": 1,
+    "stem": "Glass apparatus used to cool vapour in distillation.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.W019",
+    "kind": "one_word",
+    "topic": "Separation",
+    "difficulty": 1,
+    "stem": "Method used to separate crude oil into fractions.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.W020",
+    "kind": "one_word",
+    "topic": "Separation",
+    "difficulty": 1,
+    "stem": "Method used to extract cinnamon leaf oil.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.W021",
+    "kind": "one_word",
+    "topic": "Separation",
+    "difficulty": 1,
+    "stem": "The paper in paper chromatography (phase).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.W022",
+    "kind": "one_word",
+    "topic": "Separation",
+    "difficulty": 1,
+    "stem": "First salt to crystallise in a saltern.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.W023",
+    "kind": "one_word",
+    "topic": "Separation",
+    "difficulty": 1,
+    "stem": "Liquid left after salt crystallises in a saltern.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.W024",
+    "kind": "one_word",
+    "topic": "Separation",
+    "difficulty": 1,
+    "stem": "Two salts that make common salt bitter and damp.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.S001",
+    "kind": "structured",
+    "topic": "Composition calculations",
+    "difficulty": 2,
+    "section_title": "Calculations & Activities",
+    "stem": "A 400 g solution contains 30 g of sugar. Find the mass fraction and the mass percentage of sugar.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.S002",
+    "kind": "structured",
+    "topic": "Composition calculations",
+    "difficulty": 2,
+    "section_title": "Calculations & Activities",
+    "stem": "How would you prepare 250 cm^{3} of an ethanol solution of composition 1/5 (V/V)?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.S003",
+    "kind": "structured",
+    "topic": "Composition calculations",
+    "difficulty": 2,
+    "section_title": "Calculations & Activities",
+    "stem": "9 g of water and 46 g of ethanol (C2H5OH) are mixed. Find the mole fraction of ethanol.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.S004",
+    "kind": "structured",
+    "topic": "Composition calculations",
+    "difficulty": 2,
+    "section_title": "Calculations & Activities",
+    "stem": "A sample of water contains 0.000002 mass fraction of lead. Express this in ppm.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.S005",
+    "kind": "structured",
+    "topic": "Concentration calculations",
+    "difficulty": 2,
+    "section_title": "Calculations & Activities",
+    "stem": "Find the concentration of a solution made by dissolving 0.5 mol of NaOH to give 250 cm^{3} of solution.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.S006",
+    "kind": "structured",
+    "topic": "Concentration calculations",
+    "difficulty": 2,
+    "section_title": "Calculations & Activities",
+    "stem": "What mass of NaOH is needed to prepare 250 cm^{3} of a 0.2 mol dm^{-3} solution?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.S007",
+    "kind": "structured",
+    "topic": "Concentration calculations",
+    "difficulty": 2,
+    "section_title": "Calculations & Activities",
+    "stem": "5.85 g of NaCl is dissolved to make 100 cm^{3} of solution. Find the concentration.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.S008",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Calculations & Activities",
+    "stem": "List the main steps in preparing 500 cm^{3} of a 1 mol dm^{-3} NaCl solution.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.S009",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Calculations & Activities",
+    "stem": "Why does an unopened bottle of soda feel hard, and what happens when it is opened?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.S010",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Calculations & Activities",
+    "stem": "Describe how the components of chlorophyll are separated by paper chromatography.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C03.S011",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Calculations & Activities",
+    "stem": "Explain the three stages of salt production in a saltern.",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "A **[[mixture]]** is matter made of two or more components that are **not chemically combined** and can be **separated by physical methods**. Each component keeps its own properties.",
+   "sections": [
+    {
+     "heading": "1. Types of Mixtures",
+     "points": [
+      "**[[Homogeneous]]** — uniform composition, colour, transparency and density throughout; also called a **solution** (salt water, sugar water, brass).",
+      "**[[Heterogeneous]]** — composition varies from place to place (clay in water, fruit salad, cement mortar).",
+      "Named by the states of the components: e.g. **oil + water** = liquid-liquid heterogeneous; **alcohol + water** = liquid-liquid homogeneous; **brass** (65% Cu, 35% Zn) = solid-solid homogeneous."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "2. Solute, Solvent and Solubility",
+     "points": [
+      "**Solute + solvent = solution**; the component in excess is the **[[solvent]]**.",
+      "**[[Solubility]]** = mass of solute that dissolves in **100 g of solvent** at a given temperature.",
+      "Factors: **temperature**, **nature of the solute**, **nature of the solvent**.",
+      "**[[Like dissolves like]]**: polar in polar (ethanol, ammonia in water); non-polar in non-polar (grease, jak glue in kerosene).",
+      "Polar organic: alcohol, acetone. Non-polar organic: hexane, benzene, CCl4. Polar inorganic: water, ammonia, HCl. Non-polar inorganic: CS2, liquid CO2."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "3. Solubility of Gases",
+     "points": [
+      "Gas solubility **decreases as temperature rises** (bubbles when water is heated).",
+      "Gas solubility **increases with pressure** (CO2 forced into soda water under high pressure)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "4. Composition as Fractions",
+     "points": [
+      "Fractions have **no units**; the fractions of all components add up to **1**.",
+      "Percentage = fraction × 100; **ppm** = fraction × 1 000 000.",
+      "Example: 40 g NaOH (1 mol) in 180 g water (10 mol) → mole fraction of NaOH = 1/11."
+     ],
+     "equations": [
+      {
+       "lhs": "Mass fraction of A",
+       "num": "mass of A",
+       "den": "total mass of mixture"
+      },
+      {
+       "lhs": "Volume fraction of A",
+       "num": "volume of A",
+       "den": "total volume"
+      },
+      {
+       "lhs": "Mole fraction of A",
+       "num": "moles of A",
+       "den": "total moles"
+      }
+     ],
+     "images": []
+    },
+    {
+     "heading": "5. Concentration",
+     "points": [
+      "**m/v** = mass of solute per unit volume (e.g. 5 g dm^{-3} in a saline-type solution).",
+      "**[[Concentration]] (C)** = moles of solute per dm^{3} of solution, unit **mol dm^{-3}**.",
+      "1 dm^{3} = 1000 cm^{3} = 1000 ml = 1 litre.",
+      "Example: 18 g glucose (0.1 mol) in 250 cm^{3} → C = 0.1 / 0.25 = **0.4 mol dm^{-3}**."
+     ],
+     "equations": [
+      {
+       "lhs": "C",
+       "num": "n (mol)",
+       "den": "V (dm^{3})"
+      },
+      {
+       "lhs": "n",
+       "num": "mass (g)",
+       "den": "molar mass"
+      }
+     ],
+     "images": []
+    },
+    {
+     "heading": "6. Standard Solutions and Dilution",
+     "points": [
+      "A **[[standard solution]]** has an accurately known concentration; made in a **volumetric flask**.",
+      "Steps: calculate mass → weigh accurately → transfer through funnel, washing in all traces → dissolve in 2/3 of the water → make up to the mark at eye level → mix.",
+      "**Dilution** lowers concentration by adding solvent. Always **add acid to water** (strongly exothermic)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "7. Separation Methods",
+     "points": [
+      "**Mechanical**: winnowing and sifting (density), sieving (particle size), floating (dud seeds), magnetic separation (mineral sands).",
+      "**Evaporation**: salt from sea water; gold from gold **amalgam** (mercury evaporates).",
+      "**Filtration**: insoluble solid stays as **residue**; liquid passes as **filtrate**.",
+      "**Crystallisation**: concentrating a saturated solution until crystals form (sugar, salt). **Recrystallisation**: dissolve hot, filter hot, cool → pure crystals.",
+      "**Solvent extraction**: iodine moves from water into immiscible CCl4 (violet layer)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "8. Distillation and Chromatography",
+     "points": [
+      "**Simple distillation**: volatile liquid from non-volatile solutes (distilled water) using a **Liebig condenser**.",
+      "**Fractional distillation**: several volatile liquids with different boiling points (crude oil, liquid air: N2 −196 °C, O2 −183 °C).",
+      "**Steam distillation**: essential oils (cinnamon, citronella) distil with steam **below 100 °C** without decomposing.",
+      "**[[Chromatography]]**: paper = stationary phase, solvent = mobile phase; components less attracted to the paper move further."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G11/ch03/g11c3_tower.png",
+       "caption": "Fractionating tower for crude oil"
+      }
+     ]
+    },
+    {
+     "heading": "9. Salt Production in a Saltern",
+     "points": [
+      "Needs flat coastal land, clayey soil, dry hot sunny windy weather and little rain.",
+      "Salts crystallise in order: **CaCO3 → CaSO4 → NaCl**; the remaining **[[bittern]]** contains MgCl2 and MgSO4.",
+      "Salt is stored about **six months** so MgCl2 and MgSO4 absorb moisture and drain away (they make salt bitter and damp)."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G11/ch03/g11c3_saltern.png",
+       "caption": "Stages in a saltern"
+      }
+     ]
+    }
+   ]
+  },
+  "activities": [
+   {
+    "title": "Activity 3.1.2 — Separating a Mixture of Copper Sulphate and Naphthalene",
+    "aim": "To show that the components of a mixture keep their properties and can be separated by physical methods.",
+    "materials": [
+     "powdered mixture of copper sulphate and naphthalene",
+     "two beakers",
+     "glass rod",
+     "funnel and filter paper",
+     "hand lens",
+     "water"
+    ],
+    "steps": [
+     "Put the mixture in a 100 ml beaker, add about 50 ml of water and stir well.",
+     "Filter the mixture into a second beaker.",
+     "Let the residue dry and observe it with a hand lens; observe the filtrate."
+    ],
+    "observation": "A white residue (naphthalene) stays on the filter paper; the filtrate is blue.",
+    "conclusion": "Copper sulphate dissolves and naphthalene does not. Each component keeps its own properties and they are separated by a physical method (filtration).",
+    "setup_image": "images/SCI/G11/ch03/setup_filtration.png"
+   },
+   {
+    "title": "Activities 3.1.3 and 3.1.4 — Homogeneous and Heterogeneous Mixtures",
+    "aim": "To compare how the components are distributed in clay-water and salt-water mixtures.",
+    "materials": [
+     "two beakers",
+     "clayey soil",
+     "common salt",
+     "water",
+     "a piece of cloth",
+     "a shiny metal sheet",
+     "pipette"
+    ],
+    "steps": [
+     "Stir 10 g of clay in 500 ml of water, filter through cloth and let it stand for an hour.",
+     "Dissolve 10 g of salt in 250 ml of water, filter and let it stand for an hour.",
+     "Compare the clearness from top to bottom of each beaker.",
+     "Evaporate equal drops taken from the top (A) and bottom (B) of each on a metal sheet and compare the residues."
+    ],
+    "observation": "Clay water is clearer at the top and leaves more residue from the bottom drop; salt water is equally clear and the residues are equal.",
+    "conclusion": "Clay in water is a heterogeneous mixture (composition varies); salt in water is a homogeneous mixture or solution (composition uniform).",
+    "setup_image": "images/SCI/G11/ch03/setup_two_beakers.png"
+   },
+   {
+    "title": "Activities 3.1.6 to 3.1.9 — Factors Affecting Solubility",
+    "aim": "To find how temperature and the natures of the solute and solvent affect solubility.",
+    "materials": [
+     "beakers",
+     "salt",
+     "sugar",
+     "calcium hydroxide",
+     "kerosene",
+     "water at room temperature and at about 80 °C",
+     "balance",
+     "glass rod"
+    ],
+    "steps": [
+     "Add salt little by little to 100 ml of water while stirring until no more dissolves; weigh what is left. Repeat with calcium hydroxide.",
+     "Repeat with water at about 80 °C.",
+     "Dissolve salt and sugar separately in 50 ml portions of water at the same temperature.",
+     "Add 5 g of sugar to 50 ml of water and to 50 ml of kerosene."
+    ],
+    "observation": "Far more salt dissolves than calcium hydroxide; more dissolves in hot water; salt and sugar dissolve in different amounts; sugar dissolves in water but not in kerosene.",
+    "conclusion": "Solubility depends on temperature, the nature of the solute and the nature of the solvent (like dissolves like).",
+    "setup_image": "images/SCI/G11/ch03/setup_beaker_stir.png"
+   },
+   {
+    "title": "Activity 3.1.10 — Solubility of a Gas and Pressure",
+    "aim": "To show that the solubility of a gas in water depends on pressure.",
+    "materials": [
+     "an unopened plastic bottle of soda water",
+     "an identical bottle with the same volume of water, capped"
+    ],
+    "steps": [
+     "Squeeze both closed bottles and compare their hardness.",
+     "Open the soda bottle and squeeze it again; observe the liquid."
+    ],
+    "observation": "The closed soda bottle is very hard; on opening, gas bubbles escape and the bottle becomes soft.",
+    "conclusion": "CO2 is dissolved under high pressure; when the pressure falls, the gas becomes less soluble and escapes. Gas solubility increases with pressure and decreases with temperature.",
+    "setup_image": "images/SCI/G11/ch03/setup_two_beakers.png"
+   },
+   {
+    "title": "Activity 3.2.1 — Comparing Compositions",
+    "aim": "To show that solutions with more solute in the same volume have a different composition.",
+    "materials": [
+     "two beakers",
+     "potassium permanganate (0.2 g and 0.4 g)",
+     "water",
+     "glass rod"
+    ],
+    "steps": [
+     "Put 50 ml of water in each beaker.",
+     "Dissolve 0.2 g of potassium permanganate in one and 0.4 g in the other.",
+     "Compare the colours."
+    ],
+    "observation": "The 0.4 g solution is a deeper purple than the 0.2 g solution.",
+    "conclusion": "With the same volume of solvent, more solute gives more solute particles per unit volume: a higher concentration.",
+    "setup_image": "images/SCI/G11/ch03/setup_two_beakers.png"
+   },
+   {
+    "title": "Preparing a Standard Solution — 500 cm^{3} of 1 mol dm^{-3} NaCl",
+    "aim": "To prepare a solution of accurately known concentration.",
+    "materials": [
+     "sodium chloride",
+     "chemical balance",
+     "watch glass",
+     "funnel",
+     "wash bottle",
+     "500 cm^{3} volumetric flask with stopper"
+    ],
+    "steps": [
+     "Calculate the mass: 58.5 g per dm^{3}, so 29.25 g for 500 cm^{3}.",
+     "Weigh 29.25 g accurately on a watch glass.",
+     "Transfer it through a funnel into the volumetric flask, washing the watch glass and funnel into the flask.",
+     "Add about two thirds of the water, stopper and shake until dissolved.",
+     "Add water carefully until the bottom of the meniscus touches the mark at eye level; stopper and mix."
+    ],
+    "observation": "A clear solution exactly up to the 500 cm^{3} mark is obtained.",
+    "conclusion": "Accurate weighing, complete transfer, correct mixing and careful adjustment of the volume give a standard solution of 1 mol dm^{-3}.",
+    "setup_image": "images/SCI/G11/ch03/setup_beaker_stir.png"
+   },
+   {
+    "title": "Activity 3.3.1 — Filtration of Soil and Salt",
+    "aim": "To separate insoluble particles from a solution by filtration.",
+    "materials": [
+     "10 g dry soil",
+     "5 g salt",
+     "water",
+     "funnel and filter paper",
+     "beaker and flask",
+     "evaporating dish"
+    ],
+    "steps": [
+     "Mix the soil and salt, add to 50 cm^{3} of water and stir.",
+     "Filter the mixture.",
+     "Evaporate about 10 cm^{3} of the filtrate in a dish."
+    ],
+    "observation": "Soil remains on the filter paper; the filtrate is clear; salt is left in the dish after evaporation.",
+    "conclusion": "Particles larger than the pores (soil) are held back as residue; dissolved salt passes through in the filtrate and is recovered by evaporation.",
+    "setup_image": "images/SCI/G11/ch03/setup_filtration.png"
+   },
+   {
+    "title": "Activity 3.3.3 — Simple Distillation of Well Water",
+    "aim": "To obtain distilled water from well water.",
+    "materials": [
+     "distilling flask",
+     "Liebig condenser",
+     "thermometer",
+     "receiver beaker",
+     "Bunsen burner",
+     "well water"
+    ],
+    "steps": [
+     "Set up the flask, condenser and receiver; connect cold water to enter the condenser at the lower end.",
+     "Heat the well water gently.",
+     "Collect the condensed liquid in the receiver."
+    ],
+    "observation": "Pure water collects in the receiver; salts remain in the flask.",
+    "conclusion": "Simple distillation separates a volatile liquid from non-volatile dissolved substances.",
+    "setup_image": "images/SCI/G11/ch03/setup_distillation.png"
+   },
+   {
+    "title": "Activity 3.3.4 — Paper Chromatography of Chlorophyll",
+    "aim": "To separate the components of chlorophyll extract.",
+    "materials": [
+     "spinach leaves",
+     "mortar and pestle",
+     "thin silk cloth",
+     "filter or chromatography paper strip",
+     "capillary tube",
+     "boiling tube with stopper and hook",
+     "acetone or kerosene"
+    ],
+    "steps": [
+     "Crush the leaves and squeeze the paste through silk to get the extract.",
+     "Put a small concentrated spot near the bottom of the paper strip and let it dry; repeat on the same spot.",
+     "Hang the strip in a boiling tube so its end dips in the solvent but the spot stays above it.",
+     "Leave until the solvent has risen well up the strip."
+    ],
+    "observation": "Separate bands of different colours (green, yellow-green, yellow, orange) appear at different heights.",
+    "conclusion": "Chlorophyll extract is a mixture of several pigments; components less attracted to the paper move faster and travel further.",
+    "setup_image": "images/SCI/G11/ch03/setup_chromatography.png"
+   }
+  ],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G11.C03.Q001": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q002": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q003": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q004": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q005": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q006": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q007": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q008": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q009": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q010": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q011": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q012": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q013": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q014": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q015": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q016": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q017": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q018": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q019": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q020": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q021": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q022": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q023": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q024": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q025": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q026": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q027": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q028": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q029": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q030": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q031": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q032": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q033": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q034": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q035": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q036": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q037": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q038": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q039": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q040": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q041": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q042": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q043": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q044": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q045": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q046": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q047": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q048": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q049": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q050": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q051": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q052": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q053": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q054": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q055": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q056": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q057": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q058": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q059": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q060": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q061": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q062": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q063": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q064": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q065": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q066": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q067": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q068": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q069": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q070": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q071": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q072": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q073": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q074": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q075": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q076": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q077": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q078": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q079": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q080": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q081": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q082": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q083": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q084": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q085": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q086": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q087": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q088": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q089": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q090": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q091": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q092": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q093": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q094": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q095": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q096": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q097": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q098": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q099": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q100": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q101": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q102": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q103": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q104": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q105": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.Q106": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C03.W001": {
+   "correct_text": "Mixture"
+  },
+  "SL_OL.SCI.G11.C03.W002": {
+   "correct_text": "Homogeneous mixture (solution)"
+  },
+  "SL_OL.SCI.G11.C03.W003": {
+   "correct_text": "Heterogeneous mixture"
+  },
+  "SL_OL.SCI.G11.C03.W004": {
+   "correct_text": "Solvent"
+  },
+  "SL_OL.SCI.G11.C03.W005": {
+   "correct_text": "Solubility"
+  },
+  "SL_OL.SCI.G11.C03.W006": {
+   "correct_text": "Like dissolves like"
+  },
+  "SL_OL.SCI.G11.C03.W007": {
+   "correct_text": "Brass"
+  },
+  "SL_OL.SCI.G11.C03.W008": {
+   "correct_text": "Concentration"
+  },
+  "SL_OL.SCI.G11.C03.W009": {
+   "correct_text": "Standard solution"
+  },
+  "SL_OL.SCI.G11.C03.W010": {
+   "correct_text": "Volumetric flask"
+  },
+  "SL_OL.SCI.G11.C03.W011": {
+   "correct_text": "Dilution"
+  },
+  "SL_OL.SCI.G11.C03.W012": {
+   "correct_text": "Mechanical separation"
+  },
+  "SL_OL.SCI.G11.C03.W013": {
+   "correct_text": "Residue"
+  },
+  "SL_OL.SCI.G11.C03.W014": {
+   "correct_text": "Filtrate"
+  },
+  "SL_OL.SCI.G11.C03.W015": {
+   "correct_text": "Saturated solution"
+  },
+  "SL_OL.SCI.G11.C03.W016": {
+   "correct_text": "Recrystallisation"
+  },
+  "SL_OL.SCI.G11.C03.W017": {
+   "correct_text": "Amalgam"
+  },
+  "SL_OL.SCI.G11.C03.W018": {
+   "correct_text": "Liebig condenser"
+  },
+  "SL_OL.SCI.G11.C03.W019": {
+   "correct_text": "Fractional distillation"
+  },
+  "SL_OL.SCI.G11.C03.W020": {
+   "correct_text": "Steam distillation"
+  },
+  "SL_OL.SCI.G11.C03.W021": {
+   "correct_text": "Stationary phase"
+  },
+  "SL_OL.SCI.G11.C03.W022": {
+   "correct_text": "Calcium carbonate"
+  },
+  "SL_OL.SCI.G11.C03.W023": {
+   "correct_text": "Bittern (mother liquor)"
+  },
+  "SL_OL.SCI.G11.C03.W024": {
+   "correct_text": "Magnesium chloride and magnesium sulphate"
+  },
+  "SL_OL.SCI.G11.C03.S001": {
+   "correct_text": "Mass fraction = 30/400 = 0.075; percentage = 0.075 x 100 = 7.5%"
+  },
+  "SL_OL.SCI.G11.C03.S002": {
+   "correct_text": "Volume of ethanol = 1/5 x 250 = 50 cm^{3}; measure 50 cm^{3} of ethanol and add water to make the final volume 250 cm^{3}."
+  },
+  "SL_OL.SCI.G11.C03.S003": {
+   "correct_text": "Water: 9/18 = 0.5 mol; ethanol: M = 46 g mol^{-1}, 46/46 = 1 mol; mole fraction of ethanol = 1/(1 + 0.5) = 2/3 (0.67)."
+  },
+  "SL_OL.SCI.G11.C03.S004": {
+   "correct_text": "0.000002 x 1 000 000 = 2 ppm"
+  },
+  "SL_OL.SCI.G11.C03.S005": {
+   "correct_text": "C = n/V = 0.5 mol / 0.25 dm^{3} = 2 mol dm^{-3}"
+  },
+  "SL_OL.SCI.G11.C03.S006": {
+   "correct_text": "n = C x V = 0.2 x 0.25 = 0.05 mol; M(NaOH) = 40 g mol^{-1}; mass = 0.05 x 40 = 2 g"
+  },
+  "SL_OL.SCI.G11.C03.S007": {
+   "correct_text": "M = 58.5 g mol^{-1}; n = 5.85/58.5 = 0.1 mol; C = 0.1/0.1 dm^{3} = 1 mol dm^{-3}"
+  },
+  "SL_OL.SCI.G11.C03.S008": {
+   "correct_text": "Calculate mass (29.25 g); weigh accurately on a watch glass; transfer through a funnel into a 500 cm^{3} volumetric flask washing in all traces; add about 2/3 of the water and shake to dissolve; add water until the meniscus touches the mark (eye level); stopper and mix."
+  },
+  "SL_OL.SCI.G11.C03.S009": {
+   "correct_text": "CO2 above the liquid is under high pressure; on opening, pressure falls, CO2 escapes (bubbles) because gas solubility decreases with lower pressure, and the bottle becomes soft."
+  },
+  "SL_OL.SCI.G11.C03.S010": {
+   "correct_text": "Spot concentrated spinach extract near the bottom of a paper strip; hang it in a stoppered tube so the end dips into a solvent (acetone) below the spot; as the solvent rises, components move different distances and appear as separate coloured bands."
+  },
+  "SL_OL.SCI.G11.C03.S011": {
+   "correct_text": "Large shallow tanks: sea water concentrates about 2 times, CaCO3 crystallises. Medium tanks: about 4 times, CaSO4 crystallises. Small tanks: about 10 times, NaCl crystallises; bittern containing MgCl2 and MgSO4 remains."
+  }
+ }
+}
