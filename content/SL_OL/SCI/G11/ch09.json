@@ -1,0 +1,2402 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G11.C09",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G11",
+  "part": "II",
+  "number": 9,
+  "title": "Heat",
+  "strands": "Physics",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 9.1–9.5: temperature and thermometers; Celsius, Fahrenheit and Kelvin scales; heat, heat capacity, specific heat capacity and Q = mcθ; change of state and latent heat; thermal expansion of solids, liquids and gases and its applications; conduction, convection and radiation.",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G11.C09.Q001",
+    "kind": "mcq",
+    "topic": "Temperature",
+    "difficulty": 1,
+    "stem": "Temperature is a measure of the,",
+    "options": [
+     "mean kinetic energy of the particles of a body",
+     "volume of a body",
+     "mass of a body",
+     "total heat in a body"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q002",
+    "kind": "mcq",
+    "topic": "Temperature",
+    "difficulty": 1,
+    "stem": "Touching objects is not a good way to measure temperature because,",
+    "options": [
+     "objects have no temperature",
+     "it is too accurate",
+     "it is not accurate and gives no numerical value",
+     "it is dangerous"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q003",
+    "kind": "mcq",
+    "topic": "Temperature",
+    "difficulty": 1,
+    "stem": "The first thermometer was invented around 1600 AD by,",
+    "options": [
+     "Galileo Galilei",
+     "James Joule",
+     "Isaac Newton",
+     "Lord Kelvin"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q004",
+    "kind": "mcq",
+    "topic": "Temperature",
+    "difficulty": 1,
+    "stem": "In a glass-mercury thermometer, a narrow tube is used so that,",
+    "options": [
+     "it does not break",
+     "less mercury is needed only",
+     "a small expansion produces a clearly visible rise",
+     "the mercury freezes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q005",
+    "kind": "mcq",
+    "topic": "Temperature",
+    "difficulty": 1,
+    "stem": "Mercury is used in thermometers because it,",
+    "options": [
+     "is cheap and non-toxic",
+     "expands uniformly, conducts heat well and is liquid over a wide range",
+     "is colourless",
+     "boils at 100 °C"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q006",
+    "kind": "mcq",
+    "topic": "Temperature",
+    "difficulty": 1,
+    "stem": "Mercury remains liquid from about,",
+    "options": [
+     "0 °C to 100 °C",
+     "-115 °C to 78 °C",
+     "-39 °C to 357 °C",
+     "-273 °C to 0 °C"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q007",
+    "kind": "mcq",
+    "topic": "Temperature",
+    "difficulty": 1,
+    "stem": "Use of mercury thermometers is declining because mercury is,",
+    "options": [
+     "colourless",
+     "toxic",
+     "a poor conductor",
+     "expensive"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q008",
+    "kind": "mcq",
+    "topic": "Temperature",
+    "difficulty": 1,
+    "stem": "An alcohol thermometer is better for very low temperatures because ethanol,",
+    "options": [
+     "is red in colour naturally",
+     "boils at 357 °C",
+     "does not expand",
+     "freezes at about -115 °C"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q009",
+    "kind": "mcq",
+    "topic": "Temperature",
+    "difficulty": 1,
+    "stem": "Alcohol in thermometers is coloured because pure ethanol is,",
+    "options": [
+     "too dense",
+     "a poor conductor",
+     "colourless and hard to see",
+     "poisonous"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q010",
+    "kind": "mcq",
+    "topic": "Temperature",
+    "difficulty": 1,
+    "stem": "Digital thermometers use,",
+    "options": [
+     "colour changes",
+     "the expansion of gas only",
+     "an electrical property such as resistance that changes with temperature",
+     "the expansion of mercury"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q011",
+    "kind": "mcq",
+    "topic": "Temperature Scales",
+    "difficulty": 1,
+    "stem": "The two fixed points of the Celsius scale are,",
+    "options": [
+     "absolute zero and 100 °C",
+     "the freezing point of mercury and of alcohol",
+     "the melting point of ice and the boiling point of water at 1 atmosphere",
+     "body temperature and room temperature"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q012",
+    "kind": "mcq",
+    "topic": "Temperature Scales",
+    "difficulty": 1,
+    "stem": "On the Celsius scale, the interval between the fixed points is divided into,",
+    "options": [
+     "100 divisions",
+     "273 divisions",
+     "180 divisions",
+     "212 divisions"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q013",
+    "kind": "mcq",
+    "topic": "Temperature Scales",
+    "difficulty": 1,
+    "stem": "On the Fahrenheit scale, the melting point of ice is,",
+    "options": [
+     "0 °F",
+     "100 °F",
+     "212 °F",
+     "32 °F"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q014",
+    "kind": "mcq",
+    "topic": "Temperature Scales",
+    "difficulty": 1,
+    "stem": "On the Fahrenheit scale, the boiling point of water is,",
+    "options": [
+     "373 °F",
+     "212 °F",
+     "180 °F",
+     "100 °F"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q015",
+    "kind": "mcq",
+    "topic": "Temperature Scales",
+    "difficulty": 1,
+    "stem": "The lowest possible temperature is called,",
+    "options": [
+     "the triple point",
+     "the fixed point",
+     "absolute zero",
+     "the freezing point"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q016",
+    "kind": "mcq",
+    "topic": "Temperature Scales",
+    "difficulty": 1,
+    "stem": "Absolute zero is approximately,",
+    "options": [
+     "-39 °C",
+     "0 °C",
+     "-273 °C",
+     "-100 °C"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q017",
+    "kind": "mcq",
+    "topic": "Temperature Scales",
+    "difficulty": 1,
+    "stem": "The SI unit of temperature is the,",
+    "options": [
+     "degree Fahrenheit",
+     "kelvin (K)",
+     "degree Celsius",
+     "joule"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q018",
+    "kind": "mcq",
+    "topic": "Temperature Scales",
+    "difficulty": 1,
+    "stem": "A temperature difference of 1 K is equal to a difference of,",
+    "options": [
+     "1 °C",
+     "273 °C",
+     "0 °C",
+     "1.8 °C"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q019",
+    "kind": "mcq",
+    "topic": "Temperature Scales",
+    "difficulty": 1,
+    "stem": "To convert a Celsius temperature to kelvin,",
+    "options": [
+     "multiply by 273",
+     "subtract 273",
+     "add 273",
+     "divide by 273"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q020",
+    "kind": "mcq",
+    "topic": "Temperature Scales",
+    "difficulty": 1,
+    "stem": "50 °C in kelvin is,",
+    "options": [
+     "323 K",
+     "373 K",
+     "223 K",
+     "50 K"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q021",
+    "kind": "mcq",
+    "topic": "Temperature Scales",
+    "difficulty": 1,
+    "stem": "373 K in degrees Celsius is,",
+    "options": [
+     "646 °C",
+     "373 °C",
+     "100 °C",
+     "0 °C"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q022",
+    "kind": "mcq",
+    "topic": "Temperature Scales",
+    "difficulty": 1,
+    "stem": "The melting point of ice on the Kelvin scale is about,",
+    "options": [
+     "100 K",
+     "273 K",
+     "0 K",
+     "373 K"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q023",
+    "kind": "mcq",
+    "topic": "Temperature Scales",
+    "difficulty": 1,
+    "stem": "A temperature of 0 K means the particles have,",
+    "options": [
+     "melted",
+     "no kinetic energy",
+     "the kinetic energy of ice",
+     "maximum kinetic energy"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q024",
+    "kind": "mcq",
+    "topic": "Temperature Scales",
+    "difficulty": 1,
+    "stem": "The Kelvin scale was introduced by,",
+    "options": [
+     "Anders Celsius",
+     "Gabriel Fahrenheit",
+     "Galileo",
+     "Lord Kelvin"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q025",
+    "kind": "mcq",
+    "topic": "Heat",
+    "difficulty": 1,
+    "stem": "Heat is,",
+    "options": [
+     "energy transferred because of a temperature difference",
+     "a substance",
+     "the same as temperature",
+     "measured in kelvin"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q026",
+    "kind": "mcq",
+    "topic": "Heat",
+    "difficulty": 1,
+    "stem": "The SI unit of heat is the,",
+    "options": [
+     "joule",
+     "watt",
+     "degree Celsius",
+     "kelvin"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q027",
+    "kind": "mcq",
+    "topic": "Heat",
+    "difficulty": 1,
+    "stem": "Heat flows naturally,",
+    "options": [
+     "only through metals",
+     "from a body at higher temperature to one at lower temperature",
+     "from low mass to high mass",
+     "from cold to hot"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q028",
+    "kind": "mcq",
+    "topic": "Heat",
+    "difficulty": 1,
+    "stem": "When a hot iron block is placed in cold water, eventually they reach the same temperature. This state is,",
+    "options": [
+     "absolute zero",
+     "thermal equilibrium",
+     "latent heat",
+     "convection"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q029",
+    "kind": "mcq",
+    "topic": "Heat",
+    "difficulty": 1,
+    "stem": "The scientist who first showed heat to be a form of energy (1798) was,",
+    "options": [
+     "Lord Kelvin",
+     "Galileo",
+     "Count Rumford (Benjamin Thompson)",
+     "James Joule"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q030",
+    "kind": "mcq",
+    "topic": "Heat",
+    "difficulty": 1,
+    "stem": "Another unit used for heat energy is the,",
+    "options": [
+     "pascal",
+     "newton",
+     "kelvin",
+     "calorie"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q031",
+    "kind": "mcq",
+    "topic": "Heat Capacity and Specific Heat Capacity",
+    "difficulty": 1,
+    "stem": "Equal amounts of heat are given to water and to coconut oil of equal mass. The temperatures rise by different amounts because,",
+    "options": [
+     "heat is lost only from oil",
+     "they have different masses",
+     "the burners are different",
+     "they have different specific heat capacities"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q032",
+    "kind": "mcq",
+    "topic": "Heat Capacity and Specific Heat Capacity",
+    "difficulty": 1,
+    "stem": "The heat needed to raise the temperature of an object by one degree is its,",
+    "options": [
+     "latent heat",
+     "specific heat capacity",
+     "heat capacity",
+     "temperature"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q033",
+    "kind": "mcq",
+    "topic": "Heat Capacity and Specific Heat Capacity",
+    "difficulty": 1,
+    "stem": "The unit of heat capacity is,",
+    "options": [
+     "J kg^{-1} K^{-1}",
+     "J K^{-1}",
+     "J kg^{-1}",
+     "K"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q034",
+    "kind": "mcq",
+    "topic": "Heat Capacity and Specific Heat Capacity",
+    "difficulty": 1,
+    "stem": "The heat needed to raise the temperature of 1 kg of a substance by 1 K is its,",
+    "options": [
+     "heat capacity",
+     "latent heat",
+     "thermal conductivity",
+     "specific heat capacity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q035",
+    "kind": "mcq",
+    "topic": "Heat Capacity and Specific Heat Capacity",
+    "difficulty": 1,
+    "stem": "The unit of specific heat capacity is,",
+    "options": [
+     "W m^{-1}",
+     "J K^{-1}",
+     "J kg^{-1}",
+     "J kg^{-1} K^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q036",
+    "kind": "mcq",
+    "topic": "Heat Capacity and Specific Heat Capacity",
+    "difficulty": 1,
+    "stem": "If the mass of an object of the same material is doubled, its heat capacity,",
+    "options": [
+     "halves",
+     "doubles",
+     "stays the same",
+     "becomes zero"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q037",
+    "kind": "mcq",
+    "topic": "Heat Capacity and Specific Heat Capacity",
+    "difficulty": 1,
+    "stem": "The heat needed to change the temperature of mass m by θ is,",
+    "options": [
+     "Q = mcθ",
+     "Q = mc/θ",
+     "Q = c/mθ",
+     "Q = m/cθ"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q038",
+    "kind": "mcq",
+    "topic": "Heat Capacity and Specific Heat Capacity",
+    "difficulty": 1,
+    "stem": "The heat needed to raise 6 kg of copper (c = 400 J kg^{-1} K^{-1}) by 20 K is,",
+    "options": [
+     "120 J",
+     "4800 J",
+     "2400 J",
+     "48 000 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q039",
+    "kind": "mcq",
+    "topic": "Heat Capacity and Specific Heat Capacity",
+    "difficulty": 1,
+    "stem": "The heat needed to raise 2 kg of water (c = 4200 J kg^{-1} K^{-1}) by 10 K is,",
+    "options": [
+     "84 000 J",
+     "42 000 J",
+     "8400 J",
+     "21 000 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q040",
+    "kind": "mcq",
+    "topic": "Heat Capacity and Specific Heat Capacity",
+    "difficulty": 1,
+    "stem": "20 000 J is given to 2 kg of copper (c = 400 J kg^{-1} K^{-1}) at 30 °C. The final temperature is,",
+    "options": [
+     "80 °C",
+     "55 °C",
+     "25 °C",
+     "45 °C"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q041",
+    "kind": "mcq",
+    "topic": "Heat Capacity and Specific Heat Capacity",
+    "difficulty": 1,
+    "stem": "0.5 kg of aluminium (c = 900 J kg^{-1} K^{-1}) is heated from 30 °C to 50 °C. The heat needed is,",
+    "options": [
+     "900 J",
+     "18 000 J",
+     "9000 J",
+     "4500 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q042",
+    "kind": "mcq",
+    "topic": "Heat Capacity and Specific Heat Capacity",
+    "difficulty": 1,
+    "stem": "The heat needed to raise 2 kg of iron (c = 460 J kg^{-1} K^{-1}) from 25 °C to 65 °C is,",
+    "options": [
+     "36 800 J",
+     "920 J",
+     "46 000 J",
+     "18 400 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q043",
+    "kind": "mcq",
+    "topic": "Heat Capacity and Specific Heat Capacity",
+    "difficulty": 1,
+    "stem": "Water is used in car radiators and hot-water bottles because it has a,",
+    "options": [
+     "high specific heat capacity",
+     "low boiling point",
+     "low specific heat capacity",
+     "high density"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q044",
+    "kind": "mcq",
+    "topic": "Heat Capacity and Specific Heat Capacity",
+    "difficulty": 1,
+    "stem": "When a vessel and the water in it are heated together, the total heat needed is,",
+    "options": [
+     "heat for the vessel + heat for the water",
+     "half of the heat for the water",
+     "heat for the water only",
+     "heat for the vessel only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q045",
+    "kind": "mcq",
+    "topic": "Heat Capacity and Specific Heat Capacity",
+    "difficulty": 1,
+    "stem": "In Q = mcθ, a temperature change of 20 °C is the same as a change of,",
+    "options": [
+     "253 K",
+     "293 K",
+     "68 K",
+     "20 K"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q046",
+    "kind": "mcq",
+    "topic": "Change of State and Latent Heat",
+    "difficulty": 1,
+    "stem": "The temperature at which a solid turns into a liquid is its,",
+    "options": [
+     "freezing point of a gas",
+     "boiling point",
+     "dew point",
+     "melting point"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q047",
+    "kind": "mcq",
+    "topic": "Change of State and Latent Heat",
+    "difficulty": 1,
+    "stem": "For a pure substance, the melting point and freezing point are,",
+    "options": [
+     "unrelated",
+     "the same",
+     "always 0 °C",
+     "different by 100 °C"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q048",
+    "kind": "mcq",
+    "topic": "Change of State and Latent Heat",
+    "difficulty": 1,
+    "stem": "Melting and boiling points are normally quoted at a pressure of,",
+    "options": [
+     "1 atmosphere",
+     "10 atmospheres",
+     "any pressure",
+     "0 atmosphere"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q049",
+    "kind": "mcq",
+    "topic": "Change of State and Latent Heat",
+    "difficulty": 1,
+    "stem": "While ice is melting at 0 °C, the heat supplied,",
+    "options": [
+     "makes the ice colder",
+     "breaks the bonds between molecules without raising the temperature",
+     "raises the temperature",
+     "is lost completely"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q050",
+    "kind": "mcq",
+    "topic": "Change of State and Latent Heat",
+    "difficulty": 1,
+    "stem": "Heat absorbed or released during a change of state without a change in temperature is,",
+    "options": [
+     "latent heat",
+     "radiation",
+     "heat capacity",
+     "specific heat capacity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q051",
+    "kind": "mcq",
+    "topic": "Change of State and Latent Heat",
+    "difficulty": 1,
+    "stem": "Conversion of a solid into a liquid is called,",
+    "options": [
+     "vaporisation",
+     "fusion",
+     "sublimation",
+     "condensation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q052",
+    "kind": "mcq",
+    "topic": "Change of State and Latent Heat",
+    "difficulty": 1,
+    "stem": "The specific latent heat of fusion of ice is,",
+    "options": [
+     "4200 J kg^{-1}",
+     "3.36 x 10^{5} J kg^{-1}",
+     "2.26 x 10^{6} J kg^{-1}",
+     "336 J kg^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q053",
+    "kind": "mcq",
+    "topic": "Change of State and Latent Heat",
+    "difficulty": 1,
+    "stem": "When water at 0 °C freezes to ice at 0 °C, it,",
+    "options": [
+     "releases latent heat",
+     "gains mass",
+     "gets colder",
+     "absorbs latent heat"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q054",
+    "kind": "mcq",
+    "topic": "Change of State and Latent Heat",
+    "difficulty": 1,
+    "stem": "The heat needed to change 1 kg of a liquid at its boiling point into gas is the,",
+    "options": [
+     "specific heat capacity",
+     "heat capacity",
+     "specific latent heat of vaporisation",
+     "specific latent heat of fusion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q055",
+    "kind": "mcq",
+    "topic": "Change of State and Latent Heat",
+    "difficulty": 1,
+    "stem": "Evaporation differs from boiling because evaporation,",
+    "options": [
+     "takes place throughout the liquid",
+     "happens only at 100 °C",
+     "needs no heat",
+     "takes place only at the surface and below the boiling point"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q056",
+    "kind": "mcq",
+    "topic": "Change of State and Latent Heat",
+    "difficulty": 1,
+    "stem": "Bubbles form in a boiling liquid because,",
+    "options": [
+     "vaporisation takes place inside the liquid",
+     "the liquid is evaporating at the surface only",
+     "the liquid is freezing",
+     "air is pumped in"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q057",
+    "kind": "mcq",
+    "topic": "Change of State and Latent Heat",
+    "difficulty": 1,
+    "stem": "Sweating cools the body because evaporation,",
+    "options": [
+     "releases heat to the skin",
+     "stops conduction",
+     "absorbs latent heat from the skin",
+     "adds water to the body"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q058",
+    "kind": "mcq",
+    "topic": "Change of State and Latent Heat",
+    "difficulty": 1,
+    "stem": "Clothes dry slowly on rainy days because,",
+    "options": [
+     "the air is already humid so evaporation is slow",
+     "there is too much wind",
+     "the sun is too strong",
+     "water boils faster"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q059",
+    "kind": "mcq",
+    "topic": "Change of State and Latent Heat",
+    "difficulty": 1,
+    "stem": "A steam burn is worse than a burn from boiling water at the same temperature because steam,",
+    "options": [
+     "releases latent heat as it condenses on the skin",
+     "has no latent heat",
+     "is hotter than 100 °C always",
+     "is invisible"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q060",
+    "kind": "mcq",
+    "topic": "Change of State and Latent Heat",
+    "difficulty": 1,
+    "stem": "The heat needed to melt 2 kg of ice at 0 °C (L = 3.36 x 10^{5} J kg^{-1}) is,",
+    "options": [
+     "3.36 x 10^{5} J",
+     "8400 J",
+     "6.72 x 10^{5} J",
+     "1.68 x 10^{5} J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q061",
+    "kind": "mcq",
+    "topic": "Thermal Expansion",
+    "difficulty": 1,
+    "stem": "The increase in length, area or volume of a substance when heated is,",
+    "options": [
+     "thermal expansion",
+     "contraction",
+     "convection",
+     "fusion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q062",
+    "kind": "mcq",
+    "topic": "Thermal Expansion",
+    "difficulty": 1,
+    "stem": "A heated iron ball no longer passes through a ring it fitted when cold because,",
+    "options": [
+     "the ring has expanded more",
+     "the ball has expanded",
+     "iron melts",
+     "the ball has contracted"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q063",
+    "kind": "mcq",
+    "topic": "Thermal Expansion",
+    "difficulty": 1,
+    "stem": "Gaps are left between railway rails to,",
+    "options": [
+     "drain rain water",
+     "allow for expansion on hot days",
+     "reduce friction",
+     "save steel"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q064",
+    "kind": "mcq",
+    "topic": "Thermal Expansion",
+    "difficulty": 1,
+    "stem": "Electric and telephone wires are hung loosely between posts so that,",
+    "options": [
+     "they can contract in cold weather without breaking",
+     "they expand more",
+     "birds can sit on them",
+     "they look better"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q065",
+    "kind": "mcq",
+    "topic": "Thermal Expansion",
+    "difficulty": 1,
+    "stem": "A tight metal lid on a glass bottle can be loosened by warming it because,",
+    "options": [
+     "metal expands more than glass",
+     "the bottle melts",
+     "the lid contracts",
+     "glass expands more than metal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q066",
+    "kind": "mcq",
+    "topic": "Thermal Expansion",
+    "difficulty": 1,
+    "stem": "Iron rims are fitted to wooden cart wheels by,",
+    "options": [
+     "cooling the rim",
+     "heating the rim so it expands, fitting it, and letting it cool and contract",
+     "hammering it cold",
+     "gluing it"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q067",
+    "kind": "mcq",
+    "topic": "Thermal Expansion",
+    "difficulty": 1,
+    "stem": "A bimetallic strip bends when heated because,",
+    "options": [
+     "it melts",
+     "both metals contract",
+     "it becomes magnetic",
+     "its two metals expand by different amounts"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q068",
+    "kind": "mcq",
+    "topic": "Thermal Expansion",
+    "difficulty": 1,
+    "stem": "Bimetallic strips are used to control temperature in,",
+    "options": [
+     "batteries",
+     "electric irons and rice cookers",
+     "loudspeakers",
+     "thermometers only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q069",
+    "kind": "mcq",
+    "topic": "Thermal Expansion",
+    "difficulty": 1,
+    "stem": "When a flask of coloured water with a narrow tube is first put in hot water, the liquid level,",
+    "options": [
+     "does not change",
+     "falls and stays down",
+     "rises immediately only",
+     "falls slightly, then rises"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q070",
+    "kind": "mcq",
+    "topic": "Thermal Expansion",
+    "difficulty": 1,
+    "stem": "The initial fall of the liquid level in that activity is because,",
+    "options": [
+     "the liquid evaporates",
+     "air enters",
+     "the liquid contracts",
+     "the glass flask expands first"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q071",
+    "kind": "mcq",
+    "topic": "Thermal Expansion",
+    "difficulty": 1,
+    "stem": "A balloon on an empty bottle inflates when the bottle is placed in hot water because,",
+    "options": [
+     "the air inside expands",
+     "the balloon is heated directly",
+     "air contracts",
+     "water enters the balloon"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q072",
+    "kind": "mcq",
+    "topic": "Thermal Expansion",
+    "difficulty": 1,
+    "stem": "Two stuck glasses (one inside the other) are separated by,",
+    "options": [
+     "putting both in hot water",
+     "hitting them",
+     "putting both in ice",
+     "putting cold water in the inner glass and the outer glass in warm water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q073",
+    "kind": "mcq",
+    "topic": "Heat Transfer",
+    "difficulty": 1,
+    "stem": "The three methods of heat transfer are,",
+    "options": [
+     "conduction, convection and radiation",
+     "evaporation, condensation and boiling",
+     "melting, freezing and boiling",
+     "reflection, refraction and dispersion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q074",
+    "kind": "mcq",
+    "topic": "Heat Transfer",
+    "difficulty": 1,
+    "stem": "The main method of heat transfer through solids is,",
+    "options": [
+     "conduction",
+     "convection",
+     "radiation",
+     "evaporation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q075",
+    "kind": "mcq",
+    "topic": "Heat Transfer",
+    "difficulty": 1,
+    "stem": "Metals are good conductors of heat mainly because they have,",
+    "options": [
+     "no atoms",
+     "free electrons",
+     "high density only",
+     "large atoms"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q076",
+    "kind": "mcq",
+    "topic": "Heat Transfer",
+    "difficulty": 1,
+    "stem": "Which group contains only good conductors of heat?",
+    "options": [
+     "wood, plastic, wool",
+     "asbestos, iron, plastic",
+     "silver, copper, aluminium",
+     "copper, wood, clay"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q077",
+    "kind": "mcq",
+    "topic": "Heat Transfer",
+    "difficulty": 1,
+    "stem": "Which is a heat insulator?",
+    "options": [
+     "silver",
+     "wool",
+     "aluminium",
+     "copper"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q078",
+    "kind": "mcq",
+    "topic": "Heat Transfer",
+    "difficulty": 1,
+    "stem": "A bird fluffs its feathers in cold weather to,",
+    "options": [
+     "trap air, a poor conductor, to reduce heat loss",
+     "absorb more radiation only",
+     "fly faster",
+     "cool down"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q079",
+    "kind": "mcq",
+    "topic": "Heat Transfer",
+    "difficulty": 1,
+    "stem": "Seals living in cold water are protected from heat loss by,",
+    "options": [
+     "a thick layer of fat (blubber)",
+     "feathers",
+     "metal scales",
+     "thin skin"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q080",
+    "kind": "mcq",
+    "topic": "Heat Transfer",
+    "difficulty": 1,
+    "stem": "Heat transfer in liquids and gases by the movement of the heated fluid is,",
+    "options": [
+     "radiation",
+     "conduction",
+     "convection",
+     "evaporation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q081",
+    "kind": "mcq",
+    "topic": "Heat Transfer",
+    "difficulty": 1,
+    "stem": "A purple crystal at the bottom of a beaker of water heated below shows coloured water,",
+    "options": [
+     "not moving",
+     "rising above the heated region (convection current)",
+     "spreading only sideways",
+     "sinking"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q082",
+    "kind": "mcq",
+    "topic": "Heat Transfer",
+    "difficulty": 1,
+    "stem": "In convection, heated fluid rises because it,",
+    "options": [
+     "expands and becomes less dense",
+     "becomes more dense",
+     "freezes",
+     "loses mass"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q083",
+    "kind": "mcq",
+    "topic": "Heat Transfer",
+    "difficulty": 1,
+    "stem": "During the day, the land heats faster than the sea and air rises over the land. The wind then blows,",
+    "options": [
+     "from the sea to the land (sea breeze)",
+     "nowhere",
+     "upwards only",
+     "from the land to the sea"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q084",
+    "kind": "mcq",
+    "topic": "Heat Transfer",
+    "difficulty": 1,
+    "stem": "At night, a land breeze blows,",
+    "options": [
+     "vertically",
+     "only in deserts",
+     "from the land towards the sea",
+     "from the sea to the land"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q085",
+    "kind": "mcq",
+    "topic": "Heat Transfer",
+    "difficulty": 1,
+    "stem": "The method of heat transfer that does not need a medium is,",
+    "options": [
+     "convection",
+     "radiation",
+     "evaporation",
+     "conduction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q086",
+    "kind": "mcq",
+    "topic": "Heat Transfer",
+    "difficulty": 1,
+    "stem": "Heat from the sun reaches the earth by,",
+    "options": [
+     "conduction",
+     "convection",
+     "evaporation",
+     "radiation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q087",
+    "kind": "mcq",
+    "topic": "Heat Transfer",
+    "difficulty": 1,
+    "stem": "Which surface absorbs thermal radiation best?",
+    "options": [
+     "shiny silver",
+     "polished white",
+     "mirror",
+     "dull black"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q088",
+    "kind": "mcq",
+    "topic": "Heat Transfer",
+    "difficulty": 1,
+    "stem": "Which surface reflects thermal radiation best?",
+    "options": [
+     "dull black",
+     "rough dark",
+     "matt black",
+     "shiny polished"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q089",
+    "kind": "mcq",
+    "topic": "Heat Transfer",
+    "difficulty": 1,
+    "stem": "Cooking pots are often black underneath so that they,",
+    "options": [
+     "conduct less",
+     "absorb more heat",
+     "reflect more heat",
+     "look clean"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q090",
+    "kind": "mcq",
+    "topic": "Heat Transfer",
+    "difficulty": 1,
+    "stem": "People wear white clothes in hot weather because white,",
+    "options": [
+     "is a good conductor",
+     "produces convection",
+     "reflects most heat radiation",
+     "absorbs most heat radiation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q091",
+    "kind": "mcq",
+    "topic": "Heat Transfer",
+    "difficulty": 1,
+    "stem": "The inner walls of a thermos flask are silvered to reduce heat transfer by,",
+    "options": [
+     "convection",
+     "evaporation",
+     "conduction",
+     "radiation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q092",
+    "kind": "mcq",
+    "topic": "Heat Transfer",
+    "difficulty": 1,
+    "stem": "The vacuum between the double walls of a thermos flask reduces heat transfer by,",
+    "options": [
+     "evaporation only",
+     "reflection",
+     "conduction and convection",
+     "radiation only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q093",
+    "kind": "mcq",
+    "topic": "Heat Transfer",
+    "difficulty": 1,
+    "stem": "The stopper of a thermos flask reduces heat loss by,",
+    "options": [
+     "reflection",
+     "convection and evaporation (and conduction, being an insulator)",
+     "absorption",
+     "radiation only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q094",
+    "kind": "mcq",
+    "topic": "Heat Transfer",
+    "difficulty": 1,
+    "stem": "A thermos flask can be used to,",
+    "options": [
+     "cool food quickly",
+     "heat food",
+     "keep hot things hot and cold things cold",
+     "make ice"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q095",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "The temperature of the air was recorded as lowest in Nuwara Eliya and highest in Trincomalee. The quantity being compared is,",
+    "options": [
+     "specific heat capacity",
+     "heat",
+     "latent heat",
+     "temperature"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q096",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Two bodies at the same temperature are placed in contact. Heat will,",
+    "options": [
+     "flow from the larger to the smaller",
+     "flow continuously",
+     "flow from the smaller to the larger",
+     "not flow between them"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q097",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Which has the greater heat capacity?",
+    "options": [
+     "a bucket of water at 30 °C",
+     "both are equal",
+     "cannot say",
+     "a cup of water at 30 °C"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q098",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "A 0.4 kg glass vessel (c = 840 J kg^{-1} K^{-1}) is heated by 10 K. The heat absorbed is,",
+    "options": [
+     "8400 J",
+     "840 J",
+     "336 J",
+     "3360 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q099",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "A metal spoon in a hot cup of tea gets warm at the handle by,",
+    "options": [
+     "evaporation",
+     "conduction",
+     "convection",
+     "radiation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q100",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "The hand held above a fire (not in the smoke) is warmed mainly by,",
+    "options": [
+     "conduction",
+     "evaporation",
+     "radiation",
+     "convection only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.Q101",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Water is a,",
+    "options": [
+     "poor conductor of heat",
+     "good conductor of heat like metals",
+     "perfect insulator",
+     "superconductor"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.W001",
+    "kind": "one_word",
+    "topic": "Temperature",
+    "difficulty": 1,
+    "stem": "Instrument used to measure temperature.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.W002",
+    "kind": "one_word",
+    "topic": "Temperature",
+    "difficulty": 1,
+    "stem": "Lowest possible temperature.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.W003",
+    "kind": "one_word",
+    "topic": "Temperature",
+    "difficulty": 1,
+    "stem": "SI unit of temperature.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.W004",
+    "kind": "one_word",
+    "topic": "Temperature",
+    "difficulty": 1,
+    "stem": "Melting point of ice in kelvin.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.W005",
+    "kind": "one_word",
+    "topic": "Temperature",
+    "difficulty": 1,
+    "stem": "Boiling point of water on the Fahrenheit scale.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.W006",
+    "kind": "one_word",
+    "topic": "Temperature",
+    "difficulty": 1,
+    "stem": "Liquid used in thermometers for very low temperatures.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.W007",
+    "kind": "one_word",
+    "topic": "Heat",
+    "difficulty": 1,
+    "stem": "SI unit of heat.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.W008",
+    "kind": "one_word",
+    "topic": "Heat",
+    "difficulty": 1,
+    "stem": "State in which two bodies in contact have the same temperature.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.W009",
+    "kind": "one_word",
+    "topic": "Heat",
+    "difficulty": 1,
+    "stem": "Heat needed to raise 1 kg of a substance by 1 K.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.W010",
+    "kind": "one_word",
+    "topic": "Heat",
+    "difficulty": 1,
+    "stem": "Heat absorbed during a change of state at constant temperature.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.W011",
+    "kind": "one_word",
+    "topic": "Heat",
+    "difficulty": 1,
+    "stem": "Conversion of a solid into a liquid.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.W012",
+    "kind": "one_word",
+    "topic": "Heat",
+    "difficulty": 1,
+    "stem": "Vaporisation at the surface below the boiling point.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.W013",
+    "kind": "one_word",
+    "topic": "Expansion and transfer",
+    "difficulty": 1,
+    "stem": "Strip of two metals that bends when heated.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.W014",
+    "kind": "one_word",
+    "topic": "Expansion and transfer",
+    "difficulty": 1,
+    "stem": "Heat transfer through solids by particle collisions.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.W015",
+    "kind": "one_word",
+    "topic": "Expansion and transfer",
+    "difficulty": 1,
+    "stem": "Heat transfer by movement of a fluid.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.W016",
+    "kind": "one_word",
+    "topic": "Expansion and transfer",
+    "difficulty": 1,
+    "stem": "Heat transfer that needs no medium.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.W017",
+    "kind": "one_word",
+    "topic": "Expansion and transfer",
+    "difficulty": 1,
+    "stem": "Daytime wind from the sea to the land.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.W018",
+    "kind": "one_word",
+    "topic": "Expansion and transfer",
+    "difficulty": 1,
+    "stem": "Surface that absorbs radiation best.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.W019",
+    "kind": "one_word",
+    "topic": "Expansion and transfer",
+    "difficulty": 1,
+    "stem": "Flask that keeps liquids hot or cold.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.W020",
+    "kind": "one_word",
+    "topic": "Expansion and transfer",
+    "difficulty": 1,
+    "stem": "Particles that make metals good conductors.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.S001",
+    "kind": "structured",
+    "topic": "Numerical problems",
+    "difficulty": 2,
+    "section_title": "Numerical Problems & Activities",
+    "stem": "Convert (a) 27 °C to kelvin, (b) 250 K to °C.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.S002",
+    "kind": "structured",
+    "topic": "Numerical problems",
+    "difficulty": 2,
+    "section_title": "Numerical Problems & Activities",
+    "stem": "Find the heat needed to raise the temperature of 3 kg of water from 20 °C to 70 °C.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.S003",
+    "kind": "structured",
+    "topic": "Numerical problems",
+    "difficulty": 2,
+    "section_title": "Numerical Problems & Activities",
+    "stem": "14 400 J is given to 0.8 kg of aluminium (c = 900 J kg^{-1} K^{-1}) at 30 °C. Find its final temperature.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.S004",
+    "kind": "structured",
+    "topic": "Numerical problems",
+    "difficulty": 2,
+    "section_title": "Numerical Problems & Activities",
+    "stem": "A 600 g copper vessel contains 1 kg of water at 25 °C. Find the heat needed to bring them to 100 °C (c copper = 400, c water = 4200 J kg^{-1} K^{-1}).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.S005",
+    "kind": "structured",
+    "topic": "Numerical problems",
+    "difficulty": 2,
+    "section_title": "Numerical Problems & Activities",
+    "stem": "Find the heat needed to melt 0.5 kg of ice at 0 °C.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.S006",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Numerical Problems & Activities",
+    "stem": "Describe an activity to show that equal masses of water and coconut oil have different specific heat capacities.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.S007",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Numerical Problems & Activities",
+    "stem": "Describe the ball-and-ring experiment and what it shows.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.S008",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Numerical Problems & Activities",
+    "stem": "Explain how a bimetallic strip switches off an electric iron when it gets too hot.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.S009",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Numerical Problems & Activities",
+    "stem": "Explain the formation of a sea breeze.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C09.S010",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Numerical Problems & Activities",
+    "stem": "Name the parts of a thermos flask that reduce conduction, convection and radiation.",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "**[[Temperature]]** measures the mean kinetic energy of particles; **[[heat]]** is energy that flows because of a temperature difference, from hot to cold, until **thermal equilibrium**.",
+   "sections": [
+    {
+     "heading": "1. Thermometers and Scales",
+     "points": [
+      "First thermometer: **Galileo** (about 1600). **Mercury**: uniform expansion, good conductor, liquid -39 to 357 °C, but toxic. **Alcohol**: freezes at -115 °C, coloured. **Digital**: resistance changes.",
+      "**Celsius**: ice 0 °C, steam 100 °C (100 divisions). **Fahrenheit**: 32 °F and 212 °F (180 divisions).",
+      "**Absolute zero** = -273 °C = 0 K (particles have no kinetic energy). SI unit: **kelvin**; 1 K = 1 °C step."
+     ],
+     "equations": [
+      {
+       "lhs": "T (K)",
+       "rhs": "θ (°C) + 273"
+      }
+     ],
+     "images": []
+    },
+    {
+     "heading": "2. Heat Capacity",
+     "points": [
+      "Heat unit: **joule** (also calorie). Rumford (1798) and Joule showed heat is energy.",
+      "**Heat capacity (C)**: heat per 1 K rise of an object, J K^{-1}; proportional to mass.",
+      "**[[Specific heat capacity]] (c)**: heat per kg per K, J kg^{-1} K^{-1}; water 4200, aluminium 900, iron 460, copper 400.",
+      "Example: 2 kg water by 10 K → Q = 2 × 4200 × 10 = **84 000 J**. Vessel + water: add both heats."
+     ],
+     "equations": [
+      {
+       "lhs": "Q",
+       "rhs": "m c θ"
+      }
+     ],
+     "images": []
+    },
+    {
+     "heading": "3. Change of State and Latent Heat",
+     "points": [
+      "Melting point = freezing point; quoted at **1 atmosphere**; boiling point depends on pressure.",
+      "During a change of state the temperature stays **constant**; the heat (**[[latent heat]]**) breaks bonds between particles.",
+      "**Specific latent heat of fusion** of ice = **3.36 × 10^{5} J kg^{-1}**; freezing releases the same heat.",
+      "**Evaporation**: at the surface, below the boiling point; **boiling**: throughout the liquid (bubbles). Sweating cools by evaporation."
+     ],
+     "equations": [
+      {
+       "lhs": "Q",
+       "rhs": "m L"
+      }
+     ],
+     "images": [
+      {
+       "path": "images/SCI/G11/ch09/g11c9_curve.png",
+       "caption": "Heating curve of ice to steam"
+      }
+     ]
+    },
+    {
+     "heading": "4. Thermal Expansion",
+     "points": [
+      "Solids, liquids and gases **expand** when heated and **contract** when cooled.",
+      "Uses and precautions: gaps in **railway rails**, slack **wires**, hot iron **rims** on cart wheels, loosening a metal **lid** with warm water.",
+      "**Bimetallic strip**: two metals expand unequally and bend → thermostats in irons and rice cookers.",
+      "Liquid in a flask: level first **falls** (glass expands) then **rises** (liquid expands more). Balloon on a heated bottle inflates (air expands)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "5. Heat Transfer",
+     "points": [
+      "**[[Conduction]]**: mainly in solids by particle collisions; metals are good conductors (**free electrons**). Insulators: wood, plastic, wool, air.",
+      "**[[Convection]]**: fluids; heated fluid expands, becomes less dense and rises. **Sea breeze** (day, sea → land) and **land breeze** (night).",
+      "**[[Radiation]]**: electromagnetic waves, **no medium needed** (sun's heat). Dull black surfaces absorb and emit best; shiny and white surfaces reflect.",
+      "**Thermos flask**: vacuum (stops conduction and convection), silvered walls (reduce radiation), insulating stopper."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G11/ch09/g11c9_flask.png",
+       "caption": "Structure of a thermos flask"
+      }
+     ]
+    }
+   ]
+  },
+  "activities": [
+   {
+    "title": "Heat Flow and Thermal Equilibrium",
+    "aim": "To show that heat flows from a hotter body to a colder body until their temperatures are equal.",
+    "materials": [
+     "a heated iron block",
+     "a vessel of cold water",
+     "thermometer",
+     "stirrer"
+    ],
+    "steps": [
+     "Measure the temperature of the cold water.",
+     "Put the hot iron block into the water and stir.",
+     "Record the temperature every minute until it stops changing."
+    ],
+    "observation": "The water temperature rises and then becomes steady; the iron block cools.",
+    "conclusion": "Heat flows from the hotter iron to the colder water until both reach the same temperature (thermal equilibrium).",
+    "setup_image": "images/SCI/G11/ch09/setup_beaker_stir.png"
+   },
+   {
+    "title": "Activity 9.2 — Comparing Heat Capacities",
+    "aim": "To show that different substances and different masses need different amounts of heat for the same temperature rise.",
+    "materials": [
+     "three identical beakers",
+     "water",
+     "coconut oil",
+     "three thermometers",
+     "three identical burners or candles",
+     "stirrer"
+    ],
+    "steps": [
+     "Put a measured volume of water in beaker A, an equal volume of coconut oil in beaker B and twice the volume of water in beaker C.",
+     "Record the starting temperatures.",
+     "Heat all three equally for about 5 minutes and record the temperatures again."
+    ],
+    "observation": "The coconut oil shows the greatest temperature rise; the larger mass of water shows the smallest rise.",
+    "conclusion": "The temperature rise depends on the substance (specific heat capacity) and the mass: Q = mcθ.",
+    "setup_image": "images/SCI/G11/ch09/setup_two_beakers.png"
+   },
+   {
+    "title": "Activity 9.3 — Expansion of Solids (Ball and Ring)",
+    "aim": "To show that solids expand on heating and contract on cooling.",
+    "materials": [
+     "a metal ball with a holder",
+     "a ring through which the cold ball just passes",
+     "Bunsen burner"
+    ],
+    "steps": [
+     "Check that the cold ball passes through the ring.",
+     "Heat the ball strongly and try again.",
+     "Let the ball cool and try again."
+    ],
+    "observation": "The hot ball does not pass through; after cooling it passes again.",
+    "conclusion": "The ball expanded when heated and contracted when cooled.",
+    "setup_image": "images/SCI/G11/ch09/setup_ball_ring.png"
+   },
+   {
+    "title": "Activity 9.4 — Expansion of Liquids",
+    "aim": "To show that liquids expand when heated.",
+    "materials": [
+     "test tube or flask filled with coloured water",
+     "stopper with a narrow glass tube",
+     "vessel of warm water"
+    ],
+    "steps": [
+     "Fit the stopper and tube so the coloured water rises into the tube; mark the level.",
+     "Place the tube in warm water and watch the level."
+    ],
+    "observation": "The level first falls slightly, then rises well above the mark.",
+    "conclusion": "The glass expands first (level falls), then the liquid expands more than the glass (level rises). Liquids expand on heating; thermometers use this.",
+    "setup_image": "images/SCI/G11/ch09/setup_simple_tube.png"
+   },
+   {
+    "title": "Activity 9.5 — Expansion of Gases",
+    "aim": "To show that air expands when heated.",
+    "materials": [
+     "an empty plastic bottle",
+     "a balloon",
+     "ice",
+     "hot water",
+     "two vessels"
+    ],
+    "steps": [
+     "Cool the open bottle in ice, then fit the balloon over its mouth.",
+     "Stand the bottle in hot water.",
+     "Take it out and leave it in the room."
+    ],
+    "observation": "The balloon inflates in hot water and shrinks again as the bottle cools.",
+    "conclusion": "Air expands when heated and contracts when cooled.",
+    "setup_image": "images/SCI/G11/ch09/setup_bottle_balloon.png"
+   },
+   {
+    "title": "Convection Currents in Water",
+    "aim": "To show heat transfer by convection.",
+    "materials": [
+     "beaker of water",
+     "a potassium permanganate crystal",
+     "Bunsen burner",
+     "tripod and gauze"
+    ],
+    "steps": [
+     "Drop a crystal gently to one side of the bottom of the beaker.",
+     "Heat the water gently just below the crystal.",
+     "Watch the purple colour."
+    ],
+    "observation": "Purple water rises above the heated region, moves across the top and sinks on the other side.",
+    "conclusion": "Heated water expands, becomes less dense and rises; cooler water sinks to replace it, forming a convection current.",
+    "setup_image": "images/SCI/G11/ch09/setup_convection.png"
+   }
+  ],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G11.C09.Q001": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q002": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q003": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q004": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q005": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q006": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q007": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q008": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q009": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q010": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q011": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q012": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q013": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q014": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q015": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q016": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q017": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q018": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q019": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q020": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q021": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q022": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q023": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q024": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q025": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q026": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q027": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q028": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q029": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q030": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q031": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q032": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q033": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q034": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q035": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q036": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q037": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q038": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q039": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q040": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q041": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q042": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q043": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q044": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q045": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q046": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q047": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q048": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q049": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q050": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q051": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q052": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q053": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q054": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q055": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q056": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q057": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q058": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q059": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q060": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q061": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q062": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q063": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q064": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q065": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q066": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q067": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q068": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q069": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q070": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q071": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q072": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q073": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q074": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q075": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q076": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q077": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q078": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q079": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q080": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q081": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q082": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q083": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q084": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q085": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q086": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q087": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q088": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q089": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q090": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q091": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q092": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q093": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q094": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q095": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q096": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q097": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q098": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q099": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q100": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.Q101": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C09.W001": {
+   "correct_text": "Thermometer"
+  },
+  "SL_OL.SCI.G11.C09.W002": {
+   "correct_text": "Absolute zero (-273 °C or 0 K)"
+  },
+  "SL_OL.SCI.G11.C09.W003": {
+   "correct_text": "Kelvin (K)"
+  },
+  "SL_OL.SCI.G11.C09.W004": {
+   "correct_text": "273 K"
+  },
+  "SL_OL.SCI.G11.C09.W005": {
+   "correct_text": "212 °F"
+  },
+  "SL_OL.SCI.G11.C09.W006": {
+   "correct_text": "Alcohol (ethanol)"
+  },
+  "SL_OL.SCI.G11.C09.W007": {
+   "correct_text": "Joule (J)"
+  },
+  "SL_OL.SCI.G11.C09.W008": {
+   "correct_text": "Thermal equilibrium"
+  },
+  "SL_OL.SCI.G11.C09.W009": {
+   "correct_text": "Specific heat capacity"
+  },
+  "SL_OL.SCI.G11.C09.W010": {
+   "correct_text": "Latent heat"
+  },
+  "SL_OL.SCI.G11.C09.W011": {
+   "correct_text": "Fusion"
+  },
+  "SL_OL.SCI.G11.C09.W012": {
+   "correct_text": "Evaporation"
+  },
+  "SL_OL.SCI.G11.C09.W013": {
+   "correct_text": "Bimetallic strip"
+  },
+  "SL_OL.SCI.G11.C09.W014": {
+   "correct_text": "Conduction"
+  },
+  "SL_OL.SCI.G11.C09.W015": {
+   "correct_text": "Convection"
+  },
+  "SL_OL.SCI.G11.C09.W016": {
+   "correct_text": "Radiation"
+  },
+  "SL_OL.SCI.G11.C09.W017": {
+   "correct_text": "Sea breeze"
+  },
+  "SL_OL.SCI.G11.C09.W018": {
+   "correct_text": "Dull black surface"
+  },
+  "SL_OL.SCI.G11.C09.W019": {
+   "correct_text": "Thermos (vacuum) flask"
+  },
+  "SL_OL.SCI.G11.C09.W020": {
+   "correct_text": "Free electrons"
+  },
+  "SL_OL.SCI.G11.C09.S001": {
+   "correct_text": "(a) 27 + 273 = 300 K. (b) 250 - 273 = -23 °C."
+  },
+  "SL_OL.SCI.G11.C09.S002": {
+   "correct_text": "Q = mcθ = 3 x 4200 x 50 = 630 000 J"
+  },
+  "SL_OL.SCI.G11.C09.S003": {
+   "correct_text": "θ = Q/(mc) = 14 400/(0.8 x 900) = 20 °C; final = 30 + 20 = 50 °C"
+  },
+  "SL_OL.SCI.G11.C09.S004": {
+   "correct_text": "Vessel: 0.6 x 400 x 75 = 18 000 J; water: 1 x 4200 x 75 = 315 000 J; total = 333 000 J"
+  },
+  "SL_OL.SCI.G11.C09.S005": {
+   "correct_text": "Q = mL = 0.5 x 3.36 x 10^{5} = 1.68 x 10^{5} J"
+  },
+  "SL_OL.SCI.G11.C09.S006": {
+   "correct_text": "Heat equal masses in identical beakers with identical burners for the same time; measure the temperature rises. The oil's temperature rises more, so it needs less heat per kg per degree: a lower specific heat capacity."
+  },
+  "SL_OL.SCI.G11.C09.S007": {
+   "correct_text": "The cold ball passes through the ring; after heating it does not pass; after cooling it passes again. Solids expand when heated and contract when cooled."
+  },
+  "SL_OL.SCI.G11.C09.S008": {
+   "correct_text": "The two metals expand by different amounts, so the strip bends away from the contact as it heats, breaking the circuit; on cooling it straightens and reconnects."
+  },
+  "SL_OL.SCI.G11.C09.S009": {
+   "correct_text": "By day the land heats faster than the sea; air over the land warms, expands and rises; cooler air from the sea moves in to replace it: sea breeze (convection)."
+  },
+  "SL_OL.SCI.G11.C09.S010": {
+   "correct_text": "Vacuum between double walls: conduction and convection. Silvered walls: radiation. Insulating stopper: conduction, convection and evaporation."
+  }
+ }
+}

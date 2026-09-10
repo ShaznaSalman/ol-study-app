@@ -1,0 +1,2338 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G11.C10",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G11",
+  "part": "II",
+  "number": 10,
+  "title": "Power and Energy of Electric Appliances",
+  "strands": "Physics",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 10.1–10.5: electric power P = VI; electrical energy E = Pt = VIt; efficiency and saving energy; the national grid; domestic circuit components (overload breaker, meter, isolator, RCCB, MCBs, fuses, switches, sockets, wiring colours) and safety; energy in kilowatt hours and electricity bills.",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G11.C10.Q001",
+    "kind": "mcq",
+    "topic": "Electric Power",
+    "difficulty": 1,
+    "stem": "Power is,",
+    "options": [
+     "the voltage across a device",
+     "the rate of doing work or of using energy",
+     "the current in a circuit",
+     "the total energy used"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q002",
+    "kind": "mcq",
+    "topic": "Electric Power",
+    "difficulty": 1,
+    "stem": "The power of an electric appliance working at voltage V and drawing current I is,",
+    "options": [
+     "P = VI",
+     "P = I/V",
+     "P = V/I",
+     "P = V + I"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q003",
+    "kind": "mcq",
+    "topic": "Electric Power",
+    "difficulty": 1,
+    "stem": "The unit of electric power is the,",
+    "options": [
+     "ampere (A)",
+     "volt (V)",
+     "watt (W)",
+     "joule (J)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q004",
+    "kind": "mcq",
+    "topic": "Electric Power",
+    "difficulty": 1,
+    "stem": "1 watt is equal to,",
+    "options": [
+     "1 volt per ampere",
+     "1 kilowatt hour",
+     "1 joule per second",
+     "1 joule per hour"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q005",
+    "kind": "mcq",
+    "topic": "Electric Power",
+    "difficulty": 1,
+    "stem": "A bulb across 12 V draws 2 A. Its power is,",
+    "options": [
+     "6 W",
+     "24 W",
+     "0.17 W",
+     "14 W"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q006",
+    "kind": "mcq",
+    "topic": "Electric Power",
+    "difficulty": 1,
+    "stem": "A 2000 W oven works on 230 V. The current it draws is about,",
+    "options": [
+     "8.7 A",
+     "0.115 A",
+     "460 A",
+     "2230 A"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q007",
+    "kind": "mcq",
+    "topic": "Electric Power",
+    "difficulty": 1,
+    "stem": "A 6 V bicycle lamp draws 0.6 A. Its power is,",
+    "options": [
+     "0.1 W",
+     "10 W",
+     "6.6 W",
+     "3.6 W"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q008",
+    "kind": "mcq",
+    "topic": "Electric Power",
+    "difficulty": 1,
+    "stem": "A torch bulb is rated 2.5 V, 0.3 A. Its power is,",
+    "options": [
+     "0.12 W",
+     "2.8 W",
+     "0.75 W",
+     "8.3 W"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q009",
+    "kind": "mcq",
+    "topic": "Electric Power",
+    "difficulty": 1,
+    "stem": "A 750 W water pump runs on 230 V. The current it draws is about,",
+    "options": [
+     "0.31 A",
+     "172 A",
+     "980 A",
+     "3.3 A"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q010",
+    "kind": "mcq",
+    "topic": "Electric Power",
+    "difficulty": 1,
+    "stem": "In the heating element of an electric oven, electrical energy is converted,",
+    "options": [
+     "into light only",
+     "into kinetic energy",
+     "into sound and light",
+     "only into heat"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q011",
+    "kind": "mcq",
+    "topic": "Electric Power",
+    "difficulty": 1,
+    "stem": "In a motor, besides kinetic energy, part of the electrical energy becomes,",
+    "options": [
+     "light only",
+     "chemical energy only",
+     "nuclear energy",
+     "heat (and sound)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q012",
+    "kind": "mcq",
+    "topic": "Electrical Energy",
+    "difficulty": 1,
+    "stem": "The energy used by an appliance of power P in time t is,",
+    "options": [
+     "E = t/P",
+     "E = P + t",
+     "E = P/t",
+     "E = Pt"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q013",
+    "kind": "mcq",
+    "topic": "Electrical Energy",
+    "difficulty": 1,
+    "stem": "Since P = VI, the energy used is also,",
+    "options": [
+     "E = V + I + t",
+     "E = VI/t",
+     "E = VIt",
+     "E = V/It"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q014",
+    "kind": "mcq",
+    "topic": "Electrical Energy",
+    "difficulty": 1,
+    "stem": "With P in watts and t in seconds, energy is in,",
+    "options": [
+     "joules",
+     "kilowatt hours",
+     "amperes",
+     "watts"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q015",
+    "kind": "mcq",
+    "topic": "Electrical Energy",
+    "difficulty": 1,
+    "stem": "A 50 W headlamp used for 1.5 hours uses,",
+    "options": [
+     "750 000 J",
+     "270 000 J",
+     "4500 J",
+     "75 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q016",
+    "kind": "mcq",
+    "topic": "Electrical Energy",
+    "difficulty": 1,
+    "stem": "A 6 V lamp drawing 0.6 A for 5 minutes uses,",
+    "options": [
+     "108 J",
+     "18 J",
+     "1080 J",
+     "3.6 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q017",
+    "kind": "mcq",
+    "topic": "Electrical Energy",
+    "difficulty": 1,
+    "stem": "A 12 V motorcycle bulb drawing 2 A for 10 minutes uses,",
+    "options": [
+     "24 J",
+     "240 J",
+     "1440 J",
+     "14 400 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q018",
+    "kind": "mcq",
+    "topic": "Electrical Energy",
+    "difficulty": 1,
+    "stem": "Two 50 W headlamps and two 10 W rear lamps are on for half an hour. The energy used is,",
+    "options": [
+     "60 Wh only",
+     "216 000 J",
+     "120 J",
+     "432 000 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q019",
+    "kind": "mcq",
+    "topic": "Electrical Energy",
+    "difficulty": 1,
+    "stem": "The total energy used by an appliance depends on its power and,",
+    "options": [
+     "its colour",
+     "the length of its plug",
+     "the time it is used",
+     "its mass"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q020",
+    "kind": "mcq",
+    "topic": "Efficiency and Saving Energy",
+    "difficulty": 1,
+    "stem": "For the same light, which type of bulb uses the least power?",
+    "options": [
+     "LED bulb",
+     "halogen lamp",
+     "fluorescent tube",
+     "filament bulb"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q021",
+    "kind": "mcq",
+    "topic": "Efficiency and Saving Energy",
+    "difficulty": 1,
+    "stem": "LED bulbs are not yet widely used in Sri Lanka mainly because of their,",
+    "options": [
+     "short life",
+     "poor light",
+     "high initial cost",
+     "high power use"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q022",
+    "kind": "mcq",
+    "topic": "Efficiency and Saving Energy",
+    "difficulty": 1,
+    "stem": "If 40% of the energy supplied to an appliance is lost as heat, its efficiency is,",
+    "options": [
+     "100%",
+     "140%",
+     "40%",
+     "60%"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q023",
+    "kind": "mcq",
+    "topic": "Efficiency and Saving Energy",
+    "difficulty": 1,
+    "stem": "The most efficient way to heat water among these is,",
+    "options": [
+     "a coil cooker with an open pan",
+     "a ceiling fan",
+     "an immersion heater",
+     "an old coil hot plate"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q024",
+    "kind": "mcq",
+    "topic": "Efficiency and Saving Energy",
+    "difficulty": 1,
+    "stem": "A microwave oven is efficient because,",
+    "options": [
+     "it has a large coil",
+     "it heats the air of the kitchen",
+     "it uses gas",
+     "heat is produced inside the food"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q025",
+    "kind": "mcq",
+    "topic": "Efficiency and Saving Energy",
+    "difficulty": 1,
+    "stem": "An induction cooker heats,",
+    "options": [
+     "the cooker surface first",
+     "only the bottom of the cooking pot by a changing magnetic field",
+     "the air around the pot",
+     "using a flame"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q026",
+    "kind": "mcq",
+    "topic": "Efficiency and Saving Energy",
+    "difficulty": 1,
+    "stem": "LED-lit LCD televisions compared with cathode-ray-tube televisions use,",
+    "options": [
+     "more power",
+     "much less power",
+     "no power",
+     "the same power"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q027",
+    "kind": "mcq",
+    "topic": "Efficiency and Saving Energy",
+    "difficulty": 1,
+    "stem": "For cooling a room, the more efficient choice is usually,",
+    "options": [
+     "a ceiling fan",
+     "an electric heater",
+     "a filament bulb",
+     "a table fan"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q028",
+    "kind": "mcq",
+    "topic": "Efficiency and Saving Energy",
+    "difficulty": 1,
+    "stem": "Ironing all the week's clothes at once saves electricity because,",
+    "options": [
+     "fuses do not blow",
+     "the iron becomes more powerful",
+     "less water is needed",
+     "energy for heating up the iron is used only once"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q029",
+    "kind": "mcq",
+    "topic": "Efficiency and Saving Energy",
+    "difficulty": 1,
+    "stem": "Which habit saves electricity?",
+    "options": [
+     "opening the fridge often",
+     "using filament bulbs",
+     "switching off unwanted lights",
+     "leaving the TV on standby all night"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q030",
+    "kind": "mcq",
+    "topic": "Efficiency and Saving Energy",
+    "difficulty": 1,
+    "stem": "Using the most efficient devices helps to,",
+    "options": [
+     "make appliances heavier",
+     "raise the mains voltage",
+     "reduce the future energy crisis",
+     "increase electricity bills"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q031",
+    "kind": "mcq",
+    "topic": "The National Grid",
+    "difficulty": 1,
+    "stem": "For transmission across the country, generated electricity is stepped up to,",
+    "options": [
+     "12 V",
+     "132 kV or 220 kV",
+     "230 V",
+     "11 V"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q032",
+    "kind": "mcq",
+    "topic": "The National Grid",
+    "difficulty": 1,
+    "stem": "The device that raises voltage for transmission is a,",
+    "options": [
+     "step-up transformer",
+     "rectifier",
+     "step-down transformer",
+     "fuse"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q033",
+    "kind": "mcq",
+    "topic": "The National Grid",
+    "difficulty": 1,
+    "stem": "The voltage supplied to Sri Lankan homes is,",
+    "options": [
+     "33 kV",
+     "11 kV",
+     "230 V",
+     "110 V"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q034",
+    "kind": "mcq",
+    "topic": "The National Grid",
+    "difficulty": 1,
+    "stem": "Mains electricity in Sri Lanka is,",
+    "options": [
+     "alternating current at 60 Hz",
+     "direct current",
+     "alternating current at 50 Hz",
+     "direct current at 230 V"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q035",
+    "kind": "mcq",
+    "topic": "The National Grid",
+    "difficulty": 1,
+    "stem": "Electricity enters a house through two wires called,",
+    "options": [
+     "positive and negative",
+     "live and neutral",
+     "red and green",
+     "earth and live"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q036",
+    "kind": "mcq",
+    "topic": "Domestic Circuit Components",
+    "difficulty": 1,
+    "stem": "The first device the supply passes through, which disconnects it if more than about 40 A flows, is the,",
+    "options": [
+     "MCB",
+     "RCCB",
+     "switch",
+     "overload circuit breaker (service fuse)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q037",
+    "kind": "mcq",
+    "topic": "Domestic Circuit Components",
+    "difficulty": 1,
+    "stem": "A fuse wire is made of an alloy of,",
+    "options": [
+     "aluminium and copper",
+     "lead and tin",
+     "iron and nickel",
+     "copper and zinc"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q038",
+    "kind": "mcq",
+    "topic": "Domestic Circuit Components",
+    "difficulty": 1,
+    "stem": "A fuse works because when too much current flows,",
+    "options": [
+     "it cools down",
+     "the fuse wire heats up and melts",
+     "it stores charge",
+     "it becomes magnetic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q039",
+    "kind": "mcq",
+    "topic": "Domestic Circuit Components",
+    "difficulty": 1,
+    "stem": "The electricity meter records energy in,",
+    "options": [
+     "watts",
+     "joules",
+     "amperes",
+     "kilowatt hours (kWh)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q040",
+    "kind": "mcq",
+    "topic": "Domestic Circuit Components",
+    "difficulty": 1,
+    "stem": "The overload circuit breaker and the electricity meter belong to,",
+    "options": [
+     "the electricity supplier",
+     "the householder",
+     "the RCCB",
+     "the electrician"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q041",
+    "kind": "mcq",
+    "topic": "Domestic Circuit Components",
+    "difficulty": 1,
+    "stem": "The isolator (main switch) can disconnect,",
+    "options": [
+     "only the earth wire",
+     "both the live and neutral wires (double pole)",
+     "only the neutral wire",
+     "only one room"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q042",
+    "kind": "mcq",
+    "topic": "Domestic Circuit Components",
+    "difficulty": 1,
+    "stem": "The isolator allows a maximum current of about,",
+    "options": [
+     "30 A",
+     "6 A",
+     "13 A",
+     "100 A"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q043",
+    "kind": "mcq",
+    "topic": "Domestic Circuit Components",
+    "difficulty": 1,
+    "stem": "The device that protects people from electric shock by detecting leakage current is the,",
+    "options": [
+     "fuse",
+     "MCB",
+     "RCCB (trip switch)",
+     "meter"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q044",
+    "kind": "mcq",
+    "topic": "Domestic Circuit Components",
+    "difficulty": 1,
+    "stem": "An RCCB trips when the leakage current to earth is about,",
+    "options": [
+     "35 mA",
+     "35 A",
+     "350 A",
+     "3.5 A"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q045",
+    "kind": "mcq",
+    "topic": "Domestic Circuit Components",
+    "difficulty": 1,
+    "stem": "The RCCB works on the principle of,",
+    "options": [
+     "static electricity",
+     "the heating effect only",
+     "chemical effect",
+     "electromagnetic induction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q046",
+    "kind": "mcq",
+    "topic": "Domestic Circuit Components",
+    "difficulty": 1,
+    "stem": "The maximum current of a lighting circuit is limited to,",
+    "options": [
+     "30 A",
+     "40 A",
+     "13 A",
+     "6 A"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q047",
+    "kind": "mcq",
+    "topic": "Domestic Circuit Components",
+    "difficulty": 1,
+    "stem": "Plug (socket) circuits for kitchens are rated for about,",
+    "options": [
+     "13 A",
+     "6 A",
+     "30 A",
+     "1 A"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q048",
+    "kind": "mcq",
+    "topic": "Domestic Circuit Components",
+    "difficulty": 1,
+    "stem": "If too much current flows in one circuit, the MCB,",
+    "options": [
+     "increases the voltage",
+     "switches off the whole town",
+     "does nothing",
+     "switches off that circuit only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q049",
+    "kind": "mcq",
+    "topic": "Domestic Circuit Components",
+    "difficulty": 1,
+    "stem": "MCBs and fuses protect against,",
+    "options": [
+     "lightning",
+     "overheating of cables and fires due to excess current",
+     "electric shock to people",
+     "low voltage"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q050",
+    "kind": "mcq",
+    "topic": "Domestic Circuit Components",
+    "difficulty": 1,
+    "stem": "In older circuits, a lighting circuit was protected by a,",
+    "options": [
+     "5 A fuse",
+     "40 A fuse",
+     "1 A fuse",
+     "30 A fuse"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q051",
+    "kind": "mcq",
+    "topic": "Domestic Circuit Components",
+    "difficulty": 1,
+    "stem": "A unit containing the isolator, RCCB and MCBs together is called a,",
+    "options": [
+     "consumer unit",
+     "plug top",
+     "transformer",
+     "meter"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q052",
+    "kind": "mcq",
+    "topic": "Domestic Circuit Components",
+    "difficulty": 1,
+    "stem": "Fuses and switches must always be connected in the,",
+    "options": [
+     "neutral wire",
+     "live wire",
+     "earth wire",
+     "any wire"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q053",
+    "kind": "mcq",
+    "topic": "Live, Neutral and Earth",
+    "difficulty": 1,
+    "stem": "The neutral wire is,",
+    "options": [
+     "used only for lights",
+     "at 230 V",
+     "earthed near the transformer and at about zero potential",
+     "not connected"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q054",
+    "kind": "mcq",
+    "topic": "Live, Neutral and Earth",
+    "difficulty": 1,
+    "stem": "A current of about 100 mA through the body,",
+    "options": [
+     "charges the body",
+     "can cause death",
+     "is too small to feel",
+     "is harmless"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q055",
+    "kind": "mcq",
+    "topic": "Live, Neutral and Earth",
+    "difficulty": 1,
+    "stem": "A current of about 50 mA through the body is,",
+    "options": [
+     "unnoticeable",
+     "a major electric shock",
+     "a safe current",
+     "a short circuit"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q056",
+    "kind": "mcq",
+    "topic": "Live, Neutral and Earth",
+    "difficulty": 1,
+    "stem": "The colour of the live wire insulation (new code) is,",
+    "options": [
+     "brown",
+     "blue",
+     "green",
+     "black"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q057",
+    "kind": "mcq",
+    "topic": "Live, Neutral and Earth",
+    "difficulty": 1,
+    "stem": "The colour of the neutral wire insulation (new code) is,",
+    "options": [
+     "blue",
+     "green",
+     "brown",
+     "red"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q058",
+    "kind": "mcq",
+    "topic": "Live, Neutral and Earth",
+    "difficulty": 1,
+    "stem": "The earth wire is coloured,",
+    "options": [
+     "blue",
+     "brown",
+     "black",
+     "green (or green and yellow)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q059",
+    "kind": "mcq",
+    "topic": "Live, Neutral and Earth",
+    "difficulty": 1,
+    "stem": "In the old colour code, live and neutral were,",
+    "options": [
+     "blue and brown",
+     "red and black",
+     "white and black",
+     "green and yellow"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q060",
+    "kind": "mcq",
+    "topic": "Live, Neutral and Earth",
+    "difficulty": 1,
+    "stem": "The large (top) pin of a three-pin plug is connected to,",
+    "options": [
+     "the earth wire and the metal case of the appliance",
+     "the neutral wire",
+     "the live wire",
+     "the fuse only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q061",
+    "kind": "mcq",
+    "topic": "Live, Neutral and Earth",
+    "difficulty": 1,
+    "stem": "Three-pin plugs are used for metal-cased appliances so that,",
+    "options": [
+     "the voltage is lower",
+     "a leakage current flows to earth and trips the RCCB",
+     "the appliance looks better",
+     "the appliance uses less power"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q062",
+    "kind": "mcq",
+    "topic": "Live, Neutral and Earth",
+    "difficulty": 1,
+    "stem": "Two-pin plugs can be used for appliances with,",
+    "options": [
+     "plastic (double insulated) covers",
+     "metal cases",
+     "no switches",
+     "high power"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q063",
+    "kind": "mcq",
+    "topic": "Live, Neutral and Earth",
+    "difficulty": 1,
+    "stem": "Bulbs and sockets in a house are connected,",
+    "options": [
+     "through the earth wire",
+     "in series",
+     "in parallel",
+     "one at a time"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q064",
+    "kind": "mcq",
+    "topic": "Live, Neutral and Earth",
+    "difficulty": 1,
+    "stem": "Because switches are in the live wire, touching a bulb holder with the switch off,",
+    "options": [
+     "trips the meter",
+     "blows the fuse",
+     "does not give a shock",
+     "always gives a shock"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q065",
+    "kind": "mcq",
+    "topic": "Live, Neutral and Earth",
+    "difficulty": 1,
+    "stem": "A cable with a cross-section of 1 mm^{2} is used for currents of about,",
+    "options": [
+     "5 A to 6 A",
+     "30 A",
+     "40 A",
+     "13 A to 15 A"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q066",
+    "kind": "mcq",
+    "topic": "Live, Neutral and Earth",
+    "difficulty": 1,
+    "stem": "A ring circuit for sockets allows thinner cables because,",
+    "options": [
+     "each socket receives current through two paths",
+     "it carries less voltage",
+     "it has no fuse",
+     "it uses DC"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q067",
+    "kind": "mcq",
+    "topic": "Safety",
+    "difficulty": 1,
+    "stem": "After a trip, the correct order is,",
+    "options": [
+     "push all switches up at once",
+     "replace the fuse with a nail",
+     "leave it off",
+     "switch off the overload breaker, reset the RCCB or MCB, then switch on the breaker"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q068",
+    "kind": "mcq",
+    "topic": "Safety",
+    "difficulty": 1,
+    "stem": "Which is a safe practice?",
+    "options": [
+     "standing on a rubber mat while ironing",
+     "touching switches with wet hands",
+     "connecting many heaters to one multi-plug",
+     "inserting wires directly into sockets"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q069",
+    "kind": "mcq",
+    "topic": "Safety",
+    "difficulty": 1,
+    "stem": "Before changing a bulb in a bathroom you should,",
+    "options": [
+     "stand on a metal stool",
+     "leave the switch on",
+     "switch off the main switch or breaker",
+     "wet your hands"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q070",
+    "kind": "mcq",
+    "topic": "Safety",
+    "difficulty": 1,
+    "stem": "During heavy lightning, it is advisable to,",
+    "options": [
+     "use all appliances",
+     "stand under a tree",
+     "touch the metal taps",
+     "unplug radios and televisions"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q071",
+    "kind": "mcq",
+    "topic": "Safety",
+    "difficulty": 1,
+    "stem": "The RCCB should be tested every few days by,",
+    "options": [
+     "pulling the main cable",
+     "pressing its test button",
+     "pouring water on it",
+     "removing the fuse"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q072",
+    "kind": "mcq",
+    "topic": "Safety",
+    "difficulty": 1,
+    "stem": "In case of an electrical fire, first,",
+    "options": [
+     "open all windows",
+     "touch the burning cable",
+     "disconnect the supply at the main switch",
+     "pour water on the live wires"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q073",
+    "kind": "mcq",
+    "topic": "Safety",
+    "difficulty": 1,
+    "stem": "RCCBs do NOT give assured protection against,",
+    "options": [
+     "lightning damage",
+     "a 35 mA leak",
+     "electric shock",
+     "earth leakage"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q074",
+    "kind": "mcq",
+    "topic": "Kilowatt Hours",
+    "difficulty": 1,
+    "stem": "One kilowatt hour is the energy used by,",
+    "options": [
+     "a 1 W appliance in one second",
+     "a 1 kW appliance in one hour",
+     "a 1 kW appliance in one second",
+     "a 1 W appliance in one hour"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q075",
+    "kind": "mcq",
+    "topic": "Kilowatt Hours",
+    "difficulty": 1,
+    "stem": "1 kWh is equal to,",
+    "options": [
+     "3600 J",
+     "3 600 000 J",
+     "60 000 J",
+     "1000 J"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q076",
+    "kind": "mcq",
+    "topic": "Kilowatt Hours",
+    "difficulty": 1,
+    "stem": "One 'unit' on the electricity bill is,",
+    "options": [
+     "1 J",
+     "1 W",
+     "1 kW",
+     "1 kWh"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q077",
+    "kind": "mcq",
+    "topic": "Kilowatt Hours",
+    "difficulty": 1,
+    "stem": "A 1500 W heater used for half an hour uses,",
+    "options": [
+     "0.75 kWh",
+     "1.5 kWh",
+     "750 kWh",
+     "3 kWh"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q078",
+    "kind": "mcq",
+    "topic": "Kilowatt Hours",
+    "difficulty": 1,
+    "stem": "Four 100 W bulbs used for 3 hours a day use per day,",
+    "options": [
+     "1.2 kWh",
+     "0.3 kWh",
+     "300 kWh",
+     "12 kWh"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q079",
+    "kind": "mcq",
+    "topic": "Kilowatt Hours",
+    "difficulty": 1,
+    "stem": "Four 100 W bulbs for 3 h and five 60 W bulbs for 4 h daily use in 30 days,",
+    "options": [
+     "2.4 kWh",
+     "72 kWh",
+     "24 kWh",
+     "720 kWh"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q080",
+    "kind": "mcq",
+    "topic": "Kilowatt Hours",
+    "difficulty": 1,
+    "stem": "A 2 kW kettle used for 15 minutes uses,",
+    "options": [
+     "0.5 kWh",
+     "30 kWh",
+     "2 kWh",
+     "8 kWh"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q081",
+    "kind": "mcq",
+    "topic": "Kilowatt Hours",
+    "difficulty": 1,
+    "stem": "A 40 W bulb left on for 25 hours uses,",
+    "options": [
+     "10 kWh",
+     "1 kWh",
+     "40 kWh",
+     "0.4 kWh"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q082",
+    "kind": "mcq",
+    "topic": "Kilowatt Hours",
+    "difficulty": 1,
+    "stem": "If 60 units cost Rs. 7.50 each and the next 30 cost Rs. 10.00 each, the bill for 75 units is,",
+    "options": [
+     "Rs. 450",
+     "Rs. 750",
+     "Rs. 600",
+     "Rs. 562.50"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q083",
+    "kind": "mcq",
+    "topic": "Kilowatt Hours",
+    "difficulty": 1,
+    "stem": "Joules are not used on electricity bills because,",
+    "options": [
+     "joules cannot measure electricity",
+     "the numbers would be very large",
+     "meters cannot count joules",
+     "joules are too large"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q084",
+    "kind": "mcq",
+    "topic": "Kilowatt Hours",
+    "difficulty": 1,
+    "stem": "Which appliance uses the most energy if each is used for 1 hour?",
+    "options": [
+     "a 2000 W heater",
+     "a 10 W LED",
+     "a 60 W bulb",
+     "a 100 W TV"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q085",
+    "kind": "mcq",
+    "topic": "Kilowatt Hours",
+    "difficulty": 1,
+    "stem": "An appliance rated 230 V, 1150 W has a current of,",
+    "options": [
+     "50 A",
+     "264 A",
+     "5 A",
+     "0.2 A"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q086",
+    "kind": "mcq",
+    "topic": "Kilowatt Hours",
+    "difficulty": 1,
+    "stem": "Which fuse rating suits a 230 V, 2300 W heater?",
+    "options": [
+     "13 A",
+     "5 A",
+     "3 A",
+     "1 A"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q087",
+    "kind": "mcq",
+    "topic": "Kilowatt Hours",
+    "difficulty": 1,
+    "stem": "The maximum power that a 6 A lighting circuit at 230 V can supply is about,",
+    "options": [
+     "38 W",
+     "230 W",
+     "6 W",
+     "1380 W"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q088",
+    "kind": "mcq",
+    "topic": "Kilowatt Hours",
+    "difficulty": 1,
+    "stem": "A 13 A socket at 230 V can safely supply up to about,",
+    "options": [
+     "300 W",
+     "30 000 W",
+     "3000 W",
+     "13 W"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q089",
+    "kind": "mcq",
+    "topic": "Kilowatt Hours",
+    "difficulty": 1,
+    "stem": "Connecting too many appliances to one socket with a multi-plug may,",
+    "options": [
+     "reduce the current",
+     "lower the bill",
+     "protect the appliances",
+     "draw too much current and overheat the cable"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q090",
+    "kind": "mcq",
+    "topic": "Kilowatt Hours",
+    "difficulty": 1,
+    "stem": "Using a 30 A fuse wire in a 6 A lighting circuit is dangerous because,",
+    "options": [
+     "the RCCB will be damaged",
+     "the bulbs will be dimmer",
+     "the meter will stop",
+     "the cable may overheat before the fuse melts"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q091",
+    "kind": "mcq",
+    "topic": "Kilowatt Hours",
+    "difficulty": 1,
+    "stem": "A short circuit happens when,",
+    "options": [
+     "a switch is turned off",
+     "a bulb is removed",
+     "the meter is read",
+     "live and neutral touch, giving a very large current"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q092",
+    "kind": "mcq",
+    "topic": "Kilowatt Hours",
+    "difficulty": 1,
+    "stem": "An appliance that changes electrical energy mainly into kinetic energy is a,",
+    "options": [
+     "fan",
+     "kettle",
+     "filament bulb",
+     "toaster"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q093",
+    "kind": "mcq",
+    "topic": "Kilowatt Hours",
+    "difficulty": 1,
+    "stem": "An appliance that changes electrical energy mainly into heat is a,",
+    "options": [
+     "fan",
+     "radio",
+     "rice cooker",
+     "drill"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q094",
+    "kind": "mcq",
+    "topic": "Kilowatt Hours",
+    "difficulty": 1,
+    "stem": "The power rating of an appliance is printed on its,",
+    "options": [
+     "cable",
+     "plug",
+     "fuse",
+     "label (rating plate)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q095",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "A 100 W bulb and a 60 W bulb are both on for 10 hours. Together they use,",
+    "options": [
+     "160 kWh",
+     "0.16 kWh",
+     "1.6 kWh",
+     "16 kWh"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q096",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "An electric iron draws 4 A from the 230 V mains. Its power is,",
+    "options": [
+     "0.017 W",
+     "920 W",
+     "57.5 W",
+     "234 W"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q097",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Which device must be reset by lifting its lever after it trips?",
+    "options": [
+     "the meter",
+     "a bulb",
+     "a fuse wire",
+     "an MCB or RCCB"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q098",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Replacing blown fuse wires is inconvenient, so modern circuits use,",
+    "options": [
+     "no protection",
+     "nails",
+     "thicker fuse wires",
+     "MCBs"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q099",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "The energy used by a 5 W LED bulb in 200 hours is,",
+    "options": [
+     "5 kWh",
+     "0.2 kWh",
+     "1 kWh",
+     "40 kWh"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q100",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "A device that converts electrical energy mainly into light and some heat is a,",
+    "options": [
+     "bulb",
+     "motor",
+     "kettle",
+     "fan"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.Q101",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Which statement about the earth wire is correct?",
+    "options": [
+     "it is at 230 V",
+     "it always carries the full current",
+     "normally it carries no current",
+     "it is connected to the switch"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.W001",
+    "kind": "one_word",
+    "topic": "Power and energy",
+    "difficulty": 1,
+    "stem": "Unit of power.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.W002",
+    "kind": "one_word",
+    "topic": "Power and energy",
+    "difficulty": 1,
+    "stem": "Equation linking power, voltage and current.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.W003",
+    "kind": "one_word",
+    "topic": "Power and energy",
+    "difficulty": 1,
+    "stem": "Equation for electrical energy in terms of P and t.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.W004",
+    "kind": "one_word",
+    "topic": "Power and energy",
+    "difficulty": 1,
+    "stem": "Commercial unit of electrical energy.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.W005",
+    "kind": "one_word",
+    "topic": "Power and energy",
+    "difficulty": 1,
+    "stem": "Number of joules in 1 kWh.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.W006",
+    "kind": "one_word",
+    "topic": "Power and energy",
+    "difficulty": 1,
+    "stem": "Most efficient type of bulb for lighting.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.W007",
+    "kind": "one_word",
+    "topic": "Power and energy",
+    "difficulty": 1,
+    "stem": "Mains voltage in Sri Lanka.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.W008",
+    "kind": "one_word",
+    "topic": "Power and energy",
+    "difficulty": 1,
+    "stem": "Frequency of the mains supply.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.W009",
+    "kind": "one_word",
+    "topic": "Domestic circuit",
+    "difficulty": 1,
+    "stem": "Device that protects people from electric shock.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.W010",
+    "kind": "one_word",
+    "topic": "Domestic circuit",
+    "difficulty": 1,
+    "stem": "Device that switches off one circuit when overloaded.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.W011",
+    "kind": "one_word",
+    "topic": "Domestic circuit",
+    "difficulty": 1,
+    "stem": "Double-pole switch that disconnects the whole house.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.W012",
+    "kind": "one_word",
+    "topic": "Domestic circuit",
+    "difficulty": 1,
+    "stem": "Alloy used for fuse wire.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.W013",
+    "kind": "one_word",
+    "topic": "Domestic circuit",
+    "difficulty": 1,
+    "stem": "Maximum current of a lighting circuit.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.W014",
+    "kind": "one_word",
+    "topic": "Domestic circuit",
+    "difficulty": 1,
+    "stem": "Maximum current of a socket (plug) circuit.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.W015",
+    "kind": "one_word",
+    "topic": "Domestic circuit",
+    "difficulty": 1,
+    "stem": "Colour of the live wire (new code).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.W016",
+    "kind": "one_word",
+    "topic": "Domestic circuit",
+    "difficulty": 1,
+    "stem": "Colour of the neutral wire (new code).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.W017",
+    "kind": "one_word",
+    "topic": "Domestic circuit",
+    "difficulty": 1,
+    "stem": "Colour of the earth wire.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.W018",
+    "kind": "one_word",
+    "topic": "Domestic circuit",
+    "difficulty": 1,
+    "stem": "Wire to which switches and fuses must be connected.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.W019",
+    "kind": "one_word",
+    "topic": "Domestic circuit",
+    "difficulty": 1,
+    "stem": "Way bulbs and sockets are connected in a house.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.W020",
+    "kind": "one_word",
+    "topic": "Domestic circuit",
+    "difficulty": 1,
+    "stem": "Unit containing isolator, RCCB and MCBs.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.S001",
+    "kind": "structured",
+    "topic": "Numerical problems",
+    "difficulty": 2,
+    "section_title": "Numerical Problems & Activities",
+    "stem": "A 750 W pump runs on 230 V. Find the current and the energy used in 2 hours (in kWh).",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.S002",
+    "kind": "structured",
+    "topic": "Numerical problems",
+    "difficulty": 2,
+    "section_title": "Numerical Problems & Activities",
+    "stem": "A torch bulb is rated 2.5 V, 0.3 A. Find its power. If it is 42% efficient at producing light, what happens to the rest?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.S003",
+    "kind": "structured",
+    "topic": "Numerical problems",
+    "difficulty": 2,
+    "section_title": "Numerical Problems & Activities",
+    "stem": "Two 50 W headlamps and two 10 W tail lamps are on for half an hour. Find the energy used in joules.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.S004",
+    "kind": "structured",
+    "topic": "Numerical problems",
+    "difficulty": 2,
+    "section_title": "Numerical Problems & Activities",
+    "stem": "Convert 1 kWh into joules.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.S005",
+    "kind": "structured",
+    "topic": "Numerical problems",
+    "difficulty": 2,
+    "section_title": "Numerical Problems & Activities",
+    "stem": "A 1500 W water heater is used 30 minutes daily, three 40 W bulbs 3 hours daily and two 60 W bulbs 2 hours daily. Find the units used in 30 days.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.S006",
+    "kind": "structured",
+    "topic": "Numerical problems",
+    "difficulty": 2,
+    "section_title": "Numerical Problems & Activities",
+    "stem": "First 60 units cost Rs. 7.50 each and the next 30 units Rs. 10.00 each. Find the bill for 75 units.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.S007",
+    "kind": "structured",
+    "topic": "Domestic wiring",
+    "difficulty": 2,
+    "section_title": "Numerical Problems & Activities",
+    "stem": "Name the protective devices in a domestic circuit and the protection each gives.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.S008",
+    "kind": "structured",
+    "topic": "Domestic wiring",
+    "difficulty": 2,
+    "section_title": "Numerical Problems & Activities",
+    "stem": "Why are switches and fuses always connected in the live wire?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.S009",
+    "kind": "structured",
+    "topic": "Domestic wiring",
+    "difficulty": 2,
+    "section_title": "Numerical Problems & Activities",
+    "stem": "Explain why metal-cased appliances use three-pin plugs.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C10.S010",
+    "kind": "structured",
+    "topic": "Domestic wiring",
+    "difficulty": 2,
+    "section_title": "Numerical Problems & Activities",
+    "stem": "An appliance is switched on and the circuit is disconnected. Give two possible reasons.",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "**[[Power]]** is the rate of using electrical energy (watts). The energy used depends on the power and the **time**. Homes receive **230 V, 50 Hz AC** through a protected domestic circuit.",
+   "sections": [
+    {
+     "heading": "1. Power and Energy",
+     "points": [
+      "Examples: 12 V, 2 A bulb → **24 W**; 2000 W oven on 230 V → I = 8.7 A.",
+      "50 W headlamp for 1.5 h → E = 50 × 5400 = **270 000 J**; 6 V, 0.6 A for 5 min → **1080 J**."
+     ],
+     "equations": [
+      {
+       "lhs": "P",
+       "rhs": "V × I",
+       "trail": "(W = V × A)"
+      },
+      {
+       "lhs": "E",
+       "rhs": "P × t = V I t",
+       "trail": "(J = W × s)"
+      }
+     ],
+     "images": []
+    },
+    {
+     "heading": "2. Efficiency and Saving Energy",
+     "points": [
+      "**LED** bulbs give the same light for the least power and last longest (high initial cost).",
+      "Efficient: **immersion heater**, rice cooker, **microwave** (heat made inside food), **induction cooker**; LED-LCD TVs; table fans.",
+      "If 40% is lost as heat, efficiency = **60%**. Iron all clothes at once; switch off unused lights."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "3. The Grid and Domestic Circuit",
+     "points": [
+      "Power stations → **step-up** to 132 or 220 kV → sub-stations 33 or 11 kV → **230 V** to homes.",
+      "Order: **overload breaker** (~40 A, or service fuse of lead-tin) → **meter** (kWh) → **isolator** (30 A, double pole) → **[[RCCB]]** → **distribution box** with **MCBs**.",
+      "**RCCB** trips at about **35 mA** leakage (or about 30 A): protects **people** from shock; works by electromagnetic induction; test it often.",
+      "**MCBs/fuses** protect **cables** from overheating: 6 A lighting circuits, 13 A socket circuits (old fuses 5 A and 15 A)."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G11/ch10/g11c10_circuit.png",
+       "caption": "Layout of a domestic circuit"
+      }
+     ]
+    },
+    {
+     "heading": "4. Wiring and Earthing",
+     "points": [
+      "Neutral is earthed (≈ 0 V); **live** is at 230 V. 50 mA through the body is a major shock; **100 mA can kill**.",
+      "Colours: **live brown**, **neutral blue**, **earth green** (old: red and black).",
+      "Switches and fuses in the **live** wire. Bulbs and sockets in **parallel**. 1 mm^{2} cable for 6 A; 1.5 mm^{2} (7-strand) for 13 A; ring circuits.",
+      "**Three-pin plug**: large pin = earth, connected to the metal case → leakage trips the RCCB. Two-pin plugs only for plastic-cased appliances.",
+      "Safety: rubber mat when ironing; dry hands; switch off mains before changing bathroom bulbs; unplug during lightning; no wires in sockets; do not overload multi-plugs."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "5. Kilowatt Hours and Bills",
+     "points": [
+      "**[[1 kWh]]** = energy used by a **1 kW** appliance in **1 hour** = **3.6 × 10^{6} J** = 1 unit.",
+      "Example: four 100 W bulbs × 3 h + five 60 W bulbs × 4 h = 2.4 kWh/day → **72 kWh** in 30 days.",
+      "Bill: 60 units × Rs. 7.50 + 15 units × Rs. 10.00 = **Rs. 600** for 75 units."
+     ],
+     "equations": [
+      {
+       "lhs": "Energy (kWh)",
+       "rhs": "power (kW) × time (h)"
+      }
+     ],
+     "images": []
+    }
+   ]
+  },
+  "activities": [
+   {
+    "title": "Survey of Household Appliances and their Power",
+    "aim": "To find the power ratings of home appliances and estimate the energy they use.",
+    "materials": [
+     "home electric appliances",
+     "their rating labels or instruction sheets",
+     "notebook"
+    ],
+    "steps": [
+     "With an adult, read the power rating (W) on each appliance.",
+     "Estimate how many hours each is used per day.",
+     "Calculate the daily energy in kWh = power (kW) x time (h) and the monthly total."
+    ],
+    "observation": "Heating appliances (kettle, iron, heater, oven) have the highest ratings; LED bulbs and phone chargers the lowest.",
+    "conclusion": "Energy used depends on power and time; reducing the use of high-power appliances saves the most electricity.",
+    "setup_image": "images/SCI/G11/ch10/setup_conductivity.png"
+   },
+   {
+    "title": "Reading the Electricity Meter",
+    "aim": "To measure the electrical energy used by a home in a week.",
+    "materials": [
+     "the house electricity meter",
+     "notebook"
+    ],
+    "steps": [
+     "Record the meter reading at the same time on two days one week apart.",
+     "Subtract to find the units (kWh) used.",
+     "Compare with the electricity bill rates to estimate the cost."
+    ],
+    "observation": "The difference in readings gives the number of units used in the week.",
+    "conclusion": "The meter measures energy in kilowatt hours; 1 unit = 1 kWh = 3.6 x 10^{6} J.",
+    "setup_image": "images/SCI/G11/ch10/setup_conductivity.png"
+   },
+   {
+    "title": "Identifying Parts of a Domestic Circuit (Teacher Demonstration)",
+    "aim": "To identify the components of a domestic circuit and their purposes.",
+    "materials": [
+     "a consumer unit or display board with isolator, RCCB and MCBs",
+     "three-pin plug and socket",
+     "cables of different colours"
+    ],
+    "steps": [
+     "Identify the isolator, RCCB and MCBs and note their current ratings.",
+     "Press the RCCB test button and observe (teacher).",
+     "Examine a three-pin plug and identify the live, neutral and earth terminals by colour."
+    ],
+    "observation": "The RCCB switches off when tested; the earth pin is the largest; live is brown, neutral blue, earth green.",
+    "conclusion": "Each device has a protective role: RCCB for people, MCBs for cables; the earth wire carries leakage current safely to earth.",
+    "setup_image": "images/SCI/G11/ch10/setup_conductivity.png"
+   }
+  ],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G11.C10.Q001": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q002": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q003": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q004": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q005": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q006": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q007": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q008": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q009": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q010": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q011": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q012": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q013": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q014": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q015": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q016": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q017": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q018": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q019": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q020": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q021": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q022": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q023": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q024": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q025": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q026": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q027": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q028": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q029": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q030": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q031": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q032": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q033": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q034": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q035": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q036": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q037": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q038": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q039": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q040": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q041": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q042": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q043": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q044": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q045": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q046": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q047": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q048": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q049": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q050": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q051": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q052": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q053": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q054": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q055": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q056": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q057": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q058": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q059": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q060": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q061": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q062": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q063": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q064": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q065": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q066": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q067": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q068": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q069": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q070": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q071": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q072": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q073": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q074": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q075": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q076": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q077": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q078": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q079": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q080": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q081": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q082": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q083": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q084": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q085": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q086": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q087": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q088": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q089": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q090": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q091": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q092": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q093": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q094": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q095": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q096": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q097": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q098": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q099": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q100": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.Q101": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C10.W001": {
+   "correct_text": "Watt (W)"
+  },
+  "SL_OL.SCI.G11.C10.W002": {
+   "correct_text": "P = VI"
+  },
+  "SL_OL.SCI.G11.C10.W003": {
+   "correct_text": "E = Pt"
+  },
+  "SL_OL.SCI.G11.C10.W004": {
+   "correct_text": "Kilowatt hour (kWh)"
+  },
+  "SL_OL.SCI.G11.C10.W005": {
+   "correct_text": "3 600 000 J (3.6 x 10^{6} J)"
+  },
+  "SL_OL.SCI.G11.C10.W006": {
+   "correct_text": "LED bulb"
+  },
+  "SL_OL.SCI.G11.C10.W007": {
+   "correct_text": "230 V"
+  },
+  "SL_OL.SCI.G11.C10.W008": {
+   "correct_text": "50 Hz"
+  },
+  "SL_OL.SCI.G11.C10.W009": {
+   "correct_text": "RCCB (trip switch)"
+  },
+  "SL_OL.SCI.G11.C10.W010": {
+   "correct_text": "Miniature circuit breaker (MCB)"
+  },
+  "SL_OL.SCI.G11.C10.W011": {
+   "correct_text": "Isolator (main switch)"
+  },
+  "SL_OL.SCI.G11.C10.W012": {
+   "correct_text": "Lead and tin"
+  },
+  "SL_OL.SCI.G11.C10.W013": {
+   "correct_text": "6 A"
+  },
+  "SL_OL.SCI.G11.C10.W014": {
+   "correct_text": "13 A"
+  },
+  "SL_OL.SCI.G11.C10.W015": {
+   "correct_text": "Brown"
+  },
+  "SL_OL.SCI.G11.C10.W016": {
+   "correct_text": "Blue"
+  },
+  "SL_OL.SCI.G11.C10.W017": {
+   "correct_text": "Green (green and yellow)"
+  },
+  "SL_OL.SCI.G11.C10.W018": {
+   "correct_text": "Live wire"
+  },
+  "SL_OL.SCI.G11.C10.W019": {
+   "correct_text": "In parallel"
+  },
+  "SL_OL.SCI.G11.C10.W020": {
+   "correct_text": "Consumer unit"
+  },
+  "SL_OL.SCI.G11.C10.S001": {
+   "correct_text": "I = P/V = 750/230 = 3.26 A; E = 0.75 kW x 2 h = 1.5 kWh"
+  },
+  "SL_OL.SCI.G11.C10.S002": {
+   "correct_text": "P = 2.5 x 0.3 = 0.75 W; 58% of the energy is wasted as heat."
+  },
+  "SL_OL.SCI.G11.C10.S003": {
+   "correct_text": "Total power = 120 W; t = 1800 s; E = 120 x 1800 = 216 000 J"
+  },
+  "SL_OL.SCI.G11.C10.S004": {
+   "correct_text": "1 kWh = 1000 W x 3600 s = 3 600 000 J"
+  },
+  "SL_OL.SCI.G11.C10.S005": {
+   "correct_text": "Heater 0.75 kWh + bulbs 0.36 kWh + 0.24 kWh = 1.35 kWh per day; 30 days = 40.5 kWh (units)"
+  },
+  "SL_OL.SCI.G11.C10.S006": {
+   "correct_text": "60 x 7.50 = Rs. 450; 15 x 10.00 = Rs. 150; total Rs. 600"
+  },
+  "SL_OL.SCI.G11.C10.S007": {
+   "correct_text": "RCCB: protects people from electric shock (earth leakage) and very large currents. MCBs or fuses: protect cables from overheating and fire when a circuit draws too much current."
+  },
+  "SL_OL.SCI.G11.C10.S008": {
+   "correct_text": "So that when the switch is off or the fuse blows, the appliance is disconnected from the 230 V live wire and is safe to touch."
+  },
+  "SL_OL.SCI.G11.C10.S009": {
+   "correct_text": "The earth pin connects the metal case to earth; if the live wire touches the case, current flows to earth and the RCCB trips, preventing a shock."
+  },
+  "SL_OL.SCI.G11.C10.S010": {
+   "correct_text": "A short circuit or earth leakage in the appliance (RCCB trips), or the circuit is overloaded so the MCB or fuse cuts off."
+  }
+ }
+}
