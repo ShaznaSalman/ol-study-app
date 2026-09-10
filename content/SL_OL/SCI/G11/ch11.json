@@ -1,0 +1,2366 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G11.C11",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G11",
+  "part": "II",
+  "number": 11,
+  "title": "Electronics",
+  "strands": "Physics",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 11.1–11.5: conductors, insulators and semiconductors; electrons and holes; intrinsic and extrinsic (n-type and p-type) semiconductors; the p-n junction, biasing and the junction diode; half-wave and full-wave (bridge) rectification and smoothing; LEDs and solar cells; transistors as amplifiers and switches; LDR automatic switches.",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G11.C11.Q001",
+    "kind": "mcq",
+    "topic": "Conductors, Insulators and Semiconductors",
+    "difficulty": 1,
+    "stem": "Which group contains only electrical conductors?",
+    "options": [
+     "copper, polythene, wood",
+     "asbestos, silver, glass",
+     "copper, aluminium, iron",
+     "ebonite, glass, plastic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q002",
+    "kind": "mcq",
+    "topic": "Conductors, Insulators and Semiconductors",
+    "difficulty": 1,
+    "stem": "Metals conduct electricity because,",
+    "options": [
+     "their outer electrons are free to move",
+     "their atoms are charged",
+     "they contain holes only",
+     "they have no electrons"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q003",
+    "kind": "mcq",
+    "topic": "Conductors, Insulators and Semiconductors",
+    "difficulty": 1,
+    "stem": "Materials that conduct only a small amount of electricity, such as silicon and germanium, are,",
+    "options": [
+     "insulators",
+     "electrolytes",
+     "superconductors",
+     "semiconductors"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q004",
+    "kind": "mcq",
+    "topic": "Conductors, Insulators and Semiconductors",
+    "difficulty": 1,
+    "stem": "Silicon and germanium belong to group,",
+    "options": [
+     "I",
+     "III",
+     "V",
+     "IV"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q005",
+    "kind": "mcq",
+    "topic": "Conductors, Insulators and Semiconductors",
+    "difficulty": 1,
+    "stem": "In a silicon crystal, each atom forms covalent bonds with,",
+    "options": [
+     "eight neighbouring atoms",
+     "no atoms",
+     "two neighbouring atoms",
+     "four neighbouring atoms"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q006",
+    "kind": "mcq",
+    "topic": "Conductors, Insulators and Semiconductors",
+    "difficulty": 1,
+    "stem": "At 0 K a pure silicon crystal,",
+    "options": [
+     "has many holes",
+     "has all bonds complete and no free carriers",
+     "melts",
+     "conducts very well"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q007",
+    "kind": "mcq",
+    "topic": "Conductors, Insulators and Semiconductors",
+    "difficulty": 1,
+    "stem": "When a bond breaks in a semiconductor at room temperature, a free electron and a,",
+    "options": [
+     "hole are produced",
+     "photon are produced",
+     "proton are produced",
+     "neutron are produced"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q008",
+    "kind": "mcq",
+    "topic": "Conductors, Insulators and Semiconductors",
+    "difficulty": 1,
+    "stem": "A hole behaves like a,",
+    "options": [
+     "magnetic pole",
+     "positive charge",
+     "negative charge",
+     "neutral particle"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q009",
+    "kind": "mcq",
+    "topic": "Conductors, Insulators and Semiconductors",
+    "difficulty": 1,
+    "stem": "In a semiconductor, the charge carriers are,",
+    "options": [
+     "both electrons and holes",
+     "ions",
+     "holes only",
+     "electrons only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q010",
+    "kind": "mcq",
+    "topic": "Conductors, Insulators and Semiconductors",
+    "difficulty": 1,
+    "stem": "In metallic conductors, the charge carriers are,",
+    "options": [
+     "protons",
+     "free electrons",
+     "holes",
+     "ions"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q011",
+    "kind": "mcq",
+    "topic": "Conductors, Insulators and Semiconductors",
+    "difficulty": 1,
+    "stem": "In a pure (intrinsic) semiconductor, the number of free electrons is,",
+    "options": [
+     "greater than the number of holes",
+     "equal to the number of holes",
+     "less than the number of holes",
+     "zero at room temperature"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q012",
+    "kind": "mcq",
+    "topic": "Conductors, Insulators and Semiconductors",
+    "difficulty": 1,
+    "stem": "When the temperature of a metal rises, its resistance,",
+    "options": [
+     "becomes zero",
+     "stays the same",
+     "decreases",
+     "increases"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q013",
+    "kind": "mcq",
+    "topic": "Conductors, Insulators and Semiconductors",
+    "difficulty": 1,
+    "stem": "When the temperature of a semiconductor rises, its conductivity,",
+    "options": [
+     "stays the same",
+     "becomes zero",
+     "increases",
+     "decreases"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q014",
+    "kind": "mcq",
+    "topic": "Conductors, Insulators and Semiconductors",
+    "difficulty": 1,
+    "stem": "A pure semiconductor such as crystalline silicon is called,",
+    "options": [
+     "p-type",
+     "intrinsic",
+     "n-type",
+     "extrinsic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q015",
+    "kind": "mcq",
+    "topic": "Doping: n-type and p-type",
+    "difficulty": 1,
+    "stem": "Adding a tiny amount of another element to a semiconductor to increase its conductivity is,",
+    "options": [
+     "rectification",
+     "biasing",
+     "smoothing",
+     "doping"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q016",
+    "kind": "mcq",
+    "topic": "Doping: n-type and p-type",
+    "difficulty": 1,
+    "stem": "Doping silicon with phosphorus (group V) gives,",
+    "options": [
+     "an insulator",
+     "an n-type semiconductor",
+     "a p-type semiconductor",
+     "an intrinsic semiconductor"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q017",
+    "kind": "mcq",
+    "topic": "Doping: n-type and p-type",
+    "difficulty": 1,
+    "stem": "Doping silicon with boron (group III) gives,",
+    "options": [
+     "an n-type semiconductor",
+     "a p-type semiconductor",
+     "a superconductor",
+     "a metal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q018",
+    "kind": "mcq",
+    "topic": "Doping: n-type and p-type",
+    "difficulty": 1,
+    "stem": "In n-type semiconductors the majority carriers are,",
+    "options": [
+     "electrons",
+     "ions",
+     "protons",
+     "holes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q019",
+    "kind": "mcq",
+    "topic": "Doping: n-type and p-type",
+    "difficulty": 1,
+    "stem": "In p-type semiconductors the majority carriers are,",
+    "options": [
+     "holes",
+     "neutrons",
+     "ions",
+     "electrons"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q020",
+    "kind": "mcq",
+    "topic": "Doping: n-type and p-type",
+    "difficulty": 1,
+    "stem": "Group V atoms such as arsenic and antimony used in doping are called,",
+    "options": [
+     "donor atoms",
+     "carrier atoms",
+     "acceptor atoms",
+     "intrinsic atoms"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q021",
+    "kind": "mcq",
+    "topic": "Doping: n-type and p-type",
+    "difficulty": 1,
+    "stem": "Group III atoms such as aluminium, gallium and indium used in doping are called,",
+    "options": [
+     "free atoms",
+     "acceptor atoms",
+     "noble atoms",
+     "donor atoms"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q022",
+    "kind": "mcq",
+    "topic": "Doping: n-type and p-type",
+    "difficulty": 1,
+    "stem": "A semiconductor whose carriers have been increased by doping is called,",
+    "options": [
+     "intrinsic",
+     "extrinsic",
+     "an insulator",
+     "a conductor"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q023",
+    "kind": "mcq",
+    "topic": "Doping: n-type and p-type",
+    "difficulty": 1,
+    "stem": "A phosphorus atom in silicon leaves one electron free because phosphorus has,",
+    "options": [
+     "no outer electrons",
+     "eight outer electrons",
+     "five outer electrons but forms four bonds",
+     "three outer electrons"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q024",
+    "kind": "mcq",
+    "topic": "The p-n Junction and Diode",
+    "difficulty": 1,
+    "stem": "When a p-n junction forms, electrons and holes recombine near the junction, forming a,",
+    "options": [
+     "conduction band",
+     "depletion layer",
+     "capacitor",
+     "metal layer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q025",
+    "kind": "mcq",
+    "topic": "The p-n Junction and Diode",
+    "difficulty": 1,
+    "stem": "The potential barrier of a silicon p-n junction is about,",
+    "options": [
+     "7 V",
+     "1.5 V",
+     "0.7 V",
+     "0.3 V"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q026",
+    "kind": "mcq",
+    "topic": "The p-n Junction and Diode",
+    "difficulty": 1,
+    "stem": "The potential barrier of a germanium p-n junction is about,",
+    "options": [
+     "0.03 V",
+     "0.7 V",
+     "3 V",
+     "0.3 V"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q027",
+    "kind": "mcq",
+    "topic": "The p-n Junction and Diode",
+    "difficulty": 1,
+    "stem": "Applying an external voltage across a p-n junction is called,",
+    "options": [
+     "doping",
+     "biasing",
+     "smoothing",
+     "rectifying"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q028",
+    "kind": "mcq",
+    "topic": "The p-n Junction and Diode",
+    "difficulty": 1,
+    "stem": "A p-n junction is forward biased when,",
+    "options": [
+     "both are connected to +",
+     "p is connected to + and n to -",
+     "p is connected to - and n to +",
+     "no battery is connected"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q029",
+    "kind": "mcq",
+    "topic": "The p-n Junction and Diode",
+    "difficulty": 1,
+    "stem": "In reverse bias, the depletion layer,",
+    "options": [
+     "widens and almost no current flows",
+     "narrows and a large current flows",
+     "glows",
+     "disappears"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q030",
+    "kind": "mcq",
+    "topic": "The p-n Junction and Diode",
+    "difficulty": 1,
+    "stem": "A device made of a single p-n junction is a,",
+    "options": [
+     "transistor",
+     "capacitor",
+     "resistor",
+     "junction diode"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q031",
+    "kind": "mcq",
+    "topic": "The p-n Junction and Diode",
+    "difficulty": 1,
+    "stem": "The terminal of a diode marked by a white or silver ring is the,",
+    "options": [
+     "emitter",
+     "cathode",
+     "anode",
+     "base"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q032",
+    "kind": "mcq",
+    "topic": "The p-n Junction and Diode",
+    "difficulty": 1,
+    "stem": "A diode allows current to flow,",
+    "options": [
+     "never",
+     "only in AC circuits",
+     "in one direction only",
+     "in both directions equally"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q033",
+    "kind": "mcq",
+    "topic": "The p-n Junction and Diode",
+    "difficulty": 1,
+    "stem": "In the diode-and-bulb activity, the bulb lights only when the diode is,",
+    "options": [
+     "forward biased",
+     "heated",
+     "removed",
+     "reverse biased"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q034",
+    "kind": "mcq",
+    "topic": "The p-n Junction and Diode",
+    "difficulty": 1,
+    "stem": "A silicon diode conducts in forward bias when the applied voltage is greater than about,",
+    "options": [
+     "0.07 V",
+     "7 V",
+     "70 V",
+     "0.7 V"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q035",
+    "kind": "mcq",
+    "topic": "The p-n Junction and Diode",
+    "difficulty": 1,
+    "stem": "A diode connected in series with a device protects it from,",
+    "options": [
+     "a battery connected the wrong way round",
+     "lightning",
+     "high frequency",
+     "overheating only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q036",
+    "kind": "mcq",
+    "topic": "Rectification",
+    "difficulty": 1,
+    "stem": "Converting alternating current into direct current is called,",
+    "options": [
+     "doping",
+     "amplification",
+     "rectification",
+     "induction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q037",
+    "kind": "mcq",
+    "topic": "Rectification",
+    "difficulty": 1,
+    "stem": "Dynamos and generators usually produce,",
+    "options": [
+     "static charge",
+     "no current",
+     "alternating current",
+     "direct current only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q038",
+    "kind": "mcq",
+    "topic": "Rectification",
+    "difficulty": 1,
+    "stem": "A single diode in an AC circuit gives,",
+    "options": [
+     "half-wave rectification",
+     "no output",
+     "amplification",
+     "full-wave rectification"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q039",
+    "kind": "mcq",
+    "topic": "Rectification",
+    "difficulty": 1,
+    "stem": "In half-wave rectification, current flows through the load,",
+    "options": [
+     "in both directions",
+     "during both halves",
+     "only during one half of each cycle",
+     "never"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q040",
+    "kind": "mcq",
+    "topic": "Rectification",
+    "difficulty": 1,
+    "stem": "Four diodes arranged to rectify both halves of the AC cycle form a,",
+    "options": [
+     "potential divider",
+     "bridge rectifier",
+     "transistor",
+     "half-wave rectifier"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q041",
+    "kind": "mcq",
+    "topic": "Rectification",
+    "difficulty": 1,
+    "stem": "In a bridge rectifier, the current passes through how many diodes at a time?",
+    "options": [
+     "two",
+     "one",
+     "three",
+     "four"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q042",
+    "kind": "mcq",
+    "topic": "Rectification",
+    "difficulty": 1,
+    "stem": "In a bridge rectifier using silicon diodes, the voltage drop across the diodes is about,",
+    "options": [
+     "0 V",
+     "0.7 V",
+     "1.4 V",
+     "2.8 V"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q043",
+    "kind": "mcq",
+    "topic": "Rectification",
+    "difficulty": 1,
+    "stem": "A 4.5 V battery feeds a bridge rectifier with silicon diodes. The voltage left for the load is about,",
+    "options": [
+     "3.1 V",
+     "0.7 V",
+     "4.5 V",
+     "1.4 V"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q044",
+    "kind": "mcq",
+    "topic": "Rectification",
+    "difficulty": 1,
+    "stem": "Connecting a large capacitor across the output of a rectifier to reduce the variation in voltage is,",
+    "options": [
+     "biasing",
+     "smoothing",
+     "amplifying",
+     "doping"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q045",
+    "kind": "mcq",
+    "topic": "Rectification",
+    "difficulty": 1,
+    "stem": "Which capacitance is suitable for smoothing?",
+    "options": [
+     "10 pF",
+     "1 pF",
+     "0.1 μF",
+     "1000 μF"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q046",
+    "kind": "mcq",
+    "topic": "Rectification",
+    "difficulty": 1,
+    "stem": "Smoothing is more effective when the capacitance is,",
+    "options": [
+     "larger",
+     "smaller",
+     "negative",
+     "zero"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q047",
+    "kind": "mcq",
+    "topic": "Rectification",
+    "difficulty": 1,
+    "stem": "Compared with half-wave, a full-wave rectified output is,",
+    "options": [
+     "the same",
+     "pure AC",
+     "less smooth",
+     "smoother"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q048",
+    "kind": "mcq",
+    "topic": "Rectification",
+    "difficulty": 1,
+    "stem": "A centre-zero galvanometer connected to a dynamo through a bridge rectifier deflects,",
+    "options": [
+     "not at all",
+     "in one direction only",
+     "both ways",
+     "randomly"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q049",
+    "kind": "mcq",
+    "topic": "LEDs and Solar Cells",
+    "difficulty": 1,
+    "stem": "A diode that emits light when forward biased is a,",
+    "options": [
+     "rectifier diode",
+     "light emitting diode (LED)",
+     "solar cell",
+     "photodiode only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q050",
+    "kind": "mcq",
+    "topic": "LEDs and Solar Cells",
+    "difficulty": 1,
+    "stem": "LEDs are made of semiconductors such as,",
+    "options": [
+     "copper",
+     "lead",
+     "carbon",
+     "gallium arsenide"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q051",
+    "kind": "mcq",
+    "topic": "LEDs and Solar Cells",
+    "difficulty": 1,
+    "stem": "The longer lead of an LED is the,",
+    "options": [
+     "cathode",
+     "emitter",
+     "base",
+     "anode"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q052",
+    "kind": "mcq",
+    "topic": "LEDs and Solar Cells",
+    "difficulty": 1,
+    "stem": "On the base of an LED, the side with the flat cut is the,",
+    "options": [
+     "cathode",
+     "collector",
+     "anode",
+     "base"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q053",
+    "kind": "mcq",
+    "topic": "LEDs and Solar Cells",
+    "difficulty": 1,
+    "stem": "LEDs are popular for lighting because they,",
+    "options": [
+     "use a lot of power",
+     "are very hot",
+     "use very little power and last about 50 000 hours",
+     "work only with AC"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q054",
+    "kind": "mcq",
+    "topic": "LEDs and Solar Cells",
+    "difficulty": 1,
+    "stem": "Increasing the current through an LED,",
+    "options": [
+     "changes its colour",
+     "decreases brightness",
+     "increases brightness but shortens its life",
+     "has no effect"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q055",
+    "kind": "mcq",
+    "topic": "LEDs and Solar Cells",
+    "difficulty": 1,
+    "stem": "A p-n junction that produces an e.m.f. when light falls on it is a,",
+    "options": [
+     "solar cell",
+     "LED",
+     "capacitor",
+     "transistor"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q056",
+    "kind": "mcq",
+    "topic": "LEDs and Solar Cells",
+    "difficulty": 1,
+    "stem": "Many solar cells connected in series and parallel form a,",
+    "options": [
+     "solar panel",
+     "bridge rectifier",
+     "transformer",
+     "battery cover"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q057",
+    "kind": "mcq",
+    "topic": "LEDs and Solar Cells",
+    "difficulty": 1,
+    "stem": "Solar cells were first developed for,",
+    "options": [
+     "street lamps",
+     "cars",
+     "satellites",
+     "radios"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q058",
+    "kind": "mcq",
+    "topic": "LEDs and Solar Cells",
+    "difficulty": 1,
+    "stem": "Which is an advantage of solar cells?",
+    "options": [
+     "they use free sunlight and do not pollute",
+     "they are very short-lived",
+     "they need fuel",
+     "they work only at night"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q059",
+    "kind": "mcq",
+    "topic": "Transistors",
+    "difficulty": 1,
+    "stem": "A transistor is made of,",
+    "options": [
+     "three p-n junctions",
+     "a metal and an insulator",
+     "two p-n junctions (three semiconductor regions)",
+     "one p-n junction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q060",
+    "kind": "mcq",
+    "topic": "Transistors",
+    "difficulty": 1,
+    "stem": "The two types of transistors are,",
+    "options": [
+     "p and n",
+     "npn and pnp",
+     "npnp and pnpn",
+     "nn and pp"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q061",
+    "kind": "mcq",
+    "topic": "Transistors",
+    "difficulty": 1,
+    "stem": "The three terminals of a transistor are,",
+    "options": [
+     "anode, cathode and gate",
+     "source, drain and gate",
+     "live, neutral and earth",
+     "emitter, base and collector"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q062",
+    "kind": "mcq",
+    "topic": "Transistors",
+    "difficulty": 1,
+    "stem": "The terminal that controls the flow of carriers from emitter to collector is the,",
+    "options": [
+     "collector",
+     "cathode",
+     "emitter",
+     "base"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q063",
+    "kind": "mcq",
+    "topic": "Transistors",
+    "difficulty": 1,
+    "stem": "In the transistor symbol, the arrow is on the,",
+    "options": [
+     "collector",
+     "cathode",
+     "base",
+     "emitter"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q064",
+    "kind": "mcq",
+    "topic": "Transistors",
+    "difficulty": 1,
+    "stem": "In an npn transistor, conventional current flows,",
+    "options": [
+     "nowhere",
+     "from collector to emitter",
+     "from emitter to collector",
+     "from base to collector only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q065",
+    "kind": "mcq",
+    "topic": "Transistors",
+    "difficulty": 1,
+    "stem": "For normal operation, the emitter-base junction is forward biased and the base-collector junction is,",
+    "options": [
+     "reverse biased",
+     "disconnected",
+     "shorted",
+     "forward biased"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q066",
+    "kind": "mcq",
+    "topic": "Transistors",
+    "difficulty": 1,
+    "stem": "In an npn transistor, the collector is connected to the,",
+    "options": [
+     "positive terminal",
+     "base",
+     "earth",
+     "negative terminal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q067",
+    "kind": "mcq",
+    "topic": "Transistors",
+    "difficulty": 1,
+    "stem": "A transistor used so that a small base current controls a large collector current is acting as a,",
+    "options": [
+     "rectifier",
+     "capacitor",
+     "solar cell",
+     "current amplifier"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q068",
+    "kind": "mcq",
+    "topic": "Transistors",
+    "difficulty": 1,
+    "stem": "In the amplifier activity, bulb L2 in the output circuit lights only when,",
+    "options": [
+     "a current flows in the input (base) circuit",
+     "the transistor is removed",
+     "the output switch is open",
+     "the input switch is open"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q069",
+    "kind": "mcq",
+    "topic": "Transistors",
+    "difficulty": 1,
+    "stem": "The input current of a transistor amplifier is the,",
+    "options": [
+     "mains current",
+     "collector current IC",
+     "base current IB",
+     "emitter voltage"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q070",
+    "kind": "mcq",
+    "topic": "Transistors",
+    "difficulty": 1,
+    "stem": "A transistor can amplify an audio signal from a signal generator to drive a,",
+    "options": [
+     "fuse",
+     "rectifier",
+     "loudspeaker",
+     "solar panel"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q071",
+    "kind": "mcq",
+    "topic": "Transistors",
+    "difficulty": 1,
+    "stem": "The 0.1 μF capacitor at the input of the audio amplifier passes,",
+    "options": [
+     "mains voltage",
+     "no current",
+     "only the alternating signal to the base",
+     "only direct current"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q072",
+    "kind": "mcq",
+    "topic": "Transistors",
+    "difficulty": 1,
+    "stem": "A transistor switches ON (conducts) when the base-emitter voltage is about,",
+    "options": [
+     "0.1 V",
+     "0 V",
+     "0.7 V or more",
+     "7 V"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q073",
+    "kind": "mcq",
+    "topic": "Transistors",
+    "difficulty": 1,
+    "stem": "When the base-emitter voltage is below 0.7 V, the transistor acts as,",
+    "options": [
+     "an open switch (off)",
+     "a rectifier",
+     "a closed switch (on)",
+     "an amplifier with large gain"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q074",
+    "kind": "mcq",
+    "topic": "Transistors",
+    "difficulty": 1,
+    "stem": "A transistor reaches maximum collector current when VBE is about,",
+    "options": [
+     "0 V",
+     "0.8 V",
+     "0.3 V",
+     "3 V"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q075",
+    "kind": "mcq",
+    "topic": "Transistors",
+    "difficulty": 1,
+    "stem": "In digital circuits, transistors are mostly used as,",
+    "options": [
+     "fuses",
+     "solar cells",
+     "capacitors",
+     "switches"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q076",
+    "kind": "mcq",
+    "topic": "Automatic Switches and Sensors",
+    "difficulty": 1,
+    "stem": "A light dependent resistor (LDR) has,",
+    "options": [
+     "low resistance in light and high resistance in the dark",
+     "constant resistance",
+     "no resistance",
+     "high resistance in light"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q077",
+    "kind": "mcq",
+    "topic": "Automatic Switches and Sensors",
+    "difficulty": 1,
+    "stem": "In the dark, the resistance of an LDR is of the order of,",
+    "options": [
+     "1 Ω",
+     "1 mΩ",
+     "0 Ω",
+     "100 kΩ"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q078",
+    "kind": "mcq",
+    "topic": "Automatic Switches and Sensors",
+    "difficulty": 1,
+    "stem": "In bright light, the resistance of an LDR is of the order of,",
+    "options": [
+     "infinite",
+     "100 kΩ",
+     "1 Ω",
+     "1 MΩ"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q079",
+    "kind": "mcq",
+    "topic": "Automatic Switches and Sensors",
+    "difficulty": 1,
+    "stem": "An LDR and a resistor connected in series across a battery to give a varying voltage at the base form a,",
+    "options": [
+     "smoothing circuit",
+     "bridge",
+     "potential divider",
+     "rectifier"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q080",
+    "kind": "mcq",
+    "topic": "Automatic Switches and Sensors",
+    "difficulty": 1,
+    "stem": "A transistor circuit with an LDR that switches a lamp on at dusk is an example of,",
+    "options": [
+     "an automatic switch",
+     "an amplifier of sound",
+     "a rectifier",
+     "a solar cell"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q081",
+    "kind": "mcq",
+    "topic": "Automatic Switches and Sensors",
+    "difficulty": 1,
+    "stem": "In the dusk switch, when it gets dark the base voltage,",
+    "options": [
+     "falls to zero and the lamp goes off",
+     "stays at 3 V",
+     "rises above 0.7 V and the lamp lights",
+     "becomes negative"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q082",
+    "kind": "mcq",
+    "topic": "Automatic Switches and Sensors",
+    "difficulty": 1,
+    "stem": "A variable resistor (volume controller) in the switch circuit is used to,",
+    "options": [
+     "rectify the current",
+     "adjust the light level at which the lamp switches on",
+     "increase the battery voltage",
+     "store charge"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q083",
+    "kind": "mcq",
+    "topic": "Automatic Switches and Sensors",
+    "difficulty": 1,
+    "stem": "With R1 = 10 kΩ and a 3 V supply, the base reaches 0.7 V when R2 is about,",
+    "options": [
+     "30 kΩ",
+     "3043 Ω",
+     "700 Ω",
+     "10 kΩ"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q084",
+    "kind": "mcq",
+    "topic": "Automatic Switches and Sensors",
+    "difficulty": 1,
+    "stem": "An integrated circuit such as UM-66 can be used to produce,",
+    "options": [
+     "solar electricity",
+     "light",
+     "rectified mains",
+     "a musical audio signal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q085",
+    "kind": "mcq",
+    "topic": "Automatic Switches and Sensors",
+    "difficulty": 1,
+    "stem": "Transistors are identified in the market by codes such as,",
+    "options": [
+     "1N-4001 only",
+     "LDR",
+     "2SC-828 or 2SD-400",
+     "UM-66 only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q086",
+    "kind": "mcq",
+    "topic": "Automatic Switches and Sensors",
+    "difficulty": 1,
+    "stem": "A common rectifier diode used in school activities is the,",
+    "options": [
+     "1N-4001",
+     "LDR",
+     "2SD-313",
+     "UM-66"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q087",
+    "kind": "mcq",
+    "topic": "Automatic Switches and Sensors",
+    "difficulty": 1,
+    "stem": "Which electronic component stores charge and is used for smoothing?",
+    "options": [
+     "diode",
+     "capacitor",
+     "transistor",
+     "LDR"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q088",
+    "kind": "mcq",
+    "topic": "Automatic Switches and Sensors",
+    "difficulty": 1,
+    "stem": "Which component would convert the light falling on it directly into electrical energy?",
+    "options": [
+     "solar cell",
+     "LED",
+     "capacitor",
+     "LDR"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q089",
+    "kind": "mcq",
+    "topic": "Automatic Switches and Sensors",
+    "difficulty": 1,
+    "stem": "Which component gives out light from electrical energy most efficiently?",
+    "options": [
+     "LDR",
+     "solar cell",
+     "LED",
+     "filament bulb"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q090",
+    "kind": "mcq",
+    "topic": "Automatic Switches and Sensors",
+    "difficulty": 1,
+    "stem": "A circuit that turns on a fan automatically when the room gets hot would use a transistor and a,",
+    "options": [
+     "capacitor only",
+     "LDR only",
+     "solar cell",
+     "temperature sensor (thermistor)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q091",
+    "kind": "mcq",
+    "topic": "Automatic Switches and Sensors",
+    "difficulty": 1,
+    "stem": "Electronic devices such as phones and computers mainly need,",
+    "options": [
+     "high-voltage AC",
+     "direct current at low voltage",
+     "230 V DC",
+     "no current"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q092",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Which material is an electrical insulator?",
+    "options": [
+     "brass",
+     "nichrome",
+     "ebonite",
+     "aluminium"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q093",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Nichrome and manganin are,",
+    "options": [
+     "LEDs",
+     "alloys that conduct electricity",
+     "insulators",
+     "semiconductors"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q094",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Holes move in a semiconductor because,",
+    "options": [
+     "electrons from neighbouring atoms jump into them",
+     "they are attracted to the positive terminal",
+     "protons move",
+     "the nucleus moves"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q095",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "When a voltage is applied across a semiconductor, holes move towards the,",
+    "options": [
+     "middle",
+     "positive terminal",
+     "earth",
+     "negative terminal"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q096",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "The p-side of the depletion layer becomes,",
+    "options": [
+     "positively charged",
+     "neutral",
+     "negatively charged",
+     "a conductor"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q097",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Which component would you use to make a circuit work only when it is dark?",
+    "options": [
+     "capacitor",
+     "LED",
+     "fuse",
+     "LDR"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q098",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "A forward-biased silicon diode has a voltage drop of about,",
+    "options": [
+     "0.7 V",
+     "0 V",
+     "230 V",
+     "7 V"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q099",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "An LED gives only one colour; its coloured plastic cover,",
+    "options": [
+     "helps identify the colour when it is off",
+     "rectifies the current",
+     "changes the voltage",
+     "produces the colour"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q100",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "In a pnp transistor, the emitter is connected to the,",
+    "options": [
+     "negative terminal",
+     "earth only",
+     "positive terminal",
+     "LDR"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.Q101",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Large LED screens are now used in,",
+    "options": [
+     "fuses",
+     "dynamos",
+     "transformers",
+     "televisions"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.W001",
+    "kind": "one_word",
+    "topic": "Semiconductors",
+    "difficulty": 1,
+    "stem": "Material that conducts a little electricity, e.g. silicon.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.W002",
+    "kind": "one_word",
+    "topic": "Semiconductors",
+    "difficulty": 1,
+    "stem": "Positive charge carrier left when a bond breaks.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.W003",
+    "kind": "one_word",
+    "topic": "Semiconductors",
+    "difficulty": 1,
+    "stem": "Pure semiconductor.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.W004",
+    "kind": "one_word",
+    "topic": "Semiconductors",
+    "difficulty": 1,
+    "stem": "Adding impurity atoms to a semiconductor.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.W005",
+    "kind": "one_word",
+    "topic": "Semiconductors",
+    "difficulty": 1,
+    "stem": "Semiconductor doped with a group V element.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.W006",
+    "kind": "one_word",
+    "topic": "Semiconductors",
+    "difficulty": 1,
+    "stem": "Semiconductor doped with a group III element.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.W007",
+    "kind": "one_word",
+    "topic": "Semiconductors",
+    "difficulty": 1,
+    "stem": "Region around a p-n junction with no free carriers.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.W008",
+    "kind": "one_word",
+    "topic": "Semiconductors",
+    "difficulty": 1,
+    "stem": "Potential barrier of a silicon junction.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.W009",
+    "kind": "one_word",
+    "topic": "Diodes",
+    "difficulty": 1,
+    "stem": "Connecting p to + and n to -.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.W010",
+    "kind": "one_word",
+    "topic": "Diodes",
+    "difficulty": 1,
+    "stem": "Terminal of a diode marked by a ring.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.W011",
+    "kind": "one_word",
+    "topic": "Diodes",
+    "difficulty": 1,
+    "stem": "Converting AC to DC.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.W012",
+    "kind": "one_word",
+    "topic": "Diodes",
+    "difficulty": 1,
+    "stem": "Four-diode full-wave rectifier.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.W013",
+    "kind": "one_word",
+    "topic": "Diodes",
+    "difficulty": 1,
+    "stem": "Reducing ripple using a capacitor.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.W014",
+    "kind": "one_word",
+    "topic": "Diodes",
+    "difficulty": 1,
+    "stem": "Diode that gives out light.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.W015",
+    "kind": "one_word",
+    "topic": "Diodes",
+    "difficulty": 1,
+    "stem": "Junction that produces e.m.f. in light.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.W016",
+    "kind": "one_word",
+    "topic": "Transistors",
+    "difficulty": 1,
+    "stem": "Three terminals of a transistor.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.W017",
+    "kind": "one_word",
+    "topic": "Transistors",
+    "difficulty": 1,
+    "stem": "Terminal shown with the arrow.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.W018",
+    "kind": "one_word",
+    "topic": "Transistors",
+    "difficulty": 1,
+    "stem": "Base-emitter voltage needed to switch a silicon transistor on.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.W019",
+    "kind": "one_word",
+    "topic": "Transistors",
+    "difficulty": 1,
+    "stem": "Use of a transistor where a small IB controls a large IC.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.W020",
+    "kind": "one_word",
+    "topic": "Transistors",
+    "difficulty": 1,
+    "stem": "Resistor whose resistance falls in light.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.S001",
+    "kind": "structured",
+    "topic": "Semiconductors",
+    "difficulty": 2,
+    "section_title": "Circuit Questions & Activities",
+    "stem": "Explain how phosphorus doping makes silicon an n-type semiconductor.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.S002",
+    "kind": "structured",
+    "topic": "Semiconductors",
+    "difficulty": 2,
+    "section_title": "Circuit Questions & Activities",
+    "stem": "Why does the conductivity of a semiconductor increase with temperature while that of a metal decreases?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.S003",
+    "kind": "structured",
+    "topic": "Diodes and rectifiers",
+    "difficulty": 2,
+    "section_title": "Circuit Questions & Activities",
+    "stem": "Describe the activity showing that a diode conducts in one direction only.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.S004",
+    "kind": "structured",
+    "topic": "Diodes and rectifiers",
+    "difficulty": 2,
+    "section_title": "Circuit Questions & Activities",
+    "stem": "Sketch the output voltage-time graphs for (a) half-wave and (b) full-wave rectification, and (c) after smoothing.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.S005",
+    "kind": "structured",
+    "topic": "Diodes and rectifiers",
+    "difficulty": 2,
+    "section_title": "Circuit Questions & Activities",
+    "stem": "Explain why a 4.5 V battery is used to light a 2.5 V bulb through a bridge rectifier, and why 3 V is not enough.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.S006",
+    "kind": "structured",
+    "topic": "Diodes and rectifiers",
+    "difficulty": 2,
+    "section_title": "Circuit Questions & Activities",
+    "stem": "How can a diode protect a DC device if the battery is connected the wrong way?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.S007",
+    "kind": "structured",
+    "topic": "Transistors",
+    "difficulty": 2,
+    "section_title": "Circuit Questions & Activities",
+    "stem": "State the biasing conditions for an npn transistor to operate.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.S008",
+    "kind": "structured",
+    "topic": "Transistors",
+    "difficulty": 2,
+    "section_title": "Circuit Questions & Activities",
+    "stem": "From the transistor amplifier activity, state two conclusions.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.S009",
+    "kind": "structured",
+    "topic": "Transistors",
+    "difficulty": 2,
+    "section_title": "Circuit Questions & Activities",
+    "stem": "Describe how an LDR and a transistor make a lamp switch on automatically at dusk.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C11.S010",
+    "kind": "structured",
+    "topic": "Transistors",
+    "difficulty": 2,
+    "section_title": "Circuit Questions & Activities",
+    "stem": "Give two reasons why LEDs and solar cells are important for the future.",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "Electronics uses **semiconductor** devices — diodes, LEDs, solar cells and transistors — to control current in phones, computers, TVs and radios.",
+   "sections": [
+    {
+     "heading": "1. Semiconductors",
+     "points": [
+      "Conductors (Cu, Al, Fe; alloys brass, nichrome) have **free electrons**; insulators (glass, plastic, dry wood) have very few.",
+      "**[[Semiconductors]]**: Si, Ge (group IV); 4 covalent bonds per atom; bonds break at room temperature → **free electron + hole** (hole = + charge).",
+      "Carriers: electrons (−) and holes (+); in an **intrinsic** (pure) semiconductor their numbers are equal.",
+      "Heating: metal resistance **rises**; semiconductor conductivity **rises**."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "2. n-type and p-type",
+     "points": [
+      "**Doping** makes **extrinsic** semiconductors.",
+      "**n-type**: group V **donors** (P, As, Sb) → extra free electrons (majority carriers).",
+      "**p-type**: group III **acceptors** (B, Al, Ga, In) → holes (majority carriers)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "3. p-n Junction and Diode",
+     "points": [
+      "Diffusion and recombination create a **depletion layer** and a **potential barrier**: Si **0.7 V**, Ge **0.3 V**.",
+      "**Forward bias** (p to +): layer narrows, current flows (above 0.7 V for Si). **Reverse bias**: layer widens, no current.",
+      "**Diode**: anode (A) and cathode (K, marked by a ring); current flows A → K only. Example: 1N-4001."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G11/ch11/g11c11_symbols.png",
+       "caption": "Symbols: diode, LED, npn transistor"
+      }
+     ]
+    },
+    {
+     "heading": "4. Rectification",
+     "points": [
+      "**[[Rectification]]**: AC → DC. One diode → **half-wave**; four diodes in a **bridge** → **full-wave** (two diodes conduct at a time, about 1.4 V lost).",
+      "**Smoothing**: a large capacitor (1000–2000 μF) in parallel with the output reduces ripple; larger capacitance smooths better.",
+      "A series diode protects a DC device from a reversed battery."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G11/ch11/g11c11_waves.png",
+       "caption": "Rectified output waveforms"
+      }
+     ]
+    },
+    {
+     "heading": "5. LEDs and Solar Cells",
+     "points": [
+      "**LED** (e.g. gallium arsenide) emits light when forward biased; longer lead = anode, flat side = cathode; very low power, life about **50 000 h**.",
+      "**Solar cell**: a p-n junction that produces an e.m.f. in light; cells in series and parallel form a **solar panel** (first used in satellites); free, clean energy."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "6. Transistors",
+     "points": [
+      "Two p-n junctions: **npn** or **pnp**; terminals **emitter, base, collector**; arrow on the emitter shows current direction.",
+      "Bias: emitter-base **forward**, base-collector **reverse**; in npn the collector is +.",
+      "**Amplifier**: a small base current **IB** controls a large collector current **IC**; also amplifies audio signals.",
+      "**Switch**: off when VBE < 0.7 V, on when VBE ≥ 0.7 V (maximum at about 0.8 V).",
+      "**Dusk switch**: LDR (about 1 Ω in light, 100 kΩ in dark) + variable resistor as a **potential divider**; darkness raises VBE above 0.7 V → lamp on."
+     ],
+     "equations": [],
+     "images": []
+    }
+   ]
+  },
+  "activities": [
+   {
+    "title": "Activity 11.1 — Forward and Reverse Bias of a Diode",
+    "aim": "To show that a diode conducts in one direction only.",
+    "materials": [
+     "1N-4001 diode",
+     "2.5 V torch bulb",
+     "two 1.5 V cells",
+     "switch",
+     "circuit board",
+     "wires"
+    ],
+    "steps": [
+     "Connect the diode, bulb, switch and battery in series with the anode towards the positive terminal.",
+     "Close the switch and observe the bulb.",
+     "Reverse only the battery and close the switch again."
+    ],
+    "observation": "The bulb lights in the first case but not when the battery is reversed.",
+    "conclusion": "A diode conducts when forward biased and blocks current when reverse biased.",
+    "setup_image": "images/SCI/G11/ch11/setup_conductivity.png"
+   },
+   {
+    "title": "Activity 11.2 — Rectifying the Output of a Dynamo",
+    "aim": "To convert alternating current into direct current.",
+    "materials": [
+     "bicycle dynamo or AC generator",
+     "four 1N-4001 diodes",
+     "centre-zero galvanometer",
+     "100 Ω rheostat",
+     "solder"
+    ],
+    "steps": [
+     "Connect the dynamo directly to the galvanometer through the rheostat and turn it slowly; note the needle.",
+     "Build a bridge of four diodes and connect the dynamo to its input and the galvanometer to its output.",
+     "Turn the dynamo again."
+    ],
+    "observation": "Without the bridge the needle swings both ways; with the bridge it deflects in one direction only.",
+    "conclusion": "The bridge rectifier makes both half-cycles flow the same way through the load: full-wave rectification.",
+    "setup_image": "images/SCI/G11/ch11/setup_conductivity.png"
+   },
+   {
+    "title": "Activity 11.4 — Current Amplification by a Transistor",
+    "aim": "To show that a small base current controls a large collector current.",
+    "materials": [
+     "2SD-400 transistor",
+     "two 2.5 V bulbs",
+     "two battery holders with cells",
+     "two switches",
+     "10 kΩ variable resistor",
+     "circuit board"
+    ],
+    "steps": [
+     "Build the input circuit (switch S1, 3 V battery, variable resistor, bulb L1) to the base and the output circuit (switch S2, 6 V battery, bulb L2) to the collector.",
+     "Adjust the variable resistor so that L1 just glows.",
+     "Close and open S1 and S2 in turn and record the brightness of each bulb."
+    ],
+    "observation": "L2 lights only when S1 is closed; L1 glows dimly while L2 glows brightly.",
+    "conclusion": "A collector current flows only when there is a base current; a small IB gives a large IC (current amplification).",
+    "setup_image": "images/SCI/G11/ch11/setup_conductivity.png"
+   },
+   {
+    "title": "Activity 11.6 — Automatic Dusk Switch with an LDR",
+    "aim": "To build a circuit that switches a lamp on when it gets dark.",
+    "materials": [
+     "D-400 transistor",
+     "LDR",
+     "10 kΩ variable resistor",
+     "2.5 V bulb",
+     "3 V battery",
+     "circuit board"
+    ],
+    "steps": [
+     "Connect the variable resistor and LDR as a potential divider feeding the base; connect the bulb in the collector circuit.",
+     "Cover the LDR with a finger and adjust the variable resistor until the bulb just lights.",
+     "Remove the finger to let light fall on the LDR."
+    ],
+    "observation": "The bulb lights when the LDR is covered and goes off in light.",
+    "conclusion": "In darkness the LDR resistance rises, the base voltage exceeds 0.7 V and the transistor switches the lamp on: an automatic switch.",
+    "setup_image": "images/SCI/G11/ch11/setup_conductivity.png"
+   }
+  ],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G11.C11.Q001": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q002": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q003": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q004": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q005": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q006": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q007": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q008": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q009": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q010": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q011": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q012": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q013": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q014": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q015": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q016": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q017": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q018": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q019": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q020": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q021": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q022": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q023": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q024": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q025": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q026": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q027": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q028": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q029": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q030": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q031": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q032": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q033": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q034": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q035": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q036": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q037": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q038": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q039": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q040": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q041": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q042": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q043": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q044": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q045": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q046": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q047": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q048": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q049": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q050": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q051": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q052": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q053": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q054": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q055": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q056": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q057": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q058": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q059": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q060": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q061": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q062": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q063": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q064": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q065": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q066": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q067": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q068": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q069": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q070": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q071": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q072": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q073": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q074": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q075": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q076": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q077": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q078": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q079": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q080": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q081": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q082": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q083": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q084": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q085": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q086": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q087": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q088": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q089": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q090": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q091": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q092": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q093": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q094": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q095": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q096": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q097": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q098": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q099": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q100": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.Q101": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C11.W001": {
+   "correct_text": "Semiconductor"
+  },
+  "SL_OL.SCI.G11.C11.W002": {
+   "correct_text": "Hole"
+  },
+  "SL_OL.SCI.G11.C11.W003": {
+   "correct_text": "Intrinsic semiconductor"
+  },
+  "SL_OL.SCI.G11.C11.W004": {
+   "correct_text": "Doping"
+  },
+  "SL_OL.SCI.G11.C11.W005": {
+   "correct_text": "n-type"
+  },
+  "SL_OL.SCI.G11.C11.W006": {
+   "correct_text": "p-type"
+  },
+  "SL_OL.SCI.G11.C11.W007": {
+   "correct_text": "Depletion layer"
+  },
+  "SL_OL.SCI.G11.C11.W008": {
+   "correct_text": "0.7 V"
+  },
+  "SL_OL.SCI.G11.C11.W009": {
+   "correct_text": "Forward bias"
+  },
+  "SL_OL.SCI.G11.C11.W010": {
+   "correct_text": "Cathode"
+  },
+  "SL_OL.SCI.G11.C11.W011": {
+   "correct_text": "Rectification"
+  },
+  "SL_OL.SCI.G11.C11.W012": {
+   "correct_text": "Bridge rectifier"
+  },
+  "SL_OL.SCI.G11.C11.W013": {
+   "correct_text": "Smoothing"
+  },
+  "SL_OL.SCI.G11.C11.W014": {
+   "correct_text": "Light emitting diode (LED)"
+  },
+  "SL_OL.SCI.G11.C11.W015": {
+   "correct_text": "Solar cell"
+  },
+  "SL_OL.SCI.G11.C11.W016": {
+   "correct_text": "Emitter, base, collector"
+  },
+  "SL_OL.SCI.G11.C11.W017": {
+   "correct_text": "Emitter"
+  },
+  "SL_OL.SCI.G11.C11.W018": {
+   "correct_text": "About 0.7 V"
+  },
+  "SL_OL.SCI.G11.C11.W019": {
+   "correct_text": "Current amplifier"
+  },
+  "SL_OL.SCI.G11.C11.W020": {
+   "correct_text": "Light dependent resistor (LDR)"
+  },
+  "SL_OL.SCI.G11.C11.S001": {
+   "correct_text": "Phosphorus has five outer electrons; four form covalent bonds with silicon atoms and the fifth is free to move, so electrons become the majority carriers (n-type)."
+  },
+  "SL_OL.SCI.G11.C11.S002": {
+   "correct_text": "In a semiconductor more bonds break, producing more electrons and holes. In a metal, faster vibrating atoms obstruct the free electrons, increasing resistance."
+  },
+  "SL_OL.SCI.G11.C11.S003": {
+   "correct_text": "Connect a 1N-4001 diode, a 2.5 V bulb, a switch and 3 V battery in series: the bulb lights (forward bias). Reverse the battery: the bulb does not light (reverse bias)."
+  },
+  "SL_OL.SCI.G11.C11.S004": {
+   "correct_text": "(a) Positive half-cycles only, gaps between. (b) Every half-cycle positive, no gaps. (c) Nearly steady DC with a small ripple."
+  },
+  "SL_OL.SCI.G11.C11.S005": {
+   "correct_text": "Current passes through two silicon diodes, losing 2 x 0.7 = 1.4 V. 4.5 - 1.4 = 3.1 V is enough; 3 - 1.4 = 1.6 V is not."
+  },
+  "SL_OL.SCI.G11.C11.S006": {
+   "correct_text": "Put a diode in series: with correct polarity it is forward biased and the device works; reversed, the diode is reverse biased and no current flows, preventing damage."
+  },
+  "SL_OL.SCI.G11.C11.S007": {
+   "correct_text": "Emitter-base junction forward biased (base about 0.7 V above emitter); base-collector junction reverse biased (collector connected to the positive terminal)."
+  },
+  "SL_OL.SCI.G11.C11.S008": {
+   "correct_text": "A collector current flows only when a base current flows; a small base current IB produces a large collector current IC (current amplification)."
+  },
+  "SL_OL.SCI.G11.C11.S009": {
+   "correct_text": "The LDR and a variable resistor form a potential divider at the base. In darkness the LDR resistance rises, the base voltage rises above 0.7 V, the transistor switches on and the lamp lights."
+  },
+  "SL_OL.SCI.G11.C11.S010": {
+   "correct_text": "LEDs use very little power and last about 50 000 hours; solar cells use free sunlight without pollution and last long, helping to solve the energy crisis."
+  }
+ }
+}
