@@ -1,0 +1,2324 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G11.C14",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G11",
+  "part": "II",
+  "number": 14,
+  "title": "Hydrocarbons and Their Derivatives",
+  "strands": "Chemistry",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 14.1–14.3: organic compounds; testing candle wax for C and H; alkanes (C_{n}H_{2n+2}, methane to octane, LP gas, combustion); alkenes and derivatives of ethene (chloroethene, tetrafluoroethene); polymers (monomer, repeating unit, polythene, PVC, Teflon, natural rubber, vulcanisation), natural vs artificial and linear vs cross-linked polymers; environmental issues.",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G11.C14.Q001",
+    "kind": "mcq",
+    "topic": "Organic Compounds",
+    "difficulty": 1,
+    "stem": "Compounds containing carbon (except a few such as CO2 and carbonates) are called,",
+    "options": [
+     "alloys",
+     "organic compounds",
+     "ionic compounds",
+     "inorganic compounds"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q002",
+    "kind": "mcq",
+    "topic": "Organic Compounds",
+    "difficulty": 1,
+    "stem": "Which carbon compound is NOT considered organic?",
+    "options": [
+     "ethene",
+     "octane",
+     "methane",
+     "carbon dioxide"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q003",
+    "kind": "mcq",
+    "topic": "Organic Compounds",
+    "difficulty": 1,
+    "stem": "Sodium carbonate and sodium bicarbonate are,",
+    "options": [
+     "inorganic",
+     "polymers",
+     "hydrocarbons",
+     "organic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q004",
+    "kind": "mcq",
+    "topic": "Organic Compounds",
+    "difficulty": 1,
+    "stem": "Besides carbon, organic compounds may contain,",
+    "options": [
+     "only sodium",
+     "hydrogen, oxygen, nitrogen, halogens, phosphorus and sulphur",
+     "only metals",
+     "only noble gases"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q005",
+    "kind": "mcq",
+    "topic": "Organic Compounds",
+    "difficulty": 1,
+    "stem": "The simplest group of organic compounds containing only carbon and hydrogen is,",
+    "options": [
+     "alcohols",
+     "proteins",
+     "hydrocarbons",
+     "carbohydrates"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q006",
+    "kind": "mcq",
+    "topic": "Organic Compounds",
+    "difficulty": 1,
+    "stem": "Organic chemistry is studied separately because,",
+    "options": [
+     "carbon is a metal",
+     "carbon has no compounds",
+     "carbon forms a huge number of compounds with special properties",
+     "carbon is rare"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q007",
+    "kind": "mcq",
+    "topic": "Testing Candle Wax",
+    "difficulty": 1,
+    "stem": "When a candle burns, the gases are drawn through anhydrous copper sulphate, which turns,",
+    "options": [
+     "from white to blue, showing water",
+     "from blue to white",
+     "green",
+     "black"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q008",
+    "kind": "mcq",
+    "topic": "Testing Candle Wax",
+    "difficulty": 1,
+    "stem": "In the same experiment, lime water turns milky, showing,",
+    "options": [
+     "carbon dioxide",
+     "hydrogen",
+     "water",
+     "oxygen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q009",
+    "kind": "mcq",
+    "topic": "Testing Candle Wax",
+    "difficulty": 1,
+    "stem": "The candle-wax experiment shows that wax contains,",
+    "options": [
+     "only hydrogen",
+     "oxygen and nitrogen",
+     "only carbon",
+     "carbon and hydrogen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q010",
+    "kind": "mcq",
+    "topic": "Testing Candle Wax",
+    "difficulty": 1,
+    "stem": "Water formed when a candle burns shows the presence of,",
+    "options": [
+     "hydrogen in the wax",
+     "nitrogen in the air",
+     "oxygen in the wax only",
+     "carbon in the wax"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q011",
+    "kind": "mcq",
+    "topic": "Testing Candle Wax",
+    "difficulty": 1,
+    "stem": "An aspirator is used in the candle experiment to,",
+    "options": [
+     "add oxygen",
+     "cool the lime water",
+     "draw the combustion gases through the apparatus",
+     "light the candle"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q012",
+    "kind": "mcq",
+    "topic": "Alkanes",
+    "difficulty": 1,
+    "stem": "Petroleum fuels from crude oil consist mainly of,",
+    "options": [
+     "alcohols",
+     "salts",
+     "carbohydrates",
+     "hydrocarbons"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q013",
+    "kind": "mcq",
+    "topic": "Alkanes",
+    "difficulty": 1,
+    "stem": "The main fuel component of biogas and marsh gas is,",
+    "options": [
+     "ethane",
+     "methane",
+     "propane",
+     "butane"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q014",
+    "kind": "mcq",
+    "topic": "Alkanes",
+    "difficulty": 1,
+    "stem": "The molecular formula of methane is,",
+    "options": [
+     "C2H6",
+     "C3H8",
+     "C2H4",
+     "CH4"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q015",
+    "kind": "mcq",
+    "topic": "Alkanes",
+    "difficulty": 1,
+    "stem": "Ethane, given off from oil wells, has the formula,",
+    "options": [
+     "CH4",
+     "C2H6",
+     "C3H8",
+     "C2H4"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q016",
+    "kind": "mcq",
+    "topic": "Alkanes",
+    "difficulty": 1,
+    "stem": "Hydrocarbons with only single bonds between carbon atoms are,",
+    "options": [
+     "alkenes",
+     "polymers",
+     "alcohols",
+     "alkanes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q017",
+    "kind": "mcq",
+    "topic": "Alkanes",
+    "difficulty": 1,
+    "stem": "The general formula of alkanes is,",
+    "options": [
+     "C_{n}H_{2n-2}",
+     "C_{n}H_{2n}",
+     "C_{n}H_{n}",
+     "C_{n}H_{2n+2}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q018",
+    "kind": "mcq",
+    "topic": "Alkanes",
+    "difficulty": 1,
+    "stem": "Using the general formula, the alkane with 3 carbon atoms is,",
+    "options": [
+     "C3H6",
+     "C3H4",
+     "C3H10",
+     "C3H8"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q019",
+    "kind": "mcq",
+    "topic": "Alkanes",
+    "difficulty": 1,
+    "stem": "The alkane with 4 carbon atoms is butane,",
+    "options": [
+     "C4H12",
+     "C4H10",
+     "C4H8",
+     "C4H6"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q020",
+    "kind": "mcq",
+    "topic": "Alkanes",
+    "difficulty": 1,
+    "stem": "Pentane has the formula,",
+    "options": [
+     "C6H14",
+     "C5H12",
+     "C5H8",
+     "C5H10"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q021",
+    "kind": "mcq",
+    "topic": "Alkanes",
+    "difficulty": 1,
+    "stem": "The most abundant alkane in petrol is octane,",
+    "options": [
+     "C8H16",
+     "C10H22",
+     "C6H14",
+     "C8H18"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q022",
+    "kind": "mcq",
+    "topic": "Alkanes",
+    "difficulty": 1,
+    "stem": "LP gas (liquefied petroleum gas) is mainly a mixture of,",
+    "options": [
+     "ethene and propene",
+     "propane and butane",
+     "octane and hexane",
+     "methane and ethane"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q023",
+    "kind": "mcq",
+    "topic": "Alkanes",
+    "difficulty": 1,
+    "stem": "How many hydrogen atoms are in an alkane with 6 carbon atoms?",
+    "options": [
+     "16",
+     "12",
+     "10",
+     "14"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q024",
+    "kind": "mcq",
+    "topic": "Alkanes",
+    "difficulty": 1,
+    "stem": "Each carbon atom in an alkane forms how many bonds?",
+    "options": [
+     "three",
+     "one",
+     "two",
+     "four"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q025",
+    "kind": "mcq",
+    "topic": "Alkanes",
+    "difficulty": 1,
+    "stem": "In methane, the bonds between carbon and hydrogen are,",
+    "options": [
+     "single covalent bonds",
+     "metallic bonds",
+     "double bonds",
+     "ionic bonds"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q026",
+    "kind": "mcq",
+    "topic": "Alkanes",
+    "difficulty": 1,
+    "stem": "Butane and pentane can have more than one structure (branched chains). Such compounds are,",
+    "options": [
+     "isotopes",
+     "isomers",
+     "polymers",
+     "monomers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q027",
+    "kind": "mcq",
+    "topic": "Alkanes",
+    "difficulty": 1,
+    "stem": "Complete combustion of an alkane produces,",
+    "options": [
+     "hydrogen and oxygen",
+     "carbon monoxide and soot only",
+     "methane",
+     "carbon dioxide and water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q028",
+    "kind": "mcq",
+    "topic": "Alkanes",
+    "difficulty": 1,
+    "stem": "The balanced equation for complete combustion of methane is,",
+    "options": [
+     "CH4 + O2 → CO2 + H2",
+     "2CH4 + O2 → 2CO + 4H2",
+     "CH4 + 2O2 → CO2 + 2H2O",
+     "CH4 → C + 2H2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q029",
+    "kind": "mcq",
+    "topic": "Alkanes",
+    "difficulty": 1,
+    "stem": "Complete combustion of propane is C3H8 + 5O2 →,",
+    "options": [
+     "3C + 4H2O",
+     "3CO + 4H2O",
+     "3CO2 + 4H2O",
+     "C3H8O2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q030",
+    "kind": "mcq",
+    "topic": "Alkanes",
+    "difficulty": 1,
+    "stem": "Complete combustion of butane is 2C4H10 + 13O2 →,",
+    "options": [
+     "8CO + 10H2O",
+     "8CO2 + 10H2O",
+     "8C + 10H2O",
+     "4CO2 + 5H2O"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q031",
+    "kind": "mcq",
+    "topic": "Alkanes",
+    "difficulty": 1,
+    "stem": "Incomplete combustion of fuels can produce,",
+    "options": [
+     "oxygen",
+     "only CO2 and water",
+     "nitrogen",
+     "carbon monoxide and soot"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q032",
+    "kind": "mcq",
+    "topic": "Alkanes",
+    "difficulty": 1,
+    "stem": "A yellow, sooty flame from an LP gas cooker shows,",
+    "options": [
+     "a gas leak only",
+     "incomplete combustion",
+     "complete combustion",
+     "no combustion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q033",
+    "kind": "mcq",
+    "topic": "Alkanes",
+    "difficulty": 1,
+    "stem": "Carbon monoxide is dangerous because it,",
+    "options": [
+     "binds to haemoglobin and stops oxygen transport",
+     "has a strong smell",
+     "is a greenhouse gas only",
+     "is heavier than water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q034",
+    "kind": "mcq",
+    "topic": "Alkanes",
+    "difficulty": 1,
+    "stem": "LP gas is considered cleaner than firewood because it,",
+    "options": [
+     "contains no carbon",
+     "burns without oxygen",
+     "produces no CO2",
+     "burns more completely with less smoke and soot"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q035",
+    "kind": "mcq",
+    "topic": "Alkenes and Derivatives of Ethene",
+    "difficulty": 1,
+    "stem": "Hydrocarbons with one or more carbon-carbon double bonds are,",
+    "options": [
+     "alkenes",
+     "polymers",
+     "alcohols",
+     "alkanes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q036",
+    "kind": "mcq",
+    "topic": "Alkenes and Derivatives of Ethene",
+    "difficulty": 1,
+    "stem": "The simplest alkene is ethene,",
+    "options": [
+     "C2H4",
+     "CH4",
+     "C3H6",
+     "C2H6"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q037",
+    "kind": "mcq",
+    "topic": "Alkenes and Derivatives of Ethene",
+    "difficulty": 1,
+    "stem": "Ethene has,",
+    "options": [
+     "a double bond between the two carbon atoms",
+     "only single bonds",
+     "a triple bond",
+     "ionic bonds"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q038",
+    "kind": "mcq",
+    "topic": "Alkenes and Derivatives of Ethene",
+    "difficulty": 1,
+    "stem": "Compared with alkanes, alkenes are,",
+    "options": [
+     "less reactive",
+     "unreactive",
+     "more reactive because of the double bond",
+     "ionic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q039",
+    "kind": "mcq",
+    "topic": "Alkenes and Derivatives of Ethene",
+    "difficulty": 1,
+    "stem": "Replacing one hydrogen atom in ethene with chlorine gives,",
+    "options": [
+     "methane",
+     "chloroethene (C2H3Cl)",
+     "tetrafluoroethene",
+     "ethane"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q040",
+    "kind": "mcq",
+    "topic": "Alkenes and Derivatives of Ethene",
+    "difficulty": 1,
+    "stem": "Replacing all four hydrogen atoms of ethene with fluorine gives,",
+    "options": [
+     "tetrafluoroethene (C2F4)",
+     "chloroethene",
+     "propene",
+     "ethyne"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q041",
+    "kind": "mcq",
+    "topic": "Alkenes and Derivatives of Ethene",
+    "difficulty": 1,
+    "stem": "Ethene and its derivatives are used to make polymers such as,",
+    "options": [
+     "polythene, PVC and Teflon",
+     "proteins",
+     "DNA",
+     "starch and cellulose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q042",
+    "kind": "mcq",
+    "topic": "Polymers",
+    "difficulty": 1,
+    "stem": "Very large molecules formed by joining many small molecules are,",
+    "options": [
+     "alkanes",
+     "monomers",
+     "polymers",
+     "isotopes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q043",
+    "kind": "mcq",
+    "topic": "Polymers",
+    "difficulty": 1,
+    "stem": "The small molecules that join to form a polymer are,",
+    "options": [
+     "repeating units only",
+     "isomers",
+     "monomers",
+     "polymers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q044",
+    "kind": "mcq",
+    "topic": "Polymers",
+    "difficulty": 1,
+    "stem": "The process of forming a polymer is,",
+    "options": [
+     "fermentation",
+     "distillation",
+     "polymerisation",
+     "combustion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q045",
+    "kind": "mcq",
+    "topic": "Polymers",
+    "difficulty": 1,
+    "stem": "A chain of paper clips is a model of a polymer; each paper clip represents a,",
+    "options": [
+     "polymer",
+     "atom",
+     "bond",
+     "monomer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q046",
+    "kind": "mcq",
+    "topic": "Polymers",
+    "difficulty": 1,
+    "stem": "The basic structural unit that repeats along a polymer chain is the,",
+    "options": [
+     "monomer gas",
+     "end group",
+     "repeating unit",
+     "catalyst"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q047",
+    "kind": "mcq",
+    "topic": "Polymers",
+    "difficulty": 1,
+    "stem": "The relative molecular mass of a polymer is,",
+    "options": [
+     "very large",
+     "zero",
+     "the same as its monomer",
+     "very small"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q048",
+    "kind": "mcq",
+    "topic": "Polymers",
+    "difficulty": 1,
+    "stem": "Polythene is made by polymerising,",
+    "options": [
+     "chloroethene",
+     "ethene",
+     "methane",
+     "ethane"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q049",
+    "kind": "mcq",
+    "topic": "Polymers",
+    "difficulty": 1,
+    "stem": "The chemical name of polythene is,",
+    "options": [
+     "polyethene",
+     "polypropene",
+     "polychloroethene",
+     "polytetrafluoroethene"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q050",
+    "kind": "mcq",
+    "topic": "Polymers",
+    "difficulty": 1,
+    "stem": "When ethene polymerises, the double bond,",
+    "options": [
+     "opens so the molecules join into a chain",
+     "becomes a triple bond",
+     "breaks the carbon atoms apart",
+     "is unaffected"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q051",
+    "kind": "mcq",
+    "topic": "Polymers",
+    "difficulty": 1,
+    "stem": "The repeating unit of polythene is,",
+    "options": [
+     "-CF2-CF2-",
+     "-CH2-CHCl-",
+     "-CH2-CH2-",
+     "-CH3"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q052",
+    "kind": "mcq",
+    "topic": "Polymers",
+    "difficulty": 1,
+    "stem": "PVC (polyvinyl chloride) is polychloroethene made from the monomer,",
+    "options": [
+     "chloroethene",
+     "tetrafluoroethene",
+     "ethene",
+     "isoprene"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q053",
+    "kind": "mcq",
+    "topic": "Polymers",
+    "difficulty": 1,
+    "stem": "Teflon is,",
+    "options": [
+     "PVC",
+     "polytetrafluoroethene",
+     "natural rubber",
+     "polythene"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q054",
+    "kind": "mcq",
+    "topic": "Polymers",
+    "difficulty": 1,
+    "stem": "Teflon is used to coat non-stick pans because it,",
+    "options": [
+     "is soluble in water",
+     "is heat resistant and non-sticky",
+     "conducts electricity",
+     "is biodegradable"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q055",
+    "kind": "mcq",
+    "topic": "Polymers",
+    "difficulty": 1,
+    "stem": "PVC is used for water pipes because it,",
+    "options": [
+     "conducts heat well",
+     "dissolves in water",
+     "does not rust, is light and is easy to join",
+     "is magnetic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q056",
+    "kind": "mcq",
+    "topic": "Polymers",
+    "difficulty": 1,
+    "stem": "Styrofoam (expanded polystyrene) is used for,",
+    "options": [
+     "non-stick coatings",
+     "packing and insulation",
+     "electric wiring",
+     "water pipes only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q057",
+    "kind": "mcq",
+    "topic": "Natural and Artificial Polymers",
+    "difficulty": 1,
+    "stem": "Which is a natural polymer?",
+    "options": [
+     "cellulose",
+     "PVC",
+     "polythene",
+     "Teflon"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q058",
+    "kind": "mcq",
+    "topic": "Natural and Artificial Polymers",
+    "difficulty": 1,
+    "stem": "Proteins, starch, cellulose and DNA are,",
+    "options": [
+     "natural polymers",
+     "monomers",
+     "artificial polymers",
+     "alkanes"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q059",
+    "kind": "mcq",
+    "topic": "Natural and Artificial Polymers",
+    "difficulty": 1,
+    "stem": "Natural rubber is a polymer of,",
+    "options": [
+     "glucose",
+     "chloroethene",
+     "ethene",
+     "isoprene"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q060",
+    "kind": "mcq",
+    "topic": "Natural and Artificial Polymers",
+    "difficulty": 1,
+    "stem": "Which is an artificial (synthetic) polymer?",
+    "options": [
+     "nylon",
+     "cellulose",
+     "protein",
+     "starch"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q061",
+    "kind": "mcq",
+    "topic": "Natural and Artificial Polymers",
+    "difficulty": 1,
+    "stem": "Artificial polymers are commonly called,",
+    "options": [
+     "alloys",
+     "salts",
+     "fats",
+     "plastics"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q062",
+    "kind": "mcq",
+    "topic": "Natural and Artificial Polymers",
+    "difficulty": 1,
+    "stem": "Polymers whose chains are joined to each other by side links are,",
+    "options": [
+     "cross-linked polymers",
+     "monomers",
+     "alkanes",
+     "linear polymers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q063",
+    "kind": "mcq",
+    "topic": "Natural and Artificial Polymers",
+    "difficulty": 1,
+    "stem": "Heating rubber with sulphur to form cross-links is,",
+    "options": [
+     "polymerisation",
+     "distillation",
+     "galvanising",
+     "vulcanisation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q064",
+    "kind": "mcq",
+    "topic": "Natural and Artificial Polymers",
+    "difficulty": 1,
+    "stem": "Vulcanised rubber compared with natural rubber is,",
+    "options": [
+     "liquid",
+     "softer and more elastic",
+     "harder and less elastic",
+     "biodegradable only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q065",
+    "kind": "mcq",
+    "topic": "Natural and Artificial Polymers",
+    "difficulty": 1,
+    "stem": "Vulcanised rubber is used to make,",
+    "options": [
+     "tyres, tubes and battery cases",
+     "water pipes only",
+     "non-stick pans",
+     "food wrappers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q066",
+    "kind": "mcq",
+    "topic": "Natural and Artificial Polymers",
+    "difficulty": 1,
+    "stem": "Plastics whose shape can be changed by heating and remoulding are,",
+    "options": [
+     "thermosetting plastics",
+     "monomers",
+     "thermoplastics",
+     "natural polymers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q067",
+    "kind": "mcq",
+    "topic": "Natural and Artificial Polymers",
+    "difficulty": 1,
+    "stem": "Plastics that do not soften again on heating once set are,",
+    "options": [
+     "fibres",
+     "rubbers",
+     "thermoplastics",
+     "thermosetting plastics"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q068",
+    "kind": "mcq",
+    "topic": "Polymers and the Environment",
+    "difficulty": 1,
+    "stem": "Polymer products became popular because they are,",
+    "options": [
+     "expensive",
+     "cheap, easy to shape and can be made in any colour",
+     "always biodegradable",
+     "heavy and brittle"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q069",
+    "kind": "mcq",
+    "topic": "Polymers and the Environment",
+    "difficulty": 1,
+    "stem": "Most artificial polymers are a problem in the environment because they,",
+    "options": [
+     "decay too quickly",
+     "attract magnets",
+     "dissolve in rain",
+     "are not biodegradable"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q070",
+    "kind": "mcq",
+    "topic": "Polymers and the Environment",
+    "difficulty": 1,
+    "stem": "Burning plastic waste is unsuitable because it,",
+    "options": [
+     "makes fertiliser",
+     "is too slow",
+     "releases poisonous gases",
+     "produces no heat"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q071",
+    "kind": "mcq",
+    "topic": "Polymers and the Environment",
+    "difficulty": 1,
+    "stem": "Chemists are developing polymers that are,",
+    "options": [
+     "biodegradable and photodegradable",
+     "more toxic",
+     "stronger only",
+     "radioactive"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q072",
+    "kind": "mcq",
+    "topic": "Polymers and the Environment",
+    "difficulty": 1,
+    "stem": "Clothes made of nylon or polyester are uncomfortable in heat because they,",
+    "options": [
+     "are too heavy",
+     "conduct electricity",
+     "do not absorb sweat",
+     "absorb too much water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q073",
+    "kind": "mcq",
+    "topic": "Polymers and the Environment",
+    "difficulty": 1,
+    "stem": "The discomfort of synthetic fabrics is reduced by,",
+    "options": [
+     "mixing them with cotton or wool",
+     "adding PVC",
+     "vulcanising them",
+     "coating them with Teflon"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q074",
+    "kind": "mcq",
+    "topic": "Polymers and the Environment",
+    "difficulty": 1,
+    "stem": "In the past, lunch was wrapped in natural materials such as,",
+    "options": [
+     "PVC sheets",
+     "nylon",
+     "banana leaves (kolapatha)",
+     "Teflon film"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q075",
+    "kind": "mcq",
+    "topic": "Polymers and the Environment",
+    "difficulty": 1,
+    "stem": "Proper management of plastic waste includes,",
+    "options": [
+     "burning in the open",
+     "reducing, reusing and recycling",
+     "burying in paddy fields",
+     "throwing into rivers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q076",
+    "kind": "mcq",
+    "topic": "Polymers and the Environment",
+    "difficulty": 1,
+    "stem": "Which is an advantage of polythene?",
+    "options": [
+     "it conducts electricity",
+     "it is light, waterproof and cheap",
+     "it is edible",
+     "it decays quickly"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q077",
+    "kind": "mcq",
+    "topic": "Polymers and the Environment",
+    "difficulty": 1,
+    "stem": "Which is a disadvantage of polythene?",
+    "options": [
+     "it is waterproof",
+     "it is cheap",
+     "it does not decompose and pollutes the environment",
+     "it is light"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q078",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "The relative molecular mass of methane (C=12, H=1) is,",
+    "options": [
+     "12",
+     "16",
+     "14",
+     "18"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q079",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "The relative molecular mass of ethene (C=12, H=1) is,",
+    "options": [
+     "16",
+     "30",
+     "26",
+     "28"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q080",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "An alkane has 10 carbon atoms. The number of hydrogen atoms is,",
+    "options": [
+     "20",
+     "22",
+     "18",
+     "24"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q081",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Which formula is an alkane?",
+    "options": [
+     "C7H14",
+     "C7H16",
+     "C7H10",
+     "C7H12"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q082",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Which formula is an alkene?",
+    "options": [
+     "CH4",
+     "C2H6",
+     "C3H8",
+     "C3H6"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q083",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "The number of covalent bonds in a methane molecule is,",
+    "options": [
+     "8",
+     "4",
+     "5",
+     "2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q084",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "In ethane, the number of carbon-carbon bonds is,",
+    "options": [
+     "two single bonds",
+     "none",
+     "one double bond",
+     "one single bond"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q085",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Crude oil is mainly a mixture of,",
+    "options": [
+     "metals",
+     "hydrocarbons",
+     "alcohols",
+     "salts"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q086",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Biogas is produced from,",
+    "options": [
+     "sea water",
+     "coal mines",
+     "decaying organic waste such as poultry and animal dung",
+     "crude oil"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q087",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "A fuel that burns completely gives a,",
+    "options": [
+     "blue flame",
+     "red flame",
+     "green flame",
+     "yellow smoky flame"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q088",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Soot formed during incomplete combustion is mainly,",
+    "options": [
+     "oxygen",
+     "hydrogen",
+     "sulphur",
+     "carbon"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q089",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Which is a use of LP gas?",
+    "options": [
+     "making PVC",
+     "cooking fuel",
+     "electroplating",
+     "vulcanising rubber"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q090",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "A polymer chain made of 1000 ethene units contains how many carbon atoms?",
+    "options": [
+     "1000",
+     "4000",
+     "500",
+     "2000"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q091",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Which monomer has the formula C2H3Cl?",
+    "options": [
+     "isoprene",
+     "tetrafluoroethene",
+     "chloroethene",
+     "ethene"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q092",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Which polymer would be best for electrical insulation of wires?",
+    "options": [
+     "PVC",
+     "protein",
+     "starch",
+     "cellulose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q093",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Cellulose is a polymer of,",
+    "options": [
+     "isoprene",
+     "amino acids",
+     "ethene",
+     "glucose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q094",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Proteins are polymers of,",
+    "options": [
+     "amino acids",
+     "fatty acids only",
+     "ethene",
+     "glucose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q095",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Starch is a polymer of,",
+    "options": [
+     "glucose",
+     "chloroethene",
+     "amino acids",
+     "isoprene"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q096",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Which statement about polymers is correct?",
+    "options": [
+     "a polymer is made of many repeating units",
+     "a polymer is a single small molecule",
+     "polymers contain no carbon",
+     "polymers are always natural"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q097",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Plastic bags blocking drains and harming animals is a problem because plastics are,",
+    "options": [
+     "biodegradable",
+     "soluble",
+     "non-biodegradable",
+     "magnetic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q098",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Water-soluble polymers are being developed to,",
+    "options": [
+     "make pipes stronger",
+     "increase smoke",
+     "make tyres harder",
+     "reduce plastic pollution"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q099",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Terylene and polyester are,",
+    "options": [
+     "monomers",
+     "metals",
+     "synthetic fibres",
+     "natural fibres"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.Q100",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Which of these is a natural fibre?",
+    "options": [
+     "terylene",
+     "nylon",
+     "cotton",
+     "polyester"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.W001",
+    "kind": "one_word",
+    "topic": "Hydrocarbons",
+    "difficulty": 1,
+    "stem": "Compounds of carbon and hydrogen only.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.W002",
+    "kind": "one_word",
+    "topic": "Hydrocarbons",
+    "difficulty": 1,
+    "stem": "Main gas in biogas and marsh gas.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.W003",
+    "kind": "one_word",
+    "topic": "Hydrocarbons",
+    "difficulty": 1,
+    "stem": "General formula of alkanes.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.W004",
+    "kind": "one_word",
+    "topic": "Hydrocarbons",
+    "difficulty": 1,
+    "stem": "Formula of ethane.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.W005",
+    "kind": "one_word",
+    "topic": "Hydrocarbons",
+    "difficulty": 1,
+    "stem": "Two alkanes in LP gas.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.W006",
+    "kind": "one_word",
+    "topic": "Hydrocarbons",
+    "difficulty": 1,
+    "stem": "Most abundant alkane in petrol.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.W007",
+    "kind": "one_word",
+    "topic": "Hydrocarbons",
+    "difficulty": 1,
+    "stem": "Reagent that turns blue with water in the candle test.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.W008",
+    "kind": "one_word",
+    "topic": "Hydrocarbons",
+    "difficulty": 1,
+    "stem": "Reagent that turns milky with CO2.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.W009",
+    "kind": "one_word",
+    "topic": "Hydrocarbons",
+    "difficulty": 1,
+    "stem": "Hydrocarbons with a C=C double bond.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.W010",
+    "kind": "one_word",
+    "topic": "Hydrocarbons",
+    "difficulty": 1,
+    "stem": "Formula of ethene.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.W011",
+    "kind": "one_word",
+    "topic": "Polymers",
+    "difficulty": 1,
+    "stem": "Small molecules that join to form a polymer.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.W012",
+    "kind": "one_word",
+    "topic": "Polymers",
+    "difficulty": 1,
+    "stem": "Process of joining monomers.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.W013",
+    "kind": "one_word",
+    "topic": "Polymers",
+    "difficulty": 1,
+    "stem": "Polymer of ethene.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.W014",
+    "kind": "one_word",
+    "topic": "Polymers",
+    "difficulty": 1,
+    "stem": "Monomer of PVC.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.W015",
+    "kind": "one_word",
+    "topic": "Polymers",
+    "difficulty": 1,
+    "stem": "Polymer used for non-stick pans.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.W016",
+    "kind": "one_word",
+    "topic": "Polymers",
+    "difficulty": 1,
+    "stem": "Monomer of natural rubber.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.W017",
+    "kind": "one_word",
+    "topic": "Polymers",
+    "difficulty": 1,
+    "stem": "Heating rubber with sulphur.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.W018",
+    "kind": "one_word",
+    "topic": "Polymers",
+    "difficulty": 1,
+    "stem": "Polymer with links between chains.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.W019",
+    "kind": "one_word",
+    "topic": "Polymers",
+    "difficulty": 1,
+    "stem": "Three natural polymers.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.W020",
+    "kind": "one_word",
+    "topic": "Polymers",
+    "difficulty": 1,
+    "stem": "Polymers that are not broken down by microbes.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.S001",
+    "kind": "structured",
+    "topic": "Formulae and equations",
+    "difficulty": 2,
+    "section_title": "Formulae, Equations & Activities",
+    "stem": "Use C_{n}H_{2n+2} to write the formulae of the alkanes with 1 to 5 carbon atoms and name them.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.S002",
+    "kind": "structured",
+    "topic": "Formulae and equations",
+    "difficulty": 2,
+    "section_title": "Formulae, Equations & Activities",
+    "stem": "Write balanced equations for the complete combustion of propane and butane.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.S003",
+    "kind": "structured",
+    "topic": "Formulae and equations",
+    "difficulty": 2,
+    "section_title": "Formulae, Equations & Activities",
+    "stem": "Draw the structural formulae of methane, ethane and ethene.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.S004",
+    "kind": "structured",
+    "topic": "Formulae and equations",
+    "difficulty": 2,
+    "section_title": "Formulae, Equations & Activities",
+    "stem": "Show the polymerisation of ethene and identify the monomer, repeating unit and polymer.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.S005",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Formulae, Equations & Activities",
+    "stem": "Describe how to show that candle wax contains carbon and hydrogen.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.S006",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Formulae, Equations & Activities",
+    "stem": "How can you tell that LP gas is burning incompletely in a cooker? Name two harmful products.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.S007",
+    "kind": "structured",
+    "topic": "Polymers",
+    "difficulty": 2,
+    "section_title": "Formulae, Equations & Activities",
+    "stem": "Give three reasons why PVC pipes are preferred to iron pipes for water.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.S008",
+    "kind": "structured",
+    "topic": "Polymers",
+    "difficulty": 2,
+    "section_title": "Formulae, Equations & Activities",
+    "stem": "Explain vulcanisation and give two uses of vulcanised rubber.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.S009",
+    "kind": "structured",
+    "topic": "Polymers",
+    "difficulty": 2,
+    "section_title": "Formulae, Equations & Activities",
+    "stem": "State two advantages and two disadvantages of artificial polymers.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C14.S010",
+    "kind": "structured",
+    "topic": "Polymers",
+    "difficulty": 2,
+    "section_title": "Formulae, Equations & Activities",
+    "stem": "Classify as natural or artificial: starch, nylon, rubber, PVC, cellulose, Teflon.",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "**Organic compounds** contain carbon (not CO2, CO or carbonates). The simplest are **[[hydrocarbons]]** (C and H only), the basis of fuels and **polymers**.",
+   "sections": [
+    {
+     "heading": "1. Testing for C and H",
+     "points": [
+      "Gases from a burning candle pass through **anhydrous CuSO4** (white → **blue**: water, so H present) and **lime water** (**milky**: CO2, so C present)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "2. Alkanes",
+     "points": [
+      "Only **single** C–C bonds; each C forms 4 bonds.",
+      "CH4 **methane** (biogas, marsh gas), C2H6 **ethane**, C3H8 **propane**, C4H10 **butane**, C5H12 pentane, C8H18 **octane** (petrol).",
+      "**LP gas** = propane + butane. Butane and pentane also have branched structures.",
+      "Complete combustion → CO2 + H2O; incomplete → **CO** and **soot** (yellow, smoky flame)."
+     ],
+     "equations": [
+      {
+       "lhs": "Alkanes",
+       "rhs": "C_{n}H_{2n+2}"
+      },
+      {
+       "lhs": "Methane",
+       "rhs": "CH4 + 2O2 → CO2 + 2H2O"
+      }
+     ],
+     "images": [
+      {
+       "path": "images/SCI/G11/ch14/g11c14_structures.png",
+       "caption": "Structures of methane, ethane and ethene"
+      }
+     ]
+    },
+    {
+     "heading": "3. Alkenes and Ethene Derivatives",
+     "points": [
+      "**Alkenes** have a **C=C double bond**; more reactive than alkanes. Simplest: **ethene C2H4**.",
+      "**Chloroethene** C2H3Cl (one H replaced by Cl) and **tetrafluoroethene** C2F4 (all H replaced by F)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "4. Polymers",
+     "points": [
+      "**[[Polymers]]**: huge molecules of many **monomers** joined by **polymerisation**; the **repeating unit** recurs along the chain (paper-clip model).",
+      "Ethene → **polythene**; chloroethene → **PVC** (pipes); tetrafluoroethene → **Teflon** (non-stick pans); polystyrene → Styrofoam."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G11/ch14/g11c14_polymer.png",
+       "caption": "Polymerisation of ethene"
+      }
+     ]
+    },
+    {
+     "heading": "5. Types of Polymers",
+     "points": [
+      "**Natural**: starch, cellulose, proteins, DNA, **rubber** (from **isoprene**). **Artificial** (plastics): polythene, PVC, nylon, Teflon.",
+      "**Linear** vs **cross-linked**. **Vulcanisation**: rubber + sulphur → cross-links → harder, less elastic (tyres, tubes, battery cases)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "6. Polymers and the Environment",
+     "points": [
+      "Popular because cheap, light, easily moulded and coloured.",
+      "Most are **non-biodegradable** and give **toxic gases** when burnt; manage by reduce, reuse, recycle; new **biodegradable** and **photodegradable** polymers.",
+      "Synthetic fabrics do not absorb sweat; mixed with cotton or wool for comfort."
+     ],
+     "equations": [],
+     "images": []
+    }
+   ]
+  },
+  "activities": [
+   {
+    "title": "Activity 14.1 — Carbon and Hydrogen in Candle Wax",
+    "aim": "To show that candle wax contains carbon and hydrogen.",
+    "materials": [
+     "a candle",
+     "an inverted funnel",
+     "U-tube with anhydrous copper sulphate",
+     "test tube of lime water",
+     "connecting tubes",
+     "aspirator"
+    ],
+    "steps": [
+     "Light the candle under the funnel.",
+     "Connect the funnel to the U-tube, then to the lime water and the aspirator.",
+     "Draw air through the apparatus for some minutes."
+    ],
+    "observation": "The anhydrous copper sulphate turns from white to blue; the lime water turns milky.",
+    "conclusion": "Water and carbon dioxide are formed when wax burns, so wax contains hydrogen and carbon.",
+    "setup_image": "images/SCI/G11/ch14/setup_two_tubes.png"
+   },
+   {
+    "title": "Assignment 14.2 — Making Models of Hydrocarbons",
+    "aim": "To build models of alkanes and ethene and understand their bonding.",
+    "materials": [
+     "balls or clay of two colours (C and H)",
+     "sticks"
+    ],
+    "steps": [
+     "Make models of methane, ethane, propane, butane and pentane using single bonds.",
+     "Make a model of ethene using two sticks for the double bond.",
+     "Join several ethene models (opening the double bonds) to model polythene."
+    ],
+    "observation": "Each carbon has four bonds; alkanes have only single C-C bonds; ethene has a C=C bond that opens to link units.",
+    "conclusion": "Alkanes follow CnH2n+2; polymerisation of ethene joins many monomers into a polythene chain.",
+    "setup_image": "images/SCI/G11/ch14/setup_lattice.png"
+   },
+   {
+    "title": "Observing Complete and Incomplete Combustion",
+    "aim": "To compare complete and incomplete combustion of a fuel (teacher demonstration).",
+    "materials": [
+     "Bunsen burner",
+     "white porcelain dish",
+     "tongs"
+    ],
+    "steps": [
+     "Close the air hole and hold the dish briefly in the yellow flame.",
+     "Open the air hole fully and hold a clean dish in the blue flame."
+    ],
+    "observation": "The yellow flame leaves black soot on the dish; the blue flame leaves no soot.",
+    "conclusion": "With plenty of oxygen fuels burn completely to CO2 and water; with too little oxygen they produce soot and carbon monoxide.",
+    "setup_image": "images/SCI/G11/ch14/setup_simple_tube.png"
+   }
+  ],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G11.C14.Q001": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q002": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q003": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q004": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q005": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q006": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q007": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q008": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q009": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q010": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q011": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q012": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q013": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q014": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q015": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q016": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q017": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q018": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q019": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q020": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q021": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q022": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q023": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q024": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q025": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q026": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q027": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q028": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q029": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q030": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q031": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q032": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q033": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q034": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q035": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q036": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q037": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q038": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q039": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q040": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q041": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q042": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q043": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q044": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q045": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q046": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q047": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q048": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q049": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q050": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q051": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q052": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q053": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q054": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q055": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q056": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q057": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q058": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q059": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q060": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q061": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q062": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q063": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q064": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q065": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q066": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q067": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q068": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q069": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q070": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q071": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q072": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q073": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q074": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q075": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q076": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q077": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q078": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q079": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q080": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q081": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q082": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q083": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q084": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q085": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q086": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q087": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q088": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q089": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q090": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q091": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q092": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q093": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q094": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q095": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q096": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q097": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q098": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q099": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.Q100": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C14.W001": {
+   "correct_text": "Hydrocarbons"
+  },
+  "SL_OL.SCI.G11.C14.W002": {
+   "correct_text": "Methane"
+  },
+  "SL_OL.SCI.G11.C14.W003": {
+   "correct_text": "C_{n}H_{2n+2}"
+  },
+  "SL_OL.SCI.G11.C14.W004": {
+   "correct_text": "C2H6"
+  },
+  "SL_OL.SCI.G11.C14.W005": {
+   "correct_text": "Propane and butane"
+  },
+  "SL_OL.SCI.G11.C14.W006": {
+   "correct_text": "Octane (C8H18)"
+  },
+  "SL_OL.SCI.G11.C14.W007": {
+   "correct_text": "Anhydrous copper sulphate"
+  },
+  "SL_OL.SCI.G11.C14.W008": {
+   "correct_text": "Lime water"
+  },
+  "SL_OL.SCI.G11.C14.W009": {
+   "correct_text": "Alkenes"
+  },
+  "SL_OL.SCI.G11.C14.W010": {
+   "correct_text": "C2H4"
+  },
+  "SL_OL.SCI.G11.C14.W011": {
+   "correct_text": "Monomers"
+  },
+  "SL_OL.SCI.G11.C14.W012": {
+   "correct_text": "Polymerisation"
+  },
+  "SL_OL.SCI.G11.C14.W013": {
+   "correct_text": "Polythene (polyethene)"
+  },
+  "SL_OL.SCI.G11.C14.W014": {
+   "correct_text": "Chloroethene"
+  },
+  "SL_OL.SCI.G11.C14.W015": {
+   "correct_text": "Teflon (polytetrafluoroethene)"
+  },
+  "SL_OL.SCI.G11.C14.W016": {
+   "correct_text": "Isoprene"
+  },
+  "SL_OL.SCI.G11.C14.W017": {
+   "correct_text": "Vulcanisation"
+  },
+  "SL_OL.SCI.G11.C14.W018": {
+   "correct_text": "Cross-linked polymer"
+  },
+  "SL_OL.SCI.G11.C14.W019": {
+   "correct_text": "Starch, cellulose, protein (also DNA, rubber)"
+  },
+  "SL_OL.SCI.G11.C14.W020": {
+   "correct_text": "Non-biodegradable polymers"
+  },
+  "SL_OL.SCI.G11.C14.S001": {
+   "correct_text": "CH4 methane, C2H6 ethane, C3H8 propane, C4H10 butane, C5H12 pentane."
+  },
+  "SL_OL.SCI.G11.C14.S002": {
+   "correct_text": "C3H8 + 5O2 → 3CO2 + 4H2O; 2C4H10 + 13O2 → 8CO2 + 10H2O"
+  },
+  "SL_OL.SCI.G11.C14.S003": {
+   "correct_text": "Methane: C with four single bonds to H. Ethane: H3C-CH3 (all single bonds). Ethene: H2C=CH2 (one double bond)."
+  },
+  "SL_OL.SCI.G11.C14.S004": {
+   "correct_text": "n CH2=CH2 → -(CH2-CH2)n- ; monomer ethene; repeating unit -CH2-CH2-; polymer polythene."
+  },
+  "SL_OL.SCI.G11.C14.S005": {
+   "correct_text": "Draw the products of a burning candle (aspirator) through anhydrous CuSO4 (white → blue: water, so H present) and lime water (milky: CO2, so C present)."
+  },
+  "SL_OL.SCI.G11.C14.S006": {
+   "correct_text": "The flame is yellow and smoky and pans become black with soot. Products: carbon monoxide and soot (carbon)."
+  },
+  "SL_OL.SCI.G11.C14.S007": {
+   "correct_text": "PVC does not rust or corrode, is light and easy to cut and join, and is cheaper and a good insulator."
+  },
+  "SL_OL.SCI.G11.C14.S008": {
+   "correct_text": "Natural rubber is heated with sulphur, forming cross-links between chains; it becomes harder and less elastic. Uses: tyres, tubes, battery cases."
+  },
+  "SL_OL.SCI.G11.C14.S009": {
+   "correct_text": "Advantages: cheap, light, durable, easily moulded and coloured. Disadvantages: not biodegradable (pollution), release toxic gases when burnt, synthetic fabrics do not absorb sweat."
+  },
+  "SL_OL.SCI.G11.C14.S010": {
+   "correct_text": "Natural: starch, rubber, cellulose. Artificial: nylon, PVC, Teflon."
+  }
+ }
+}

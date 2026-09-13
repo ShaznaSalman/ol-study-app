@@ -1,0 +1,2380 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G11.C13",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G11",
+  "part": "II",
+  "number": 13,
+  "title": "Electromagnetism and Electromagnetic Induction",
+  "strands": "Physics",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 13.1–13.3: magnets and magnetic fields; the magnetic effect of a current (Oersted, corkscrew and right-hand grip rules); force on a current in a magnetic field (Fleming's left-hand rule), loudspeaker and DC motor; electromagnetic induction (Faraday, factors, Fleming's right-hand rule), generators and transformers.",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G11.C13.Q001",
+    "kind": "mcq",
+    "topic": "Magnets and Magnetic Fields",
+    "difficulty": 1,
+    "stem": "Which material is attracted by a magnet?",
+    "options": [
+     "wood",
+     "plastic",
+     "iron",
+     "rubber"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q002",
+    "kind": "mcq",
+    "topic": "Magnets and Magnetic Fields",
+    "difficulty": 1,
+    "stem": "A magnet whose magnetism exists only while a current flows is,",
+    "options": [
+     "an electromagnet",
+     "a lodestone",
+     "a permanent magnet",
+     "a compass"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q003",
+    "kind": "mcq",
+    "topic": "Magnets and Magnetic Fields",
+    "difficulty": 1,
+    "stem": "A magnet that keeps its magnetism is,",
+    "options": [
+     "an electromagnet",
+     "a fuse",
+     "a permanent magnet",
+     "a solenoid without current"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q004",
+    "kind": "mcq",
+    "topic": "Magnets and Magnetic Fields",
+    "difficulty": 1,
+    "stem": "The region around a magnet where it has an effect is its,",
+    "options": [
+     "electric field",
+     "gravitational field",
+     "magnetic field",
+     "pole"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q005",
+    "kind": "mcq",
+    "topic": "Magnets and Magnetic Fields",
+    "difficulty": 1,
+    "stem": "A compass needle, away from other magnets, points,",
+    "options": [
+     "north-south",
+     "towards the nearest wall",
+     "east-west",
+     "upwards"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q006",
+    "kind": "mcq",
+    "topic": "Magnets and Magnetic Fields",
+    "difficulty": 1,
+    "stem": "When glass, iron, plastic and a magnet are brought near a compass, the needle deflects only for the,",
+    "options": [
+     "magnet",
+     "plastic",
+     "glass",
+     "iron piece (unmagnetised, far away)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q007",
+    "kind": "mcq",
+    "topic": "Magnets and Magnetic Fields",
+    "difficulty": 1,
+    "stem": "The compass was invented in the eleventh century AD by the,",
+    "options": [
+     "Greeks",
+     "Chinese",
+     "Romans",
+     "Egyptians"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q008",
+    "kind": "mcq",
+    "topic": "Magnets and Magnetic Fields",
+    "difficulty": 1,
+    "stem": "Some birds navigate using,",
+    "options": [
+     "electric fields",
+     "sound only",
+     "radio waves",
+     "the earth's magnetic field"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q009",
+    "kind": "mcq",
+    "topic": "Magnets and Magnetic Fields",
+    "difficulty": 1,
+    "stem": "A magnetic field is a quantity that has,",
+    "options": [
+     "both magnitude and direction",
+     "direction only",
+     "no direction",
+     "magnitude only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q010",
+    "kind": "mcq",
+    "topic": "Magnets and Magnetic Fields",
+    "difficulty": 1,
+    "stem": "Magnets are used in,",
+    "options": [
+     "fuses",
+     "electric motors, magnetic cards and MRI machines",
+     "thermometers only",
+     "batteries only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q011",
+    "kind": "mcq",
+    "topic": "Magnets and Magnetic Fields",
+    "difficulty": 1,
+    "stem": "Like magnetic poles,",
+    "options": [
+     "attract each other",
+     "cancel",
+     "have no effect",
+     "repel each other"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q012",
+    "kind": "mcq",
+    "topic": "Magnets and Magnetic Fields",
+    "difficulty": 1,
+    "stem": "Magnetic field lines outside a bar magnet run from,",
+    "options": [
+     "nowhere",
+     "south pole to north pole",
+     "north pole to south pole",
+     "the middle to the ends"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q013",
+    "kind": "mcq",
+    "topic": "Magnetic Effect of a Current",
+    "difficulty": 1,
+    "stem": "The scientist who first observed a magnetic effect near a current-carrying wire was,",
+    "options": [
+     "James Maxwell",
+     "Hans Christian Oersted",
+     "Michael Faraday",
+     "Isaac Newton"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q014",
+    "kind": "mcq",
+    "topic": "Magnetic Effect of a Current",
+    "difficulty": 1,
+    "stem": "A compass placed under a wire deflects when a current flows. When the current stops, the needle,",
+    "options": [
+     "reverses",
+     "returns to north-south",
+     "spins continuously",
+     "keeps deflecting"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q015",
+    "kind": "mcq",
+    "topic": "Magnetic Effect of a Current",
+    "difficulty": 1,
+    "stem": "When the direction of current in the wire is reversed, the compass deflects,",
+    "options": [
+     "in the opposite direction",
+     "not at all",
+     "in the same direction",
+     "upwards"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q016",
+    "kind": "mcq",
+    "topic": "Magnetic Effect of a Current",
+    "difficulty": 1,
+    "stem": "The direction of the magnetic field around a current-carrying wire depends on,",
+    "options": [
+     "the length of the battery",
+     "the colour of the wire",
+     "the room temperature",
+     "the direction of the current"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q017",
+    "kind": "mcq",
+    "topic": "Magnetic Effect of a Current",
+    "difficulty": 1,
+    "stem": "Maxwell's corkscrew rule states that if the tip of a corkscrew moves in the direction of the current, the field is in the direction of,",
+    "options": [
+     "rotation of the corkscrew",
+     "the north pole",
+     "the current",
+     "the wire's length"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q018",
+    "kind": "mcq",
+    "topic": "Magnetic Effect of a Current",
+    "difficulty": 1,
+    "stem": "In the right-hand grip rule, the thumb points in the direction of the,",
+    "options": [
+     "current",
+     "motion",
+     "force",
+     "magnetic field"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q019",
+    "kind": "mcq",
+    "topic": "Magnetic Effect of a Current",
+    "difficulty": 1,
+    "stem": "In the right-hand grip rule, the curled fingers show the direction of the,",
+    "options": [
+     "electrons",
+     "force",
+     "current",
+     "magnetic field"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q020",
+    "kind": "mcq",
+    "topic": "Magnetic Effect of a Current",
+    "difficulty": 1,
+    "stem": "In diagrams, a dot inside a circle represents a magnetic field,",
+    "options": [
+     "along the page",
+     "coming out of the page",
+     "going into the page",
+     "of zero"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q021",
+    "kind": "mcq",
+    "topic": "Magnetic Effect of a Current",
+    "difficulty": 1,
+    "stem": "A cross inside a circle represents a field,",
+    "options": [
+     "parallel to the page",
+     "of maximum strength only",
+     "going into the page",
+     "coming out of the page"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q022",
+    "kind": "mcq",
+    "topic": "Magnetic Effect of a Current",
+    "difficulty": 1,
+    "stem": "The magnetic field lines around a straight current-carrying wire are,",
+    "options": [
+     "concentric circles",
+     "parallel to the wire",
+     "straight lines",
+     "spirals along the wire"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q023",
+    "kind": "mcq",
+    "topic": "Force on a Current-Carrying Conductor",
+    "difficulty": 1,
+    "stem": "A conductor carrying a current in a magnetic field,",
+    "options": [
+     "is unaffected",
+     "experiences a force",
+     "melts",
+     "becomes a magnet only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q024",
+    "kind": "mcq",
+    "topic": "Force on a Current-Carrying Conductor",
+    "difficulty": 1,
+    "stem": "In the brass-rod activity, reversing the current makes the rod BC,",
+    "options": [
+     "stop permanently",
+     "move in the same direction",
+     "move in the opposite direction",
+     "rise vertically"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q025",
+    "kind": "mcq",
+    "topic": "Force on a Current-Carrying Conductor",
+    "difficulty": 1,
+    "stem": "Reversing the magnet's poles in that activity makes the rod,",
+    "options": [
+     "heat up",
+     "stay still",
+     "move in the opposite direction",
+     "move faster in the same direction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q026",
+    "kind": "mcq",
+    "topic": "Force on a Current-Carrying Conductor",
+    "difficulty": 1,
+    "stem": "The force on a current-carrying conductor is largest when the current is,",
+    "options": [
+     "perpendicular to the magnetic field",
+     "parallel to the field",
+     "zero",
+     "alternating at 0 Hz"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q027",
+    "kind": "mcq",
+    "topic": "Force on a Current-Carrying Conductor",
+    "difficulty": 1,
+    "stem": "Which does NOT increase the force on a current-carrying conductor in a magnetic field?",
+    "options": [
+     "increasing the current",
+     "using a stronger magnet",
+     "increasing the length in the field",
+     "using a thinner card under the rods"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q028",
+    "kind": "mcq",
+    "topic": "Force on a Current-Carrying Conductor",
+    "difficulty": 1,
+    "stem": "The rule used to find the direction of the force on a current-carrying conductor is,",
+    "options": [
+     "the right-hand grip rule",
+     "Fleming's left-hand rule",
+     "Lenz's rule",
+     "Fleming's right-hand rule"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q029",
+    "kind": "mcq",
+    "topic": "Force on a Current-Carrying Conductor",
+    "difficulty": 1,
+    "stem": "In Fleming's left-hand rule, the first (index) finger points in the direction of the,",
+    "options": [
+     "magnetic field",
+     "current",
+     "motion",
+     "force"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q030",
+    "kind": "mcq",
+    "topic": "Force on a Current-Carrying Conductor",
+    "difficulty": 1,
+    "stem": "In Fleming's left-hand rule, the second (middle) finger points in the direction of the,",
+    "options": [
+     "rotation",
+     "force",
+     "field",
+     "current"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q031",
+    "kind": "mcq",
+    "topic": "Force on a Current-Carrying Conductor",
+    "difficulty": 1,
+    "stem": "In Fleming's left-hand rule, the thumb points in the direction of the,",
+    "options": [
+     "electrons",
+     "current",
+     "field",
+     "force (motion)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q032",
+    "kind": "mcq",
+    "topic": "Force on a Current-Carrying Conductor",
+    "difficulty": 1,
+    "stem": "Instruments that work on the motor effect include,",
+    "options": [
+     "transformers and generators",
+     "fuses and switches",
+     "solar cells",
+     "motors, loudspeakers and moving-coil meters"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q033",
+    "kind": "mcq",
+    "topic": "Loudspeaker and DC Motor",
+    "difficulty": 1,
+    "stem": "The main parts of a loudspeaker are a cone, a coil and a,",
+    "options": [
+     "commutator",
+     "transformer",
+     "brush",
+     "ring magnet"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q034",
+    "kind": "mcq",
+    "topic": "Loudspeaker and DC Motor",
+    "difficulty": 1,
+    "stem": "A loudspeaker produces sound because,",
+    "options": [
+     "a varying current makes the coil and cone vibrate in the magnetic field",
+     "the magnet heats the air",
+     "the coil is a resistor",
+     "the cone produces electricity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q035",
+    "kind": "mcq",
+    "topic": "Loudspeaker and DC Motor",
+    "difficulty": 1,
+    "stem": "A DC motor converts,",
+    "options": [
+     "electrical energy into kinetic energy",
+     "kinetic energy into electrical energy",
+     "sound into electricity",
+     "heat into electricity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q036",
+    "kind": "mcq",
+    "topic": "Loudspeaker and DC Motor",
+    "difficulty": 1,
+    "stem": "Toy cars, electric cars and electric trains use,",
+    "options": [
+     "loudspeakers",
+     "DC motors",
+     "dynamos only",
+     "transformers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q037",
+    "kind": "mcq",
+    "topic": "Loudspeaker and DC Motor",
+    "difficulty": 1,
+    "stem": "In a simple home-made motor, insulation is removed from only one side of each end of the coil so that,",
+    "options": [
+     "the coil does not heat",
+     "no current flows at all",
+     "the magnet stays cool",
+     "current flows only in one half-turn and the coil keeps turning one way"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q038",
+    "kind": "mcq",
+    "topic": "Loudspeaker and DC Motor",
+    "difficulty": 1,
+    "stem": "The two opposite forces on the sides of a motor coil form a,",
+    "options": [
+     "pressure",
+     "single force",
+     "couple",
+     "moment of zero"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q039",
+    "kind": "mcq",
+    "topic": "Loudspeaker and DC Motor",
+    "difficulty": 1,
+    "stem": "The coil wound on an iron core in a motor is the,",
+    "options": [
+     "brush",
+     "armature",
+     "field magnet only",
+     "commutator"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q040",
+    "kind": "mcq",
+    "topic": "Loudspeaker and DC Motor",
+    "difficulty": 1,
+    "stem": "In a DC motor, the part that reverses the current in the coil every half turn is the,",
+    "options": [
+     "slip ring",
+     "magnet",
+     "split-ring commutator",
+     "brush"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q041",
+    "kind": "mcq",
+    "topic": "Loudspeaker and DC Motor",
+    "difficulty": 1,
+    "stem": "The brushes of a motor,",
+    "options": [
+     "produce the magnetic field",
+     "rotate with the coil",
+     "insulate the coil",
+     "keep contact with the rotating commutator without rotating"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q042",
+    "kind": "mcq",
+    "topic": "Loudspeaker and DC Motor",
+    "difficulty": 1,
+    "stem": "If the battery terminals of a DC motor are reversed, the motor,",
+    "options": [
+     "becomes a generator",
+     "rotates in the opposite direction",
+     "rotates faster",
+     "stops permanently"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q043",
+    "kind": "mcq",
+    "topic": "Loudspeaker and DC Motor",
+    "difficulty": 1,
+    "stem": "Which change makes a DC motor turn faster?",
+    "options": [
+     "a smaller current",
+     "a weaker magnet",
+     "fewer turns of wire",
+     "a stronger magnet or more current"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q044",
+    "kind": "mcq",
+    "topic": "Electromagnetic Induction",
+    "difficulty": 1,
+    "stem": "Producing an e.m.f. by moving a conductor in a magnetic field (or changing the field) is,",
+    "options": [
+     "electromagnetic induction",
+     "electrolysis",
+     "the motor effect",
+     "magnetisation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q045",
+    "kind": "mcq",
+    "topic": "Electromagnetic Induction",
+    "difficulty": 1,
+    "stem": "Electromagnetic induction was discovered by,",
+    "options": [
+     "Maxwell",
+     "Oersted",
+     "Fleming",
+     "Michael Faraday (1831)"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q046",
+    "kind": "mcq",
+    "topic": "Electromagnetic Induction",
+    "difficulty": 1,
+    "stem": "When a magnet is pushed into a coil connected to a galvanometer,",
+    "options": [
+     "nothing happens",
+     "the galvanometer deflects",
+     "the magnet loses its poles",
+     "the coil melts"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q047",
+    "kind": "mcq",
+    "topic": "Electromagnetic Induction",
+    "difficulty": 1,
+    "stem": "When the magnet is held still inside the coil, the galvanometer,",
+    "options": [
+     "reverses",
+     "shows no deflection",
+     "deflects continuously",
+     "shows maximum deflection"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q048",
+    "kind": "mcq",
+    "topic": "Electromagnetic Induction",
+    "difficulty": 1,
+    "stem": "When the magnet is pulled out of the coil, the galvanometer deflects,",
+    "options": [
+     "twice as much always",
+     "not at all",
+     "in the opposite direction to when it was pushed in",
+     "in the same direction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q049",
+    "kind": "mcq",
+    "topic": "Electromagnetic Induction",
+    "difficulty": 1,
+    "stem": "An e.m.f. is induced in a coil only when,",
+    "options": [
+     "the magnetic field lines linked with the coil change",
+     "there is a battery in the circuit",
+     "the coil is made of plastic",
+     "the coil is stationary in a steady field"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q050",
+    "kind": "mcq",
+    "topic": "Electromagnetic Induction",
+    "difficulty": 1,
+    "stem": "Moving the magnet faster into the coil gives,",
+    "options": [
+     "a reversed deflection only",
+     "a smaller deflection",
+     "a larger deflection",
+     "no deflection"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q051",
+    "kind": "mcq",
+    "topic": "Electromagnetic Induction",
+    "difficulty": 1,
+    "stem": "Which factor does NOT affect the induced e.m.f.?",
+    "options": [
+     "the speed of motion",
+     "the colour of the magnet",
+     "the number of turns of the coil",
+     "the strength of the magnet"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q052",
+    "kind": "mcq",
+    "topic": "Electromagnetic Induction",
+    "difficulty": 1,
+    "stem": "The induced e.m.f. is proportional to,",
+    "options": [
+     "the mass of the magnet",
+     "the rate of change of magnetic field lines linked with the coil",
+     "the resistance of the galvanometer",
+     "the time the magnet is still"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q053",
+    "kind": "mcq",
+    "topic": "Electromagnetic Induction",
+    "difficulty": 1,
+    "stem": "The rule used to find the direction of the induced current in a moving conductor is,",
+    "options": [
+     "the grip rule",
+     "the corkscrew rule",
+     "Fleming's right-hand rule",
+     "Fleming's left-hand rule"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q054",
+    "kind": "mcq",
+    "topic": "Electromagnetic Induction",
+    "difficulty": 1,
+    "stem": "In Fleming's right-hand rule, the thumb shows the direction of,",
+    "options": [
+     "the magnetic field",
+     "the force on electrons",
+     "motion of the conductor",
+     "the induced current"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q055",
+    "kind": "mcq",
+    "topic": "Electromagnetic Induction",
+    "difficulty": 1,
+    "stem": "In Fleming's right-hand rule, the middle finger shows the direction of,",
+    "options": [
+     "the force",
+     "the induced current",
+     "the field",
+     "motion"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q056",
+    "kind": "mcq",
+    "topic": "Electromagnetic Induction",
+    "difficulty": 1,
+    "stem": "Credit cards and office entry cards use,",
+    "options": [
+     "electromagnetic induction (magnetic strips)",
+     "radioactivity",
+     "electrolysis",
+     "photosynthesis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q057",
+    "kind": "mcq",
+    "topic": "Electromagnetic Induction",
+    "difficulty": 1,
+    "stem": "Most of the world's electricity is generated by,",
+    "options": [
+     "static electricity",
+     "solar cells only",
+     "electromagnetic induction in generators",
+     "batteries"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q058",
+    "kind": "mcq",
+    "topic": "Generators",
+    "difficulty": 1,
+    "stem": "A generator converts,",
+    "options": [
+     "kinetic energy into electrical energy",
+     "electrical energy into kinetic energy",
+     "light into sound",
+     "chemical energy into heat"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q059",
+    "kind": "mcq",
+    "topic": "Generators",
+    "difficulty": 1,
+    "stem": "In an AC generator, the ends of the coil are connected to,",
+    "options": [
+     "a diode",
+     "two slip rings",
+     "a split-ring commutator",
+     "a transformer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q060",
+    "kind": "mcq",
+    "topic": "Generators",
+    "difficulty": 1,
+    "stem": "The brushes in a generator are usually made of,",
+    "options": [
+     "iron",
+     "carbon",
+     "copper wire",
+     "plastic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q061",
+    "kind": "mcq",
+    "topic": "Generators",
+    "difficulty": 1,
+    "stem": "The output of a simple generator with slip rings is,",
+    "options": [
+     "no current",
+     "direct current",
+     "static charge",
+     "alternating current"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q062",
+    "kind": "mcq",
+    "topic": "Generators",
+    "difficulty": 1,
+    "stem": "A generator with a split-ring commutator produces,",
+    "options": [
+     "mains voltage always",
+     "direct current (in one direction)",
+     "no current",
+     "alternating current"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q063",
+    "kind": "mcq",
+    "topic": "Generators",
+    "difficulty": 1,
+    "stem": "A bicycle dynamo produces electricity by,",
+    "options": [
+     "chemical reactions",
+     "solar energy",
+     "friction heating",
+     "rotating a magnet near a coil"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q064",
+    "kind": "mcq",
+    "topic": "Generators",
+    "difficulty": 1,
+    "stem": "Which change increases the output of a generator?",
+    "options": [
+     "fewer turns",
+     "a weaker magnet",
+     "rotating the coil faster",
+     "slower rotation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q065",
+    "kind": "mcq",
+    "topic": "Generators",
+    "difficulty": 1,
+    "stem": "In a generator, the current changes direction every,",
+    "options": [
+     "never",
+     "full turn",
+     "ten turns",
+     "half turn of the coil"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q066",
+    "kind": "mcq",
+    "topic": "Transformers",
+    "difficulty": 1,
+    "stem": "A transformer works only with,",
+    "options": [
+     "alternating current",
+     "static charge",
+     "batteries",
+     "direct current"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q067",
+    "kind": "mcq",
+    "topic": "Transformers",
+    "difficulty": 1,
+    "stem": "A transformer has two coils on a common soft iron core called the,",
+    "options": [
+     "anode and cathode",
+     "brushes and rings",
+     "armature and commutator",
+     "primary and secondary coils"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q068",
+    "kind": "mcq",
+    "topic": "Transformers",
+    "difficulty": 1,
+    "stem": "A transformer that increases the voltage is a,",
+    "options": [
+     "step-down transformer",
+     "generator",
+     "rectifier",
+     "step-up transformer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q069",
+    "kind": "mcq",
+    "topic": "Transformers",
+    "difficulty": 1,
+    "stem": "In a step-up transformer, the secondary coil has,",
+    "options": [
+     "fewer turns than the primary",
+     "more turns than the primary",
+     "no turns",
+     "the same number of turns"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q070",
+    "kind": "mcq",
+    "topic": "Transformers",
+    "difficulty": 1,
+    "stem": "The transformer equation is,",
+    "options": [
+     "Vs x Vp = Ns x Np",
+     "Vs / Vp = Np / Ns",
+     "Vs = Vp",
+     "Vs / Vp = Ns / Np"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q071",
+    "kind": "mcq",
+    "topic": "Transformers",
+    "difficulty": 1,
+    "stem": "A transformer has 100 primary turns and 500 secondary turns. With 230 V input, the output is,",
+    "options": [
+     "1150 V",
+     "46 V",
+     "230 V",
+     "500 V"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q072",
+    "kind": "mcq",
+    "topic": "Transformers",
+    "difficulty": 1,
+    "stem": "A transformer changes 230 V to 11.5 V. If the primary has 2000 turns, the secondary has,",
+    "options": [
+     "1000 turns",
+     "100 turns",
+     "40 000 turns",
+     "20 turns"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q073",
+    "kind": "mcq",
+    "topic": "Transformers",
+    "difficulty": 1,
+    "stem": "Phone chargers contain a,",
+    "options": [
+     "motor only",
+     "step-down transformer (and a rectifier)",
+     "generator",
+     "step-up transformer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q074",
+    "kind": "mcq",
+    "topic": "Transformers",
+    "difficulty": 1,
+    "stem": "Electricity is transmitted at high voltage because,",
+    "options": [
+     "the current is smaller, so less energy is lost as heat in the cables",
+     "it is safer for homes",
+     "it travels faster",
+     "it is cheaper to generate"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q075",
+    "kind": "mcq",
+    "topic": "Transformers",
+    "difficulty": 1,
+    "stem": "A transformer does not work with a steady DC supply because,",
+    "options": [
+     "the coils melt",
+     "the magnetic field does not change, so no e.m.f. is induced",
+     "DC is too strong",
+     "DC has no voltage"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q076",
+    "kind": "mcq",
+    "topic": "Transformers",
+    "difficulty": 1,
+    "stem": "The core of a transformer is made of soft iron to,",
+    "options": [
+     "make it heavier",
+     "insulate the coils",
+     "store charge",
+     "concentrate the magnetic field linking the coils"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q077",
+    "kind": "mcq",
+    "topic": "Transformers",
+    "difficulty": 1,
+    "stem": "An induction cooker heats a pot using,",
+    "options": [
+     "steam",
+     "a rapidly changing magnetic field that induces currents in the pot",
+     "infrared lamps",
+     "a flame"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q078",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "A strong electromagnet is used to lift scrap iron because,",
+    "options": [
+     "its magnetism can be switched off to release the iron",
+     "it repels iron",
+     "it is lighter",
+     "it is always magnetic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q079",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Which change makes an electromagnet stronger?",
+    "options": [
+     "fewer turns",
+     "a smaller current",
+     "more turns of wire and a larger current",
+     "a plastic core"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q080",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "The core of an electromagnet is usually made of,",
+    "options": [
+     "copper",
+     "aluminium",
+     "steel",
+     "soft iron"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q081",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "A coil of wire carrying a current (solenoid) behaves like,",
+    "options": [
+     "a bar magnet",
+     "a transformer",
+     "a diode",
+     "a capacitor"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q082",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "A current flows from A to B through a wire. By the corkscrew rule the field, seen from A, is,",
+    "options": [
+     "zero",
+     "anticlockwise",
+     "clockwise",
+     "along the wire"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q083",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Moving-coil ammeters and voltmeters work on the,",
+    "options": [
+     "motor effect",
+     "photoelectric effect",
+     "chemical effect",
+     "heating effect"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q084",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "In a motor, the forces on the two sides of the coil are,",
+    "options": [
+     "in the same direction",
+     "zero",
+     "along the axle",
+     "equal and opposite"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q085",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Hybrid and electric cars use,",
+    "options": [
+     "transformers only",
+     "dynamos only",
+     "DC motors",
+     "loudspeakers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q086",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "When a conductor moves parallel to the magnetic field lines, the induced e.m.f. is,",
+    "options": [
+     "reversed",
+     "doubled",
+     "maximum",
+     "zero"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q087",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "The induced current in a coil is larger when the coil has,",
+    "options": [
+     "fewer turns",
+     "no core",
+     "thicker insulation only",
+     "more turns"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q088",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "A centre-zero galvanometer is used in induction experiments because,",
+    "options": [
+     "it has no needle",
+     "the current can flow in either direction",
+     "it measures voltage only",
+     "it is cheaper"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q089",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Electricity in power stations is produced by turning generators with,",
+    "options": [
+     "transformers",
+     "solar cells only",
+     "batteries",
+     "steam or water turbines"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q090",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "The slip rings of an AC generator,",
+    "options": [
+     "rotate with the coil and keep contact with fixed brushes",
+     "store charge",
+     "reverse the current",
+     "are fixed to the magnet"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q091",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "A transformer with Np = 1000 and Ns = 100 is a,",
+    "options": [
+     "generator",
+     "step-down transformer",
+     "step-up transformer",
+     "motor"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q092",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "A step-down transformer gives 23 V from 230 V. The turns ratio Ns : Np is,",
+    "options": [
+     "1 : 10",
+     "1 : 230",
+     "10 : 1",
+     "1 : 1"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q093",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "If a transformer's input is DC from a battery, the output is,",
+    "options": [
+     "doubled",
+     "AC at 50 Hz",
+     "zero (after the instant of switching)",
+     "the same DC"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q094",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "The national grid steps up voltage near power stations using,",
+    "options": [
+     "rectifiers",
+     "step-up transformers",
+     "fuses",
+     "step-down transformers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q095",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Near homes the voltage is reduced to 230 V by,",
+    "options": [
+     "step-down transformers",
+     "step-up transformers",
+     "generators",
+     "motors"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q096",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "A bar magnet is dropped through a coil connected to a galvanometer. The needle,",
+    "options": [
+     "does not move",
+     "deflects one way then the other",
+     "deflects only one way",
+     "spins"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q097",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Which energy change happens in a loudspeaker?",
+    "options": [
+     "heat to electrical",
+     "electrical to sound (kinetic)",
+     "light to sound",
+     "sound to electrical"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q098",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "A microphone does the reverse of a loudspeaker by using,",
+    "options": [
+     "photosynthesis",
+     "electrolysis",
+     "the heating effect",
+     "electromagnetic induction"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q099",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Which device uses both a magnet and a coil to convert motion into electricity?",
+    "options": [
+     "a bicycle dynamo",
+     "an LED",
+     "a filament bulb",
+     "a fuse"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q100",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "MRI machines in hospitals use,",
+    "options": [
+     "X-rays",
+     "very strong magnetic fields",
+     "ultrasound only",
+     "gamma rays"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.Q101",
+    "kind": "mcq",
+    "topic": "Mixed Questions",
+    "difficulty": 1,
+    "stem": "Like poles of two magnets brought together,",
+    "options": [
+     "lose their magnetism",
+     "repel",
+     "stick together",
+     "attract"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.W001",
+    "kind": "one_word",
+    "topic": "Magnetism",
+    "difficulty": 1,
+    "stem": "Magnet that works only while current flows.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.W002",
+    "kind": "one_word",
+    "topic": "Magnetism",
+    "difficulty": 1,
+    "stem": "Region around a magnet where it has an effect.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.W003",
+    "kind": "one_word",
+    "topic": "Magnetism",
+    "difficulty": 1,
+    "stem": "Scientist who discovered the magnetic effect of a current.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.W004",
+    "kind": "one_word",
+    "topic": "Magnetism",
+    "difficulty": 1,
+    "stem": "Rule: thumb along current, fingers show field.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.W005",
+    "kind": "one_word",
+    "topic": "Magnetism",
+    "difficulty": 1,
+    "stem": "Symbol for a field coming out of the page.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.W006",
+    "kind": "one_word",
+    "topic": "Motor effect",
+    "difficulty": 1,
+    "stem": "Rule for the direction of force on a current in a field.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.W007",
+    "kind": "one_word",
+    "topic": "Motor effect",
+    "difficulty": 1,
+    "stem": "Device that changes a varying current into sound.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.W008",
+    "kind": "one_word",
+    "topic": "Motor effect",
+    "difficulty": 1,
+    "stem": "Coil on an iron core in a motor.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.W009",
+    "kind": "one_word",
+    "topic": "Motor effect",
+    "difficulty": 1,
+    "stem": "Part that reverses the current in a DC motor coil.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.W010",
+    "kind": "one_word",
+    "topic": "Motor effect",
+    "difficulty": 1,
+    "stem": "Parts that press on the commutator.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.W011",
+    "kind": "one_word",
+    "topic": "Motor effect",
+    "difficulty": 1,
+    "stem": "Energy change in a motor.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.W012",
+    "kind": "one_word",
+    "topic": "Induction",
+    "difficulty": 1,
+    "stem": "Producing an e.m.f. by a changing magnetic field.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.W013",
+    "kind": "one_word",
+    "topic": "Induction",
+    "difficulty": 1,
+    "stem": "Discoverer of electromagnetic induction.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.W014",
+    "kind": "one_word",
+    "topic": "Induction",
+    "difficulty": 1,
+    "stem": "Rule for the direction of induced current.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.W015",
+    "kind": "one_word",
+    "topic": "Induction",
+    "difficulty": 1,
+    "stem": "Rings used in an AC generator.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.W016",
+    "kind": "one_word",
+    "topic": "Induction",
+    "difficulty": 1,
+    "stem": "Energy change in a generator.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.W017",
+    "kind": "one_word",
+    "topic": "Induction",
+    "difficulty": 1,
+    "stem": "Device that changes AC voltage.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.W018",
+    "kind": "one_word",
+    "topic": "Induction",
+    "difficulty": 1,
+    "stem": "Transformer with more secondary turns than primary.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.W019",
+    "kind": "one_word",
+    "topic": "Induction",
+    "difficulty": 1,
+    "stem": "Material of a transformer core.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.W020",
+    "kind": "one_word",
+    "topic": "Induction",
+    "difficulty": 1,
+    "stem": "Equation for an ideal transformer.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.S001",
+    "kind": "structured",
+    "topic": "Rules",
+    "difficulty": 2,
+    "section_title": "Rules, Problems & Activities",
+    "stem": "State Fleming's left-hand rule.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.S002",
+    "kind": "structured",
+    "topic": "Rules",
+    "difficulty": 2,
+    "section_title": "Rules, Problems & Activities",
+    "stem": "State Fleming's right-hand rule.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.S003",
+    "kind": "structured",
+    "topic": "Rules",
+    "difficulty": 2,
+    "section_title": "Rules, Problems & Activities",
+    "stem": "How does the right-hand grip rule give the direction of the field around a wire?",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.S004",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Rules, Problems & Activities",
+    "stem": "Describe Oersted's experiment with a compass under a wire and its conclusion.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.S005",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Rules, Problems & Activities",
+    "stem": "In the brass-rod (catapult) activity, give two ways to make the rod move in the opposite direction.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.S006",
+    "kind": "structured",
+    "topic": "Activities",
+    "difficulty": 2,
+    "section_title": "Rules, Problems & Activities",
+    "stem": "In the coil-and-magnet activity, list when the galvanometer deflects and what affects the size of the deflection.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.S007",
+    "kind": "structured",
+    "topic": "Motor and generator",
+    "difficulty": 2,
+    "section_title": "Rules, Problems & Activities",
+    "stem": "Explain the function of the split-ring commutator in a DC motor.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.S008",
+    "kind": "structured",
+    "topic": "Motor and generator",
+    "difficulty": 2,
+    "section_title": "Rules, Problems & Activities",
+    "stem": "Compare an AC generator and a DC motor in terms of energy change and the rings used.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.S009",
+    "kind": "structured",
+    "topic": "Transformers",
+    "difficulty": 2,
+    "section_title": "Rules, Problems & Activities",
+    "stem": "A transformer has 400 primary turns and 20 secondary turns. Find the output voltage from 230 V and say what type it is.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C13.S010",
+    "kind": "structured",
+    "topic": "Transformers",
+    "difficulty": 2,
+    "section_title": "Rules, Problems & Activities",
+    "stem": "Why is electricity transmitted at high voltage and why must transformers use AC?",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "A current produces a **magnetic field**; a current in a field feels a **force** (motor effect); and a **changing** field induces an **e.m.f.** (electromagnetic induction). These ideas run motors, loudspeakers, generators and transformers.",
+   "sections": [
+    {
+     "heading": "1. Magnets and Fields",
+     "points": [
+      "Magnetic materials: iron, steel, nickel. **Electromagnets** (only with current) vs **permanent magnets**.",
+      "**[[Magnetic field]]**: region of influence; has magnitude and direction; shown by a **compass** (points N-S on its own). Field lines go N → S outside a magnet.",
+      "Uses: motors, magnetic cards, MRI, lifting scrap iron."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "2. Magnetic Effect of a Current",
+     "points": [
+      "**Oersted**: a current in a wire deflects a compass; reversing the current reverses the deflection.",
+      "Field lines round a straight wire are **concentric circles**.",
+      "**Corkscrew rule** and **right-hand grip rule** (thumb = current, fingers = field).",
+      "A dot in a circle = field out of the page; a cross in a circle = field into the page."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "3. The Motor Effect",
+     "points": [
+      "A current-carrying conductor in a field feels a **force**, perpendicular to both current and field.",
+      "Force increases with **current**, **length** in the field and **field strength**; reverses if current or field reverses.",
+      "**[[Fleming's left-hand rule]]**: first finger field, second finger current, thumb force.",
+      "**Loudspeaker**: varying current in a coil in a ring magnet vibrates the cone.",
+      "**DC motor**: coil (**armature**) experiences a **couple**; **split-ring commutator** + **brushes** reverse the current each half turn; electrical → kinetic energy."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G11/ch13/g11c13_rules.png",
+       "caption": "Fleming's left-hand and right-hand rules"
+      }
+     ]
+    },
+    {
+     "heading": "4. Electromagnetic Induction",
+     "points": [
+      "**Faraday (1831)**: an e.m.f. is induced when the magnetic field lines linking a coil **change** (magnet moved in or out). No change, no current.",
+      "Size of e.m.f. increases with **number of turns**, **magnet strength**, **speed** of motion.",
+      "**[[Fleming's right-hand rule]]**: thumb motion, first finger field, second finger induced current.",
+      "Uses: magnetic cards, generating most of the world's electricity."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "5. Generators and Transformers",
+     "points": [
+      "**AC generator**: rotating coil, **slip rings**, carbon **brushes**; kinetic → electrical; current reverses every half turn. With a commutator it gives DC.",
+      "**[[Transformer]]**: primary and secondary coils on a **soft iron core**; works only on **AC**. Step-up: Ns > Np; step-down: Ns < Np.",
+      "Example: 400 → 20 turns, 230 V in → **11.5 V** out (step-down, phone chargers).",
+      "High-voltage transmission means low current and less heat loss in cables."
+     ],
+     "equations": [
+      {
+       "lhs": "Vs / Vp",
+       "rhs": "Ns / Np"
+      }
+     ],
+     "images": [
+      {
+       "path": "images/SCI/G11/ch13/g11c13_transformer.png",
+       "caption": "A transformer"
+      }
+     ]
+    }
+   ]
+  },
+  "activities": [
+   {
+    "title": "Activity 13.1 — Detecting a Magnetic Field with a Compass",
+    "aim": "To show that a magnet produces a magnetic field around it.",
+    "materials": [
+     "a compass",
+     "pieces of glass, iron, plastic and wood",
+     "a bar magnet"
+    ],
+    "steps": [
+     "Place the compass on a table away from metal objects.",
+     "Bring each object close to the compass in turn and watch the needle."
+    ],
+    "observation": "Only the magnet makes the needle deflect.",
+    "conclusion": "A magnet produces a magnetic field around it, which a compass can detect.",
+    "setup_image": "images/SCI/G11/ch13/setup_observe.png"
+   },
+   {
+    "title": "Activity 13.2 — Magnetic Effect of a Current (Oersted)",
+    "aim": "To show that a current produces a magnetic field.",
+    "materials": [
+     "a compass",
+     "a straight copper wire",
+     "a battery",
+     "a switch",
+     "connecting wires"
+    ],
+    "steps": [
+     "Place the wire along north-south above the compass and connect it to the battery through the switch.",
+     "Close the switch and watch the needle; open it again.",
+     "Reverse the battery; repeat with the compass above the wire."
+    ],
+    "observation": "The needle deflects when current flows and returns when it stops; reversing the current or moving the compass to the other side reverses the deflection.",
+    "conclusion": "A current produces a magnetic field whose direction depends on the direction of the current (right-hand grip rule).",
+    "setup_image": "images/SCI/G11/ch13/setup_conductivity.png"
+   },
+   {
+    "title": "Activity 13.3 — Force on a Current in a Magnetic Field",
+    "aim": "To show that a current-carrying conductor in a magnetic field experiences a force.",
+    "materials": [
+     "a U-magnet",
+     "two brass rods on a card",
+     "a light conducting rod",
+     "two dry cells",
+     "switch",
+     "wires"
+    ],
+    "steps": [
+     "Place the light rod across the brass rods between the poles of the magnet.",
+     "Close the switch and observe the rod.",
+     "Reverse the current, then reverse the magnet, observing each time."
+    ],
+    "observation": "The rod rolls along the brass rods; reversing the current or the magnet reverses the direction of motion.",
+    "conclusion": "A force acts on a current in a magnetic field, perpendicular to both; its direction follows Fleming's left-hand rule.",
+    "setup_image": "images/SCI/G11/ch13/setup_conductivity.png"
+   },
+   {
+    "title": "Activity 13.4 — Making a Simple DC Motor",
+    "aim": "To build a motor and see electrical energy turned into motion.",
+    "materials": [
+     "insulated copper wire",
+     "a 1.5 V dry cell",
+     "two sewing needles",
+     "a circular magnet",
+     "clay",
+     "cello tape",
+     "knife"
+    ],
+    "steps": [
+     "Wind about 30 turns of wire into a coil, leaving straight ends.",
+     "Scrape the insulation from only one half of each end on the same side.",
+     "Mount the coil on the needles taped to the cell terminals; fix the magnet on the cell.",
+     "Give the coil a gentle push."
+    ],
+    "observation": "The coil keeps rotating.",
+    "conclusion": "Forces on the coil in the magnetic field form a couple; current flows only in one half-turn so the coil keeps turning one way (a commutator does this in real motors).",
+    "setup_image": "images/SCI/G11/ch13/setup_conductivity.png"
+   },
+   {
+    "title": "Activity 13.5 — Electromagnetic Induction with a Coil and Magnet",
+    "aim": "To show that a changing magnetic field induces an e.m.f.",
+    "materials": [
+     "a coil of copper wire on a thread reel",
+     "a bar magnet",
+     "a centre-zero galvanometer",
+     "wires"
+    ],
+    "steps": [
+     "Connect the coil to the galvanometer.",
+     "Push the magnet into the coil, hold it still, then pull it out.",
+     "Repeat slowly and quickly; also move the coil instead of the magnet."
+    ],
+    "observation": "The needle deflects only while the magnet or coil moves; opposite directions for in and out; larger deflection when faster.",
+    "conclusion": "An e.m.f. is induced when the field linking the coil changes; its size depends on the speed, the number of turns and the strength of the magnet.",
+    "setup_image": "images/SCI/G11/ch13/setup_conductivity.png"
+   }
+  ],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G11.C13.Q001": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q002": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q003": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q004": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q005": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q006": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q007": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q008": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q009": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q010": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q011": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q012": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q013": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q014": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q015": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q016": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q017": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q018": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q019": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q020": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q021": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q022": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q023": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q024": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q025": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q026": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q027": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q028": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q029": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q030": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q031": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q032": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q033": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q034": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q035": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q036": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q037": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q038": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q039": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q040": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q041": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q042": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q043": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q044": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q045": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q046": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q047": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q048": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q049": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q050": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q051": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q052": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q053": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q054": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q055": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q056": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q057": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q058": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q059": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q060": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q061": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q062": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q063": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q064": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q065": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q066": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q067": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q068": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q069": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q070": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q071": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q072": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q073": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q074": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q075": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q076": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q077": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q078": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q079": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q080": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q081": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q082": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q083": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q084": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q085": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q086": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q087": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q088": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q089": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q090": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q091": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q092": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q093": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q094": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q095": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q096": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q097": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q098": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q099": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q100": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.Q101": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C13.W001": {
+   "correct_text": "Electromagnet"
+  },
+  "SL_OL.SCI.G11.C13.W002": {
+   "correct_text": "Magnetic field"
+  },
+  "SL_OL.SCI.G11.C13.W003": {
+   "correct_text": "Oersted"
+  },
+  "SL_OL.SCI.G11.C13.W004": {
+   "correct_text": "Right-hand grip rule"
+  },
+  "SL_OL.SCI.G11.C13.W005": {
+   "correct_text": "A dot in a circle"
+  },
+  "SL_OL.SCI.G11.C13.W006": {
+   "correct_text": "Fleming's left-hand rule"
+  },
+  "SL_OL.SCI.G11.C13.W007": {
+   "correct_text": "Loudspeaker"
+  },
+  "SL_OL.SCI.G11.C13.W008": {
+   "correct_text": "Armature"
+  },
+  "SL_OL.SCI.G11.C13.W009": {
+   "correct_text": "Split-ring commutator"
+  },
+  "SL_OL.SCI.G11.C13.W010": {
+   "correct_text": "Brushes"
+  },
+  "SL_OL.SCI.G11.C13.W011": {
+   "correct_text": "Electrical to kinetic"
+  },
+  "SL_OL.SCI.G11.C13.W012": {
+   "correct_text": "Electromagnetic induction"
+  },
+  "SL_OL.SCI.G11.C13.W013": {
+   "correct_text": "Michael Faraday"
+  },
+  "SL_OL.SCI.G11.C13.W014": {
+   "correct_text": "Fleming's right-hand rule"
+  },
+  "SL_OL.SCI.G11.C13.W015": {
+   "correct_text": "Slip rings"
+  },
+  "SL_OL.SCI.G11.C13.W016": {
+   "correct_text": "Kinetic to electrical"
+  },
+  "SL_OL.SCI.G11.C13.W017": {
+   "correct_text": "Transformer"
+  },
+  "SL_OL.SCI.G11.C13.W018": {
+   "correct_text": "Step-up transformer"
+  },
+  "SL_OL.SCI.G11.C13.W019": {
+   "correct_text": "Soft iron"
+  },
+  "SL_OL.SCI.G11.C13.W020": {
+   "correct_text": "Vs/Vp = Ns/Np"
+  },
+  "SL_OL.SCI.G11.C13.S001": {
+   "correct_text": "Hold the thumb, first finger and second finger of the left hand at right angles: first finger = field, second finger = current, thumb = force (motion)."
+  },
+  "SL_OL.SCI.G11.C13.S002": {
+   "correct_text": "Thumb, first and second fingers of the right hand at right angles: thumb = motion of the conductor, first finger = field, second finger = induced current."
+  },
+  "SL_OL.SCI.G11.C13.S003": {
+   "correct_text": "Grip the wire with the right hand so the thumb points along the current; the curled fingers show the direction of the circular magnetic field lines."
+  },
+  "SL_OL.SCI.G11.C13.S004": {
+   "correct_text": "A wire along north-south above a compass: when current flows the needle deflects; reversing the current reverses the deflection; switching off returns it. A current produces a magnetic field whose direction depends on the current."
+  },
+  "SL_OL.SCI.G11.C13.S005": {
+   "correct_text": "Reverse the direction of the current, or reverse the magnetic field (swap the poles)."
+  },
+  "SL_OL.SCI.G11.C13.S006": {
+   "correct_text": "It deflects when the magnet moves into or out of the coil (or the coil moves), not when both are still. Larger with faster motion, more turns and a stronger magnet."
+  },
+  "SL_OL.SCI.G11.C13.S007": {
+   "correct_text": "It reverses the current in the coil every half turn so the couple always turns the coil in the same direction."
+  },
+  "SL_OL.SCI.G11.C13.S008": {
+   "correct_text": "Generator: kinetic → electrical, slip rings (gives AC). DC motor: electrical → kinetic, split-ring commutator."
+  },
+  "SL_OL.SCI.G11.C13.S009": {
+   "correct_text": "Vs = Vp x Ns/Np = 230 x 20/400 = 11.5 V; step-down."
+  },
+  "SL_OL.SCI.G11.C13.S010": {
+   "correct_text": "High voltage means low current, so less heat is wasted in the cables. A transformer needs a changing magnetic field to induce an e.m.f., which only AC provides."
+  }
+ }
+}
