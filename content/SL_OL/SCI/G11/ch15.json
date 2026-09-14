@@ -1,0 +1,3083 @@
+{
+ "chapter": {
+  "id": "SL_OL.SCI.G11.C15",
+  "curriculum": "SL_OL",
+  "subject": "SCI",
+  "grade": "G11",
+  "part": "II",
+  "number": 15,
+  "title": "Biosphere",
+  "strands": "Biology",
+  "medium": "en",
+  "syllabus_version": "2015",
+  "summary": "Covers 15.1–15.5: organisational levels and population growth; food chains, webs, ecological pyramids and biogeochemical cycles; environmental pollutants and their effects; lifestyle and non-contagious diseases; sustainable development and environmental management.",
+  "questions": [
+   {
+    "id": "SL_OL.SCI.G11.C15.Q001",
+    "kind": "mcq",
+    "topic": "Environment and Organisational Levels",
+    "difficulty": 1,
+    "stem": "Soil, water and air belong to the,",
+    "options": [
+     "population",
+     "biotic component",
+     "physical component of the environment",
+     "community"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q002",
+    "kind": "mcq",
+    "topic": "Environment and Organisational Levels",
+    "difficulty": 1,
+    "stem": "Plants, animals and micro-organisms belong to the,",
+    "options": [
+     "atmosphere",
+     "biotic component",
+     "physical component",
+     "lithosphere"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q003",
+    "kind": "mcq",
+    "topic": "Environment and Organisational Levels",
+    "difficulty": 1,
+    "stem": "The balanced relationship between organisms and the physical environment is,",
+    "options": [
+     "environmental equilibrium",
+     "pollution",
+     "urbanisation",
+     "desertification"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q004",
+    "kind": "mcq",
+    "topic": "Environment and Organisational Levels",
+    "difficulty": 1,
+    "stem": "Temperature, rainfall, humidity and sunlight are,",
+    "options": [
+     "environmental conditions",
+     "trophic levels",
+     "biotic factors",
+     "populations"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q005",
+    "kind": "mcq",
+    "topic": "Environment and Organisational Levels",
+    "difficulty": 1,
+    "stem": "The correct order of organisational levels from simplest is,",
+    "options": [
+     "population, individual, ecosystem, community, biosphere",
+     "individual, population, community, ecosystem, biosphere",
+     "community, population, individual, biosphere, ecosystem",
+     "biosphere, ecosystem, community, population, individual"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q006",
+    "kind": "mcq",
+    "topic": "Environment and Organisational Levels",
+    "difficulty": 1,
+    "stem": "A group of similar organisms that can interbreed naturally to produce fertile offspring is a,",
+    "options": [
+     "ecosystem",
+     "species",
+     "community",
+     "biosphere"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q007",
+    "kind": "mcq",
+    "topic": "Environment and Organisational Levels",
+    "difficulty": 1,
+    "stem": "Organisms of the same species living in one place at a particular time form a,",
+    "options": [
+     "biome",
+     "community",
+     "population",
+     "ecosystem"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q008",
+    "kind": "mcq",
+    "topic": "Environment and Organisational Levels",
+    "difficulty": 1,
+    "stem": "The elephants of Yala National Park in 2011 is an example of a,",
+    "options": [
+     "biosphere",
+     "population",
+     "ecosystem",
+     "community"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q009",
+    "kind": "mcq",
+    "topic": "Environment and Organisational Levels",
+    "difficulty": 1,
+    "stem": "Different populations interacting in a particular area form a,",
+    "options": [
+     "population",
+     "community",
+     "species",
+     "lithosphere"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q010",
+    "kind": "mcq",
+    "topic": "Environment and Organisational Levels",
+    "difficulty": 1,
+    "stem": "The mangrove plants of the Negombo lagoon are an example of a,",
+    "options": [
+     "species",
+     "biosphere",
+     "single population",
+     "community"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q011",
+    "kind": "mcq",
+    "topic": "Environment and Organisational Levels",
+    "difficulty": 1,
+    "stem": "The organisational level that includes the non-living (abiotic) component is the,",
+    "options": [
+     "community",
+     "population",
+     "individual",
+     "ecosystem"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q012",
+    "kind": "mcq",
+    "topic": "Environment and Organisational Levels",
+    "difficulty": 1,
+    "stem": "The part of the earth and its atmosphere where living things exist is the,",
+    "options": [
+     "hydrosphere",
+     "lithosphere",
+     "biosphere",
+     "mantle"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q013",
+    "kind": "mcq",
+    "topic": "Environment and Organisational Levels",
+    "difficulty": 1,
+    "stem": "The crust and upper mantle of the earth form the,",
+    "options": [
+     "hydrosphere",
+     "atmosphere",
+     "lithosphere",
+     "biosphere"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q014",
+    "kind": "mcq",
+    "topic": "Environment and Organisational Levels",
+    "difficulty": 1,
+    "stem": "About what percentage of the earth's surface is covered by water?",
+    "options": [
+     "30%",
+     "70%",
+     "90%",
+     "50%"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q015",
+    "kind": "mcq",
+    "topic": "Environment and Organisational Levels",
+    "difficulty": 1,
+    "stem": "All oceans and fresh-water bodies form the,",
+    "options": [
+     "lithosphere",
+     "atmosphere",
+     "hydrosphere",
+     "community"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q016",
+    "kind": "mcq",
+    "topic": "Population Growth",
+    "difficulty": 1,
+    "stem": "The number of organisms of a species in a unit area of a habitat is the,",
+    "options": [
+     "growth rate",
+     "biomass",
+     "population density",
+     "carrying capacity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q017",
+    "kind": "mcq",
+    "topic": "Population Growth",
+    "difficulty": 1,
+    "stem": "Which two factors increase the size of a population?",
+    "options": [
+     "deaths and emigration",
+     "births and deaths",
+     "immigration and emigration",
+     "births and immigration"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q018",
+    "kind": "mcq",
+    "topic": "Population Growth",
+    "difficulty": 1,
+    "stem": "Organisms leaving a population is called,",
+    "options": [
+     "emigration",
+     "immigration",
+     "mortality",
+     "natality"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q019",
+    "kind": "mcq",
+    "topic": "Population Growth",
+    "difficulty": 1,
+    "stem": "Organisms joining a population from outside is called,",
+    "options": [
+     "birth",
+     "immigration",
+     "death",
+     "emigration"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q020",
+    "kind": "mcq",
+    "topic": "Population Growth",
+    "difficulty": 1,
+    "stem": "The growth curve of a natural population is,",
+    "options": [
+     "S-shaped (sigmoid)",
+     "J-shaped",
+     "U-shaped",
+     "a straight line"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q021",
+    "kind": "mcq",
+    "topic": "Population Growth",
+    "difficulty": 1,
+    "stem": "The growth curve of the human population is,",
+    "options": [
+     "falling",
+     "S-shaped",
+     "J-shaped",
+     "flat"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q022",
+    "kind": "mcq",
+    "topic": "Population Growth",
+    "difficulty": 1,
+    "stem": "The phase of fastest population growth is the,",
+    "options": [
+     "lag phase",
+     "decline phase",
+     "log (exponential) phase",
+     "stationary phase"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q023",
+    "kind": "mcq",
+    "topic": "Population Growth",
+    "difficulty": 1,
+    "stem": "The slow first phase of a growth curve is the,",
+    "options": [
+     "death phase",
+     "lag phase",
+     "stationary phase",
+     "log phase"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q024",
+    "kind": "mcq",
+    "topic": "Population Growth",
+    "difficulty": 1,
+    "stem": "In the stationary phase,",
+    "options": [
+     "birth rate is far above death rate",
+     "no organisms die",
+     "birth rate equals death rate",
+     "the population doubles quickly"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q025",
+    "kind": "mcq",
+    "topic": "Population Growth",
+    "difficulty": 1,
+    "stem": "The maximum population an environment can support is its,",
+    "options": [
+     "biomass",
+     "carrying capacity",
+     "population density",
+     "food mile"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q026",
+    "kind": "mcq",
+    "topic": "Population Growth",
+    "difficulty": 1,
+    "stem": "Which does NOT slow down population growth?",
+    "options": [
+     "spread of disease",
+     "predation",
+     "abundant food",
+     "competition for food"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q027",
+    "kind": "mcq",
+    "topic": "Population Growth",
+    "difficulty": 1,
+    "stem": "A reason for the rapid growth of the human population is,",
+    "options": [
+     "more diseases",
+     "more predators",
+     "progress in medicine and food production",
+     "less food"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q028",
+    "kind": "mcq",
+    "topic": "Nutrition and Food Chains",
+    "difficulty": 1,
+    "stem": "Green plants that make food from simple inorganic substances are,",
+    "options": [
+     "heterotrophs",
+     "decomposers",
+     "autotrophs (producers)",
+     "parasites"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q029",
+    "kind": "mcq",
+    "topic": "Nutrition and Food Chains",
+    "difficulty": 1,
+    "stem": "Some bacteria that make food using energy from chemical reactions are,",
+    "options": [
+     "herbivores",
+     "carnivores",
+     "photo-autotrophs",
+     "chemo-autotrophs"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q030",
+    "kind": "mcq",
+    "topic": "Nutrition and Food Chains",
+    "difficulty": 1,
+    "stem": "Green plants are,",
+    "options": [
+     "chemo-autotrophs",
+     "consumers",
+     "photo-autotrophs",
+     "decomposers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q031",
+    "kind": "mcq",
+    "topic": "Nutrition and Food Chains",
+    "difficulty": 1,
+    "stem": "Organisms that cannot make their own food are,",
+    "options": [
+     "photo-autotrophs",
+     "producers",
+     "autotrophs",
+     "heterotrophs"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q032",
+    "kind": "mcq",
+    "topic": "Nutrition and Food Chains",
+    "difficulty": 1,
+    "stem": "Primary consumers are,",
+    "options": [
+     "decomposers",
+     "herbivores",
+     "producers",
+     "carnivores only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q033",
+    "kind": "mcq",
+    "topic": "Nutrition and Food Chains",
+    "difficulty": 1,
+    "stem": "Organisms that break down dead bodies into simple substances are,",
+    "options": [
+     "producers",
+     "herbivores",
+     "predators",
+     "decomposers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q034",
+    "kind": "mcq",
+    "topic": "Nutrition and Food Chains",
+    "difficulty": 1,
+    "stem": "Saprophytic bacteria and fungi are,",
+    "options": [
+     "producers",
+     "decomposers",
+     "primary consumers",
+     "carnivores"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q035",
+    "kind": "mcq",
+    "topic": "Nutrition and Food Chains",
+    "difficulty": 1,
+    "stem": "Each link in a food chain is a,",
+    "options": [
+     "population",
+     "trophic level",
+     "habitat",
+     "community"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q036",
+    "kind": "mcq",
+    "topic": "Nutrition and Food Chains",
+    "difficulty": 1,
+    "stem": "A food chain always begins with a,",
+    "options": [
+     "carnivore",
+     "producer",
+     "herbivore",
+     "decomposer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q037",
+    "kind": "mcq",
+    "topic": "Nutrition and Food Chains",
+    "difficulty": 1,
+    "stem": "Interconnected food chains form a,",
+    "options": [
+     "carbon cycle",
+     "food pyramid",
+     "food web",
+     "food mile"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q038",
+    "kind": "mcq",
+    "topic": "Nutrition and Food Chains",
+    "difficulty": 1,
+    "stem": "In the chain grass → grasshopper → frog → snake, the frog is the,",
+    "options": [
+     "tertiary consumer",
+     "secondary consumer",
+     "primary consumer",
+     "producer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q039",
+    "kind": "mcq",
+    "topic": "Nutrition and Food Chains",
+    "difficulty": 1,
+    "stem": "Food chains usually have fewer than five links because,",
+    "options": [
+     "carnivores do not eat",
+     "energy is lost at each trophic level",
+     "decomposers are absent",
+     "there are too many producers"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q040",
+    "kind": "mcq",
+    "topic": "Nutrition and Food Chains",
+    "difficulty": 1,
+    "stem": "The main source of energy for all ecosystems is,",
+    "options": [
+     "the soil",
+     "water",
+     "decomposers",
+     "the sun"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q041",
+    "kind": "mcq",
+    "topic": "Ecological Pyramids and Energy Flow",
+    "difficulty": 1,
+    "stem": "The pyramid that is always upright is the pyramid of,",
+    "options": [
+     "number",
+     "energy",
+     "biomass",
+     "population"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q042",
+    "kind": "mcq",
+    "topic": "Ecological Pyramids and Energy Flow",
+    "difficulty": 1,
+    "stem": "A pyramid of number may be inverted, for example in,",
+    "options": [
+     "a grassland",
+     "a pond with many algae",
+     "a tree with many insects feeding on it",
+     "a field of rice"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q043",
+    "kind": "mcq",
+    "topic": "Ecological Pyramids and Energy Flow",
+    "difficulty": 1,
+    "stem": "The units of a biomass pyramid are,",
+    "options": [
+     "number per m^{2}",
+     "kJ m^{-2} yr^{-1}",
+     "g m^{-2} yr^{-1}",
+     "kg only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q044",
+    "kind": "mcq",
+    "topic": "Ecological Pyramids and Energy Flow",
+    "difficulty": 1,
+    "stem": "The units of an energy pyramid are,",
+    "options": [
+     "m s^{-1}",
+     "number per m^{2}",
+     "kJ m^{-2} yr^{-1}",
+     "g m^{-2} yr^{-1}"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q045",
+    "kind": "mcq",
+    "topic": "Ecological Pyramids and Energy Flow",
+    "difficulty": 1,
+    "stem": "About what percentage of energy passes from one trophic level to the next?",
+    "options": [
+     "100%",
+     "50%",
+     "10%",
+     "90%"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q046",
+    "kind": "mcq",
+    "topic": "Ecological Pyramids and Energy Flow",
+    "difficulty": 1,
+    "stem": "Most of the energy lost at each trophic level leaves as,",
+    "options": [
+     "heat",
+     "light",
+     "sound",
+     "electricity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q047",
+    "kind": "mcq",
+    "topic": "Ecological Pyramids and Energy Flow",
+    "difficulty": 1,
+    "stem": "If producers fix 20 000 kJ, the energy reaching secondary consumers is about,",
+    "options": [
+     "20 kJ",
+     "10 000 kJ",
+     "2000 kJ",
+     "200 kJ"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q048",
+    "kind": "mcq",
+    "topic": "Ecological Pyramids and Energy Flow",
+    "difficulty": 1,
+    "stem": "Which food chain is more energy efficient for humans?",
+    "options": [
+     "rice → human",
+     "plankton → small fish → big fish → human",
+     "grass → cow → human",
+     "grass → goat → human"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q049",
+    "kind": "mcq",
+    "topic": "Ecological Pyramids and Energy Flow",
+    "difficulty": 1,
+    "stem": "A biomass pyramid may be inverted in,",
+    "options": [
+     "deserts",
+     "grasslands",
+     "forests",
+     "aquatic ecosystems"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q050",
+    "kind": "mcq",
+    "topic": "Ecological Pyramids and Energy Flow",
+    "difficulty": 1,
+    "stem": "The base of every ecological pyramid represents the,",
+    "options": [
+     "top carnivores",
+     "producers",
+     "decomposers",
+     "herbivores"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q051",
+    "kind": "mcq",
+    "topic": "Biogeochemical Cycles",
+    "difficulty": 1,
+    "stem": "The cyclic movement of elements through air, water, land and living things is a,",
+    "options": [
+     "growth curve",
+     "trophic level",
+     "biogeochemical cycle",
+     "food chain"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q052",
+    "kind": "mcq",
+    "topic": "Biogeochemical Cycles",
+    "difficulty": 1,
+    "stem": "The main way carbon is fixed in an ecosystem is,",
+    "options": [
+     "respiration",
+     "decomposition",
+     "combustion",
+     "photosynthesis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q053",
+    "kind": "mcq",
+    "topic": "Biogeochemical Cycles",
+    "difficulty": 1,
+    "stem": "Which process returns carbon dioxide to the atmosphere?",
+    "options": [
+     "nitrification",
+     "nitrogen fixation",
+     "respiration",
+     "photosynthesis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q054",
+    "kind": "mcq",
+    "topic": "Biogeochemical Cycles",
+    "difficulty": 1,
+    "stem": "When decomposers are absent for millions of years, dead organisms may form,",
+    "options": [
+     "ozone",
+     "proteins directly",
+     "fossil fuels",
+     "nitrates"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q055",
+    "kind": "mcq",
+    "topic": "Biogeochemical Cycles",
+    "difficulty": 1,
+    "stem": "The main source of nitrogen on earth is the,",
+    "options": [
+     "sun",
+     "ocean",
+     "atmosphere",
+     "rocks"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q056",
+    "kind": "mcq",
+    "topic": "Biogeochemical Cycles",
+    "difficulty": 1,
+    "stem": "Bacteria in the root nodules of leguminous plants that fix nitrogen are,",
+    "options": [
+     "Nitrosomonas",
+     "Rhizobium",
+     "Azotobacter",
+     "Pseudomonas"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q057",
+    "kind": "mcq",
+    "topic": "Biogeochemical Cycles",
+    "difficulty": 1,
+    "stem": "A free-living nitrogen-fixing soil bacterium is,",
+    "options": [
+     "Azotobacter",
+     "Thiobacillus",
+     "Nitrobacter",
+     "Rhizobium"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q058",
+    "kind": "mcq",
+    "topic": "Biogeochemical Cycles",
+    "difficulty": 1,
+    "stem": "Ammonium compounds are converted to nitrites by,",
+    "options": [
+     "Rhizobium",
+     "Nitrosomonas",
+     "Pseudomonas",
+     "Nitrobacter"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q059",
+    "kind": "mcq",
+    "topic": "Biogeochemical Cycles",
+    "difficulty": 1,
+    "stem": "Nitrites are converted to nitrates by,",
+    "options": [
+     "Azotobacter",
+     "Nitrosomonas",
+     "Rhizobium",
+     "Nitrobacter"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q060",
+    "kind": "mcq",
+    "topic": "Biogeochemical Cycles",
+    "difficulty": 1,
+    "stem": "Conversion of nitrates back to nitrogen gas is,",
+    "options": [
+     "nitrogen fixation",
+     "nitrification",
+     "ammonification",
+     "denitrification"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q061",
+    "kind": "mcq",
+    "topic": "Biogeochemical Cycles",
+    "difficulty": 1,
+    "stem": "A denitrifying bacterium is,",
+    "options": [
+     "Pseudomonas",
+     "Rhizobium",
+     "Nitrobacter",
+     "Azotobacter"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q062",
+    "kind": "mcq",
+    "topic": "Biogeochemical Cycles",
+    "difficulty": 1,
+    "stem": "Formation of ammonium compounds from dead organisms is,",
+    "options": [
+     "photosynthesis",
+     "ammonification",
+     "nitrification",
+     "denitrification"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q063",
+    "kind": "mcq",
+    "topic": "Biogeochemical Cycles",
+    "difficulty": 1,
+    "stem": "During lightning, atmospheric nitrogen is converted to,",
+    "options": [
+     "carbon dioxide",
+     "proteins",
+     "ammonia only",
+     "oxides of nitrogen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q064",
+    "kind": "mcq",
+    "topic": "Biogeochemical Cycles",
+    "difficulty": 1,
+    "stem": "Plants use absorbed nitrates mainly to make,",
+    "options": [
+     "proteins",
+     "fats only",
+     "starch",
+     "cellulose"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q065",
+    "kind": "mcq",
+    "topic": "Pollutants",
+    "difficulty": 1,
+    "stem": "Releasing substances that harm the natural environment is,",
+    "options": [
+     "environmental pollution",
+     "conservation",
+     "recycling",
+     "sustainable development"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q066",
+    "kind": "mcq",
+    "topic": "Pollutants",
+    "difficulty": 1,
+    "stem": "Weedicides, insecticides and fungicides are together called,",
+    "options": [
+     "detergents",
+     "food additives",
+     "fertilisers",
+     "pesticides"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q067",
+    "kind": "mcq",
+    "topic": "Pollutants",
+    "difficulty": 1,
+    "stem": "LD50 is the dose of a pesticide that kills,",
+    "options": [
+     "50 pests",
+     "all of a pest population",
+     "50% of a pest population",
+     "10% of pests"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q068",
+    "kind": "mcq",
+    "topic": "Pollutants",
+    "difficulty": 1,
+    "stem": "Which is a greenhouse gas?",
+    "options": [
+     "argon",
+     "methane",
+     "helium",
+     "nitrogen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q069",
+    "kind": "mcq",
+    "topic": "Pollutants",
+    "difficulty": 1,
+    "stem": "CFC gases are released mainly from,",
+    "options": [
+     "volcanoes",
+     "fertilisers",
+     "old refrigerators and air conditioners",
+     "photosynthesis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q070",
+    "kind": "mcq",
+    "topic": "Pollutants",
+    "difficulty": 1,
+    "stem": "Methane is released by,",
+    "options": [
+     "anaerobic decomposition of organic matter in marshes",
+     "lightning",
+     "nitrification",
+     "photosynthesis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q071",
+    "kind": "mcq",
+    "topic": "Pollutants",
+    "difficulty": 1,
+    "stem": "Lead was released into the environment mainly from,",
+    "options": [
+     "cotton",
+     "organic fertiliser",
+     "leaded petrol",
+     "glass"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q072",
+    "kind": "mcq",
+    "topic": "Pollutants",
+    "difficulty": 1,
+    "stem": "Mercury is found in,",
+    "options": [
+     "wood",
+     "thermometers and CFL bulbs",
+     "cotton cloth",
+     "plastic bags"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q073",
+    "kind": "mcq",
+    "topic": "Pollutants",
+    "difficulty": 1,
+    "stem": "Cadmium is released during the production of,",
+    "options": [
+     "glass",
+     "rubber",
+     "sugar",
+     "orange-coloured pigments"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q074",
+    "kind": "mcq",
+    "topic": "Pollutants",
+    "difficulty": 1,
+    "stem": "Excessive use of agrochemicals releases the heavy metal,",
+    "options": [
+     "aluminium",
+     "arsenic",
+     "gold",
+     "silver"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q075",
+    "kind": "mcq",
+    "topic": "Pollutants",
+    "difficulty": 1,
+    "stem": "The pH of natural rain water is about,",
+    "options": [
+     "9.0",
+     "7.0",
+     "2.0",
+     "5.6"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q076",
+    "kind": "mcq",
+    "topic": "Pollutants",
+    "difficulty": 1,
+    "stem": "The main gases causing acid rain are,",
+    "options": [
+     "He and Ar",
+     "CO and H2",
+     "SO2 and NO2",
+     "O2 and N2"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q077",
+    "kind": "mcq",
+    "topic": "Pollutants",
+    "difficulty": 1,
+    "stem": "Which gas does NOT cause acid rain?",
+    "options": [
+     "oxygen",
+     "sulphur dioxide",
+     "sulphur trioxide",
+     "nitrogen dioxide"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q078",
+    "kind": "mcq",
+    "topic": "Pollutants",
+    "difficulty": 1,
+    "stem": "Sulphur dioxide dissolves in water to form,",
+    "options": [
+     "nitric acid",
+     "sulphurous acid",
+     "hydrochloric acid",
+     "carbonic acid only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q079",
+    "kind": "mcq",
+    "topic": "Pollutants",
+    "difficulty": 1,
+    "stem": "Acid rain damages,",
+    "options": [
+     "nothing",
+     "plastic bottles only",
+     "marble and metal buildings and statues",
+     "glass windows only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q080",
+    "kind": "mcq",
+    "topic": "Pollutants",
+    "difficulty": 1,
+    "stem": "A code that shows a food additive is tested as safe is the,",
+    "options": [
+     "E-number",
+     "pH",
+     "LD50",
+     "carbon footprint"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q081",
+    "kind": "mcq",
+    "topic": "Pollutants",
+    "difficulty": 1,
+    "stem": "Foam floating on polluted water due to detergents is called,",
+    "options": [
+     "acid rain",
+     "algal bloom",
+     "detergent swans",
+     "smog"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q082",
+    "kind": "mcq",
+    "topic": "Pollutants",
+    "difficulty": 1,
+    "stem": "The main raw materials of soap are,",
+    "options": [
+     "plant oil or animal fat and a strong base",
+     "salt and sugar",
+     "petrol and acid",
+     "clay and sand"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q083",
+    "kind": "mcq",
+    "topic": "Pollutants",
+    "difficulty": 1,
+    "stem": "A chemical applied to living tissues to kill microbes is an,",
+    "options": [
+     "detergent",
+     "pesticide",
+     "antacid",
+     "antiseptic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q084",
+    "kind": "mcq",
+    "topic": "Pollutants",
+    "difficulty": 1,
+    "stem": "Milk of magnesia (magnesium hydroxide) is used as an,",
+    "options": [
+     "disinfectant",
+     "insecticide",
+     "antiseptic",
+     "antacid"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q085",
+    "kind": "mcq",
+    "topic": "Pollutants",
+    "difficulty": 1,
+    "stem": "Excessive disinfectant in toilets is harmful because it,",
+    "options": [
+     "kills the microbes that decompose faeces",
+     "produces methane",
+     "makes the water hard",
+     "adds nitrates"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q086",
+    "kind": "mcq",
+    "topic": "Pollutants",
+    "difficulty": 1,
+    "stem": "The three components of paint are,",
+    "options": [
+     "pigment, binder and vehicle (solvent)",
+     "acid, base and salt",
+     "monomer, polymer and catalyst",
+     "metal, glass and plastic"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q087",
+    "kind": "mcq",
+    "topic": "Pollutants",
+    "difficulty": 1,
+    "stem": "E-waste often contains,",
+    "options": [
+     "proteins",
+     "lead and mercury",
+     "starch",
+     "cotton"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q088",
+    "kind": "mcq",
+    "topic": "Pollutants",
+    "difficulty": 1,
+    "stem": "Main elements in nuclear fuel are,",
+    "options": [
+     "sodium and potassium",
+     "carbon and hydrogen",
+     "lead and tin",
+     "uranium and plutonium"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q089",
+    "kind": "mcq",
+    "topic": "Pollutants",
+    "difficulty": 1,
+    "stem": "Burning plastics and polythene releases the toxic gas,",
+    "options": [
+     "nitrogen",
+     "dioxin",
+     "argon",
+     "oxygen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q090",
+    "kind": "mcq",
+    "topic": "Pollutants",
+    "difficulty": 1,
+    "stem": "A feature of persistent organic pollutants (POPs) is that they,",
+    "options": [
+     "are harmless",
+     "are always natural",
+     "break down quickly",
+     "persist and accumulate along food chains"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q091",
+    "kind": "mcq",
+    "topic": "Pollutants",
+    "difficulty": 1,
+    "stem": "The twelve most harmful persistent organic pollutants are called the,",
+    "options": [
+     "heavy metals",
+     "E-numbers",
+     "greenhouse gases",
+     "dirty dozen"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q092",
+    "kind": "mcq",
+    "topic": "Effects of Pollution",
+    "difficulty": 1,
+    "stem": "An increase in the average temperature of the earth due to greenhouse gases is,",
+    "options": [
+     "eutrophication",
+     "ozone depletion",
+     "acid rain",
+     "global warming"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q093",
+    "kind": "mcq",
+    "topic": "Effects of Pollution",
+    "difficulty": 1,
+    "stem": "A result of global warming is,",
+    "options": [
+     "lower sea level",
+     "less rainfall everywhere only",
+     "thicker ozone layer",
+     "melting of polar ice and rising sea level"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q094",
+    "kind": "mcq",
+    "topic": "Effects of Pollution",
+    "difficulty": 1,
+    "stem": "The ozone layer protects us from,",
+    "options": [
+     "infrared radiation",
+     "ultraviolet radiation",
+     "radio waves",
+     "visible light"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q095",
+    "kind": "mcq",
+    "topic": "Effects of Pollution",
+    "difficulty": 1,
+    "stem": "The ozone layer is about how far above the earth's surface?",
+    "options": [
+     "2 km",
+     "250 km",
+     "2500 km",
+     "25 km"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q096",
+    "kind": "mcq",
+    "topic": "Effects of Pollution",
+    "difficulty": 1,
+    "stem": "The main gas that depletes the ozone layer is,",
+    "options": [
+     "carbon dioxide",
+     "CFC",
+     "oxygen",
+     "water vapour"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q097",
+    "kind": "mcq",
+    "topic": "Effects of Pollution",
+    "difficulty": 1,
+    "stem": "CFC destroys ozone by releasing,",
+    "options": [
+     "atomic oxygen",
+     "hydrogen",
+     "carbon",
+     "atomic chlorine"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q098",
+    "kind": "mcq",
+    "topic": "Effects of Pollution",
+    "difficulty": 1,
+    "stem": "A health effect of ozone depletion is,",
+    "options": [
+     "kidney stones",
+     "gastritis",
+     "diabetes",
+     "skin cancer and cataract"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q099",
+    "kind": "mcq",
+    "topic": "Effects of Pollution",
+    "difficulty": 1,
+    "stem": "Photochemical smog forms from vehicle emissions in the presence of,",
+    "options": [
+     "snow",
+     "rain",
+     "sunlight",
+     "darkness"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q100",
+    "kind": "mcq",
+    "topic": "Effects of Pollution",
+    "difficulty": 1,
+    "stem": "A secondary pollutant in photochemical smog is,",
+    "options": [
+     "PAN (peroxy acetyl nitrate)",
+     "oxygen",
+     "nitrogen gas",
+     "argon"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q101",
+    "kind": "mcq",
+    "topic": "Effects of Pollution",
+    "difficulty": 1,
+    "stem": "The increase in concentration of a pollutant along a food chain is,",
+    "options": [
+     "denitrification",
+     "bioaccumulation (biomagnification)",
+     "eutrophication",
+     "photosynthesis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q102",
+    "kind": "mcq",
+    "topic": "Effects of Pollution",
+    "difficulty": 1,
+    "stem": "DDT reaches the highest concentration in,",
+    "options": [
+     "herbivores",
+     "top carnivores",
+     "producers",
+     "water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q103",
+    "kind": "mcq",
+    "topic": "Effects of Pollution",
+    "difficulty": 1,
+    "stem": "Nutrients from fertilisers causing excessive algal growth in water is,",
+    "options": [
+     "eutrophication",
+     "acid rain",
+     "bioaccumulation",
+     "desertification"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q104",
+    "kind": "mcq",
+    "topic": "Effects of Pollution",
+    "difficulty": 1,
+    "stem": "In eutrophication, fish die mainly because,",
+    "options": [
+     "dissolved oxygen falls",
+     "the water becomes too cold",
+     "light increases",
+     "salt increases"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q105",
+    "kind": "mcq",
+    "topic": "Effects of Pollution",
+    "difficulty": 1,
+    "stem": "Land becoming unsuitable for plant growth is,",
+    "options": [
+     "desertification",
+     "irrigation",
+     "reforestation",
+     "urbanisation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q106",
+    "kind": "mcq",
+    "topic": "Effects of Pollution",
+    "difficulty": 1,
+    "stem": "Wild elephants entering villages is mainly a result of,",
+    "options": [
+     "loss of habitat",
+     "acid rain",
+     "ozone depletion",
+     "photochemical smog"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q107",
+    "kind": "mcq",
+    "topic": "Effects of Pollution",
+    "difficulty": 1,
+    "stem": "An invasive plant in Sri Lanka is,",
+    "options": [
+     "cinnamon",
+     "paddy",
+     "Giant Mimosa",
+     "coconut"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q108",
+    "kind": "mcq",
+    "topic": "Effects of Pollution",
+    "difficulty": 1,
+    "stem": "Invasive species are harmful because they,",
+    "options": [
+     "increase biodiversity",
+     "compete with and replace native species",
+     "fix nitrogen",
+     "purify water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q109",
+    "kind": "mcq",
+    "topic": "Effects of Pollution",
+    "difficulty": 1,
+    "stem": "Improper disposal of garbage helps spread,",
+    "options": [
+     "asthma only",
+     "cataract",
+     "diabetes",
+     "dengue"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q110",
+    "kind": "mcq",
+    "topic": "Lifestyle and Health",
+    "difficulty": 1,
+    "stem": "Change from an agricultural society to one producing goods and services is,",
+    "options": [
+     "industrialisation",
+     "urbanisation",
+     "irrigation",
+     "desertification"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q111",
+    "kind": "mcq",
+    "topic": "Lifestyle and Health",
+    "difficulty": 1,
+    "stem": "People gathering in cities in search of jobs is,",
+    "options": [
+     "commercial agriculture",
+     "industrialisation",
+     "urbanisation",
+     "emigration of animals"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q112",
+    "kind": "mcq",
+    "topic": "Lifestyle and Health",
+    "difficulty": 1,
+    "stem": "Large-scale farming for profit is,",
+    "options": [
+     "commercial agriculture",
+     "multiple cropping",
+     "subsistence farming",
+     "home gardening"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q113",
+    "kind": "mcq",
+    "topic": "Lifestyle and Health",
+    "difficulty": 1,
+    "stem": "Diseases that do not spread from person to person are,",
+    "options": [
+     "infections",
+     "contagious diseases",
+     "non-contagious diseases",
+     "viral diseases"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q114",
+    "kind": "mcq",
+    "topic": "Lifestyle and Health",
+    "difficulty": 1,
+    "stem": "A non-contagious disease is,",
+    "options": [
+     "diabetes",
+     "chickenpox",
+     "dengue",
+     "influenza"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q115",
+    "kind": "mcq",
+    "topic": "Lifestyle and Health",
+    "difficulty": 1,
+    "stem": "Insulin is secreted by the beta cells of the,",
+    "options": [
+     "thyroid",
+     "kidney",
+     "Islets of Langerhans in the pancreas",
+     "liver"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q116",
+    "kind": "mcq",
+    "topic": "Lifestyle and Health",
+    "difficulty": 1,
+    "stem": "Insulin converts excess blood glucose into,",
+    "options": [
+     "protein",
+     "glycogen",
+     "starch",
+     "urea"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q117",
+    "kind": "mcq",
+    "topic": "Lifestyle and Health",
+    "difficulty": 1,
+    "stem": "Chronic kidney disease in Sri Lanka is most common among people who,",
+    "options": [
+     "live by the sea",
+     "work in agriculture",
+     "work in offices",
+     "are children only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q118",
+    "kind": "mcq",
+    "topic": "Lifestyle and Health",
+    "difficulty": 1,
+    "stem": "The first CKD patient in Sri Lanka was reported from,",
+    "options": [
+     "Galle",
+     "Colombo",
+     "Padaviya",
+     "Jaffna"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q119",
+    "kind": "mcq",
+    "topic": "Lifestyle and Health",
+    "difficulty": 1,
+    "stem": "A recommended way to reduce the risk of CKD is,",
+    "options": [
+     "taking pain killers often",
+     "using more agrochemicals",
+     "drinking 3.5–4.5 litres of clean water daily",
+     "drinking hard water"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q120",
+    "kind": "mcq",
+    "topic": "Lifestyle and Health",
+    "difficulty": 1,
+    "stem": "Uncontrolled division of abnormal cells causes,",
+    "options": [
+     "gastritis",
+     "asthma",
+     "diabetes",
+     "cancer"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q121",
+    "kind": "mcq",
+    "topic": "Lifestyle and Health",
+    "difficulty": 1,
+    "stem": "Inflammation of the stomach lining due to excess acidity is,",
+    "options": [
+     "asthma",
+     "cataract",
+     "diabetes",
+     "gastritis"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q122",
+    "kind": "mcq",
+    "topic": "Lifestyle and Health",
+    "difficulty": 1,
+    "stem": "Loss of transparency of the eye lens is,",
+    "options": [
+     "gastritis",
+     "asthma",
+     "cataract",
+     "glaucoma only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q123",
+    "kind": "mcq",
+    "topic": "Lifestyle and Health",
+    "difficulty": 1,
+    "stem": "Airways blocked by mucus due to allergies is,",
+    "options": [
+     "diabetes",
+     "cataract",
+     "cancer",
+     "asthma"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q124",
+    "kind": "mcq",
+    "topic": "Sustainable Development",
+    "difficulty": 1,
+    "stem": "Using natural resources so that future generations can also use them is,",
+    "options": [
+     "urbanisation",
+     "commercial agriculture",
+     "sustainable development",
+     "industrialisation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q125",
+    "kind": "mcq",
+    "topic": "Sustainable Development",
+    "difficulty": 1,
+    "stem": "Growing several crops in one land area is,",
+    "options": [
+     "mono cropping",
+     "vulcanisation",
+     "multiple cropping",
+     "deforestation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q126",
+    "kind": "mcq",
+    "topic": "Sustainable Development",
+    "difficulty": 1,
+    "stem": "Using a natural enemy to control a pest is,",
+    "options": [
+     "chemical pest control",
+     "multiple cropping",
+     "biological pest control",
+     "irrigation"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q127",
+    "kind": "mcq",
+    "topic": "Sustainable Development",
+    "difficulty": 1,
+    "stem": "The coconut caterpillar was controlled using the parasitoid,",
+    "options": [
+     "Lantana",
+     "Dimokia javanica",
+     "Rhizobium",
+     "Azotobacter"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q128",
+    "kind": "mcq",
+    "topic": "Sustainable Development",
+    "difficulty": 1,
+    "stem": "Organic fertilisers improve,",
+    "options": [
+     "salinity",
+     "heavy metal content",
+     "soil acidity only",
+     "soil structure and porosity"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q129",
+    "kind": "mcq",
+    "topic": "Sustainable Development",
+    "difficulty": 1,
+    "stem": "The amount of CO2 released by the activities of a person or organisation is the,",
+    "options": [
+     "water footprint",
+     "LD50",
+     "carbon footprint",
+     "food mile"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q130",
+    "kind": "mcq",
+    "topic": "Sustainable Development",
+    "difficulty": 1,
+    "stem": "The fresh water used in producing the goods a person uses is the,",
+    "options": [
+     "food mile",
+     "water footprint",
+     "biomass",
+     "carbon footprint"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q131",
+    "kind": "mcq",
+    "topic": "Sustainable Development",
+    "difficulty": 1,
+    "stem": "The distance a food travels from producer to consumer is the,",
+    "options": [
+     "food mile",
+     "water footprint",
+     "trophic level",
+     "carbon footprint"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q132",
+    "kind": "mcq",
+    "topic": "Sustainable Development",
+    "difficulty": 1,
+    "stem": "Which choice shortens the food mile?",
+    "options": [
+     "flying food from abroad",
+     "buying imported apples",
+     "buying locally grown vegetables",
+     "transporting rice across the world"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q133",
+    "kind": "mcq",
+    "topic": "Sustainable Development",
+    "difficulty": 1,
+    "stem": "In the 4R method, producing biogas from animal dung is an example of,",
+    "options": [
+     "recycle",
+     "reduce",
+     "reuse",
+     "replace"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q134",
+    "kind": "mcq",
+    "topic": "Sustainable Development",
+    "difficulty": 1,
+    "stem": "Using organic fertiliser instead of chemical fertiliser is an example of,",
+    "options": [
+     "replace",
+     "recycle",
+     "reduce",
+     "reuse"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q135",
+    "kind": "mcq",
+    "topic": "Sustainable Development",
+    "difficulty": 1,
+    "stem": "The part of an ancient tank that protects the bund from wave erosion is the,",
+    "options": [
+     "Wew Ismaththa",
+     "Ralapanawa",
+     "Bisokotuwa",
+     "sluice"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q136",
+    "kind": "mcq",
+    "topic": "Sustainable Development",
+    "difficulty": 1,
+    "stem": "The rectangular stone chamber of a sluice that reduces water pressure is the,",
+    "options": [
+     "Ralapanawa",
+     "bund",
+     "canal",
+     "Bisokotuwa"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q137",
+    "kind": "mcq",
+    "topic": "Sustainable Development",
+    "difficulty": 1,
+    "stem": "To reduce heat entering a house, windows are best placed on the,",
+    "options": [
+     "roof only",
+     "north and south walls",
+     "east and west walls",
+     "west wall only"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q138",
+    "kind": "mcq",
+    "topic": "Sustainable Development",
+    "difficulty": 1,
+    "stem": "The international agreement to protect the ozone layer is the,",
+    "options": [
+     "Kyoto protocol",
+     "Paris marathon",
+     "Montreal protocol",
+     "Geneva convention"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q139",
+    "kind": "mcq",
+    "topic": "Sustainable Development",
+    "difficulty": 1,
+    "stem": "The international agreement to reduce greenhouse gas emissions is the,",
+    "options": [
+     "Ramsar convention only",
+     "CITES only",
+     "Kyoto protocol",
+     "Montreal protocol"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.Q140",
+    "kind": "mcq",
+    "topic": "Sustainable Development",
+    "difficulty": 1,
+    "stem": "Using the minimum energy for a service through good management is,",
+    "options": [
+     "carbon footprint",
+     "energy crisis",
+     "energy efficiency",
+     "energy waste"
+    ],
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.W001",
+    "kind": "one_word",
+    "topic": "Levels and populations",
+    "difficulty": 1,
+    "stem": "Organisms of one species in one place at one time.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.W002",
+    "kind": "one_word",
+    "topic": "Levels and populations",
+    "difficulty": 1,
+    "stem": "Communities plus their non-living environment.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.W003",
+    "kind": "one_word",
+    "topic": "Levels and populations",
+    "difficulty": 1,
+    "stem": "Shape of the growth curve of a natural population.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.W004",
+    "kind": "one_word",
+    "topic": "Levels and populations",
+    "difficulty": 1,
+    "stem": "Maximum population an environment can support.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.W005",
+    "kind": "one_word",
+    "topic": "Levels and populations",
+    "difficulty": 1,
+    "stem": "Organisms leaving a population.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.W006",
+    "kind": "one_word",
+    "topic": "Energy and cycles",
+    "difficulty": 1,
+    "stem": "Linked food chains.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.W007",
+    "kind": "one_word",
+    "topic": "Energy and cycles",
+    "difficulty": 1,
+    "stem": "Pyramid that is always upright.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.W008",
+    "kind": "one_word",
+    "topic": "Energy and cycles",
+    "difficulty": 1,
+    "stem": "Percentage of energy passed to the next trophic level.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.W009",
+    "kind": "one_word",
+    "topic": "Energy and cycles",
+    "difficulty": 1,
+    "stem": "Bacterium in legume root nodules that fixes nitrogen.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.W010",
+    "kind": "one_word",
+    "topic": "Energy and cycles",
+    "difficulty": 1,
+    "stem": "Conversion of nitrates back to nitrogen gas.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.W011",
+    "kind": "one_word",
+    "topic": "Pollution",
+    "difficulty": 1,
+    "stem": "Dose of a pesticide that kills half a pest population.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.W012",
+    "kind": "one_word",
+    "topic": "Pollution",
+    "difficulty": 1,
+    "stem": "pH of natural rain water.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.W013",
+    "kind": "one_word",
+    "topic": "Pollution",
+    "difficulty": 1,
+    "stem": "Gas that destroys the ozone layer.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.W014",
+    "kind": "one_word",
+    "topic": "Pollution",
+    "difficulty": 1,
+    "stem": "Build-up of a pollutant along a food chain.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.W015",
+    "kind": "one_word",
+    "topic": "Pollution",
+    "difficulty": 1,
+    "stem": "Algal bloom caused by excess nutrients in water.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.W016",
+    "kind": "one_word",
+    "topic": "Sustainability",
+    "difficulty": 1,
+    "stem": "Distance food travels from producer to consumer.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.W017",
+    "kind": "one_word",
+    "topic": "Sustainability",
+    "difficulty": 1,
+    "stem": "CO2 released by a person's activities.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.W018",
+    "kind": "one_word",
+    "topic": "Sustainability",
+    "difficulty": 1,
+    "stem": "Growing several crops on the same land.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.W019",
+    "kind": "one_word",
+    "topic": "Sustainability",
+    "difficulty": 1,
+    "stem": "Agreement to protect the ozone layer.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.W020",
+    "kind": "one_word",
+    "topic": "Sustainability",
+    "difficulty": 1,
+    "stem": "Hormone that lowers blood glucose.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.S001",
+    "kind": "structured",
+    "topic": "Populations and energy",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Name the four phases of a sigmoid growth curve and state what happens to birth and death rates in the last phase.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.S002",
+    "kind": "structured",
+    "topic": "Populations and energy",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "A population of 500 deer has 80 births, 30 deaths, 10 immigrants and 20 emigrants in a year. Find the new population.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.S003",
+    "kind": "structured",
+    "topic": "Populations and energy",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Producers in an ecosystem fix 50 000 kJ m^{-2} yr^{-1}. Using the 10% rule, find the energy reaching the secondary consumers.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.S004",
+    "kind": "structured",
+    "topic": "Populations and energy",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Explain why an energy pyramid is always upright but a number pyramid can be inverted.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.S005",
+    "kind": "structured",
+    "topic": "Cycles",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Describe three ways atmospheric nitrogen is fixed.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.S006",
+    "kind": "structured",
+    "topic": "Cycles",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "State how carbon enters and leaves living organisms in the carbon cycle.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.S007",
+    "kind": "structured",
+    "topic": "Pollution",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Explain how acid rain forms and give two harmful effects.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.S008",
+    "kind": "structured",
+    "topic": "Pollution",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Explain how CFC damages the ozone layer and give one effect on humans.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.S009",
+    "kind": "structured",
+    "topic": "Pollution",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "DDT sprayed on a lake reaches fish-eating birds at high concentration. Explain.",
+    "options": null,
+    "image": null
+   },
+   {
+    "id": "SL_OL.SCI.G11.C15.S010",
+    "kind": "structured",
+    "topic": "Sustainability",
+    "difficulty": 2,
+    "section_title": "Structured Questions",
+    "stem": "Explain the 4R method of waste management with one example of each.",
+    "options": null,
+    "image": null
+   }
+  ],
+  "notes": {
+   "intro": "The **environment** is the physical (soil, water, air) and biological components that interact. Their balanced relationship is the **[[environmental equilibrium]]**, now upset by human activity.",
+   "sections": [
+    {
+     "heading": "1. Organisational Levels",
+     "points": [
+      "**Individual** → **population** (one species, one place, one time) → **community** (many populations) → **ecosystem** (communities + non-living part) → **[[biosphere]]**.",
+      "**Species**: similar organisms that interbreed naturally to give fertile offspring.",
+      "Biosphere = lithosphere + hydrosphere (about 70% of the surface is water) + atmosphere, where life exists."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "2. Population Growth",
+     "points": [
+      "**Population density** = number per unit area (Sri Lanka 2014: about 329 km^{-2}).",
+      "Size changes by **births** and **immigration** (increase) and **deaths** and **emigration** (decrease).",
+      "Natural populations give an **S-shaped (sigmoid)** curve: lag, log (exponential), decline, stationary phases.",
+      "At the **[[carrying capacity]]** births = deaths (dynamic equilibrium). Human population is still **J-shaped** (exponential)."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G11/ch15/g11c15_growth.png",
+       "caption": "Phases of a sigmoid growth curve"
+      }
+     ]
+    },
+    {
+     "heading": "3. Food Chains, Webs and Pyramids",
+     "points": [
+      "**Producers** (autotrophs: photo- and chemo-autotrophs) → **primary consumers** (herbivores) → **secondary consumers** (carnivores/omnivores). **Decomposers** (bacteria, fungi) recycle dead matter.",
+      "Linked food chains form a **food web**; each link is a **trophic level**; usually fewer than five.",
+      "Pyramids of **number** (upright or inverted), **biomass** (g m^{-2} yr^{-1}, usually upright) and **energy** (kJ m^{-2} yr^{-1}, **always upright**).",
+      "Only about **[[10%]]** of energy passes to the next level; 90% is lost as heat, so short food chains are more efficient."
+     ],
+     "equations": [],
+     "images": [
+      {
+       "path": "images/SCI/G11/ch15/g11c15_pyramid.png",
+       "caption": "Energy pyramid"
+      }
+     ]
+    },
+    {
+     "heading": "4. Biogeochemical Cycles",
+     "points": [
+      "**Carbon**: fixed by **photosynthesis**; released by respiration, decomposition and burning fossil fuels.",
+      "**Nitrogen fixation**: bacteria (**Azotobacter**, **Rhizobium** in legume nodules), **lightning**, industry (fertiliser).",
+      "**Nitrification**: ammonium → nitrite (**Nitrosomonas**) → nitrate (**Nitrobacter**). **Ammonification** by decomposers. **Denitrification** (**Pseudomonas**, Thiobacillus) returns N2 to air."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "5. Pollutants",
+     "points": [
+      "**Agrochemicals**: fertilisers and pesticides (weedicides, insecticides, fungicides). **LD50** = dose that kills 50% of a pest population.",
+      "**Greenhouse gases**: CO2, CH4, water vapour, ozone, **CFC** → **global warming**.",
+      "**Heavy metals**: Pb (old petrol, batteries), Hg (thermometers, CFL bulbs), Cd (pigments), As (agrochemicals), Cr (paints, cement).",
+      "SO2 and NO2 dissolve to form **[[acid rain]]** (natural rain pH about 5.6): H2SO3 → H2SO4 and HNO3.",
+      "**E-waste**, nuclear waste (U, Pu), food additives (**E-numbers**), detergents (**detergent swans**), cosmetics, paints, **POPs** (the **dirty dozen**)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "6. Effects of Pollution",
+     "points": [
+      "**Ozone layer** (about 25 km up) absorbs UV; **CFC** (atomic Cl) and NO destroy it → skin cancer, cataract.",
+      "**Photochemical smog**: NOx + hydrocarbons + sunlight → ozone, PAN; irritates eyes and lungs.",
+      "**[[Bioaccumulation]]**: DDT, PCB, Hg concentrate up food chains. **Eutrophication**: nutrients → algal bloom → O2 falls → fish die.",
+      "Indirect: habitat loss (human–elephant conflict), **desertification**, loss of biodiversity, **invasive species** (Giant Mimosa, Lantana, Trout, Andara)."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "7. Lifestyle and Disease",
+     "points": [
+      "Industrialisation, urbanisation, commercial agriculture and irrigation change lifestyles.",
+      "**Non-contagious diseases**: diabetes (insulin from beta cells of the pancreas), cancer, heart disease, asthma, gastritis, cataract.",
+      "**CKD** (chronic kidney disease) in farming areas: linked to agrochemicals, hard water, heavy metals (Cd, Pb, As); drink 3.5–4.5 L of clean water daily."
+     ],
+     "equations": [],
+     "images": []
+    },
+    {
+     "heading": "8. Sustainable Development",
+     "points": [
+      "**[[Sustainable development]]**: using resources wisely so future generations can also use them.",
+      "**Multiple cropping**, **biological pest control** (Dimokia javanica vs coconut caterpillar), **organic fertiliser**, reforestation, traditional paddy varieties and tanks (bund, sluice, Bisokotuwa, Ralapanawa).",
+      "**Carbon footprint** (CO2 released by an activity), **water footprint**, **food mile** (distance food travels; keep it short).",
+      "**4R**: Reduce, Reuse, Recycle, Replace. Energy efficiency, windows on north and south walls.",
+      "**Montreal protocol** (ozone) and **Kyoto protocol** (greenhouse gases); Central Environmental Authority."
+     ],
+     "equations": [],
+     "images": []
+    }
+   ]
+  },
+  "activities": [
+   {
+    "title": "Activity 15.1 — Surveying Waste in the School",
+    "aim": "To identify and classify pollutants found in the school premises.",
+    "materials": [
+     "gloves",
+     "notebook",
+     "collection bags",
+     "a data table"
+    ],
+    "steps": [
+     "Walk around the school and list the waste materials found.",
+     "Classify them as biodegradable or non-biodegradable, and as paper, plastic, glass, metal or food waste.",
+     "Count the items in each group and decide which waste bins are most needed."
+    ],
+    "observation": "Plastic, polythene and paper waste are usually the most common; food waste is biodegradable.",
+    "conclusion": "Sorting waste at its source helps recycling and reduces pollution; bins should match the most common waste.",
+    "setup_image": "images/SCI/G11/ch15/setup_waste_bins.png"
+   },
+   {
+    "title": "Investigating the Acidity of Rain Water",
+    "aim": "To compare the pH of normal rain and the first rain after a dry period.",
+    "materials": [
+     "two clean beakers",
+     "pH paper or universal indicator",
+     "rain water samples"
+    ],
+    "steps": [
+     "Collect the first rain after a drought in one beaker and later rain in another.",
+     "Dip pH paper into each sample and compare the colour with the chart.",
+     "Record the pH values."
+    ],
+    "observation": "The first rain after the dry period has a lower pH (more acidic) than later rain, which is about pH 5.6.",
+    "conclusion": "Gases such as SO2 and NO2 collect in the air during dry periods and dissolve in rain, making it more acidic.",
+    "setup_image": "images/SCI/G11/ch15/setup_two_beakers.png"
+   },
+   {
+    "title": "Building a Food Web of a Home Garden",
+    "aim": "To show the feeding relationships of organisms in a garden.",
+    "materials": [
+     "notebook",
+     "chart paper",
+     "coloured pens"
+    ],
+    "steps": [
+     "Observe the plants and animals in a garden and note what each one eats.",
+     "Draw food chains starting from a producer.",
+     "Join the chains into a food web and label the trophic levels."
+    ],
+    "observation": "Several food chains share organisms, forming a web; producers are always at the start.",
+    "conclusion": "A food web lets organisms depend on several food sources, which helps keep the ecosystem stable.",
+    "setup_image": "images/SCI/G11/ch15/setup_food_web.png"
+   },
+   {
+    "title": "Calculating a Food Mile",
+    "aim": "To find how far the foods for a breakfast have travelled.",
+    "materials": [
+     "food labels",
+     "a map",
+     "a table"
+    ],
+    "steps": [
+     "List the breakfast foods and where each was produced.",
+     "Find the distance from each place of production to your home.",
+     "Add the distances and suggest how to shorten the total."
+    ],
+    "observation": "Imported or far-away foods add large distances; local foods add little.",
+    "conclusion": "Choosing locally grown food shortens the food mile and reduces the carbon footprint.",
+    "setup_image": "images/SCI/G11/ch15/setup_map_route.png"
+   }
+  ],
+  "practical": null
+ },
+ "answer_keys": {
+  "SL_OL.SCI.G11.C15.Q001": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q002": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q003": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q004": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q005": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q006": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q007": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q008": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q009": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q010": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q011": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q012": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q013": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q014": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q015": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q016": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q017": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q018": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q019": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q020": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q021": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q022": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q023": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q024": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q025": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q026": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q027": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q028": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q029": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q030": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q031": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q032": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q033": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q034": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q035": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q036": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q037": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q038": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q039": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q040": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q041": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q042": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q043": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q044": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q045": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q046": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q047": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q048": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q049": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q050": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q051": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q052": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q053": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q054": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q055": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q056": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q057": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q058": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q059": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q060": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q061": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q062": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q063": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q064": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q065": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q066": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q067": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q068": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q069": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q070": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q071": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q072": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q073": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q074": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q075": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q076": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q077": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q078": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q079": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q080": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q081": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q082": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q083": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q084": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q085": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q086": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q087": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q088": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q089": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q090": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q091": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q092": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q093": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q094": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q095": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q096": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q097": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q098": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q099": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q100": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q101": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q102": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q103": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q104": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q105": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q106": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q107": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q108": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q109": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q110": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q111": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q112": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q113": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q114": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q115": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q116": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q117": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q118": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q119": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q120": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q121": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q122": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q123": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q124": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q125": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q126": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q127": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q128": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q129": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q130": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q131": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q132": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q133": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q134": {
+   "correct_index": 0,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q135": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q136": {
+   "correct_index": 3,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q137": {
+   "correct_index": 1,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q138": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q139": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.Q140": {
+   "correct_index": 2,
+   "explanation": null
+  },
+  "SL_OL.SCI.G11.C15.W001": {
+   "correct_text": "Population"
+  },
+  "SL_OL.SCI.G11.C15.W002": {
+   "correct_text": "Ecosystem"
+  },
+  "SL_OL.SCI.G11.C15.W003": {
+   "correct_text": "S-shaped (sigmoid)"
+  },
+  "SL_OL.SCI.G11.C15.W004": {
+   "correct_text": "Carrying capacity"
+  },
+  "SL_OL.SCI.G11.C15.W005": {
+   "correct_text": "Emigration"
+  },
+  "SL_OL.SCI.G11.C15.W006": {
+   "correct_text": "Food web"
+  },
+  "SL_OL.SCI.G11.C15.W007": {
+   "correct_text": "Energy pyramid"
+  },
+  "SL_OL.SCI.G11.C15.W008": {
+   "correct_text": "About 10%"
+  },
+  "SL_OL.SCI.G11.C15.W009": {
+   "correct_text": "Rhizobium"
+  },
+  "SL_OL.SCI.G11.C15.W010": {
+   "correct_text": "Denitrification"
+  },
+  "SL_OL.SCI.G11.C15.W011": {
+   "correct_text": "LD50"
+  },
+  "SL_OL.SCI.G11.C15.W012": {
+   "correct_text": "About 5.6"
+  },
+  "SL_OL.SCI.G11.C15.W013": {
+   "correct_text": "CFC"
+  },
+  "SL_OL.SCI.G11.C15.W014": {
+   "correct_text": "Bioaccumulation"
+  },
+  "SL_OL.SCI.G11.C15.W015": {
+   "correct_text": "Eutrophication"
+  },
+  "SL_OL.SCI.G11.C15.W016": {
+   "correct_text": "Food mile"
+  },
+  "SL_OL.SCI.G11.C15.W017": {
+   "correct_text": "Carbon footprint"
+  },
+  "SL_OL.SCI.G11.C15.W018": {
+   "correct_text": "Multiple cropping"
+  },
+  "SL_OL.SCI.G11.C15.W019": {
+   "correct_text": "Montreal protocol"
+  },
+  "SL_OL.SCI.G11.C15.W020": {
+   "correct_text": "Insulin"
+  },
+  "SL_OL.SCI.G11.C15.S001": {
+   "correct_text": "Lag, log (exponential), decline and stationary phases. In the stationary phase birth rate equals death rate, so the population stays at the carrying capacity."
+  },
+  "SL_OL.SCI.G11.C15.S002": {
+   "correct_text": "500 + 80 + 10 - 30 - 20 = 540 deer."
+  },
+  "SL_OL.SCI.G11.C15.S003": {
+   "correct_text": "Primary consumers: 10% of 50 000 = 5000 kJ. Secondary consumers: 10% of 5000 = 500 kJ m^{-2} yr^{-1}."
+  },
+  "SL_OL.SCI.G11.C15.S004": {
+   "correct_text": "Energy is lost (about 90%) at every level, so each higher level always has less energy. Numbers can be inverted, for example one large tree supporting many insects."
+  },
+  "SL_OL.SCI.G11.C15.S005": {
+   "correct_text": "By bacteria (free-living Azotobacter and Rhizobium in legume nodules), by lightning forming oxides of nitrogen, and by industry making nitrogen fertilisers."
+  },
+  "SL_OL.SCI.G11.C15.S006": {
+   "correct_text": "It enters through photosynthesis (CO2 fixed into glucose) and passes along food chains. It leaves as CO2 by respiration, decomposition and burning of fossil fuels."
+  },
+  "SL_OL.SCI.G11.C15.S007": {
+   "correct_text": "SO2 and NO2 from burning fuels dissolve in rain water forming sulphurous, sulphuric and nitric acids. It damages buildings and statues, dissolves limestone, harms plants and lowers the pH of lakes."
+  },
+  "SL_OL.SCI.G11.C15.S008": {
+   "correct_text": "In the upper atmosphere UV breaks CFC to release atomic chlorine, which breaks down O3 molecules. More UV reaches the earth, causing skin cancer and cataract."
+  },
+  "SL_OL.SCI.G11.C15.S009": {
+   "correct_text": "DDT does not break down and stays in body fat. Each consumer eats many organisms from the level below, so the DDT becomes more concentrated at each trophic level (bioaccumulation)."
+  },
+  "SL_OL.SCI.G11.C15.S010": {
+   "correct_text": "Reduce: avoid unnecessary items such as antibiotics. Reuse: use bottles and bags again. Recycle: make biogas from dung or fuel from plastic. Replace: use organic fertiliser instead of chemical fertiliser."
+  }
+ }
+}
