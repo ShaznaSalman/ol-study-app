@@ -1,0 +1,63 @@
+name: Content
+
+# Validate the question bank on every pull request that touches it. After a merge to main,
+# wait for the content service deployment that contains the new content, then import it:
+# a dry run first (rolls back, prints what would change), then the real import.
+
+on:
+  pull_request:
+    paths: ["content/**", "services/content/**"]
+  push:
+    branches: [main]
+    paths: ["content/**"]
+
+concurrency:
+  group: content-${{ github.ref }}
+  cancel-in-progress: false   # never cancel an import half way
+
+jobs:
+  validate:
+    name: Validate content
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: services/content
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m content_service.validate --root ../../content
+      - run: python -m content_service.past_papers validate --root ../../content
+      - run: python -m content_service.translations validate --root ../../content
+
+  import:
+    name: Import into production
+    needs: validate
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: production
+    env:
+      SERVICE_URL: ${{ secrets.CONTENT_SERVICE_URL }}
+      ADMIN_API_TOKEN: ${{ secrets.ADMIN_API_TOKEN }}
+    steps:
+      - name: Wait for the deployment of this commit
+        run: |
+          for i in $(seq 1 60); do
+            commit=$(curl -fsS "$SERVICE_URL/health" | jq -r '.commit // ""' || true)
+            if [ "$commit" = "$GITHUB_SHA" ]; then echo "deployed: $commit"; exit 0; fi
+            echo "waiting for $GITHUB_SHA (live: ${commit:-unknown})"; sleep 20
+          done
+          echo "the content service did not deploy $GITHUB_SHA within 20 minutes"; exit 1
+      - name: Dry run
+        run: |
+          curl -fsS -X POST "$SERVICE_URL/admin/import" \
+            -H "Authorization: Bearer $ADMIN_API_TOKEN" -H "Content-Type: application/json" \
+            -d '{"dry_run": true}' | jq '{total_changes, chapters: [.chapters[] | select(.changed) | {chapter_id, changes}]}'
+      - name: Import
+        run: |
+          curl -fsS -X POST "$SERVICE_URL/admin/import" \
+            -H "Authorization: Bearer $ADMIN_API_TOKEN" -H "Content-Type: application/json" \
+            -d '{"dry_run": false}' | jq '{total_changes, chapters: [.chapters[] | select(.changed) | {chapter_id, changes}]}'

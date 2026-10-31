@@ -1,0 +1,26 @@
+name: Weekly plan email
+
+# Monday 01:30 Asia/Colombo (Sunday 20:00 UTC), one hour after pg_cron re-plans every active plan.
+on:
+  schedule:
+    - cron: "0 20 * * 0"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Build the emails but send nothing"
+        type: boolean
+        default: true
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    environment: production
+    env:
+      SERVICE_URL: ${{ secrets.CONTENT_SERVICE_URL }}
+      ADMIN_API_TOKEN: ${{ secrets.ADMIN_API_TOKEN }}
+    steps:
+      - name: Send (counts only in the log; never addresses)
+        run: |
+          dry="${{ github.event.inputs.dry_run || 'false' }}"
+          curl -fsS -X POST "$SERVICE_URL/admin/plan-emails?dry_run=$dry" \
+               -H "Authorization: Bearer $ADMIN_API_TOKEN" --max-time 600
