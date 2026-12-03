@@ -1,0 +1,906 @@
+{
+ "curriculum": "SL_OL",
+ "medium": "en",
+ "chapters": [
+  {
+   "id": "SL_OL.ICT.G10.C01",
+   "subject": "ICT",
+   "grade": "G10",
+   "part": null,
+   "number": 1,
+   "title": "Information and Communication Technology",
+   "file": "SL_OL/ICT/G10/ch01.json",
+   "counts": {
+    "mcq": 100,
+    "one_word": 24,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 0,
+    "notes_sections": 7,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.ICT.G10.C02",
+   "subject": "ICT",
+   "grade": "G10",
+   "part": null,
+   "number": 2,
+   "title": "Fundamentals of a Computer System",
+   "file": "SL_OL/ICT/G10/ch02.json",
+   "counts": {
+    "mcq": 102,
+    "one_word": 25,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 0,
+    "notes_sections": 8,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.ICT.G10.C03",
+   "subject": "ICT",
+   "grade": "G10",
+   "part": null,
+   "number": 3,
+   "title": "Data Representation Methods",
+   "file": "SL_OL/ICT/G10/ch03.json",
+   "counts": {
+    "mcq": 102,
+    "one_word": 20,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 0,
+    "notes_sections": 7,
+    "practical_sections": 7
+   }
+  },
+  {
+   "id": "SL_OL.ICT.G10.C04",
+   "subject": "ICT",
+   "grade": "G10",
+   "part": null,
+   "number": 4,
+   "title": "Logic Gates with Boolean Functions",
+   "file": "SL_OL/ICT/G10/ch04.json",
+   "counts": {
+    "mcq": 100,
+    "one_word": 17,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 0,
+    "notes_sections": 5,
+    "practical_sections": 5
+   }
+  },
+  {
+   "id": "SL_OL.ICT.G10.C05",
+   "subject": "ICT",
+   "grade": "G10",
+   "part": null,
+   "number": 5,
+   "title": "Operating Systems",
+   "file": "SL_OL/ICT/G10/ch05.json",
+   "counts": {
+    "mcq": 100,
+    "one_word": 24,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 0,
+    "notes_sections": 6,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.ICT.G10.C06",
+   "subject": "ICT",
+   "grade": "G10",
+   "part": null,
+   "number": 6,
+   "title": "Word Processing",
+   "file": "SL_OL/ICT/G10/ch06.json",
+   "counts": {
+    "mcq": 100,
+    "one_word": 24,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 0,
+    "notes_sections": 6,
+    "practical_sections": 6
+   }
+  },
+  {
+   "id": "SL_OL.ICT.G10.C07",
+   "subject": "ICT",
+   "grade": "G10",
+   "part": null,
+   "number": 7,
+   "title": "Electronic Spreadsheet",
+   "file": "SL_OL/ICT/G10/ch07.json",
+   "counts": {
+    "mcq": 100,
+    "one_word": 24,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 0,
+    "notes_sections": 6,
+    "practical_sections": 4
+   }
+  },
+  {
+   "id": "SL_OL.ICT.G10.C08",
+   "subject": "ICT",
+   "grade": "G10",
+   "part": null,
+   "number": 8,
+   "title": "Electronic Presentations",
+   "file": "SL_OL/ICT/G10/ch08.json",
+   "counts": {
+    "mcq": 100,
+    "one_word": 22,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 0,
+    "notes_sections": 6,
+    "practical_sections": 5
+   }
+  },
+  {
+   "id": "SL_OL.ICT.G10.C09",
+   "subject": "ICT",
+   "grade": "G10",
+   "part": null,
+   "number": 9,
+   "title": "Database",
+   "file": "SL_OL/ICT/G10/ch09.json",
+   "counts": {
+    "mcq": 100,
+    "one_word": 24,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 0,
+    "notes_sections": 6,
+    "practical_sections": 4
+   }
+  },
+  {
+   "id": "SL_OL.ICT.G11.C01",
+   "subject": "ICT",
+   "grade": "G11",
+   "part": null,
+   "number": 1,
+   "title": "Programming",
+   "file": "SL_OL/ICT/G11/ch01.json",
+   "counts": {
+    "mcq": 116,
+    "one_word": 20,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 0,
+    "notes_sections": 9,
+    "practical_sections": 7
+   }
+  },
+  {
+   "id": "SL_OL.ICT.G11.C02",
+   "subject": "ICT",
+   "grade": "G11",
+   "part": null,
+   "number": 2,
+   "title": "Information Systems",
+   "file": "SL_OL/ICT/G11/ch02.json",
+   "counts": {
+    "mcq": 102,
+    "one_word": 20,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 0,
+    "notes_sections": 8,
+    "practical_sections": 6
+   }
+  },
+  {
+   "id": "SL_OL.ICT.G11.C03",
+   "subject": "ICT",
+   "grade": "G11",
+   "part": null,
+   "number": 3,
+   "title": "The Internet and E-mail",
+   "file": "SL_OL/ICT/G11/ch03.json",
+   "counts": {
+    "mcq": 102,
+    "one_word": 20,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 0,
+    "notes_sections": 8,
+    "practical_sections": 6
+   }
+  },
+  {
+   "id": "SL_OL.ICT.G11.C04",
+   "subject": "ICT",
+   "grade": "G11",
+   "part": null,
+   "number": 4,
+   "title": "Multimedia",
+   "file": "SL_OL/ICT/G11/ch04.json",
+   "counts": {
+    "mcq": 107,
+    "one_word": 20,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 0,
+    "notes_sections": 8,
+    "practical_sections": 7
+   }
+  },
+  {
+   "id": "SL_OL.ICT.G11.C05",
+   "subject": "ICT",
+   "grade": "G11",
+   "part": null,
+   "number": 5,
+   "title": "Web Designing Using HTML",
+   "file": "SL_OL/ICT/G11/ch05.json",
+   "counts": {
+    "mcq": 115,
+    "one_word": 20,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 0,
+    "notes_sections": 8,
+    "practical_sections": 6
+   }
+  },
+  {
+   "id": "SL_OL.ICT.G11.C06",
+   "subject": "ICT",
+   "grade": "G11",
+   "part": null,
+   "number": 6,
+   "title": "ICT and Society",
+   "file": "SL_OL/ICT/G11/ch06.json",
+   "counts": {
+    "mcq": 101,
+    "one_word": 20,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 0,
+    "notes_sections": 8,
+    "practical_sections": 5
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G10.C01",
+   "subject": "SCI",
+   "grade": "G10",
+   "part": "I",
+   "number": 1,
+   "title": "Chemical Basis of Life",
+   "file": "SL_OL/SCI/G10/ch01.json",
+   "counts": {
+    "mcq": 100,
+    "one_word": 57,
+    "structured": 26,
+    "diagram": 25,
+    "activities": 0,
+    "notes_sections": 8,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G10.C02",
+   "subject": "SCI",
+   "grade": "G10",
+   "part": "I",
+   "number": 2,
+   "title": "Motion in a Straight Line",
+   "file": "SL_OL/SCI/G10/ch02.json",
+   "counts": {
+    "mcq": 100,
+    "one_word": 35,
+    "structured": 10,
+    "diagram": 11,
+    "activities": 0,
+    "notes_sections": 10,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G10.C03",
+   "subject": "SCI",
+   "grade": "G10",
+   "part": "I",
+   "number": 3,
+   "title": "Structure of Matter",
+   "file": "SL_OL/SCI/G10/ch03.json",
+   "counts": {
+    "mcq": 111,
+    "one_word": 43,
+    "structured": 14,
+    "diagram": 13,
+    "activities": 1,
+    "notes_sections": 10,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G10.C04",
+   "subject": "SCI",
+   "grade": "G10",
+   "part": "I",
+   "number": 4,
+   "title": "Newton's Laws of Motion",
+   "file": "SL_OL/SCI/G10/ch04.json",
+   "counts": {
+    "mcq": 100,
+    "one_word": 33,
+    "structured": 9,
+    "diagram": 12,
+    "activities": 3,
+    "notes_sections": 7,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G10.C05",
+   "subject": "SCI",
+   "grade": "G10",
+   "part": "I",
+   "number": 5,
+   "title": "Friction",
+   "file": "SL_OL/SCI/G10/ch05.json",
+   "counts": {
+    "mcq": 100,
+    "one_word": 20,
+    "structured": 10,
+    "diagram": 8,
+    "activities": 4,
+    "notes_sections": 7,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G10.C06",
+   "subject": "SCI",
+   "grade": "G10",
+   "part": "I",
+   "number": 6,
+   "title": "Structure and Functions of the Plant and Animal Cell",
+   "file": "SL_OL/SCI/G10/ch06.json",
+   "counts": {
+    "mcq": 100,
+    "one_word": 39,
+    "structured": 10,
+    "diagram": 11,
+    "activities": 3,
+    "notes_sections": 7,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G10.C07",
+   "subject": "SCI",
+   "grade": "G10",
+   "part": "I",
+   "number": 7,
+   "title": "Quantification of Elements and Compounds",
+   "file": "SL_OL/SCI/G10/ch07.json",
+   "counts": {
+    "mcq": 100,
+    "one_word": 26,
+    "structured": 10,
+    "diagram": 6,
+    "activities": 0,
+    "notes_sections": 5,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G10.C08",
+   "subject": "SCI",
+   "grade": "G10",
+   "part": "I",
+   "number": 8,
+   "title": "Characteristics of Organisms",
+   "file": "SL_OL/SCI/G10/ch08.json",
+   "counts": {
+    "mcq": 100,
+    "one_word": 33,
+    "structured": 9,
+    "diagram": 9,
+    "activities": 4,
+    "notes_sections": 7,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G10.C09",
+   "subject": "SCI",
+   "grade": "G10",
+   "part": "I",
+   "number": 9,
+   "title": "Resultant Force",
+   "file": "SL_OL/SCI/G10/ch09.json",
+   "counts": {
+    "mcq": 100,
+    "one_word": 17,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 3,
+    "notes_sections": 5,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G10.C10",
+   "subject": "SCI",
+   "grade": "G10",
+   "part": "I",
+   "number": 10,
+   "title": "Chemical Bonds",
+   "file": "SL_OL/SCI/G10/ch10.json",
+   "counts": {
+    "mcq": 102,
+    "one_word": 28,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 3,
+    "notes_sections": 7,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G10.C11",
+   "subject": "SCI",
+   "grade": "G10",
+   "part": "I",
+   "number": 11,
+   "title": "Turning Effect of a Force",
+   "file": "SL_OL/SCI/G10/ch11.json",
+   "counts": {
+    "mcq": 100,
+    "one_word": 16,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 4,
+    "notes_sections": 5,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G10.C12",
+   "subject": "SCI",
+   "grade": "G10",
+   "part": "I",
+   "number": 12,
+   "title": "Equilibrium of Forces",
+   "file": "SL_OL/SCI/G10/ch12.json",
+   "counts": {
+    "mcq": 100,
+    "one_word": 15,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 4,
+    "notes_sections": 5,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G10.C13",
+   "subject": "SCI",
+   "grade": "G10",
+   "part": "II",
+   "number": 13,
+   "title": "Classification of Organisms",
+   "file": "SL_OL/SCI/G10/ch13.json",
+   "counts": {
+    "mcq": 103,
+    "one_word": 28,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 3,
+    "notes_sections": 7,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G10.C14",
+   "subject": "SCI",
+   "grade": "G10",
+   "part": "II",
+   "number": 14,
+   "title": "Reproduction",
+   "file": "SL_OL/SCI/G10/ch14.json",
+   "counts": {
+    "mcq": 110,
+    "one_word": 30,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 4,
+    "notes_sections": 7,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G10.C15",
+   "subject": "SCI",
+   "grade": "G10",
+   "part": "II",
+   "number": 15,
+   "title": "Hydrostatic Pressure & its Applications",
+   "file": "SL_OL/SCI/G10/ch15.json",
+   "counts": {
+    "mcq": 100,
+    "one_word": 20,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 4,
+    "notes_sections": 5,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G10.C16",
+   "subject": "SCI",
+   "grade": "G10",
+   "part": "II",
+   "number": 16,
+   "title": "Changes in Matter",
+   "file": "SL_OL/SCI/G10/ch16.json",
+   "counts": {
+    "mcq": 101,
+    "one_word": 27,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 4,
+    "notes_sections": 7,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G10.C17",
+   "subject": "SCI",
+   "grade": "G10",
+   "part": "II",
+   "number": 17,
+   "title": "Rate of Reactions",
+   "file": "SL_OL/SCI/G10/ch17.json",
+   "counts": {
+    "mcq": 100,
+    "one_word": 15,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 4,
+    "notes_sections": 6,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G10.C18",
+   "subject": "SCI",
+   "grade": "G10",
+   "part": "II",
+   "number": 18,
+   "title": "Work, Energy and Power",
+   "file": "SL_OL/SCI/G10/ch18.json",
+   "counts": {
+    "mcq": 100,
+    "one_word": 16,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 2,
+    "notes_sections": 6,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G10.C19",
+   "subject": "SCI",
+   "grade": "G10",
+   "part": "II",
+   "number": 19,
+   "title": "Current Electricity",
+   "file": "SL_OL/SCI/G10/ch19.json",
+   "counts": {
+    "mcq": 101,
+    "one_word": 20,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 4,
+    "notes_sections": 6,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G10.C20",
+   "subject": "SCI",
+   "grade": "G10",
+   "part": "II",
+   "number": 20,
+   "title": "Inheritance",
+   "file": "SL_OL/SCI/G10/ch20.json",
+   "counts": {
+    "mcq": 100,
+    "one_word": 28,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 2,
+    "notes_sections": 6,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G11.C01",
+   "subject": "SCI",
+   "grade": "G11",
+   "part": "I",
+   "number": 1,
+   "title": "Living Tissues",
+   "file": "SL_OL/SCI/G11/ch01.json",
+   "counts": {
+    "mcq": 100,
+    "one_word": 23,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 3,
+    "notes_sections": 6,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G11.C02",
+   "subject": "SCI",
+   "grade": "G11",
+   "part": "I",
+   "number": 2,
+   "title": "Photosynthesis",
+   "file": "SL_OL/SCI/G11/ch02.json",
+   "counts": {
+    "mcq": 100,
+    "one_word": 20,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 5,
+    "notes_sections": 6,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G11.C03",
+   "subject": "SCI",
+   "grade": "G11",
+   "part": "I",
+   "number": 3,
+   "title": "Mixtures",
+   "file": "SL_OL/SCI/G11/ch03.json",
+   "counts": {
+    "mcq": 106,
+    "one_word": 24,
+    "structured": 11,
+    "diagram": 0,
+    "activities": 9,
+    "notes_sections": 9,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G11.C04",
+   "subject": "SCI",
+   "grade": "G11",
+   "part": "I",
+   "number": 4,
+   "title": "Mechanical Waves",
+   "file": "SL_OL/SCI/G11/ch04.json",
+   "counts": {
+    "mcq": 105,
+    "one_word": 24,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 5,
+    "notes_sections": 8,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G11.C05",
+   "subject": "SCI",
+   "grade": "G11",
+   "part": "I",
+   "number": 5,
+   "title": "Geometrical Optics",
+   "file": "SL_OL/SCI/G11/ch05.json",
+   "counts": {
+    "mcq": 101,
+    "one_word": 24,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 6,
+    "notes_sections": 7,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G11.C06",
+   "subject": "SCI",
+   "grade": "G11",
+   "part": "I",
+   "number": 6,
+   "title": "Human Body Processes",
+   "file": "SL_OL/SCI/G11/ch06.json",
+   "counts": {
+    "mcq": 118,
+    "one_word": 24,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 5,
+    "notes_sections": 7,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G11.C07",
+   "subject": "SCI",
+   "grade": "G11",
+   "part": "I",
+   "number": 7,
+   "title": "Acids, Bases and Salts",
+   "file": "SL_OL/SCI/G11/ch07.json",
+   "counts": {
+    "mcq": 102,
+    "one_word": 23,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 4,
+    "notes_sections": 5,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G11.C08",
+   "subject": "SCI",
+   "grade": "G11",
+   "part": "I",
+   "number": 8,
+   "title": "Heat Changes in Chemical Reactions",
+   "file": "SL_OL/SCI/G11/ch08.json",
+   "counts": {
+    "mcq": 101,
+    "one_word": 18,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 4,
+    "notes_sections": 4,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G11.C09",
+   "subject": "SCI",
+   "grade": "G11",
+   "part": "II",
+   "number": 9,
+   "title": "Heat",
+   "file": "SL_OL/SCI/G11/ch09.json",
+   "counts": {
+    "mcq": 101,
+    "one_word": 20,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 6,
+    "notes_sections": 5,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G11.C10",
+   "subject": "SCI",
+   "grade": "G11",
+   "part": "II",
+   "number": 10,
+   "title": "Power and Energy of Electric Appliances",
+   "file": "SL_OL/SCI/G11/ch10.json",
+   "counts": {
+    "mcq": 101,
+    "one_word": 20,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 3,
+    "notes_sections": 5,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G11.C11",
+   "subject": "SCI",
+   "grade": "G11",
+   "part": "II",
+   "number": 11,
+   "title": "Electronics",
+   "file": "SL_OL/SCI/G11/ch11.json",
+   "counts": {
+    "mcq": 101,
+    "one_word": 20,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 4,
+    "notes_sections": 6,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G11.C12",
+   "subject": "SCI",
+   "grade": "G11",
+   "part": "II",
+   "number": 12,
+   "title": "Electrochemistry",
+   "file": "SL_OL/SCI/G11/ch12.json",
+   "counts": {
+    "mcq": 101,
+    "one_word": 20,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 6,
+    "notes_sections": 6,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G11.C13",
+   "subject": "SCI",
+   "grade": "G11",
+   "part": "II",
+   "number": 13,
+   "title": "Electromagnetism and Electromagnetic Induction",
+   "file": "SL_OL/SCI/G11/ch13.json",
+   "counts": {
+    "mcq": 101,
+    "one_word": 20,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 5,
+    "notes_sections": 5,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G11.C14",
+   "subject": "SCI",
+   "grade": "G11",
+   "part": "II",
+   "number": 14,
+   "title": "Hydrocarbons and Their Derivatives",
+   "file": "SL_OL/SCI/G11/ch14.json",
+   "counts": {
+    "mcq": 100,
+    "one_word": 20,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 3,
+    "notes_sections": 6,
+    "practical_sections": 0
+   }
+  },
+  {
+   "id": "SL_OL.SCI.G11.C15",
+   "subject": "SCI",
+   "grade": "G11",
+   "part": "II",
+   "number": 15,
+   "title": "Biosphere",
+   "file": "SL_OL/SCI/G11/ch15.json",
+   "counts": {
+    "mcq": 140,
+    "one_word": 20,
+    "structured": 10,
+    "diagram": 0,
+    "activities": 4,
+    "notes_sections": 8,
+    "practical_sections": 0
+   }
+  }
+ ]
+}
