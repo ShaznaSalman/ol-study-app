@@ -38,7 +38,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "15.5.29",
+    "eslint-config-next": "16.4.6",
     "jsdom": "26.1.0",
     "knip": "5.61.0",
     "tailwindcss": "^4",
