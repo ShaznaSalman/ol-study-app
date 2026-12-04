@@ -40,7 +40,7 @@
     "eslint": "^9",
     "eslint-config-next": "15.5.29",
     "jsdom": "26.1.0",
-    "knip": "5.61.0",
+    "knip": "6.49.0",
     "tailwindcss": "^4",
     "typescript": "^5",
     "vitest": "^2.1.8"
