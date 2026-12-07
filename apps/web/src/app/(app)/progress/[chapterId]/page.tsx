@@ -54,7 +54,7 @@ export default async function ChapterProgressPage({ params }: { params: Promise<
 
       <Card title={t("progress.topicsTitle")}>
         {sortedTopics.length === 0 ? <p className="text-base text-muted">{t("progress.noTopics")}</p> : (
-          <ul className="flex flex-col gap-3">
+          <ul className="grid gap-3 md:grid-cols-2">
             {sortedTopics.map((tp) => {
               const acc = tp.attempts ? (tp.correct ?? 0) / tp.attempts : 0;
               return (

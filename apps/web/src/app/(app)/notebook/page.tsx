@@ -47,7 +47,7 @@ export default async function NotebookPage({ searchParams }: { searchParams: Pro
         <p className="text-base text-muted">{t("notebook.intro")}</p>
       </header>
 
-      <dl className="grid grid-cols-3 gap-2 text-center" data-testid="notebook-counts">
+      <dl className="grid grid-cols-3 gap-2 text-center lg:max-w-2xl" data-testid="notebook-counts">
         {[["dueToday", nb.due_today], ["dueWeek", nb.due_week], ["total", nb.total]].map(([k, v]) => (
           <div key={k as string} className="rounded-2xl border border-line bg-surface p-3">
             <dt className="text-sm text-muted">{t(`notebook.${k}`)}</dt>
@@ -63,15 +63,15 @@ export default async function NotebookPage({ searchParams }: { searchParams: Pro
           {current ? <h2 className="text-lg font-semibold">{current.number}. {current.title}</h2> : null}
           {current && current.due > 0 ? <ReviewButton chapter={chapter} label={t("notebook.reviewN", { n: current.due })} /> : null}
           {nb.cards.length === 0 ? <EmptyState title={t("notebook.empty")} /> : (
-            <ul className="flex flex-col gap-3">
+            <ul className="grid gap-3 md:grid-cols-2">
               {nb.cards.map((c) => <NotebookCard key={c.question_id} card={c} chem={!chapter.includes(".ICT.")} nextDue={formatDate(c.due_at)} />)}
             </ul>
           )}
         </section>
-      ) : nb.chapters.length === 0 ? <EmptyState icon="📒" title={t("notebook.empty")} /> : (
+      ) : nb.chapters.length === 0 ? <EmptyState buddy="notebook" say={t("buddy.lines.notebookEmpty")} title={t("notebook.empty")} /> : (
         <section aria-labelledby="nb-ch" className="flex flex-col gap-3">
           <h2 id="nb-ch" className="text-lg font-semibold">{t("notebook.chapters")}</h2>
-          <ul className="flex flex-col gap-3">
+          <ul className="grid gap-3 md:grid-cols-2">
             {nb.chapters.map((c) => (
               <li key={c.chapter_id} className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-line bg-surface p-4">
                 <div>

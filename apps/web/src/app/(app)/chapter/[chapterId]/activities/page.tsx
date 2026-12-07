@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { ActivityTick } from "@/components/chapter/ActivityTick";
+import { ChapterGameLinks } from "@/components/games/ChapterGameLinks";
 import { EmptyState } from "@/components/ui/EmptyState";
 import { createT, toLocale } from "@/i18n";
 import { mediums } from "@/lib/content";
@@ -26,10 +27,13 @@ export default async function ActivitiesTab({ params }: { params: Promise<{ chap
   const list = inMedium.length ? inMedium : (rows ?? []).filter((r) => r.medium === "en");
   const done = new Set((ticks ?? []).map((d) => d.activity_id));
 
-  if (!list.length) return <EmptyState icon="🧪" title={t("chapter.noActivities")} />;
+  const games = <ChapterGameLinks chapterId={chapterId} t={t} />;
+  if (!list.length) return <div className="flex flex-col gap-4">{games}<EmptyState icon="🧪" title={t("chapter.noActivities")} /></div>;
   const label = "mt-3 text-sm font-semibold uppercase tracking-wide text-muted";
   return (
-    <ol className="prose-notes flex flex-col gap-4">
+    <div className="flex flex-col gap-4">
+    {games}
+    <ol className="prose-notes flex max-w-4xl flex-col gap-4">
       {list.map((a, i) => (
         <li key={a.id} className="rounded-2xl border border-line bg-surface p-4">
           <article aria-labelledby={`a-${a.id}`}>
@@ -42,7 +46,7 @@ export default async function ActivitiesTab({ params }: { params: Promise<{ chap
             </>) : null}
             {a.setup_image ? (
               <Image src={contentImageUrl(a.setup_image)} alt={t("chapter.setupAlt", { title: a.title })} width={720} height={480}
-                className="my-3 h-auto w-full rounded-xl border border-line bg-white" sizes="(max-width: 768px) 100vw, 720px" />
+                className="mx-auto my-3 h-auto w-full max-w-2xl rounded-xl border border-line bg-white" sizes="(max-width: 768px) 100vw, 720px" />
             ) : null}
             <h3 className={label}>{t("chapter.method")}</h3>
             <ol className="list-decimal pl-5">{(a.steps as string[]).map((s, j) => <li key={j}>{renderInline(s)}</li>)}</ol>
@@ -53,5 +57,6 @@ export default async function ActivitiesTab({ params }: { params: Promise<{ chap
         </li>
       ))}
     </ol>
+    </div>
   );
 }

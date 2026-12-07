@@ -108,7 +108,7 @@ export default async function ExamResultPage({ params, searchParams }: {
           })}
         </ol>
       </section>
-      <Link href="/exam" className="inline-flex min-h-11 items-center self-start rounded-xl bg-brand px-4 font-medium text-white no-underline">
+      <Link href="/exam" className="inline-flex min-h-11 items-center self-start pixel-btn rounded-xl bg-brand px-4 font-medium text-white no-underline hover:bg-brand-strong">
         {t("exam.anotherPaper")}
       </Link>
     </div>

@@ -1,10 +1,13 @@
 "use client";
 
+import { useState } from "react";
 import { useFormStatus } from "react-dom";
 import { startQuiz } from "@/app/(app)/practise/actions";
+import { MascotGuide, type MascotCue } from "@/components/mascot/MascotGuide";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 import { useT } from "@/i18n/provider";
+import type { Mascot } from "@/lib/mascots";
 import { formatSeconds, type SessionState, type SubmitResult } from "@/lib/quiz/types";
 
 function Submit({ children, variant }: { children: React.ReactNode; variant?: "primary" | "secondary" }) {
@@ -12,14 +15,25 @@ function Submit({ children, variant }: { children: React.ReactNode; variant?: "p
   return <Button type="submit" block variant={variant} busy={pending}>{children}</Button>;
 }
 
-export function ResultCard({ result, state, chapterId }: { result: SubmitResult; state: SessionState; chapterId: string | null }) {
+/** How the guide takes the score: a big cheer, a nod, or encouragement to try again. */
+function resultCue(percent: number, subject: string, t: ReturnType<typeof useT>): MascotCue {
+  if (percent >= 75) return { key: 1, anim: "celebrate", sound: "celebrate", say: t("mascot.resultHigh", { subject }), stay: true };
+  if (percent >= 40) return { key: 1, anim: "hop", sound: "correct", say: t("mascot.resultMid"), stay: true };
+  return { key: 1, anim: "low", sound: "low", say: t("mascot.resultLow"), stay: true };
+}
+
+export function ResultCard({ result, state, chapterId, mascot = null }: {
+  result: SubmitResult; state: SessionState; chapterId: string | null; mascot?: Mascot | null;
+}) {
   const t = useT();
+  const [cue] = useState(() => (mascot ? resultCue(result.percent, t(`mascot.subject.${mascot.strand}`), t) : null));
   const byId = new Map(state.questions.map((q) => [q.id, q]));
   const wrong = result.per_question.filter((p) => !p.is_correct);
   const size = state.questions.length >= 20 ? 20 : 10;
 
   return (
     <div className="flex flex-col gap-5">
+      {mascot ? <MascotGuide mascot={mascot} cue={cue} /> : null}
       <Card>
         <h1 className="text-xl font-semibold">{t("quiz.result.title")}</h1>
         <p className="mt-3 text-4xl font-bold" aria-label={t("quiz.result.score", { score: result.score, total: result.total })}>

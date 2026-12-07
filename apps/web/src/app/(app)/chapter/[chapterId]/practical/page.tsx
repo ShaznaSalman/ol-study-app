@@ -22,7 +22,7 @@ export default async function PracticalTab({ params }: { params: Promise<{ chapt
 
   if (!practical || !sections.length) return <EmptyState icon="💻" title={t("chapter.noPractical")} />;
   return (
-    <article className="prose-notes flex flex-col gap-6">
+    <article className="prose-notes flex max-w-4xl flex-col gap-6">
       {practical.intro ? <p className="text-muted">{renderInline(practical.intro, plain)}</p> : null}
       {sections.map((s, i) => (
         <section key={i} aria-labelledby={`p-${i}`} className="flex flex-col gap-3">

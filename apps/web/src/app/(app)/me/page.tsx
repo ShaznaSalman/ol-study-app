@@ -4,6 +4,8 @@ import { Card } from "@/components/ui/Card";
 import { createT, toLocale } from "@/i18n";
 import { formatDate } from "@/lib/format";
 import { getServerSupabase, getSession } from "@/lib/supabase/server";
+import { BadgeCase, ServerBadgeWatcher } from "@/components/delight/BadgeCase";
+import { LookSettings } from "@/components/settings/LookSettings";
 import { ClassesCard } from "@/components/teach/ClassesCard";
 import { AccountActions } from "./AccountActions";
 import { HandleChanger } from "./HandleChanger";
@@ -30,8 +32,8 @@ export default async function MePage() {
   const joined = (classes ?? []) as { class_id: string; name: string; teacher: string }[];
 
   return (
-    <div className="flex flex-col gap-5">
-      <h1 className="text-2xl font-semibold">{t("me.title")}</h1>
+    <div className="grid gap-5 lg:grid-cols-2 lg:items-start">
+      <h1 className="text-2xl font-semibold lg:col-span-2">{t("me.title")}</h1>
       <Card title={t("me.profile")}>
         <dl className="grid grid-cols-2 gap-y-2 text-base">
           <dt className="text-muted">{t("handle.label")}</dt>
@@ -43,33 +45,30 @@ export default async function MePage() {
       <Card title={t("handle.change")}>
         <HandleChanger current={profile.handle} lockedUntil={locked} />
       </Card>
+      <Card title={<><span aria-hidden="true">🎨 </span>{t("look.title")}</>} className="lg:col-span-2">
+        <LookSettings />
+      </Card>
       <Card title={t("onboarding.medium")}>
         <Preferences userId={profile.user_id} medium={profile.medium} leaderboard={profile.leaderboard_opt_in} planEmail={profile.plan_email} />
       </Card>
       <Card title={t("classes.title")}>
         <ClassesCard joined={joined} />
       </Card>
-      <Card title={t("badges.title")}>
-        {badges?.length ? (
-          <ul className="flex flex-wrap gap-2" data-testid="badges">
-            {badges.map((b) => (
-              <li key={b.badge} className="rounded-xl border-2 border-brand px-3 py-2">
-                <span className="block font-semibold"><span aria-hidden="true">🏅 </span>{t(`badges.${b.badge}`)}</span>
-                <span className="block text-sm text-muted">{t(`badges.${b.badge}_hint`)} · {formatDate(b.awarded_at)}</span>
-              </li>
-            ))}
-          </ul>
-        ) : <p className="text-base text-muted">{t("badges.none")}</p>}
+      <Card title={<><span aria-hidden="true">🏅 </span>{t("badges.title")}</>} className="lg:col-span-2">
+        <BadgeCase earned={badges ?? []} />
+        <ServerBadgeWatcher earned={(badges ?? []).map((b) => b.badge)} />
       </Card>
       <Card title={t("export.button")}>
         <p className="mb-3 text-sm text-muted">{t("export.hint")}</p>
-        <a href="/api/me/export" className="inline-flex min-h-11 items-center rounded-xl border border-line px-4 font-medium no-underline" download>
+        <a href="/api/me/export" className="inline-flex min-h-11 items-center pixel-btn rounded-xl bg-surface px-4 font-medium no-underline hover:bg-surface-muted" download>
           {t("export.button")}
         </a>
       </Card>
+      <div className="flex flex-col gap-5 lg:col-span-2 lg:max-w-[calc(50%-0.625rem)]">
       {profile.role === "admin" ? <a href="/me/security" className="min-h-11 content-center">{t("security.title")}</a> : null}
       <AccountActions />
-      <p className="text-sm"><a href="/privacy">{t("legal.privacy")}</a> · <a href="/terms">{t("legal.terms")}</a></p>
+      </div>
+      <p className="text-sm lg:col-span-2"><a href="/privacy">{t("legal.privacy")}</a> · <a href="/terms">{t("legal.terms")}</a></p>
     </div>
   );
 }

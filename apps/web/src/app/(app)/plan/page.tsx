@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { startQuiz } from "@/app/(app)/practise/actions";
 import { Assignments, type MyAssignment } from "@/components/home/Assignments";
+import { Buddy } from "@/components/mascot/Buddy";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 import { createT, toLocale, type TFunction } from "@/i18n";
@@ -24,6 +25,50 @@ type Plan = {
 
 const dateFmt = new Intl.DateTimeFormat("en-LK", { day: "numeric", month: "long", timeZone: "UTC" });
 const fmtDate = (d: string) => dateFmt.format(new Date(`${d}T00:00:00Z`));
+const shortFmt = new Intl.DateTimeFormat("en-LK", { day: "numeric", month: "short", timeZone: "UTC" });
+
+/**
+ * The weeks up to the exam as a game's level map: cleared weeks are ticked, this week pulses with a buddy on it,
+ * later weeks wait, and the exam is the castle at the end. Decoration over the real list below.
+ */
+function QuestMap({ plan, weeks, t }: { plan: Plan; weeks: string[]; t: TFunction }) {
+  const cleared = (w: string) => plan.items.filter((i) => i.week_start === w).every((i) => i.done >= i.target);
+  return (
+    <section aria-labelledby="quest-map" className="rounded-2xl border border-line bg-surface p-4">
+      <h2 id="quest-map" className="mb-2 text-lg font-semibold"><span aria-hidden="true">🗺️ </span>{t("plan.questMap")}</h2>
+      <ol className="flex items-end gap-0 overflow-x-auto pt-2 pb-2" data-testid="quest-map">
+        {weeks.map((w, i) => {
+          const now = w === plan.this_week;
+          const past = w < plan.this_week;
+          const done = past || cleared(w);
+          const icon = done ? "✅" : now ? "⚔️" : "🔒";
+          const label = `${shortFmt.format(new Date(`${w}T00:00:00Z`))}: ${now ? t("plan.questNow") : done ? t("plan.questDone") : ""}`;
+          return (
+            <li key={w} className={`flex items-end ${i > 0 ? "min-w-16 flex-1" : "shrink-0"}`} aria-label={label} aria-current={now ? "step" : undefined}>
+              {i > 0 ? <span aria-hidden="true" className={`mb-6 block h-1 min-w-4 flex-1 ${done || now ? "bg-brand" : "border-t-4 border-dotted border-line"}`} /> : null}
+              <span className="flex flex-col items-center gap-1">
+                {now ? <Buddy place="plan-map" scale={0.42} emotes={false} /> : null}
+                <span aria-hidden="true"
+                  className={`flex size-12 items-center justify-center border-2 border-frame text-xl
+                    ${now ? "quest-pulse bg-[#f5c542]" : done ? "bg-surface-muted" : "bg-surface opacity-80"}`}>{icon}</span>
+                <span aria-hidden="true" className={`font-pixel text-xs ${now ? "font-bold text-brand-text" : "text-muted"}`}>
+                  {shortFmt.format(new Date(`${w}T00:00:00Z`))}
+                </span>
+              </span>
+            </li>
+          );
+        })}
+        <li className="flex min-w-20 flex-1 items-end" aria-label={`${t("plan.questBoss")}: ${fmtDate(plan.exam_date)}`}>
+          <span aria-hidden="true" className="mb-6 block h-1 min-w-4 flex-1 border-t-4 border-dotted border-line" />
+          <span className="flex flex-col items-center gap-1">
+            <span aria-hidden="true" className="flex size-14 items-center justify-center border-2 border-frame bg-[#e04a3a] text-2xl">🏰</span>
+            <span aria-hidden="true" className="font-pixel text-xs font-bold">{t("plan.questBoss")}</span>
+          </span>
+        </li>
+      </ol>
+    </section>
+  );
+}
 
 function SetupForm({ t, subjects, chosen, examDate, minutes }: {
   t: TFunction; subjects: { id: string; name: string }[]; chosen: string[]; examDate: string; minutes: number;
@@ -71,10 +116,13 @@ function ItemRow({ item, t, current }: { item: Item; t: TFunction; current: bool
   const title = item.kind === "paper1" ? t("plan.paper1", { subject: item.subject_name, grade: item.grade_label })
     : `${item.chapter_number}. ${item.chapter_title}`;
   return (
-    <li className="rounded-2xl border border-line bg-surface p-4" data-testid={`plan-item-${item.chapter_id ?? item.grade_id}`}>
-      <p className="text-sm text-muted">{item.subject_name} · {item.grade_label}</p>
-      <h3 className="font-semibold leading-snug">{title}</h3>
-      <div className="mt-2 h-2 overflow-hidden rounded-full bg-surface-muted" role="progressbar" aria-valuemin={0}
+    <li className={`rounded-2xl border border-line bg-surface p-4 ${complete ? "!border-success" : ""}`} data-testid={`plan-item-${item.chapter_id ?? item.grade_id}`}>
+      <p className="flex items-center justify-between gap-2 text-sm text-muted">
+        <span>{item.subject_name} · {item.grade_label}</span>
+        {complete ? <span className="font-pixel pixel-hop text-success">{t("plan.cleared")}</span> : null}
+      </p>
+      <h3 className="font-semibold leading-snug"><span aria-hidden="true">{item.kind === "paper1" ? "📜 " : "⚔️ "}</span>{title}</h3>
+      <div className="mt-2" role="progressbar" aria-valuemin={0}
         aria-valuemax={item.target} aria-valuenow={item.done} aria-label={t("plan.doneOf", { done: item.done, target: item.target })}>
         <div className="h-full rounded-full bg-brand" style={{ width: `${Math.min(100, (item.done / item.target) * 100)}%` }} />
       </div>
@@ -86,7 +134,7 @@ function ItemRow({ item, t, current }: { item: Item; t: TFunction; current: bool
       {current && !complete ? (
         <div className="mt-2 flex flex-wrap items-center gap-2">
           {item.kind === "paper1" ? (
-            <Link href={`/exam?grade=${item.grade_id}`} className="inline-flex min-h-11 items-center rounded-xl bg-brand px-4 font-medium text-white no-underline">
+            <Link href={`/exam?grade=${item.grade_id}`} className="inline-flex min-h-11 items-center pixel-btn rounded-xl bg-brand px-4 font-medium text-white no-underline hover:bg-brand-strong">
               {t("plan.startPaper")}
             </Link>
           ) : (
@@ -139,7 +187,7 @@ export default async function PlanPage({ searchParams }: { searchParams: Promise
         </header>
         {errorText ? <p role="alert" className="rounded-xl bg-surface-muted p-3 text-base">{errorText}</p> : null}
         {assigned}
-        <Card title={t("plan.setupTitle")}>{setup}</Card>
+        <div className="lg:max-w-2xl"><Card title={t("plan.setupTitle")}>{setup}</Card></div>
       </div>
     );
   }
@@ -154,23 +202,25 @@ export default async function PlanPage({ searchParams }: { searchParams: Promise
   return (
     <div className="flex flex-col gap-6">
       <header className="flex flex-col gap-1">
-        <h1 className="text-2xl font-semibold">{t("plan.title")}</h1>
-        <p className="text-base text-muted">{t("plan.examIn", { n: weeksLeft })} · {fmtDate(plan.exam_date)}</p>
+        <h1 className="text-2xl font-semibold"><span aria-hidden="true">🗓️ </span>{t("plan.title")}</h1>
+        <p className="text-base text-muted"><span aria-hidden="true">⏳ </span>{t("plan.examIn", { n: weeksLeft })} · {fmtDate(plan.exam_date)}</p>
       </header>
       {errorText ? <p role="alert" className="rounded-xl bg-surface-muted p-3 text-base">{errorText}</p> : null}
 
       <p role="status" data-testid="plan-status"
         className={`rounded-xl border-2 p-3 text-base font-semibold ${plan.behind_by > 0 ? "border-danger" : "border-success"}`}>
+        <span aria-hidden="true">{plan.behind_by > 0 ? "⚠️ " : "🟢 "}</span>
         {plan.behind_by > 0 ? t("plan.behind", { n: plan.behind_by }) : t("plan.onTrack")}
         {plan.behind_by > 0 ? <span className="block text-sm font-normal text-muted">{t("plan.behindHint")}</span> : null}
       </p>
+      <QuestMap plan={plan} weeks={weeks} t={t} />
       {plan.overflow_questions > 0 ? <p className="rounded-xl bg-surface-muted p-3 text-base">{t("plan.overflow", { n: plan.overflow_questions })}</p> : null}
       {assigned}
 
       <section aria-labelledby="this-week" className="flex flex-col gap-3">
-        <h2 id="this-week" className="text-lg font-semibold">{t("plan.thisWeek", { date: fmtDate(plan.this_week) })}</h2>
+        <h2 id="this-week" className="text-lg font-semibold"><span aria-hidden="true">⚔️ </span>{t("plan.thisWeek", { date: fmtDate(plan.this_week) })}</h2>
         {current.length === 0 ? <p className="text-base text-muted">{t("plan.noItemsThisWeek")}</p> : (
-          <ul className="flex flex-col gap-3">{current.map((i) => <ItemRow key={i.id} item={i} t={t} current />)}</ul>
+          <ul className="grid gap-3 md:grid-cols-2 xl:grid-cols-3">{current.map((i) => <ItemRow key={i.id} item={i} t={t} current />)}</ul>
         )}
       </section>
 
@@ -184,7 +234,7 @@ export default async function PlanPage({ searchParams }: { searchParams: Promise
                 {w === finalWeek ? t("plan.finalWeek", { date: fmtDate(w) }) : t("plan.weekOf", { date: fmtDate(w) })}
                 <span className="text-sm font-normal text-muted"> · {total}</span>
               </summary>
-              <ul className="mt-2 flex flex-col gap-2">{items.map((i) => <ItemRow key={i.id} item={i} t={t} current={false} />)}</ul>
+              <ul className="mt-2 grid gap-2 md:grid-cols-2 xl:grid-cols-3">{items.map((i) => <ItemRow key={i.id} item={i} t={t} current={false} />)}</ul>
             </details>
           );
         })}
@@ -207,7 +257,7 @@ export default async function PlanPage({ searchParams }: { searchParams: Promise
         </Card>
       ) : null}
 
-      <details className="rounded-2xl border border-line bg-surface p-4">
+      <details className="rounded-2xl border border-line bg-surface p-4 lg:max-w-2xl">
         <summary className="min-h-11 cursor-pointer content-center font-semibold">{t("plan.rebuild")}</summary>
         <p className="mb-3 text-sm text-muted">{t("plan.rebuildHint")}</p>
         {setup}

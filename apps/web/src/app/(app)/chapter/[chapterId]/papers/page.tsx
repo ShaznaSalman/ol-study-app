@@ -36,7 +36,7 @@ export default async function PapersTab({ params }: { params: Promise<{ chapterI
   return (
     <section className="flex flex-col gap-4">
       <p className="text-base text-muted">{t("chapter.papersIntro")}</p>
-      <ul className="flex flex-col gap-3">
+      <ul className="grid gap-3 md:grid-cols-2">
         {list.map((p) => {
           const locked = p.kind === "answers" && !staff && needed > 0;
           return (

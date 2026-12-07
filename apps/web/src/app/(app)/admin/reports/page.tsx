@@ -26,7 +26,7 @@ export default async function ReportsPage() {
     <div className="flex flex-col gap-4">
       <h1 className="text-2xl font-semibold">Question reports</h1>
       {reports.length === 0 ? <p className="text-muted">No open reports.</p> : (
-        <ul className="flex flex-col gap-3">
+        <ul className="grid gap-3 lg:grid-cols-2">
           {reports.map((r) => (
             <li key={r.id} className="rounded-2xl border border-line bg-surface p-4">
               <p className="font-mono text-sm">{r.question_id} · {r.reason} · {r.created_at.slice(0, 10)}</p>

@@ -131,7 +131,24 @@
     "wrongTimes": "Wrong {n} times",
     "correctAnswer": "Correct answer: {answer}",
     "reviewThese": "Review these",
-    "backToProgress": "All chapters"
+    "backToProgress": "All chapters",
+    "levelTitle": "Your level",
+    "level": "Level {n}",
+    "xp": "{xp} XP",
+    "toNext": "{n} XP to level {level}",
+    "xpHint": "10 XP for each right answer, 2 XP for each other try.",
+    "ranks": {
+      "1": "Rookie",
+      "2": "Apprentice",
+      "3": "Explorer",
+      "4": "Scholar",
+      "5": "Expert",
+      "6": "Master",
+      "7": "Legend"
+    },
+    "mastery": "Mastery: {n} of 3 stars",
+    "levelUp": "LEVEL UP!",
+    "levelUpBody": "You reached level {n}: {rank}! 🎉"
   },
   "plan": {
     "title": "Study plan",
@@ -178,7 +195,12 @@
     "when_today": "today",
     "when_yesterday": "yesterday",
     "when_days": "{n} days ago",
-    "when_weeks": "{n} weeks ago"
+    "when_weeks": "{n} weeks ago",
+    "questMap": "Quest map",
+    "questNow": "You are here",
+    "questDone": "Cleared",
+    "questBoss": "Exam day",
+    "cleared": "Cleared! ✅"
   },
   "me": {
     "title": "Me",
@@ -276,6 +298,7 @@
     "notes": "Notes",
     "activities": "Activities",
     "practical": "Practical",
+    "games": "Games",
     "papers": "Papers",
     "quizIntro": "Answer 10 or 20 questions from this chapter. You see the answer after each one.",
     "progressLink": "See your progress in this chapter",
@@ -325,7 +348,9 @@
     "textbookTitle": "Textbook pages {first}–{last}",
     "textbookOpen": "Open the textbook PDF",
     "textbookAttribution": "From the textbook published by the Educational Publications Department, Sri Lanka. Used for study purposes.",
-    "textbookNoPreview": "Your browser cannot show the PDF here."
+    "textbookNoPreview": "Your browser cannot show the PDF here.",
+    "tryAsGame": "Try it as a game",
+    "tryAsGameHint": "Do the experiment on screen with Kemi, Fiz or Bino, then try it for real."
   },
   "speed": {
     "title": "Speed and accuracy",
@@ -679,5 +704,1295 @@
     "include": "Include past paper questions",
     "asked": "Asked {n} times in past papers",
     "askedNone": "Not asked in the past papers we have yet."
+  },
+  "mascot": {
+    "label": "{name}, your {subject} guide. Tap to say hi.",
+    "companionLabel": "{name}, {guide}'s companion. Tap to say hi.",
+    "sound": "Game sounds",
+    "subject": {
+      "chemistry": "Chemistry",
+      "physics": "Physics",
+      "biology": "Biology"
+    },
+    "hello": "Hi, I'm {name}! Let's play some {subject}. Tap me any time!",
+    "thinking": "Hmm, let me check…",
+    "correct1": "Nice one!",
+    "correct2": "Spot on!",
+    "correct3": "You've got it!",
+    "correct4": "Brilliant!",
+    "wrong1": "Not this time. Read why below.",
+    "wrong2": "Close! The explanation will help.",
+    "wrong3": "Mistakes help us learn!",
+    "streak": "{n} in a row! Keep going!",
+    "saved": "Answer saved. Next one!",
+    "last": "Last question. You can do it!",
+    "resultHigh": "Amazing! You're a {subject} star!",
+    "resultMid": "Good work! Look again at the ones you missed.",
+    "resultLow": "Don't give up. Try the missed ones again with me!",
+    "kemi": {
+      "poke1": "Atoms love to bond!",
+      "poke2": "Goggles on, let's experiment!",
+      "poke3": "Balance that equation!"
+    },
+    "fiz": {
+      "poke1": "Force equals mass times acceleration!",
+      "poke2": "Energy is never lost, only changed.",
+      "poke3": "Ready, set, accelerate!"
+    },
+    "bino": {
+      "poke1": "Cells are the building blocks of life!",
+      "poke2": "Plants make food from sunlight.",
+      "poke3": "Let's explore living things!"
+    },
+    "jelly": {
+      "poke1": "Bloop! I glow when I'm happy!",
+      "poke2": "Bloop bloop! Mix gently, please!",
+      "poke3": "Bubbles are just gas in liquid. Bloop!"
+    },
+    "robo": {
+      "poke1": "Beep boop! Scanning for forces…",
+      "poke2": "Beep! My battery is full of energy!",
+      "poke3": "Boop! Every action has a reaction!"
+    },
+    "moss": {
+      "poke1": "Ribbit! I started life as a tadpole!",
+      "poke2": "Ribbit! Frogs can breathe through their skin.",
+      "poke3": "Ribbit! Leaves are my favourite hiding spot."
+    }
+  },
+  "games": {
+    "link": "Science games",
+    "title": "Science games",
+    "subtitle": "Play with reactions, forces and living things. Kemi, Fiz and Bino will help.",
+    "all": "All games",
+    "challenges": "Challenges",
+    "progress": "{n} of {total} done",
+    "doneLabel": "done",
+    "allDone": "Every challenge done! You're a superstar!",
+    "challengeDone": "Challenge done: {name}",
+    "hostedBy": "With {guide} & {buddy}",
+    "noneForChapter": "No games for this chapter yet.",
+    "next": "Next",
+    "reaction-lab": {
+      "title": "Reaction Lab",
+      "intro": "Mix chemicals in a test tube, watch what happens and test the gases.",
+      "hello": "Welcome to my lab! Pick a liquid, add something and press Mix. Goggles on!",
+      "challenges": {
+        "pop": "Make a gas that burns with a squeaky pop",
+        "milky": "Make a gas that turns limewater milky",
+        "relight": "Make a gas that relights a glowing splint",
+        "precipitate": "Make a precipitate (a solid that forms in a solution)",
+        "displace": "Make a metal push copper out of its solution",
+        "cold": "Make the tube get colder",
+        "neutralise": "Neutralise an alkali with an acid"
+      },
+      "see": {
+        "none": "Hmm, nothing happened. Try another pair!",
+        "gas": "Fizzing! A gas is being made. Test it below!",
+        "neutralise": "The indicator changed colour. Acid and alkali cancelled out!",
+        "displace": "Look, a brown coating! A more reactive metal pushed the copper out.",
+        "precipitate": "A solid appeared in the solution: a precipitate!",
+        "endothermic": "Brrr! It's taking in heat from the surroundings."
+      },
+      "observe": {
+        "none": "No visible change.",
+        "gas": "Bubbles of gas are given off.",
+        "neutralise": "The universal indicator turns from purple to green (neutral).",
+        "displace": "A brown layer of copper forms and the blue colour fades.",
+        "precipitate": "A coloured or white solid forms in the tube.",
+        "endothermic": "The solid dissolves."
+      },
+      "warmer": "The tube gets warmer by {n} °C (exothermic).",
+      "colder": "The tube gets colder by {n} °C (endothermic).",
+      "test": {
+        "pop": "Squeaky pop! The gas is hydrogen.",
+        "nothing": "Nothing happens to the glowing splint.",
+        "clear": "The limewater stays clear.",
+        "out": "The flame goes out.",
+        "milky": "The limewater turns milky! The gas is carbon dioxide.",
+        "brighter": "The splint burns more brightly.",
+        "relights": "The glowing splint relights! The gas is oxygen."
+      },
+      "tubeLabel": "Test tube",
+      "temp": "{t} °C",
+      "pickLiquid": "Pick a liquid for the tube",
+      "pickAdd": "Pick something to add",
+      "mix": "Mix",
+      "clean": "Clean tube",
+      "testGas": "Test the gas",
+      "tests": {
+        "lighted": "🔥 Lighted splint",
+        "glowing": "🟠 Glowing splint",
+        "limewater": "🥛 Limewater"
+      },
+      "liquid": {
+        "hcl": "Dilute HCl",
+        "cuso4": "CuSO₄ solution",
+        "znso4": "ZnSO₄ solution",
+        "h2o2": "H₂O₂ solution",
+        "water": "Water",
+        "agno3": "AgNO₃ solution",
+        "naoh": "NaOH + indicator"
+      },
+      "add": {
+        "mg": "Magnesium ribbon",
+        "zn": "Zinc granules",
+        "fe": "Iron filings",
+        "cu": "Copper turnings",
+        "caco3": "Marble chips (CaCO₃)",
+        "na2co3": "Sodium carbonate",
+        "mno2": "Manganese dioxide",
+        "nh4no3": "Ammonium nitrate",
+        "nacl": "NaCl solution",
+        "hcl": "Dilute HCl",
+        "naoh": "NaOH solution"
+      }
+    },
+    "atom-builder": {
+      "title": "Atom Builder",
+      "intro": "Add protons, neutrons and electrons to build atoms, ions and isotopes.",
+      "hello": "Let's build atoms! Protons decide the element. Electrons decide the charge.",
+      "challenges": {
+        "carbon": "Build a carbon-12 atom",
+        "deuterium": "Build a hydrogen isotope with one neutron (deuterium)",
+        "sodiumIon": "Build a sodium ion, Na⁺ (sodium-23)",
+        "chloride": "Build a chloride ion, Cl⁻ (chlorine-35)",
+        "argon": "Build an argon-40 atom with full shells"
+      },
+      "isNow": "Now it's {name}!",
+      "el": {
+        "1": "Hydrogen",
+        "2": "Helium",
+        "3": "Lithium",
+        "4": "Beryllium",
+        "5": "Boron",
+        "6": "Carbon",
+        "7": "Nitrogen",
+        "8": "Oxygen",
+        "9": "Fluorine",
+        "10": "Neon",
+        "11": "Sodium",
+        "12": "Magnesium",
+        "13": "Aluminium",
+        "14": "Silicon",
+        "15": "Phosphorus",
+        "16": "Sulfur",
+        "17": "Chlorine",
+        "18": "Argon",
+        "19": "Potassium",
+        "20": "Calcium"
+      },
+      "modelLabel": "Atom with {p} protons, {n} neutrons and {e} electrons",
+      "atomicNumber": "Atomic number",
+      "massNumber": "Mass number",
+      "charge": "Charge",
+      "neutral": "(neutral atom)",
+      "positive": "(positive ion)",
+      "negative": "(negative ion)",
+      "config": "Electron arrangement",
+      "p": "Protons",
+      "n": "Neutrons",
+      "e": "Electrons",
+      "remove": "Remove one of the {what}",
+      "addOne": "Add one to the {what}"
+    },
+    "force-track": {
+      "title": "Force Track",
+      "intro": "Push a block across different surfaces. Watch friction, acceleration and speed.",
+      "hello": "Beep! Set the force and mass, pick a surface, then press Push!",
+      "challenges": {
+        "still": "Push a block so friction stops it moving",
+        "a2": "Make the block accelerate at exactly 2 m/s²",
+        "minForce": "Find the smallest whole-newton force that moves a 4 kg block on wood",
+        "finish": "Reach the 20 m line within 3 seconds"
+      },
+      "stuck": "Friction matched your push ({f} N). The resultant force is zero, so it stays still!",
+      "moved": "It moves! Acceleration = {a} m/s².",
+      "trackLabel": "Block at {x} m, moving at {v} m/s",
+      "graphLabel": "Velocity–time graph",
+      "friction": "Friction",
+      "resultant": "Resultant force",
+      "accel": "Acceleration",
+      "speed": "Speed",
+      "distance": "Distance",
+      "force": "Push: {f} N",
+      "mass": "Mass: {m} kg",
+      "surface": "Surface",
+      "surfaces": {
+        "ice": "Ice",
+        "wood": "Wood",
+        "sandpaper": "Sandpaper"
+      },
+      "go": "Push!",
+      "formula": "Friction = μ × m × g (g = 10 N/kg). Resultant force = push − friction. a = F ÷ m.",
+      "tAxis": "time / s",
+      "vAxis": "velocity / m s⁻¹"
+    },
+    "seesaw": {
+      "title": "Seesaw Balance",
+      "intro": "Place weights so the moments on both sides are equal.",
+      "hello": "Balance the beam! Pick a weight, then pick a distance from the pivot.",
+      "challenges": {
+        "level1": "Balance level 1",
+        "level2": "Balance level 2",
+        "level3": "Balance level 3",
+        "level4": "Balance level 4",
+        "level5": "Balance level 5"
+      },
+      "pickFirst": "Pick a weight from the tray first!",
+      "balanced": "Balanced! Clockwise moment = anticlockwise moment.",
+      "tooRight": "It tips to the right. Too much clockwise moment!",
+      "tooLeft": "It tips to the left. Not enough clockwise moment!",
+      "levelStart": "Level {n}. Can you balance it?",
+      "levels": "Levels",
+      "level": "Level {n}",
+      "beamLabel": "Beam: anticlockwise moment {acw} N m, clockwise moment {cw} N m",
+      "slot": "{d} m on the {side}",
+      "left": "left",
+      "right": "right",
+      "readout": "Anticlockwise: {acw} N m · Clockwise: {cw} N m.",
+      "balancedShort": "Balanced!",
+      "tray": "Your weights",
+      "liftOff": "Take the {w} N weight off",
+      "restart": "Start again",
+      "next": "Next level",
+      "formula": "Moment = force × perpendicular distance from the pivot."
+    },
+    "cell-explorer": {
+      "title": "Cell Explorer",
+      "intro": "Label the parts of plant and animal cells, then match each part to its job.",
+      "hello": "Ribbit! Let's look inside cells. Pick a label, then tap its number.",
+      "challenges": {
+        "plant": "Label every part of the plant cell",
+        "animal": "Label every part of the animal cell",
+        "jobs": "Get 5 jobs right in a row"
+      },
+      "pickFirst": "Pick a label first, then tap a number.",
+      "notThere": "That isn't the {part}. Look again!",
+      "allLabelled": "All labelled! Great work!",
+      "jobs": {
+        "wall": "Cell wall: made of cellulose, it gives the plant cell shape and support.",
+        "membrane": "Cell membrane: controls what goes in and out of the cell.",
+        "cytoplasm": "Cytoplasm: jelly where most chemical reactions happen.",
+        "nucleus": "Nucleus: holds DNA and controls the cell.",
+        "vacuole": "Vacuole: stores cell sap and keeps plant cells firm.",
+        "chloroplast": "Chloroplast: has chlorophyll and makes food by photosynthesis.",
+        "mitochondrion": "Mitochondrion: releases energy by respiration."
+      },
+      "parts": {
+        "wall": "Cell wall",
+        "membrane": "Cell membrane",
+        "cytoplasm": "Cytoplasm",
+        "nucleus": "Nucleus",
+        "vacuole": "Vacuole",
+        "chloroplast": "Chloroplast",
+        "mitochondrion": "Mitochondrion"
+      },
+      "whichCell": "Which cell",
+      "plant": "🌿 Plant cell",
+      "animal": "🐾 Animal cell",
+      "jobsMode": "❓ Jobs quiz",
+      "plantDrawing": "Plant cell with numbered parts",
+      "animalDrawing": "Animal cell with numbered parts",
+      "markers": "Numbered parts",
+      "marker": "Part {n}",
+      "labels": "Labels",
+      "streak": "{n} in a row! You know your cells!",
+      "right": "Yes, that's its job!",
+      "streakNow": "In a row: {n}"
+    },
+    "pea-breeder": {
+      "title": "Pea Breeder",
+      "intro": "Cross pea plants, fill in the Punnett square and grow the offspring.",
+      "hello": "Mendel used pea plants! Pick two parents, fill the square, then grow their seeds.",
+      "challenges": {
+        "square": "Fill in a Punnett square correctly",
+        "allPurple": "Get only purple offspring from a white parent",
+        "threeToOne": "Cross two plants to get a 3 : 1 ratio",
+        "oneToOne": "Cross two plants to get a 1 : 1 ratio"
+      },
+      "squareRight": "Every box is right!",
+      "squareWrong": "Some boxes aren't right. The answers are shown in red.",
+      "grown": "Look at them grow!",
+      "key": "P = purple flowers (dominant) · p = white flowers (recessive). A plant needs pp to be white.",
+      "mum": "Parent 1",
+      "dad": "Parent 2",
+      "square": "Punnett square",
+      "tapHint": "Tap a box to choose its genotype.",
+      "cell": "Box for {a} and {b}: {v}",
+      "check": "Check my square",
+      "growTitle": "Grow 20 seeds",
+      "expected": "Expected: {p} purple : {w} white (out of 4)",
+      "grow": "Grow!",
+      "result": "{p} purple and {w} white"
+    },
+    "restart": "Start this round again",
+    "yes": "Yes",
+    "no": "No",
+    "sort": {
+      "pickFirst": "Pick an item first, then tap its group.",
+      "notThere": "Not that group. Think again!",
+      "allSorted": "All sorted! Brilliant.",
+      "right": "Right!",
+      "round": "Rounds",
+      "items": "Items to sort"
+    },
+    "sequence": {
+      "notNext": "That's not next. What comes straight after?",
+      "allDone": "Perfect order!",
+      "next": "What comes next?"
+    },
+    "food-tests": {
+      "title": "Food Test Lab",
+      "intro": "Test foods for starch, sugar, protein and fat.",
+      "hello": "Pick a food, then drop in a test reagent. Watch the colour!",
+      "challenges": {
+        "starch": "Find starch",
+        "sugar": "Find a reducing sugar",
+        "protein": "Find protein",
+        "lipid": "Find fat (lipid)",
+        "milk": "Find all three nutrients in milk"
+      },
+      "foods": {
+        "bread": "Bread",
+        "potato": "Potato",
+        "glucose": "Glucose",
+        "appleJuice": "Apple juice",
+        "eggWhite": "Egg white",
+        "oil": "Coconut oil",
+        "milk": "Milk",
+        "groundnut": "Groundnut"
+      },
+      "tests": {
+        "iodine": "Iodine",
+        "benedict": "Benedict's (heat)",
+        "biuret": "Biuret",
+        "sudan": "Sudan III"
+      },
+      "nutrients": {
+        "starch": "starch",
+        "sugar": "sugar",
+        "protein": "protein",
+        "lipid": "fat"
+      },
+      "positive": {
+        "starch": "Blue-black! Starch is present.",
+        "sugar": "Brick red! A reducing sugar is present.",
+        "protein": "Violet! Protein is present.",
+        "lipid": "Red oily layer! Fat is present."
+      },
+      "negative": "No colour change with {test}. That nutrient isn't here.",
+      "noChange": "No change.",
+      "pickTest": "Pick a test.",
+      "tubeLabel": "Test tube",
+      "pickFood": "Food",
+      "pickTestLabel": "Test",
+      "found": "Found so far: {list}"
+    },
+    "life-check": {
+      "title": "Is It Alive?",
+      "intro": "Sort living from non-living, then match the life processes.",
+      "hello": "Pick a card, then tap the group it belongs in.",
+      "challenges": {
+        "alive": "Sort living and non-living things",
+        "traits": "Match the seven life processes"
+      },
+      "roundNames": {
+        "alive": "Living or not?",
+        "traits": "Life processes"
+      },
+      "rounds": {
+        "alive": "Is it living or non-living?",
+        "traits": "Which life process does each show?"
+      },
+      "bins": {
+        "living": "Living",
+        "nonLiving": "Non-living",
+        "nutrition": "Nutrition",
+        "respiration": "Respiration",
+        "excretion": "Excretion",
+        "growth": "Growth",
+        "reproduction": "Reproduction",
+        "sensitivity": "Sensitivity",
+        "movement": "Movement"
+      },
+      "items": {
+        "mango": "Mango tree",
+        "mushroom": "Mushroom",
+        "bacteria": "Bacteria",
+        "seed": "Dry seed",
+        "cow": "Cow",
+        "fire": "Fire",
+        "robot": "Robot",
+        "crystal": "Salt crystal",
+        "car": "Car",
+        "cloud": "Cloud",
+        "leaves": "Leaves make food",
+        "glucose": "Glucose releases energy",
+        "urea": "Removing urea",
+        "seedling": "Seedling gets taller",
+        "kittens": "Cat has kittens",
+        "mimosa": "Mimosa folds when touched",
+        "fish": "Fish swims",
+        "sunflower": "Sunflower turns to the sun",
+        "sweat": "Sweating"
+      },
+      "why": {
+        "fire": "Fire grows and uses oxygen, but it has no cells and can't reproduce. Non-living!",
+        "seed": "A dry seed is alive, just resting until it gets water.",
+        "robot": "A robot moves, but it doesn't grow, feed or reproduce.",
+        "crystal": "Crystals grow, but they have no cells.",
+        "car": "A car uses fuel, but it has no cells.",
+        "cloud": "Clouds move and grow, but they aren't made of cells.",
+        "bacteria": "Bacteria are tiny, but each one is a living cell."
+      }
+    },
+    "key-quest": {
+      "title": "Key Quest",
+      "intro": "Use a dichotomous key to name each animal's group.",
+      "hello": "Pick an animal, then answer each question in the key with Yes or No.",
+      "challenges": {
+        "vertebrates": "Key out all five vertebrates",
+        "invertebrates": "Key out all three invertebrates",
+        "all": "Key out every animal"
+      },
+      "q": {
+        "backbone": "Does it have a backbone?",
+        "feathers": "Does it have feathers?",
+        "fur": "Does it have fur or hair?",
+        "fins": "Does it have fins?",
+        "moistSkin": "Does it have moist skin with no scales?",
+        "jointedLegs": "Does it have jointed legs?",
+        "sixLegs": "Does it have six legs?"
+      },
+      "groups": {
+        "birds": "Birds",
+        "mammals": "Mammals",
+        "fish": "Fish",
+        "amphibians": "Amphibians",
+        "reptiles": "Reptiles",
+        "insects": "Insects",
+        "arachnids": "Arachnids",
+        "annelids": "Annelids"
+      },
+      "animals": {
+        "parrot": "Parrot",
+        "cat": "Cat",
+        "tilapia": "Tilapia",
+        "frog": "Frog",
+        "cobra": "Cobra",
+        "butterfly": "Butterfly",
+        "spider": "Spider",
+        "earthworm": "Earthworm"
+      },
+      "lookAgain": "Look at the animal again. Is that right?",
+      "itIs": "It's in the {group} group!",
+      "pickAnimal": "Animals",
+      "how": "Each question splits the animals into two groups. Keep going until only one group is left."
+    },
+    "flower-parts": {
+      "title": "Flower Parts",
+      "intro": "Label the parts of a flower, then pollinate it.",
+      "hello": "Pick a label, then tap the numbered spot it belongs to.",
+      "challenges": {
+        "label": "Label all eight parts",
+        "pollinate": "Carry pollen from anther to stigma"
+      },
+      "parts": {
+        "petal": "Petal",
+        "sepal": "Sepal",
+        "anther": "Anther",
+        "filament": "Filament",
+        "stigma": "Stigma",
+        "style": "Style",
+        "ovary": "Ovary",
+        "receptacle": "Receptacle"
+      },
+      "jobs": {
+        "petal": "Petals: bright colours attract insects.",
+        "sepal": "Sepals protect the flower bud.",
+        "anther": "The anther makes pollen grains.",
+        "filament": "The filament holds up the anther.",
+        "stigma": "The sticky stigma catches pollen.",
+        "style": "The style joins the stigma to the ovary.",
+        "ovary": "The ovary holds ovules. It becomes the fruit.",
+        "receptacle": "The receptacle holds all the parts."
+      },
+      "pickFirst": "Pick a label first!",
+      "notThere": "Not there. Try another spot!",
+      "allDone": "Every part labelled!",
+      "gotPollen": "Buzz! Pollen picked up. Now find the stigma!",
+      "pollinated": "Pollination! The pollen landed on the stigma.",
+      "notStigma": "Pollen must land on the stigma.",
+      "drawing": "Flower cut in half with numbered parts",
+      "markers": "Parts to label",
+      "marker": "Spot {n}",
+      "labels": "Labels",
+      "beTheBee": "Be the bee"
+    },
+    "pondweed": {
+      "title": "Pondweed Lab",
+      "intro": "Count oxygen bubbles and find what limits photosynthesis.",
+      "hello": "Move the lamp, change the temperature and add CO₂. Then count the bubbles!",
+      "challenges": {
+        "fastest": "Reach 54 or more bubbles a minute",
+        "hot": "See what heat over 45 °C does",
+        "dark": "Make light the limit (lamp at 50 cm)",
+        "co2": "Make CO₂ the limit with the lamp close"
+      },
+      "limits": {
+        "light": "light",
+        "carbon": "carbon dioxide",
+        "temp": "temperature"
+      },
+      "counted": "{n} bubbles a minute. The limiting factor is {limit}.",
+      "drawing": "Lamp and pondweed giving {n} bubbles a minute",
+      "rate": "Bubbles",
+      "limiting": "Limiting factor",
+      "distance": "Lamp distance: {d} cm",
+      "temp": "Water temperature: {t} °C",
+      "co2": "Carbon dioxide",
+      "co2Low": "Low (tap water)",
+      "co2High": "High (add baking soda)",
+      "count": "Count bubbles"
+    },
+    "separation-station": {
+      "title": "Separation Station",
+      "intro": "Choose the right way to separate each mixture.",
+      "hello": "Pick a mixture, then tap the method that separates it.",
+      "challenges": {
+        "basic": "Sort the basic methods",
+        "advanced": "Sort the advanced methods"
+      },
+      "roundNames": {
+        "basic": "Basic",
+        "advanced": "Advanced"
+      },
+      "rounds": {
+        "basic": "Filtration, evaporation, distillation or a magnet?",
+        "advanced": "Chromatography, separating funnel, fractional distillation or crystallisation?"
+      },
+      "bins": {
+        "filtration": "Filtration",
+        "evaporation": "Evaporation",
+        "distillation": "Distillation",
+        "magnet": "Magnet",
+        "chromatography": "Chromatography",
+        "funnel": "Separating funnel",
+        "fractional": "Fractional distillation",
+        "crystallisation": "Crystallisation"
+      },
+      "items": {
+        "sandWater": "Sand and water",
+        "saltWater": "Salt from salt water",
+        "seaToPure": "Pure water from sea water",
+        "ironSulfur": "Iron filings and sulfur",
+        "teaLeaves": "Tea leaves and tea",
+        "saltern": "Salt from a saltern (Hambantota)",
+        "inkDyes": "Dyes in ink",
+        "oilWater": "Oil and water",
+        "ethanolWater": "Ethanol and water",
+        "copperSulfate": "Copper sulfate crystals from solution",
+        "leafPigments": "Pigments in a leaf",
+        "crudeOil": "Parts of crude oil"
+      },
+      "why": {
+        "saltWater": "Salt dissolves, so filtering won't catch it. Evaporate the water away.",
+        "seaToPure": "To keep the water, boil it and condense the steam.",
+        "oilWater": "Oil and water don't mix. They form two layers.",
+        "ethanolWater": "These liquids mix, but they boil at different temperatures.",
+        "copperSulfate": "Cool a hot saturated solution slowly to grow crystals."
+      }
+    },
+    "body-journey": {
+      "title": "Body Journey",
+      "intro": "Put each journey through the body in the right order.",
+      "hello": "Tap the stops in order. Where does the journey go next?",
+      "challenges": {
+        "food": "Food through the gut",
+        "blood": "Blood through the heart and lungs",
+        "air": "Air into the lungs",
+        "reflex": "A reflex arc"
+      },
+      "roundNames": {
+        "food": "Food",
+        "blood": "Blood",
+        "air": "Air",
+        "reflex": "Reflex"
+      },
+      "rounds": {
+        "food": "A bite of rice: from mouth to anus.",
+        "blood": "Blood from the body back out to the body.",
+        "air": "A breath of air: from nose to alveolus.",
+        "reflex": "Touching a hot pan: from sense to response."
+      },
+      "steps": {
+        "mouth": "Mouth",
+        "oesophagus": "Oesophagus",
+        "stomach": "Stomach",
+        "smallIntestine": "Small intestine",
+        "largeIntestine": "Large intestine",
+        "rectum": "Rectum",
+        "anus": "Anus",
+        "venaCava": "Vena cava",
+        "rightAtrium": "Right atrium",
+        "rightVentricle": "Right ventricle",
+        "pulmonaryArtery": "Pulmonary artery",
+        "lungs": "Lungs",
+        "pulmonaryVein": "Pulmonary vein",
+        "leftAtrium": "Left atrium",
+        "leftVentricle": "Left ventricle",
+        "aorta": "Aorta",
+        "nose": "Nose",
+        "trachea": "Trachea",
+        "bronchus": "Bronchus",
+        "bronchiole": "Bronchiole",
+        "alveolus": "Alveolus",
+        "receptor": "Receptor",
+        "sensory": "Sensory neuron",
+        "relay": "Relay neuron",
+        "motor": "Motor neuron",
+        "effector": "Effector (muscle)"
+      },
+      "facts": {
+        "mouth": "Teeth chew, and saliva starts digesting starch.",
+        "oesophagus": "Peristalsis pushes the food down.",
+        "stomach": "Acid and pepsin start digesting protein.",
+        "smallIntestine": "Digestion finishes and villi absorb the food.",
+        "largeIntestine": "Water is absorbed here.",
+        "rectum": "Faeces are stored here.",
+        "venaCava": "Deoxygenated blood comes back from the body.",
+        "rightAtrium": "It fills, then squeezes blood down.",
+        "rightVentricle": "It pumps blood to the lungs.",
+        "pulmonaryArtery": "The only artery carrying deoxygenated blood!",
+        "lungs": "Blood picks up oxygen and drops off CO₂.",
+        "pulmonaryVein": "Oxygenated blood returns to the heart.",
+        "leftAtrium": "It fills with oxygen-rich blood.",
+        "leftVentricle": "The thickest wall: it pumps blood to the whole body.",
+        "nose": "Hairs and mucus filter and warm the air.",
+        "trachea": "C-shaped cartilage rings keep it open.",
+        "bronchus": "Each lung gets one.",
+        "bronchiole": "Smaller and smaller tubes.",
+        "receptor": "The skin detects the heat.",
+        "sensory": "An impulse travels to the spinal cord.",
+        "relay": "Inside the spinal cord, with no time to think!",
+        "motor": "An impulse goes out to the muscle."
+      }
+    },
+    "food-web": {
+      "title": "Food Chains",
+      "intro": "Build food chains and follow the energy.",
+      "hello": "Tap who eats whom, starting with the producer.",
+      "challenges": {
+        "land": "Build a land food chain",
+        "pond": "Build a pond food chain",
+        "energy": "Order the trophic levels"
+      },
+      "roundNames": {
+        "land": "Land",
+        "pond": "Pond",
+        "energy": "Energy"
+      },
+      "rounds": {
+        "land": "A food chain in a paddy field.",
+        "pond": "A food chain in a pond.",
+        "energy": "Where does the energy go, step by step?"
+      },
+      "steps": {
+        "grass": "Grass",
+        "grasshopper": "Grasshopper",
+        "frog": "Frog",
+        "snake": "Snake",
+        "eagle": "Eagle",
+        "algae": "Algae",
+        "waterFlea": "Water flea",
+        "smallFish": "Small fish",
+        "kingfisher": "Kingfisher",
+        "sun": "The Sun",
+        "producer": "Producer",
+        "primary": "Primary consumer",
+        "secondary": "Secondary consumer",
+        "tertiary": "Tertiary consumer"
+      },
+      "facts": {
+        "grass": "Producers make food by photosynthesis.",
+        "grasshopper": "A herbivore: the primary consumer.",
+        "frog": "A secondary consumer.",
+        "snake": "A tertiary consumer.",
+        "algae": "Tiny producers in the water.",
+        "waterFlea": "It grazes on the algae.",
+        "smallFish": "It eats the water fleas.",
+        "sun": "All energy starts as sunlight.",
+        "producer": "Plants trap only a small part of the light.",
+        "primary": "Only about 10% of the energy passes on at each step.",
+        "secondary": "Less energy is left, so there are fewer animals."
+      }
+    },
+    "mole-machine": {
+      "title": "Mole Machine",
+      "intro": "Weigh out exact amounts in moles.",
+      "hello": "Work out the molar mass, then set the scale to the right mass.",
+      "challenges": {
+        "water1": "Weigh 1 mol of water",
+        "co2half": "Weigh 0.5 mol of CO₂",
+        "mg2": "Weigh 2 mol of magnesium",
+        "nacl1": "Weigh 1 mol of salt"
+      },
+      "task": "Weigh out {n} mol of {f}.",
+      "molar": "Molar mass",
+      "moles": "Moles on the scale",
+      "mass": "Mass: {m} g",
+      "weigh": "Weigh it",
+      "tasks": "Tasks",
+      "exact": "Exactly right! Mass = moles × molar mass.",
+      "more": "Only {n} mol. Add more!",
+      "less": "{n} mol is too much. Take some off!",
+      "particles": "≈ {n} × 10²³ particles",
+      "scale": "Scale reads {m} g, which is {n} mol",
+      "formula": "Moles = mass ÷ molar mass. 1 mol holds 6.02 × 10²³ particles."
+    },
+    "carbon-chains": {
+      "title": "Carbon Chains",
+      "intro": "Build alkanes and alkenes, then test them with bromine water.",
+      "hello": "Choose how many carbons and the bond type, then build!",
+      "challenges": {
+        "methane": "Build methane",
+        "ethene": "Build ethene",
+        "propane": "Build propane",
+        "butene": "Build butene",
+        "bromine": "Decolourise bromine water"
+      },
+      "names": {
+        "methane": "Methane",
+        "ethane": "Ethane",
+        "propane": "Propane",
+        "butane": "Butane",
+        "ethene": "Ethene",
+        "propene": "Propene",
+        "butene": "Butene"
+      },
+      "name": "Name",
+      "formulaLabel": "Formula",
+      "family": "Family",
+      "alkane": "Alkane (CₙH₂ₙ₊₂)",
+      "alkene": "Alkene (CₙH₂ₙ)",
+      "carbons": "Carbon atoms: {n}",
+      "bond": "First bond",
+      "build": "Build",
+      "bromineTest": "Add bromine water",
+      "built": "You built {name}: {f}.",
+      "needTwo": "A C=C double bond needs at least two carbons!",
+      "decolour": "Orange to colourless! A C=C double bond is present.",
+      "stays": "Stays orange. There's no double bond, so it's saturated.",
+      "rule": "Each carbon makes 4 bonds and each hydrogen makes 1."
+    },
+    "pressure-tank": {
+      "title": "Pressure Tank",
+      "intro": "Explore liquid pressure and the hydraulic press.",
+      "hello": "Lower the gauge into the tank. Then try lifting a car with a hydraulic press!",
+      "challenges": {
+        "deep": "Measure water pressure at 2 m",
+        "mercury": "Measure pressure in mercury",
+        "press": "Lift the 10 000 N car"
+      },
+      "mode": "Experiment",
+      "modes": {
+        "tank": "Liquid tank",
+        "press": "Hydraulic press"
+      },
+      "liquids": {
+        "water": "Water",
+        "oil": "Oil",
+        "saltWater": "Sea water",
+        "mercury": "Mercury"
+      },
+      "liquid": "Liquid",
+      "depth": "Depth: {h} m",
+      "measure": "Read the gauge",
+      "pressure": "Pressure",
+      "density": "Density",
+      "bigForce": "Force on the big piston",
+      "reading": "The gauge reads {p} Pa.",
+      "tankLabel": "Tank of liquid; the gauge reads {p} Pa",
+      "pressLabel": "Hydraulic press giving {f} N",
+      "formula": "p = hρg (with g = 10 N/kg). Deeper water squirts further!",
+      "f1": "Push on the small piston: {f} N",
+      "a1": "Small piston area: {a} m²",
+      "a2": "Big piston area: {a} m²",
+      "push": "Push down",
+      "lifted": "Up it goes! {f} N lifts the car.",
+      "tooSmall": "Only {f} N. Not enough to lift a 10 000 N car.",
+      "pressFormula": "The pressure is the same everywhere in the oil: F₁/A₁ = F₂/A₂."
+    },
+    "energy-swing": {
+      "title": "Energy Swing",
+      "intro": "Watch energy change from potential to kinetic, then work out power.",
+      "hello": "Set the height and let the ball go. Watch the energy bars!",
+      "challenges": {
+        "conserve": "Roll on a smooth track: no energy lost",
+        "speed": "Reach 10 m/s at the bottom",
+        "power": "Lift with exactly 100 W of power"
+      },
+      "mode": "Experiment",
+      "modes": {
+        "swing": "Roller track",
+        "lift": "Lift a load"
+      },
+      "pe": "Potential energy",
+      "ke": "Kinetic energy",
+      "peShort": "PE",
+      "keShort": "KE",
+      "vBottom": "Speed at the bottom",
+      "height": "Start height: {h} m",
+      "track": "Track",
+      "smooth": "Smooth",
+      "rough": "Rough (friction)",
+      "release": "Let go!",
+      "formula": "PE = mgh, KE = ½mv². The ball's mass is 1 kg and g = 10 N/kg.",
+      "kept": "No energy lost: it reaches the same height. Speed at the bottom: {v} m/s.",
+      "lost": "Friction turned some energy into heat, so it can't climb as high.",
+      "swingLabel": "Ball on a track: PE {pe} J, KE {ke} J",
+      "liftLabel": "Crane lifting a box",
+      "mass": "Load: {m} kg",
+      "liftHeight": "Lift height: {h} m",
+      "time": "Time taken: {s} s",
+      "lift": "Lift!",
+      "powerIs": "Power = {p} W.",
+      "liftFormula": "Work = mgh; Power = work ÷ time."
+    },
+    "circuit-builder": {
+      "title": "Circuit Builder",
+      "intro": "Build series and parallel circuits and test Ohm's law.",
+      "hello": "Add cells and bulbs, then close the switch!",
+      "challenges": {
+        "light": "Light a bulb",
+        "ohm": "Make a 2 A current",
+        "seriesDim": "Light three bulbs in series",
+        "parallel": "Light bulbs in parallel"
+      },
+      "voltage": "Voltage",
+      "resistance": "Resistance",
+      "current": "Current from the cell",
+      "bulbCurrent": "Current in each bulb",
+      "cells": "Cells: {n} ({v} V)",
+      "bulbs": "Bulbs (3 Ω each): {n}",
+      "how": "Connect the bulbs in",
+      "series": "Series",
+      "parallel": "Parallel",
+      "on": "Close the switch",
+      "off": "Open the switch",
+      "reading": "Current {i} A, through {r} Ω.",
+      "drawing": "Circuit diagram; the ammeter reads {i} A",
+      "formula": "V = IR. In series the resistances add up; in parallel each bulb gets the full voltage."
+    },
+    "wave-maker": {
+      "title": "Wave Maker",
+      "intro": "Make waves and discover v = fλ.",
+      "hello": "Change the frequency and watch the wavelength change!",
+      "challenges": {
+        "lambda1": "Make a 1 m wavelength",
+        "longitudinal": "Make a longitudinal wave",
+        "small": "5 Hz with the smallest amplitude"
+      },
+      "speed": "Wave speed",
+      "frequency": "Frequency",
+      "wavelength": "Wavelength",
+      "period": "Period",
+      "f": "Frequency: {f} Hz",
+      "amp": "Amplitude: {a}",
+      "type": "Wave type",
+      "kinds": {
+        "transverse": "Transverse",
+        "longitudinal": "Longitudinal"
+      },
+      "measure": "Measure",
+      "reading": "Wavelength {l} m, period {T} s.",
+      "drawing": "Wave on a rope with a wavelength of {l} m",
+      "formula": "v = fλ. The speed stays at 4 m/s, so a higher frequency gives a shorter wavelength."
+    },
+    "ray-lab": {
+      "title": "Ray Lab",
+      "intro": "Find images formed by a convex lens, and bend light in glass.",
+      "hello": "Move the object and see where the image forms!",
+      "challenges": {
+        "sameSize": "Make a real image the same size",
+        "camera": "Make a smaller real image (camera)",
+        "magnifier": "Make a magnifying glass",
+        "bend": "Bend light into glass at 30° or more",
+        "tir": "Cause total internal reflection"
+      },
+      "mode": "Experiment",
+      "modes": {
+        "lens": "Convex lens",
+        "block": "Glass block"
+      },
+      "focal": "Focal length",
+      "imageAt": "Image distance",
+      "image": "Image",
+      "objectAt": "Object distance: {u} cm",
+      "look": "Look at the image",
+      "describe": "{kind}, {way}, {size}",
+      "real": "Real",
+      "virtual": "Virtual",
+      "inverted": "inverted",
+      "upright": "upright",
+      "bigger": "magnified",
+      "smaller": "diminished",
+      "same": "same size",
+      "none": "No image (rays are parallel)",
+      "atInfinity": "At F the rays come out parallel, so there's no image!",
+      "realImage": "Real image {v} cm away, magnification {m}.",
+      "virtualImage": "Virtual image on the same side, magnification {m}.",
+      "lensFormula": "1/f = 1/u + 1/v. Try the object beyond 2F, at 2F, between F and 2F, and inside F.",
+      "incidence": "Angle of incidence",
+      "refraction": "Angle of refraction",
+      "critical": "Critical angle (glass)",
+      "tir": "Total internal reflection",
+      "angle": "Angle of incidence: {i}°",
+      "from": "Light goes from",
+      "airToGlass": "Air into glass",
+      "glassToAir": "Glass into air",
+      "shine": "Shine the ray",
+      "bent": "In at {i}°, out at {r}°.",
+      "tirSaid": "Total internal reflection! The angle is bigger than the critical angle.",
+      "air": "Air",
+      "glass": "Glass (n = 1.5)",
+      "blockFormula": "n = sin i ÷ sin r. Going into glass, light bends towards the normal."
+    },
+    "heat-lab": {
+      "title": "Heat Lab",
+      "intro": "Heat different materials and use Q = mcθ.",
+      "hello": "Choose a material and a heater, then switch on!",
+      "challenges": {
+        "rise10": "Raise 0.5 kg of water by exactly 10 °C",
+        "compare": "Heat all four materials",
+        "boil": "Boil the water"
+      },
+      "energy": "Energy supplied",
+      "shc": "Specific heat capacity",
+      "rise": "Temperature rise",
+      "material": "Material",
+      "materials": {
+        "water": "Water",
+        "oil": "Oil",
+        "aluminium": "Aluminium",
+        "copper": "Copper"
+      },
+      "massLabel": "Mass",
+      "power": "Heater power",
+      "time": "Heating time: {s} s",
+      "heat": "Switch on the heater",
+      "reading": "{q} J of heat raised the temperature by {r} °C.",
+      "drawing": "Beaker and thermometer reading {t} °C",
+      "formula": "Q = mcθ, and energy = power × time. It starts at 25 °C."
+    },
+    "power-bill": {
+      "title": "Power Bill",
+      "intro": "Work out units of electricity and choose the right fuses.",
+      "hello": "Switch appliances on and off, then work out the monthly bill.",
+      "challenges": {
+        "oneUnit": "Use exactly 1 unit (1 kWh) a day",
+        "budget": "Run 5+ appliances (with the fridge) on 90 units or less a month",
+        "fuse": "Choose the right fuse for 3 appliances"
+      },
+      "items": {
+        "bulb": "LED bulb",
+        "fan": "Fan",
+        "tv": "TV",
+        "fridge": "Fridge",
+        "iron": "Iron",
+        "kettle": "Kettle",
+        "riceCooker": "Rice cooker",
+        "ac": "Air conditioner"
+      },
+      "perDay": "Energy a day",
+      "perMonth": "Energy a month",
+      "units": "units",
+      "cost": "Cost",
+      "work": "Work out the bill",
+      "billSaid": "{u} units a month, which costs about Rs. {rs}.",
+      "formula": "kWh = kW × hours. 1 kWh = 1 unit. Practice rate: Rs. {rate} a unit.",
+      "fuseTitle": "Fuse fitter",
+      "which": "Appliance",
+      "pickFuse": "Fuse",
+      "blows": "It draws {i} A, so that fuse would blow!",
+      "tooBig": "It only draws {i} A. That fuse is too big to protect it.",
+      "fuseRight": "Right! It draws {i} A, so a {f} A fuse fits.",
+      "fuseHint": "I = P ÷ V with V = {v} V. Pick the smallest fuse above the current."
+    },
+    "diode-lab": {
+      "title": "Diode Lab",
+      "intro": "Explore diodes, rectifiers and an LDR dusk switch.",
+      "hello": "Flip the diode and see what the bulb does!",
+      "challenges": {
+        "forward": "Light the bulb with forward bias",
+        "reverse": "Block the current with reverse bias",
+        "rectify": "Make full-wave rectified DC",
+        "dusk": "Turn on the street lamp at dusk"
+      },
+      "mode": "Experiment",
+      "modes": {
+        "bias": "Diode",
+        "rectify": "Rectifier",
+        "dusk": "Dusk switch"
+      },
+      "diodeWay": "Diode connected",
+      "forward": "Forward bias",
+      "reverse": "Reverse bias",
+      "glows": "Forward biased: the current flows and the bulb glows.",
+      "blocked": "Reverse biased: the diode blocks the current.",
+      "diodes": "Diodes used",
+      "bridges": {
+        "none": "No diode (AC)",
+        "half": "One diode (half-wave)",
+        "full": "Bridge of 4 (full-wave)"
+      },
+      "wave": {
+        "none": "AC: the current keeps changing direction.",
+        "half": "Half-wave: the negative halves are cut off.",
+        "full": "Full-wave: every half flows the same way."
+      },
+      "light": "Daylight: {n}%",
+      "lampOn": "Dark: the LDR's resistance is high, so the transistor switches the lamp on.",
+      "lampOff": "Bright: the LDR's resistance is low, so the lamp stays off.",
+      "highR": "high resistance",
+      "lowR": "low resistance",
+      "test": "Test it",
+      "notes": {
+        "bias": "A diode lets current flow one way only.",
+        "rectify": "Diodes turn AC into DC.",
+        "dusk": "An LDR's resistance rises in the dark."
+      }
+    },
+    "magnet-coil": {
+      "title": "Magnet Coil",
+      "intro": "Build an electromagnet and induce a current.",
+      "hello": "Wind the coil, switch on, and see how many clips it lifts!",
+      "challenges": {
+        "ten": "Lift 10 or more clips",
+        "noCore": "Lift clips with no iron core",
+        "poles": "Reverse the poles",
+        "induce": "Induce a current the other way"
+      },
+      "mode": "Experiment",
+      "modes": {
+        "magnet": "Electromagnet",
+        "induce": "Induction"
+      },
+      "turns": "Turns of wire: {n}",
+      "current": "Current: {a} A",
+      "coreLabel": "Core",
+      "iron": "Soft iron",
+      "air": "No core",
+      "clips": "Clips lifted",
+      "on": "Switch on",
+      "reverse": "Reverse the current",
+      "lifted": "It lifted {n} clips.",
+      "swapped": "Reverse the current and the N and S poles swap!",
+      "speed": "Magnet speed: {s}",
+      "pushIn": "Push the magnet in",
+      "pullOut": "Pull it out",
+      "hold": "Hold still",
+      "kickRight": "The needle kicks one way. A moving magnet induces a current!",
+      "kickLeft": "Pulled out: the needle kicks the other way.",
+      "meter": "Galvanometer needle at {d}°",
+      "notes": {
+        "magnet": "More turns, more current and an iron core all make a stronger electromagnet.",
+        "induce": "Current flows only while the magnet moves. Faster movement and more turns give more current."
+      }
+    },
+    "hearts": "Hearts: {n} of {max}",
+    "score": "Score",
+    "combo": "Combo ×{n}!",
+    "ko": "Out of hearts! {buddy} patches you up… ❤️‍🩹",
+    "xp": "XP",
+    "level": "LV {n}",
+    "questLog": "Quest log"
+  },
+  "buddy": {
+    "label": "{name}. Tap for {move}!",
+    "used": "{name} used {move}!",
+    "moves": {
+      "kemi": "Fizzy Bubbles",
+      "fiz": "Spark Zap",
+      "bino": "Leaf Swirl",
+      "jelly": "Rainbow Glow",
+      "robo": "Scan Beam",
+      "moss": "Sprout"
+    },
+    "greet": {
+      "morning": "Good morning! A quick quiz to wake up the brain? ☀️",
+      "afternoon": "Good afternoon! Ready for a few questions? 📚",
+      "evening": "Good evening! Let's beat yesterday's score 🌙",
+      "night": "Studying late? A short round, then sleep! 💤"
+    },
+    "lines": {
+      "progress": "Every question you answer earns XP! 📈",
+      "leaderboard": "Who'll grab the crown this week? 👑",
+      "plan": "Your quest map! Clear one week at a time 🗺️",
+      "notebookEmpty": "No mistakes saved yet. Nice! 🎉",
+      "me": "Make the app yours! 🎨",
+      "games": "Pick a game and let's play! 🎮",
+      "practise": "Pick a chapter. You've got this! 💪",
+      "empty": "Nothing here yet… 👀"
+    }
+  },
+  "look": {
+    "title": "Look and feel",
+    "hint": "Saved on this device. Try them, nothing breaks! 🎨",
+    "theme": "Colour theme",
+    "themes": {
+      "classic": "Classic",
+      "candy": "Candy",
+      "forest": "Forest",
+      "sunset": "Sunset",
+      "arcade": "Arcade",
+      "pocket": "Pocket console"
+    },
+    "scheme": "Light or dark",
+    "schemes": {
+      "system": "Like my device",
+      "light": "Light ☀️",
+      "dark": "Dark 🌙"
+    },
+    "font": "Font",
+    "fonts": {
+      "pixel": "Pixel titles",
+      "terminal": "Terminal",
+      "plain": "Plain",
+      "readable": "Extra readable",
+      "allpixel": "All pixel"
+    },
+    "size": "Text size",
+    "sizes": {
+      "s": "Small",
+      "m": "Medium",
+      "l": "Large",
+      "xl": "Extra large"
+    },
+    "bg": "Background",
+    "bgs": {
+      "grid": "Grid",
+      "dots": "Dots",
+      "stars": "Stars",
+      "checker": "Checkers",
+      "crt": "Old monitor",
+      "plain": "Plain"
+    },
+    "motion": "Motion",
+    "motions": {
+      "full": "Lively ✨",
+      "calm": "Calm (no animations)"
+    },
+    "buddy": "Buddy who visits",
+    "buddies": {
+      "random": "Take turns 🔀",
+      "kemi": "Kemi",
+      "fiz": "Fiz",
+      "bino": "Bino",
+      "jelly": "Jelly",
+      "robo": "Robo",
+      "moss": "Moss",
+      "off": "No buddies"
+    },
+    "preview": "Preview",
+    "previewTitle": "Question 3",
+    "previewBody": "Which gas turns lime water milky?",
+    "previewButton": "Check",
+    "reset": "Reset to default",
+    "resetDone": "Back to the default look",
+    "music": "Music",
+    "musics": {
+      "off": "Off",
+      "auto": "Auto (calm, games bouncy) 🎵",
+      "chill": "Calm study 🎧",
+      "arcade": "Arcade 🕹️"
+    }
+  },
+  "facts": {
+    "title": "Did you know?",
+    "cool": "Cool! 👍",
+    "another": "Another one",
+    "button": "Fun fact",
+    "close": "Close",
+    "c1": "Water expands when it freezes, so ice floats on water. 🧊",
+    "c2": "Diamond and the graphite in your pencil are both pure carbon. Only the way the atoms are joined is different. ✏️💎",
+    "c3": "Helium is lighter than air, so helium balloons float away. 🎈",
+    "c4": "Table salt is made of sodium, a metal that fizzes in water, and chlorine, a poisonous gas. Joined together, they're safe to eat! 🧂",
+    "c5": "Rust is iron oxide. Iron needs both oxygen and water to rust. 🔩",
+    "c6": "Lemon juice is acidic, with a pH of about 2. 🍋",
+    "c7": "Limewater turns milky with carbon dioxide because insoluble calcium carbonate forms. 🥛",
+    "c8": "Hydrogen burns with a squeaky pop, and the only product is water! 💥",
+    "c9": "Air is about 78% nitrogen and 21% oxygen. 🌬️",
+    "c10": "One mole of any substance contains about 6.02 × 10²³ particles. That's a LOT of atoms! 🔢",
+    "c11": "Gold is so unreactive that gold coins found in old shipwrecks still shine. 🪙",
+    "c12": "Baking soda (sodium hydrogencarbonate) gives off carbon dioxide when heated, which helps cakes rise. 🎂",
+    "p1": "Light from the Sun takes about 8 minutes to reach Earth. ☀️",
+    "p2": "Sound travels about 340 m every second in air, and much faster in water and in steel. 🔊",
+    "p3": "A lightning bolt heats the air around it to about five times hotter than the surface of the Sun. ⚡",
+    "p4": "On the Moon you would weigh about one sixth of your weight on Earth, but your mass would stay the same. 🌕",
+    "p5": "A rainbow forms because raindrops refract each colour of light by a slightly different amount. 🌈",
+    "p6": "The mains electricity in Sri Lankan homes is 230 V and changes direction 50 times a second (50 Hz). 🔌",
+    "p7": "AMBULANCE is written backwards on the front of ambulances so drivers ahead can read it in their mirrors. 🚑",
+    "p8": "A diode lets current flow one way only, like a one-way gate for electricity. 🚪",
+    "p9": "Sea breezes blow in from the sea by day because land heats up faster than water. 🌊",
+    "p10": "Every magnet has a north and a south pole. Cut one in half and you get two smaller magnets! 🧲",
+    "p11": "A falling object near Earth speeds up by about 10 m/s every second (ignoring air resistance). 🪂",
+    "p12": "One 'unit' on your electricity bill is 1 kWh: a 1000 W appliance running for one hour. 💡",
+    "b1": "Your heart beats about 100,000 times a day. ❤️",
+    "b2": "Plants and algae give off the oxygen you breathe when they photosynthesise. 🌿",
+    "b3": "Your small intestine is about 6 m long, folded up inside your abdomen. 🌀",
+    "b4": "Gregor Mendel worked out how features are inherited by growing thousands of pea plants. 🫛",
+    "b5": "Red blood cells have no nucleus, leaving more room for haemoglobin to carry oxygen. 🩸",
+    "b6": "Iodine solution turns blue-black with starch. Try a drop on a slice of potato! 🥔",
+    "b7": "Mushrooms are fungi, not plants: they can't photosynthesise. 🍄",
+    "b8": "Most enzymes in your body work best at about 37 °C, your body temperature. 🌡️",
+    "b9": "Bees help flowers make seeds by carrying pollen from flower to flower. 🐝",
+    "b10": "Plant cells have a cell wall made of cellulose; animal cells don't. 🧱",
+    "b11": "Only about 10% of the energy at one level of a food chain passes on to the next. 🦁",
+    "b12": "Your lungs have millions of tiny air sacs called alveoli, giving a huge surface for gas exchange. 🫁"
+  },
+  "achievements": {
+    "title": "Badges",
+    "serverTitle": "Practice badges",
+    "funTitle": "Fun badges",
+    "locked": "Locked",
+    "earned": "Earned {date}",
+    "progress": "{n} of {goal}",
+    "unlocked": "Badge unlocked!",
+    "count": "{n} of {total} badges",
+    "first_star": "First star",
+    "first_star_hint": "Finish your first game challenge",
+    "game_master": "Game master",
+    "game_master_hint": "Finish every challenge in one game",
+    "explorer": "Lab explorer",
+    "explorer_hint": "Play 5 different Science games",
+    "star_collector": "Star collector",
+    "star_collector_hint": "Earn 25 stars across the games",
+    "combo_5": "On fire",
+    "combo_5_hint": "Get a ×5 combo in a game",
+    "comeback": "Comeback",
+    "comeback_hint": "Run out of hearts and get patched up",
+    "buddy_friend": "Best buddies",
+    "buddy_friend_hint": "Tap the buddies 20 times",
+    "meet_all": "Meet the gang",
+    "meet_all_hint": "Say hi to all six characters",
+    "rainbow": "Rainbow Jelly",
+    "rainbow_hint": "See Jelly in all six colours",
+    "fact_fan": "Fact fan",
+    "fact_fan_hint": "Read 10 fun facts",
+    "stylist": "Stylist",
+    "stylist_hint": "Change the colour theme",
+    "dj": "DJ",
+    "dj_hint": "Turn on the music",
+    "night_owl": "Night owl",
+    "night_owl_hint": "Study after 9 in the evening",
+    "early_bird": "Early bird",
+    "early_bird_hint": "Study before 7 in the morning"
+  },
+  "music": {
+    "label": "Music",
+    "on": "Music on",
+    "off": "Music off"
   }
 }

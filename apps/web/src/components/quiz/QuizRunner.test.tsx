@@ -67,6 +67,23 @@ describe("QuizRunner", () => {
     expect(rpc).toHaveBeenCalledTimes(2);
   });
 
+  it("is hosted by the chapter's Science guide, who reacts to each answer", async () => {
+    rpc.mockResolvedValueOnce({ data: { is_correct: false, correct_index: 0, correct_text: null, explanation: null, time_ms: 2000 }, error: null });
+    renderQuiz(state()); // SCI.G10.C01 is Biology
+    const guide = screen.getByTestId("mascot");
+    expect(guide.dataset.mascot).toBe("bino");
+    expect(screen.getByTestId("companion").dataset.companion).toBe("moss");
+    expect(guide.textContent).toContain("Hi, I'm Bino!");
+    fireEvent.click(optionButton(0, 1));
+    await screen.findByText("✗ Not quite");
+    await waitFor(() => expect(guide.dataset.anim).toBe("wrong"));
+  });
+
+  it("has no guide in an ICT quiz", () => {
+    render(<I18nProvider locale="en"><QuizRunner initial={{ ...state(), chapter_id: "SL_OL.ICT.G10.C01" }} /></I18nProvider>);
+    expect(screen.queryByTestId("mascot")).toBeNull();
+  });
+
   it("resumes at the first unanswered question", () => {
     renderQuiz(state(2));
     expect(screen.getByRole("heading", { name: /Question 2\?/ })).toBeTruthy();

@@ -21,7 +21,7 @@ export function ToastProvider({ children, timeoutMs = 4000 }: { children: React.
   return (
     <ToastContext.Provider value={show}>
       {children}
-      <div className="pointer-events-none fixed inset-x-0 bottom-20 z-50 flex flex-col items-center gap-2 px-4">
+      <div className="pointer-events-none fixed inset-x-0 bottom-20 z-50 lg:bottom-6 lg:left-[17rem] flex flex-col items-center gap-2 px-4">
         <div aria-live="polite" className="contents">
           {items.filter((i) => i.tone !== "error").map((i) => <ToastView key={i.id} item={i} />)}
         </div>

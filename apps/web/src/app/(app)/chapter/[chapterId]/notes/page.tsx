@@ -39,7 +39,7 @@ export default async function NotesTab({ params }: { params: Promise<{ chapterId
 
   if (!notes || sections.length === 0) return <EmptyState icon="📝" title={t("chapter.noNotes")} />;
   return (
-    <article className="prose-notes flex flex-col gap-6" data-testid="notes">
+    <article className="prose-notes flex max-w-4xl flex-col gap-6" data-testid="notes">
       {notes.intro ? <p className="text-muted">{renderInline(notes.intro, { chem })}</p> : null}
       {sections.map((s, i) => (
         <section key={i} aria-labelledby={`n-${i}`}>
@@ -51,7 +51,7 @@ export default async function NotesTab({ params }: { params: Promise<{ chapterId
           ) : null}
           {s.equations?.map((eq, j) => <EquationView key={j} eq={eq} chem={chem} />)}
           {s.images?.map((img) => (
-            <figure key={img.path} className="my-3">
+            <figure key={img.path} className="mx-auto my-3 w-full max-w-2xl">
               <Image src={contentImageUrl(img.path)} alt={img.caption ?? ""} width={720} height={480}
                 className="h-auto w-full rounded-xl border border-line bg-white" sizes="(max-width: 768px) 100vw, 720px" />
               {img.caption ? <figcaption className="mt-1 text-center text-sm text-muted">{renderInline(img.caption, { chem })}</figcaption> : null}

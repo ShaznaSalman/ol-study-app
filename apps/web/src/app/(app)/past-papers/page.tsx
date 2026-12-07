@@ -33,10 +33,10 @@ export default async function PastPapersPage() {
         <h1 className="text-2xl font-semibold">{t("pastPapers.pageTitle")}</h1>
         <p className="text-base text-muted">{t("pastPapers.intro")}</p>
       </header>
-      {mine.length === 0 ? <EmptyState icon="🗂️" title={t("pastPapers.none")} /> : subjects.map((name) => (
+      {mine.length === 0 ? <EmptyState buddy="papers" say={t("buddy.lines.empty")} title={t("pastPapers.none")} /> : subjects.map((name) => (
         <section key={name} className="flex flex-col gap-3">
           <h2 className="text-lg font-semibold">{name}</h2>
-          <ul className="flex flex-col gap-3">
+          <ul className="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
             {mine.filter((p) => ((p.subjects as { name: string } | null)?.name ?? p.subject_id) === name).map((p) => (
               <li key={p.id} className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-line bg-surface p-4" data-testid={`past-${p.id}`}>
                 <p className="text-lg font-semibold">{p.year} <span className="text-sm font-normal text-muted">({p.medium.toUpperCase()})</span></p>

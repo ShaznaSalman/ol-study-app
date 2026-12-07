@@ -21,7 +21,7 @@ export default async function TeachPage({ searchParams }: { searchParams: Promis
   if (!isTeacher) {
     const { data: reqs } = await supabase.from("teacher_requests").select("status").eq("status", "pending");
     return (
-      <div className="flex flex-col gap-5">
+      <div className="flex flex-col gap-5 lg:max-w-2xl">
         <h1 className="text-2xl font-semibold">{t("teach.applyTitle")}</h1>
         <p className="text-base text-muted">{t("teach.applyIntro")}</p>
         {sp.sent ? <p role="status" className="rounded-xl bg-surface-muted p-3">{t("teach.requested")}</p> : null}
@@ -63,7 +63,7 @@ export default async function TeachPage({ searchParams }: { searchParams: Promis
       <section className="flex flex-col gap-3">
         <h2 className="text-lg font-semibold">{t("teach.classes")}</h2>
         {!classes?.length ? <p className="text-muted">{t("teach.noClasses")}</p> : (
-          <ul className="flex flex-col gap-3">
+          <ul className="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
             {classes.map((c) => (
               <li key={c.id} className={`flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-line bg-surface p-4 ${c.archived ? "opacity-70" : ""}`}>
                 <div>

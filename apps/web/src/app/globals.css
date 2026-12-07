@@ -19,11 +19,17 @@
   --c-chart: #1f5f99;
   --c-mark-bg: #fff1a8;
   --c-mark-ink: #14202e;
+  /* Retro pixel theme: dark frames, solid offset shadows, a faint grid behind the page. */
+  --c-frame: #1b2433;
+  --c-shadow: #aab6c6;
+  --c-grid: #e8edf4;
+  --c-title-shadow: #f5c542;
+  --font-pixel: "OL Pixel", system-ui, "Segoe UI", "OL Sinhala", "OL Tamil", "Noto Sans Sinhala", "Noto Sans Tamil", sans-serif;
   color-scheme: light;
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-scheme="light"]) {
     --c-surface: #131c27;
     --c-surface-muted: #1c2734;
     --c-page: #0c131c;
@@ -38,8 +44,116 @@
     --c-chart: #4f9ee0;
     --c-mark-bg: #5a4a00;
     --c-mark-ink: #fff6cc;
+    --c-frame: #6b7f99;
+    --c-shadow: #05080c;
+    --c-grid: #111b27;
+    --c-title-shadow: #1f66a6;
     color-scheme: dark;
   }
+}
+
+/* Dark chosen in Me > Look and feel, whatever the system says. */
+:root[data-scheme="dark"] {
+  --c-surface: #131c27;
+  --c-surface-muted: #1c2734;
+  --c-page: #0c131c;
+  --c-ink: #eef2f7;
+  --c-muted: #a9b6c6;
+  --c-line: #2f3d4e;
+  --c-brand: #1f66a6;
+  --c-brand-strong: #2a76bb;
+  --c-brand-text: #8fc3f2;
+  --c-danger: #c4342a;
+  --c-success: #23874a;
+  --c-chart: #4f9ee0;
+  --c-mark-bg: #5a4a00;
+  --c-mark-ink: #fff6cc;
+  --c-frame: #6b7f99;
+  --c-shadow: #05080c;
+  --c-grid: #111b27;
+  --c-title-shadow: #1f66a6;
+  color-scheme: dark;
+}
+
+/*
+ * Colour themes (Me > Look and feel). Each sets the same accent tokens for light and dark, so the dark rule
+ * (one attribute more specific) always wins in dark mode. Text colours keep 4.5:1 contrast (look.test.ts).
+ */
+:root[data-theme="candy"] {
+  --c-brand: #a3367a; --c-brand-strong: #85285f; --c-brand-text: #8e2b69; --c-chart: #b8417f;
+  --c-title-shadow: #7fd8cf; --c-page: #fdf6fb; --c-grid: #f5e3ef; --c-surface-muted: #fbeef6; --c-shadow: #d9b3cb;
+}
+:root[data-theme="candy"][data-scheme="dark"] {
+  --c-brand: #a8387f; --c-brand-strong: #bd4b93; --c-brand-text: #f3a6d6; --c-chart: #e57ab9;
+  --c-title-shadow: #6d2a8a; --c-page: #170c16; --c-grid: #24121f; --c-surface-muted: #2a1726; --c-shadow: #050205;
+}
+:root[data-theme="forest"] {
+  --c-brand: #2f6b3a; --c-brand-strong: #24552d; --c-brand-text: #2a5f33; --c-chart: #3f8c4c;
+  --c-title-shadow: #f2b84b; --c-page: #f4f8f0; --c-grid: #e1ebda; --c-surface-muted: #edf4e8; --c-shadow: #b5c9ab;
+}
+:root[data-theme="forest"][data-scheme="dark"] {
+  --c-brand: #2f7a40; --c-brand-strong: #3a8d4c; --c-brand-text: #93d6a0; --c-chart: #5cbf6f;
+  --c-title-shadow: #2f6b3a; --c-page: #0b140d; --c-grid: #142217; --c-surface-muted: #18271b; --c-shadow: #020503;
+}
+:root[data-theme="sunset"] {
+  --c-brand: #b4461c; --c-brand-strong: #933914; --c-brand-text: #9c3d17; --c-chart: #c8582a;
+  --c-title-shadow: #ffd166; --c-page: #fdf7f1; --c-grid: #f5e6d8; --c-surface-muted: #fcefe4; --c-shadow: #dcc0aa;
+}
+:root[data-theme="sunset"][data-scheme="dark"] {
+  --c-brand: #b14d1e; --c-brand-strong: #c65d2c; --c-brand-text: #ffb38a; --c-chart: #f08a4b;
+  --c-title-shadow: #8a2f12; --c-page: #160d08; --c-grid: #24150c; --c-surface-muted: #2a1a10; --c-shadow: #050201;
+}
+:root[data-theme="arcade"] {
+  --c-brand: #5b3cc4; --c-brand-strong: #4a2fa3; --c-brand-text: #4d33a8; --c-chart: #6c4fd8;
+  --c-title-shadow: #39e6c3; --c-page: #f6f4fd; --c-grid: #e6e0f8; --c-surface-muted: #efebfc; --c-shadow: #bdb2e3;
+}
+:root[data-theme="arcade"][data-scheme="dark"] {
+  --c-brand: #6646d4; --c-brand-strong: #7b5ce6; --c-brand-text: #c3b2ff; --c-chart: #9d86ff;
+  --c-title-shadow: #d63d9a; --c-page: #0d0a1a; --c-grid: #1a1430; --c-surface-muted: #1d1733; --c-shadow: #020105;
+}
+/* Pocket: the olive greens of an old hand-held console's screen. */
+:root[data-theme="pocket"] {
+  --c-brand: #2f5d2f; --c-brand-strong: #244a24; --c-brand-text: #2a552a; --c-chart: #4f7f2a;
+  --c-title-shadow: #9bbc0f; --c-page: #e6eecb; --c-grid: #d3dfae; --c-surface-muted: #eef3db; --c-shadow: #a7b884;
+}
+:root[data-theme="pocket"][data-scheme="dark"] {
+  --c-brand: #3a6f2f; --c-brand-strong: #4a823c; --c-brand-text: #b8d98a; --c-chart: #8bac0f;
+  --c-title-shadow: #306230; --c-page: #0f1a0f; --c-grid: #1a2a14; --c-surface-muted: #1b2a18; --c-shadow: #030603;
+}
+
+/* Fonts. "pixel" (default): pixel titles and buttons, plain reading text. */
+:root[data-font="terminal"] { --font-pixel: ui-monospace, "Cascadia Mono", Consolas, "Courier New", "OL Sinhala", "OL Tamil", monospace; }
+:root[data-font="plain"] { --font-pixel: var(--font-sans); }
+:root[data-font="plain"] h1 { text-shadow: none; }
+:root[data-font="readable"] { --font-pixel: var(--font-sans); }
+:root[data-font="readable"] body { letter-spacing: 0.03em; word-spacing: 0.12em; line-height: 1.75; }
+:root[data-font="readable"] h1 { text-shadow: none; }
+:root[data-font="allpixel"] body { font-family: var(--font-pixel); letter-spacing: 0.01em; }
+
+/* Text size: everything in rem grows with it. */
+:root[data-size="s"] { font-size: 87.5%; }
+:root[data-size="l"] { font-size: 112.5%; }
+:root[data-size="xl"] { font-size: 125%; }
+
+/* Page backgrounds. "grid" is the default drawn on body above. */
+:root[data-bg="plain"] body { background-image: none; }
+:root[data-bg="dots"] body { background-image: radial-gradient(var(--c-shadow) 1.5px, transparent 1.6px); background-size: 20px 20px; }
+:root[data-bg="checker"] body {
+  background-image: conic-gradient(var(--c-grid) 25%, transparent 0 50%, var(--c-grid) 0 75%, transparent 0);
+  background-size: 32px 32px;
+}
+:root[data-bg="stars"] body {
+  background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160' shape-rendering='crispEdges'><g fill='%23f5c542'><path d='M20 14h2v6h-2zM18 16h6v2h-6z'/><path d='M120 96h2v6h-2zM118 98h6v2h-6z'/></g><g fill='%237aa7d9'><rect x='70' y='40' width='2' height='2'/><rect x='140' y='20' width='2' height='2'/><rect x='34' y='120' width='2' height='2'/><path d='M92 132h2v4h-2zM91 133h4v2h-4z'/></g><g fill='%23c39be0'><rect x='104' y='62' width='2' height='2'/><rect x='10' y='76' width='2' height='2'/><path d='M60 92h2v4h-2zM59 93h4v2h-4z'/></g></svg>");
+  background-size: 160px 160px;
+}
+/* An old monitor: faint scanlines over the page background. */
+:root[data-bg="crt"] body {
+  background-image: repeating-linear-gradient(0deg, var(--c-grid) 0 2px, transparent 2px 4px);
+}
+
+/* "Calm" motion: the same as the system's reduce-motion setting. */
+:root[data-motion="calm"] *, :root[data-motion="calm"] *::before, :root[data-motion="calm"] *::after {
+  transition: none !important; animation: none !important;
 }
 
 @theme inline {
@@ -49,6 +163,7 @@
   --color-ink: var(--c-ink);
   --color-muted: var(--c-muted);
   --color-line: var(--c-line);
+  --color-frame: var(--c-frame);
   --color-brand: var(--c-brand);
   --color-chart: var(--c-chart);
   --color-brand-strong: var(--c-brand-strong);
@@ -64,13 +179,21 @@
   --text-2xl: 1.75rem;
 }
 
+/* Pixel corners: every rounded-* utility up to 4xl draws square (rounded-full stays round). */
+@theme {
+  --radius-xs: 0px; --radius-sm: 0px; --radius-md: 0px; --radius-lg: 0px;
+  --radius-xl: 0px; --radius-2xl: 0px; --radius-3xl: 0px; --radius-4xl: 0px;
+}
+
 html {
   font-size: 100%;
   -webkit-text-size-adjust: 100%;
 }
 
 body {
-  background: var(--c-page);
+  background-color: var(--c-page);
+  background-image: linear-gradient(var(--c-grid) 1px, transparent 1px), linear-gradient(90deg, var(--c-grid) 1px, transparent 1px);
+  background-size: 24px 24px;
   color: var(--c-ink);
   font-family: var(--font-sans);
 }
@@ -80,8 +203,53 @@ body {
   line-height: 1.7;
 }
 
-a {
-  color: var(--c-brand-text);
+/* In the base layer so utility classes (e.g. text-white on a link styled as a button) still win. */
+@layer base {
+  a {
+    color: var(--c-brand-text);
+  }
+  /* Titles in the pixel font, like a game's menus; body text stays in the plain font for easy reading.
+     Sinhala and Tamil fall through to their own fonts, since the pixel font has Latin letters only. */
+  h1, h2, h3, legend, th { font-family: var(--font-pixel); letter-spacing: 0.01em; }
+  h1 { text-shadow: 2px 2px 0 var(--c-title-shadow); }
+  input[type="checkbox"], input[type="radio"] { accent-color: var(--c-brand); }
+}
+
+/* Retro pixel panels and buttons. In the utilities layer so they beat a plain border-line or shadow,
+   while state variants (has-[:checked]:border-brand, hover:...) still apply. */
+@layer utilities {
+  .font-pixel { font-family: var(--font-pixel); letter-spacing: 0.01em; }
+  .border { border-width: 2px; }
+  /* A bordered surface reads as a window or card: dark frame, solid shadow down and to the right. */
+  .border.bg-surface:not(input, select, textarea) {
+    border-color: var(--c-frame);
+    box-shadow: 4px 4px 0 var(--c-shadow);
+  }
+  :is(input, select, textarea).border { box-shadow: inset 2px 2px 0 var(--c-grid); }
+  /* Chunky 8-bit button: lit top-left edge, shaded bottom-right edge, and it presses in when clicked. */
+  .pixel-btn {
+    font-family: var(--font-pixel);
+    letter-spacing: 0.02em;
+    border: 2px solid var(--c-frame);
+    box-shadow: inset -3px -3px 0 rgb(0 0 0 / 0.28), inset 3px 3px 0 rgb(255 255 255 / 0.22), 3px 3px 0 var(--c-shadow);
+  }
+  .pixel-btn.pixel-btn-plain { font-family: var(--font-sans); letter-spacing: normal; font-weight: 500; }
+  .pixel-btn:active:not(:disabled) {
+    transform: translate(2px, 2px);
+    box-shadow: inset 3px 3px 0 rgb(0 0 0 / 0.28), 1px 1px 0 var(--c-shadow);
+  }
+}
+
+/* Progress bars drawn as blocks, like a game's health bar. */
+[role="progressbar"] {
+  height: 0.875rem;
+  border-radius: 0;
+  border: 2px solid var(--c-frame);
+  background-color: var(--c-surface);
+}
+[role="progressbar"] > div {
+  border-radius: 0;
+  background-image: repeating-linear-gradient(90deg, transparent 0 6px, rgb(0 0 0 / 0.3) 6px 8px);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -95,6 +263,14 @@ a {
 .prose-notes { font-size: 1rem; line-height: 1.5; }
 .prose-notes mark, mark { background: var(--c-mark-bg); color: var(--c-mark-ink); border-radius: 0.2em; padding: 0 0.15em; }
 .prose-notes sub, .prose-notes sup { line-height: 0; }
+
+/* Pixel font for titles, buttons and menus: "OL Pixel", our modified Pixelify Sans (SIL OFL,
+   public/fonts/OFL-PixelifySans.txt), rebuilt by tools/fonts/patch-pixel-font.py so that C/O, c/o, 5/S,
+   B/8, Z/2 and 0/O don't look alike at small sizes. */
+@font-face { font-family: "OL Pixel"; src: url("/fonts/OLPixel-Regular.ttf") format("truetype");
+  font-weight: 400 599; font-display: swap; }
+@font-face { font-family: "OL Pixel"; src: url("/fonts/OLPixel-Bold.ttf") format("truetype");
+  font-weight: 600 700; font-display: swap; }
 
 /* Stage 17: self-hosted Sinhala and Tamil fonts (SIL OFL, public/fonts). unicode-range means a phone
    downloads them only when a page actually contains Sinhala or Tamil text. */
@@ -110,3 +286,181 @@ a {
 /* Taller lines for Sinhala and Tamil so vowel signs above and below are never clipped. */
 :lang(si), :lang(ta) { line-height: 1.7; }
 :lang(si) .prose-notes, :lang(ta) .prose-notes { line-height: 1.7; }
+
+/* Science guides Kemi, Fiz and Bino and their companions (src/components/mascot). Pixel-art speech bubble: the four
+   one-sided shadows leave the corners notched, like an 8-bit game's dialogue box. */
+.mascot-sprite { background-repeat: no-repeat; }
+.pixel-bubble {
+  position: relative; display: inline-block; max-width: 100%; margin: 4px 4px 4px 18px; padding: 6px 10px 8px;
+  background: var(--c-surface); color: var(--c-ink); font-size: 0.95rem; font-weight: 600; line-height: 1.35;
+  box-shadow: 0 -4px 0 var(--c-ink), 0 4px 0 var(--c-ink), -4px 0 0 var(--c-ink), 4px 0 0 var(--c-ink),
+    4px 8px 0 rgb(0 0 0 / 0.12);
+  transform-origin: 0 100%;
+}
+.pixel-bubble-tail { position: absolute; left: -16px; bottom: 6px; }
+@media (prefers-reduced-motion: no-preference) {
+  .mascot-bob { animation: mascot-bob 1.2s steps(1, end) infinite; }
+  .pixel-pop { animation: pixel-pop 0.18s steps(3, end); }
+  .companion-float { animation: companion-float 1.6s steps(4, end) infinite; }
+  .lab-bubble { animation: lab-bubble 1.2s linear infinite; }
+  .lab-ppt { animation: lab-ppt 0.9s ease-out both; }
+  .atom-shell { animation: atom-spin 10s linear infinite; }
+  .plant-grow { animation: plant-grow 0.4s steps(4, end) both; }
+  /* Retro menu: the ▶ cursor blinks and the current tab's icon hops, in steps like an 8-bit game. */
+  .pixel-cursor { animation: pixel-blink 1s steps(1, end) infinite; }
+  .pixel-hop { animation: pixel-hop 0.6s steps(2, end) 1; }
+}
+@keyframes pixel-blink { 50% { opacity: 0; } }
+@keyframes pixel-hop { 50% { transform: translateY(-3px); } }
+/* Science games (src/components/games). Without motion, bubbles and precipitate are drawn still. */
+@keyframes lab-bubble { from { transform: translateY(0); opacity: 0.9; } to { transform: translateY(-130px); opacity: 0; } }
+@keyframes lab-ppt { from { transform: translateY(-120px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+@keyframes atom-spin { to { transform: rotate(360deg); } }
+@keyframes plant-grow { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+.plant-grow { transform-origin: 50% 100%; }
+@keyframes companion-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+@keyframes mascot-bob { 0% { transform: translateY(0); } 50% { transform: translateY(-2px); } }
+@keyframes pixel-pop { from { transform: scale(0.4); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+
+/* Special moves of the buddies (src/lib/buddies.ts), emotes and the "X used Y!" banner. */
+.fx-layer { position: absolute; inset: 0; pointer-events: none; overflow: visible; }
+.fx-particle { position: absolute; left: 45%; bottom: 45%; font-size: 1.1rem; line-height: 1; opacity: 0; }
+.fx-scanline { position: absolute; left: 8%; right: 8%; top: 0; height: 3px; background: #39e67a; box-shadow: 0 0 6px #39e67a; opacity: 0; }
+.emote-bubble {
+  position: absolute; top: -0.35rem; right: -0.6rem; z-index: 2; display: grid; place-items: center;
+  width: 2rem; height: 2rem; font-size: 1.05rem; background: var(--c-surface);
+  box-shadow: 0 -2px 0 var(--c-frame), 0 2px 0 var(--c-frame), -2px 0 0 var(--c-frame), 2px 0 0 var(--c-frame), 3px 4px 0 var(--c-shadow);
+}
+.move-banner {
+  position: absolute; left: 0; bottom: 100%; z-index: 5; white-space: nowrap; margin-bottom: 0.25rem;
+  padding: 0.15rem 0.5rem; font-size: 0.85rem; color: #fff; background: var(--c-frame);
+  box-shadow: 3px 3px 0 var(--c-shadow);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .fx-particle { animation: fx-rise 1.5s steps(8, end) var(--d, 0s) both; }
+  .fx-scanline { animation: fx-scan 0.8s steps(8, end) 2; }
+  .fx-glow { animation: fx-glow 1.6s steps(8, end); }
+  .fx-zap { animation: fx-zap 0.24s steps(1, end) 5; }
+  .fx-sway { animation: fx-sway 0.5s steps(2, end) 3; transform-origin: 50% 100%; }
+  .fx-grow { animation: fx-grow 1.6s steps(4, end); transform-origin: 50% 100%; }
+  .fx-bubbles { animation: pixel-hop 0.4s steps(2, end) 3; }
+  .fx-scan { animation: fx-zap 0.4s steps(1, end) 4; }
+}
+@keyframes fx-rise {
+  0% { opacity: 0; transform: translate(0, 0) scale(0.6); }
+  15% { opacity: 1; }
+  100% { opacity: 0; transform: translate(var(--dx, 0), -80px) scale(1.15); }
+}
+@keyframes fx-scan { 0% { top: 0; opacity: 1; } 100% { top: 100%; opacity: 1; } }
+@keyframes fx-glow {
+  0% { filter: drop-shadow(0 0 0 #fff); }
+  25% { filter: hue-rotate(90deg) drop-shadow(0 0 8px #ff7ad9) brightness(1.2); }
+  50% { filter: hue-rotate(180deg) drop-shadow(0 0 10px #7af0ff) brightness(1.3); }
+  75% { filter: hue-rotate(270deg) drop-shadow(0 0 8px #fff27a) brightness(1.2); }
+  100% { filter: drop-shadow(0 0 4px #fff); }
+}
+@keyframes fx-zap { 50% { filter: brightness(1.9) drop-shadow(0 0 6px #ffe94d); } }
+@keyframes fx-sway { 50% { transform: rotate(-6deg); } }
+@keyframes fx-grow { 50% { transform: scale(1.25); } 75% { transform: scale(1.15); } }
+
+/* Science games: a console-style stage, a heads-up display (hearts, score, XP) and retro controls. */
+.game-stage {
+  border: 4px solid var(--c-frame) !important; background-color: var(--c-surface);
+  box-shadow: inset 0 0 0 3px var(--c-surface-muted), 6px 6px 0 var(--c-shadow) !important;
+  background-image: linear-gradient(var(--c-grid) 1px, transparent 1px), linear-gradient(90deg, var(--c-grid) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+.game-stage::before, .game-stage::after {
+  content: ""; position: absolute; width: 6px; height: 6px; background: var(--c-frame); top: 6px;
+}
+.game-stage::before { left: 6px; }
+.game-stage::after { right: 6px; }
+.hud { background: var(--c-frame); color: #f4f1e8; box-shadow: 4px 4px 0 var(--c-shadow); }
+.hud-xp { height: 0.75rem; border: 2px solid #f4f1e8; background: rgb(0 0 0 / 0.3); }
+.hud-xp > div {
+  height: 100%; background-color: #39e67a;
+  background-image: repeating-linear-gradient(90deg, transparent 0 6px, rgb(0 0 0 / 0.3) 6px 8px);
+}
+.heart { display: inline-block; width: 18px; height: 16px; }
+.lcd {
+  background: #1b2b1f; color: #a8f0a0; border: 3px solid var(--c-frame); box-shadow: inset 2px 2px 0 rgb(0 0 0 / 0.4), 4px 4px 0 var(--c-shadow);
+  font-family: var(--font-pixel);
+}
+.lcd dt { color: #7fbf86; }
+.float-pop { position: absolute; pointer-events: none; font-family: var(--font-pixel); font-weight: 700; z-index: 20; }
+input[type="range"].pixel-range { appearance: none; -webkit-appearance: none; background: transparent; }
+input[type="range"].pixel-range::-webkit-slider-runnable-track {
+  height: 12px; border: 2px solid var(--c-frame); background: repeating-linear-gradient(90deg, var(--c-surface-muted) 0 8px, var(--c-line) 8px 10px);
+}
+input[type="range"].pixel-range::-moz-range-track {
+  height: 8px; border: 2px solid var(--c-frame); background: repeating-linear-gradient(90deg, var(--c-surface-muted) 0 8px, var(--c-line) 8px 10px);
+}
+input[type="range"].pixel-range::-webkit-slider-thumb {
+  -webkit-appearance: none; width: 20px; height: 26px; margin-top: -9px; background: var(--c-brand);
+  border: 2px solid var(--c-frame); box-shadow: inset -3px -3px 0 rgb(0 0 0 / 0.28), inset 3px 3px 0 rgb(255 255 255 / 0.25); border-radius: 0;
+}
+input[type="range"].pixel-range::-moz-range-thumb {
+  width: 16px; height: 22px; background: var(--c-brand); border: 2px solid var(--c-frame); border-radius: 0;
+}
+input[type="range"].pixel-range:focus-visible { outline: 2px solid var(--c-brand); outline-offset: 4px; }
+@media (prefers-reduced-motion: no-preference) {
+  .float-pop { animation: float-pop 1.1s steps(6, end) forwards; }
+  .hud-shake { animation: hud-shake 0.3s steps(3, end); }
+  .heart-beat { animation: pixel-hop 0.5s steps(2, end); }
+  .ko-flash { animation: pixel-blink 0.5s steps(1, end) 4; }
+}
+@keyframes float-pop { 0% { opacity: 0; transform: translateY(0); } 20% { opacity: 1; } 100% { opacity: 0; transform: translateY(-40px); } }
+@keyframes hud-shake { 33% { transform: translateX(-4px); } 66% { transform: translateX(4px); } }
+
+/* Fun extras: podium steps, crowns and quest map nodes. */
+@media (prefers-reduced-motion: no-preference) {
+  .crown-bob { animation: mascot-bob 1s steps(1, end) infinite; }
+  .quest-pulse { animation: quest-pulse 1.2s steps(2, end) infinite; }
+}
+@keyframes quest-pulse { 50% { box-shadow: 0 0 0 4px var(--c-title-shadow); } }
+
+/* Delights: confetti, badge medals, the badge and fun-fact popups, small hover wiggles (src/components/delight). */
+.confetti { position: fixed; inset: 0; pointer-events: none; z-index: 60; overflow: hidden; }
+.confetti > span { position: absolute; top: -12px; width: 8px; height: 8px; opacity: 0; }
+.medal { position: relative; display: inline-flex; flex-direction: column; align-items: center; }
+.medal-ribbon { display: flex; gap: 2px; height: 14px; }
+.medal-ribbon > span { width: 10px; height: 100%; border: 2px solid var(--c-frame); border-bottom: 0; }
+.medal-disc {
+  position: relative; overflow: hidden; display: grid; place-items: center; border-radius: 9999px;
+  border: 3px solid var(--c-frame); box-shadow: inset -4px -4px 0 rgb(0 0 0 / 0.25), inset 4px 4px 0 rgb(255 255 255 / 0.35), 3px 3px 0 var(--c-shadow);
+}
+.medal-locked .medal-disc { background: var(--c-surface-muted) !important; }
+.medal-locked .medal-disc > span { filter: grayscale(1); opacity: 0.35; }
+.medal-locked .medal-ribbon > span { background: var(--c-line) !important; }
+.popup-card {
+  background: var(--c-surface); color: var(--c-ink); border: 3px solid var(--c-frame); box-shadow: 6px 6px 0 var(--c-shadow);
+}
+.music-bars { display: inline-flex; align-items: flex-end; gap: 2px; height: 14px; }
+.music-bars > i { display: block; width: 3px; background: currentColor; height: 40%; }
+@media (prefers-reduced-motion: no-preference) {
+  .confetti > span { animation: confetti-fall 1.9s steps(14, end) var(--d, 0s) forwards; }
+  .medal-earned .medal-disc::after {
+    content: ""; position: absolute; inset: -20%; background: linear-gradient(115deg, transparent 40%, rgb(255 255 255 / 0.7) 50%, transparent 60%);
+    animation: medal-shine 3.2s steps(10, end) infinite;
+  }
+  .medal-new { animation: medal-in 0.7s steps(5, end); }
+  .popup-in { animation: popup-in 0.32s steps(4, end); }
+  .slide-in { animation: slide-in 0.35s steps(5, end); }
+  .wiggle-hover:hover svg, .wiggle-hover:focus-visible svg { animation: wiggle 0.4s steps(2, end) 2; }
+  main h1 { animation: title-in 0.4s steps(4, end); }
+  .music-bars > i { animation: music-bar 0.9s steps(3, end) infinite; }
+  .music-bars > i:nth-child(2) { animation-delay: 0.3s; }
+  .music-bars > i:nth-child(3) { animation-delay: 0.6s; }
+  .float-heart { animation: float-pop 1.2s steps(6, end) forwards; }
+}
+@keyframes confetti-fall {
+  0% { opacity: 1; transform: translate(0, 0) rotate(0deg); }
+  100% { opacity: 1; transform: translate(var(--x, 0), 105vh) rotate(var(--r, 360deg)); }
+}
+@keyframes medal-shine { 0%, 60% { transform: translateX(-80%); } 100% { transform: translateX(80%); } }
+@keyframes medal-in { 0% { transform: scale(0.2) rotate(-20deg); } 60% { transform: scale(1.25) rotate(8deg); } 100% { transform: scale(1) rotate(0); } }
+@keyframes popup-in { from { transform: translateY(-16px) scale(0.9); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes slide-in { from { transform: translateX(40px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes wiggle { 25% { transform: rotate(-10deg); } 75% { transform: rotate(10deg); } }
+@keyframes title-in { from { transform: translateY(-6px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes music-bar { 0%, 100% { height: 30%; } 33% { height: 100%; } 66% { height: 60%; } }

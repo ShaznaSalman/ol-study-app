@@ -96,7 +96,7 @@ export function LibraryClient({ items, subjects, usage }: {
           className={`inline-flex min-h-11 cursor-pointer items-center rounded-xl bg-brand px-4 font-medium text-white ${full || busy ? "pointer-events-none opacity-60" : ""}`}>
           {t("library.add")}
         </label>
-        <Link href="/library/scan" className="inline-flex min-h-11 items-center rounded-xl border border-line px-4 font-medium no-underline">
+        <Link href="/library/scan" className="inline-flex min-h-11 items-center pixel-btn rounded-xl bg-surface px-4 font-medium no-underline hover:bg-surface-muted">
           📷 {t("library.scan")}
         </Link>
       </div>
@@ -105,7 +105,7 @@ export function LibraryClient({ items, subjects, usage }: {
       {items.length === 0 ? <p className="text-base text-muted">{t("library.empty")}</p> : groups.map((g) => (
         <section key={g.id ?? "none"} className="flex flex-col gap-3">
           <h2 className="text-lg font-semibold">{g.name}</h2>
-          <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+          <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {g.items.map((item) => (
               <li key={item.id} className="flex gap-3 rounded-2xl border border-line bg-surface p-3" data-testid={`upload-${item.title}`}>
                 <div className="flex h-20 w-16 shrink-0 items-center justify-center overflow-hidden rounded-lg bg-surface-muted">

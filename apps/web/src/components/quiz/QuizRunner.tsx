@@ -3,9 +3,11 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { MascotGuide, type MascotCue } from "@/components/mascot/MascotGuide";
 import { Button } from "@/components/ui/Button";
 import { useT } from "@/i18n/provider";
 import { errorCode } from "@/lib/errors";
+import { LINE_COUNTS, mascotForChapter, pickVariant } from "@/lib/mascots";
 import { contentImageUrl } from "@/lib/quiz/images";
 import { optionOrder, toDisplay, toOriginal } from "@/lib/quiz/shuffle";
 import {
@@ -32,6 +34,18 @@ export function QuizRunner({ initial }: { initial: SessionState }) {
   const [result, setResult] = useState<SubmitResult | null>(null);
   const [finishing, setFinishing] = useState(false);
   const headingRef = useRef<HTMLHeadingElement>(null);
+
+  // Science chapter quizzes are hosted by that strand's guide: Kemi, Fiz or Bino.
+  const mascot = useMemo(() => mascotForChapter(initial.chapter_id), [initial.chapter_id]);
+  const cueKey = useRef(0);
+  const [cue, setCue] = useState<MascotCue | null>(() => (mascot ? {
+    key: 0, anim: "wave",
+    say: t("mascot.hello", { name: mascot.name, subject: t(`mascot.subject.${mascot.strand}`) }),
+  } : null));
+  const cueMascot = useCallback((c: Omit<MascotCue, "key">) => setCue({ ...c, key: ++cueKey.current }), []);
+  const reactTo = useRef<string | null>(null);
+  const streak = useRef(0);
+  const lastLine = useRef<{ correct: number | null; wrong: number | null }>({ correct: null, wrong: null });
 
   const q = state.questions[index];
   const order = useMemo(() => optionOrder(`${state.session_id}:${q?.id}`, q?.options?.length ?? 4), [state.session_id, q?.id, q?.options?.length]);
@@ -83,9 +97,31 @@ export function QuizRunner({ initial }: { initial: SessionState }) {
   const choose = useCallback((displayPos: number) => {
     if (!q || q.answer !== null || pending) return;
     const p = { questionId: q.id, original: toOriginal(order, displayPos) };
+    reactTo.current = p.questionId;
     setPending(p);
     void submitAnswer(p);
   }, [q, pending, order, submitAnswer]);
+
+  // The guide reacts once the answer just given comes back from the server.
+  useEffect(() => {
+    if (!mascot || !reactTo.current) return;
+    const a = state.questions.find((x) => x.id === reactTo.current)?.answer;
+    if (!a) return;
+    reactTo.current = null;
+    if (!isRevealed(a)) { cueMascot({ anim: "nod", say: t("mascot.saved"), sound: "bubble" }); return; }
+    if (a.is_correct) {
+      streak.current += 1;
+      if (streak.current >= 3) { cueMascot({ anim: "celebrate", say: t("mascot.streak", { n: streak.current }), sound: "celebrate" }); return; }
+      const n = pickVariant(LINE_COUNTS.correct, lastLine.current.correct);
+      lastLine.current.correct = n;
+      cueMascot({ anim: "correct", say: t(`mascot.correct${n}`), sound: "correct" });
+    } else {
+      streak.current = 0;
+      const n = pickVariant(LINE_COUNTS.wrong, lastLine.current.wrong);
+      lastLine.current.wrong = n;
+      cueMascot({ anim: "wrong", say: t(`mascot.wrong${n}`), sound: "wrong" });
+    }
+  }, [state.questions, mascot, cueMascot, t]);
 
   const finish = useCallback(async () => {
     setFinishing(true);
@@ -99,11 +135,12 @@ export function QuizRunner({ initial }: { initial: SessionState }) {
     if (!q || q.answer === null) return;
     if (index + 1 < total) {
       setIndex(index + 1);
+      if (mascot && index + 2 === total) cueMascot({ anim: "talk", say: t("mascot.last") });
       requestAnimationFrame(() => headingRef.current?.focus());
     } else {
       void finish();
     }
-  }, [q, index, total, finish]);
+  }, [q, index, total, finish, mascot, cueMascot, t]);
 
   // A submitted session opened again shows its result straight away.
   useEffect(() => { if (initial.submitted) void finish(); }, [initial.submitted, finish]);
@@ -145,7 +182,7 @@ export function QuizRunner({ initial }: { initial: SessionState }) {
   }, []);
 
   if (result) {
-    return <ResultCard result={result} state={state} chapterId={state.chapter_id} />;
+    return <ResultCard result={result} state={state} chapterId={state.chapter_id} mascot={mascot} />;
   }
   if (!q) return null;
 
@@ -157,6 +194,7 @@ export function QuizRunner({ initial }: { initial: SessionState }) {
 
   return (
     <div className="flex flex-col gap-5">
+      {mascot ? <MascotGuide mascot={mascot} cue={cue} rest={pending ? "think" : "idle"} /> : null}
       <div className="flex flex-col gap-2">
         <p className="text-sm font-medium text-muted">{t("quiz.progress", { n: index + 1, total })}</p>
         <div role="progressbar" aria-label={t("quiz.progress", { n: index + 1, total })} aria-valuemin={0} aria-valuemax={total}
@@ -165,7 +203,7 @@ export function QuizRunner({ initial }: { initial: SessionState }) {
         </div>
       </div>
 
-      <h1 ref={headingRef} tabIndex={-1} className="text-xl leading-snug font-semibold outline-none">
+      <h1 ref={headingRef} tabIndex={-1} className="font-sans text-xl leading-snug font-semibold outline-none [text-shadow:none]">
         {q.stem}
         {q.pastYear ? (
           <span className="ml-2 rounded bg-surface-muted px-1.5 align-middle text-xs font-medium" data-testid="past-label">

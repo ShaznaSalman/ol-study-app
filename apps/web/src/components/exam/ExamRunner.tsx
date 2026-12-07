@@ -178,7 +178,7 @@ export function ExamRunner({ initial, renderedAt, title }: { initial: SessionSta
         </p>
       </div>
 
-      <h1 ref={headingRef} tabIndex={-1} className="text-xl leading-snug font-semibold outline-none">
+      <h1 ref={headingRef} tabIndex={-1} className="font-sans text-xl leading-snug font-semibold outline-none [text-shadow:none]">
         <span className="text-muted">{index + 1}. </span>{q.stem}
       </h1>
       {q.image_url ? (

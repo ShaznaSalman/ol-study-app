@@ -32,7 +32,7 @@ export function InstallPrompt() {
   const close = () => { markSeen(); setEvent(null); };
   return (
     <aside aria-label={t("install.title")}
-      className="fixed inset-x-3 bottom-20 z-40 mx-auto flex max-w-md items-center gap-3 rounded-2xl border border-line bg-surface p-3 shadow-lg">
+      className="fixed inset-x-3 bottom-20 z-40 lg:bottom-6 lg:left-[18rem] mx-auto flex max-w-md items-center gap-3 rounded-2xl border border-line bg-surface p-3 shadow-lg">
       <div className="flex-1">
         <p className="font-semibold">{t("install.title")}</p>
         <p className="text-sm text-muted">{t("install.body")}</p>

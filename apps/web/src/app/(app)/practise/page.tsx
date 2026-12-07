@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Buddy } from "@/components/mascot/Buddy";
 import { Card } from "@/components/ui/Card";
 import { EmptyState } from "@/components/ui/EmptyState";
 import { createT, toLocale } from "@/i18n";
@@ -46,16 +47,20 @@ export default async function PractisePage({ searchParams }: { searchParams: Pro
 
   return (
     <div className="flex flex-col gap-6">
-      <header className="flex flex-col gap-1">
-        <h1 className="text-2xl font-semibold">{t("practise.title")}</h1>
-        <p className="text-base text-muted">{t("practise.intro")}</p>
+      <header className="flex flex-wrap items-end justify-between gap-3">
+        <div className="flex flex-col gap-1">
+          <h1 className="text-2xl font-semibold"><span aria-hidden="true">✏️ </span>{t("practise.title")}</h1>
+          <p className="text-base text-muted">{t("practise.intro")}</p>
+        </div>
+        <Buddy place="practise" say={t("buddy.lines.practise")} scale={0.5} />
       </header>
       {errorText ? <p role="alert" className="rounded-xl bg-surface-muted p-3 text-base">{errorText}</p> : null}
 
+      <div className="grid gap-6 lg:grid-cols-2 lg:items-start">
       {resume ? (
         <Card title={t("practise.continueTitle")}>
           <p className="mb-3 text-base">{t("practise.continueBody", { chapter: resume.title, done: resume.done, total: resume.total })}</p>
-          <Link href={`/quiz/${resume.id}`} className="inline-flex min-h-11 items-center rounded-xl bg-brand px-4 font-medium text-white no-underline">
+          <Link href={`/quiz/${resume.id}`} className="inline-flex min-h-11 items-center pixel-btn rounded-xl bg-brand px-4 font-medium text-white no-underline hover:bg-brand-strong">
             {t("practise.continue")}
           </Link>
         </Card>
@@ -63,16 +68,17 @@ export default async function PractisePage({ searchParams }: { searchParams: Pro
 
       <Card title={t("exam.startCard")}>
         <p className="mb-3 text-base text-muted">{t("exam.startCardBody")}</p>
-        <Link href="/exam" className="inline-flex min-h-11 items-center rounded-xl border border-line px-4 font-medium no-underline">
+        <Link href="/exam" className="inline-flex min-h-11 items-center pixel-btn rounded-xl bg-surface px-4 font-medium no-underline hover:bg-surface-muted">
           {t("exam.openLink")}
         </Link>
       </Card>
+      </div>
 
       {groups.size === 0 ? <EmptyState title={t("practise.noSubjects")} /> : null}
       {[...groups].map(([group, list]) => (
         <section key={group} aria-labelledby={`g-${group}`} className="flex flex-col gap-3">
           <h2 id={`g-${group}`} className="text-lg font-semibold">{group}</h2>
-          <ul className="flex flex-col gap-3">
+          <ul className="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
             {list.map((c) => {
               const accuracy = c.attempts ? (c.correct_attempts ?? 0) / c.attempts : null;
               return (

@@ -25,7 +25,7 @@ export default async function AdminTeachersPage({ searchParams }: { searchParams
       {sp.made ? <p role="status" className="rounded-xl bg-surface-muted p-3">{t("admin.done", { handle: sp.made })}</p> : null}
       {sp.error ? <p role="alert" className="rounded-xl bg-surface-muted p-3">{t("admin.notFound")}</p> : null}
       {reqs.length === 0 ? <p className="text-muted">{t("admin.none")}</p> : (
-        <ul className="flex flex-col gap-3">
+        <ul className="grid gap-3 lg:grid-cols-2">
           {reqs.map((r) => (
             <li key={r.id} className="rounded-2xl border border-line bg-surface p-4">
               <p className="font-semibold"><span className="font-mono">{r.handle}</span> · {r.email}</p>

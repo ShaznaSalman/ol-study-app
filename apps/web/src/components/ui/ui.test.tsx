@@ -5,6 +5,7 @@ import { Button } from "./Button";
 import { Card } from "./Card";
 import { EmptyState } from "./EmptyState";
 import { Field } from "./Field";
+import { PixelIcon, type PixelIconName } from "./PixelIcon";
 import { Sheet } from "./Sheet";
 import { ToastProvider, useToast } from "./Toast";
 
@@ -79,5 +80,20 @@ describe("Toast", () => {
     act(() => { vi.advanceTimersByTime(1001); });
     expect(screen.queryByRole("status")).toBeNull();
     vi.useRealTimers();
+  });
+});
+
+describe("PixelIcon", () => {
+  const names: PixelIconName[] = ["home", "pencil", "chart", "calendar", "person", "timer", "notebook", "folder", "books", "trophy", "gamepad", "board"];
+  it.each(names)("%s is drawn inside its 12×12 grid and hidden from screen readers", (name) => {
+    const { container } = render(<PixelIcon name={name} />);
+    const svg = container.querySelector("svg")!;
+    expect(svg.getAttribute("aria-hidden")).toBe("true");
+    const rects = [...svg.querySelectorAll("rect")];
+    expect(rects.length).toBeGreaterThan(20);
+    for (const r of rects) {
+      expect(Number(r.getAttribute("x"))).toBeLessThan(12);
+      expect(Number(r.getAttribute("y"))).toBeLessThan(12);
+    }
   });
 });

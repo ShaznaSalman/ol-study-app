@@ -5,7 +5,7 @@ export function Card({ title, children, className = "", as: Tag = "section" }: {
   as?: "section" | "div" | "article";
 }) {
   return (
-    <Tag className={`rounded-2xl border border-line bg-surface p-4 shadow-sm ${className}`}>
+    <Tag className={`rounded-2xl border border-line bg-surface p-4 ${className}`}>
       {title ? <h2 className="mb-3 text-lg font-semibold">{title}</h2> : null}
       {children}
     </Tag>

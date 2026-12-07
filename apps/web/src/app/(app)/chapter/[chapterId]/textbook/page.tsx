@@ -23,7 +23,7 @@ export default async function TextbookTab({ params }: { params: Promise<{ chapte
         <p className="p-4 text-base">{t("chapter.textbookNoPreview")}</p>
       </object>
       <a href={signed.signedUrl} target="_blank" rel="noopener" download
-        className="inline-flex min-h-11 items-center self-start rounded-xl bg-brand px-4 font-medium text-white no-underline">
+        className="inline-flex min-h-11 items-center self-start pixel-btn rounded-xl bg-brand px-4 font-medium text-white no-underline hover:bg-brand-strong">
         {t("chapter.textbookOpen")}
       </a>
       <p className="text-sm text-muted">{t("chapter.textbookAttribution")}</p>

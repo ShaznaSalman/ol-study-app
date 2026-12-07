@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Buddy } from "@/components/mascot/Buddy";
 import { EmptyState } from "@/components/ui/EmptyState";
 import { createT, toLocale } from "@/i18n";
 import { formatNumber, formatPercent } from "@/lib/format";
@@ -13,6 +14,38 @@ type Board = {
   enough_players: boolean; ranked_players: number; top: Row[]; private_rank: number | null; opted_in: boolean;
   me: { handle: string; points: number; answered: number; accuracy: number; rank: number | null } | null;
 };
+
+const MEDAL = ["🥇", "🥈", "🥉"];
+/** Podium order (2nd, 1st, 3rd), step heights and colours. */
+const PODIUM = [
+  { place: 1, h: "h-20", bg: "bg-[#c9d3de]", ink: "text-[#14202e]" },
+  { place: 0, h: "h-28", bg: "bg-[#f5c542]", ink: "text-[#14202e]" },
+  { place: 2, h: "h-14", bg: "bg-[#d9902f]", ink: "text-[#14202e]" },
+];
+
+/** The top three standing on a pixel podium, the winner with a crown. */
+function Podium({ rows, you }: { rows: Row[]; you: string }) {
+  return (
+    <ol className="grid grid-cols-3 items-end gap-2 sm:gap-4" data-testid="podium">
+      {PODIUM.map(({ place, h, bg, ink }) => {
+        const r = rows[place];
+        if (!r) return <li key={place} aria-hidden="true" />;
+        return (
+          <li key={r.handle} className="flex flex-col items-center gap-1">
+            <span aria-hidden="true" className={`text-3xl ${place === 0 ? "crown-bob" : ""}`}>{place === 0 ? "👑" : MEDAL[place]}</span>
+            <span className={`font-mono text-base font-semibold tracking-wider ${r.me ? "text-brand-text" : ""}`}>
+              {r.handle}{r.me ? <span className="block text-center font-sans text-xs">({you})</span> : null}
+            </span>
+            <span className="font-pixel text-sm text-muted">{formatNumber(Number(r.points))}</span>
+            <span className={`font-pixel flex w-full items-start justify-center border-2 border-frame pt-1 text-3xl font-bold shadow-[4px_4px_0_var(--c-shadow)] ${h} ${bg} ${ink}`}>
+              {r.rank}
+            </span>
+          </li>
+        );
+      })}
+    </ol>
+  );
+}
 
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
@@ -34,14 +67,15 @@ export default async function LeaderboardPage({ searchParams }: { searchParams: 
   const board = (error ? null : data) as Board | null;
   const href = (s: string, w: string) => `/leaderboard?scope=${encodeURIComponent(s)}&week=${w}`;
   const tab = (active: boolean) =>
-    `inline-flex min-h-11 items-center rounded-xl border px-3 text-base no-underline ${active ? "border-brand bg-surface-muted font-semibold text-ink" : "border-line text-ink"}`;
+    `pixel-btn inline-flex min-h-11 items-center px-3 text-base no-underline ${active ? "bg-brand text-white" : "bg-surface text-ink hover:bg-surface-muted"}`;
   const me = board?.me;
 
   return (
-    <div className="flex flex-col gap-5">
+    <div className="flex flex-col gap-5 lg:max-w-3xl">
       <header className="flex flex-col gap-1">
-        <h1 className="text-2xl font-semibold">{t("leaderboard.title")}</h1>
+        <h1 className="text-2xl font-semibold"><span aria-hidden="true">🏆 </span>{t("leaderboard.title")}</h1>
         <p className="text-base text-muted">{t("leaderboard.intro")}</p>
+        <Buddy place="leaderboard" say={t("buddy.lines.leaderboard")} scale={0.55} />
       </header>
 
       <nav aria-label={t("leaderboard.scope")} className="flex flex-wrap gap-2">
@@ -58,7 +92,9 @@ export default async function LeaderboardPage({ searchParams }: { searchParams: 
         <Link href={href(scope, "last")} className={tab(week === "last")} aria-current={week === "last" ? "true" : undefined}>{t("leaderboard.lastWeek")}</Link>
       </nav>
 
-      <section className="rounded-2xl border border-line bg-surface p-4" data-testid="my-standing">
+      <section className="flex items-start gap-3 rounded-2xl border border-line bg-surface p-4" data-testid="my-standing">
+        <span aria-hidden="true" className="text-3xl">{me?.rank && me.rank <= 3 ? MEDAL[me.rank - 1] : me?.rank ? "🎯" : "🌱"}</span>
+        <div className="min-w-0 flex-1">
         {me ? (
           <p className="text-base">{t("leaderboard.yourRow", { points: formatNumber(Number(me.points)), answered: me.answered, accuracy: formatPercent(Number(me.accuracy)) })}</p>
         ) : null}
@@ -69,11 +105,17 @@ export default async function LeaderboardPage({ searchParams }: { searchParams: 
           </>
         ) : me?.rank ? <p className="text-lg font-semibold">{t("leaderboard.yourRank", { rank: me.rank })}</p>
           : <p className="text-base">{t("leaderboard.notRanked", { n: Math.max(0, 20 - (me?.answered ?? 0)) })}</p>}
+        </div>
       </section>
 
       {!board ? <EmptyState title={t("errors.generic")} /> : !board.enough_players ? (
-        <EmptyState icon="🏁" title={t("leaderboard.notEnough")} />
+        <EmptyState buddy="leaderboard-empty" say={t("buddy.lines.empty")} title={t("leaderboard.notEnough")} />
       ) : board.top.length === 0 ? <EmptyState icon="🏁" title={t("leaderboard.empty")} /> : (
+        <>
+        {/* The same people as the table below, drawn as a podium (2nd, 1st, 3rd), so screen readers skip it. */}
+        <div aria-hidden="true" className="rounded-2xl border border-line bg-surface px-4 pt-4 pb-5">
+          <Podium rows={board.top} you={t("leaderboard.you")} />
+        </div>
         <table className="w-full text-left text-base" data-testid="board">
           <caption className="sr-only">{t("leaderboard.title")}</caption>
           <thead className="text-sm text-muted">
@@ -89,7 +131,7 @@ export default async function LeaderboardPage({ searchParams }: { searchParams: 
             {board.top.map((r) => (
               <tr key={r.handle} className={`border-t border-line ${r.me ? "bg-surface-muted font-semibold" : ""}`}
                 aria-current={r.me ? "true" : undefined}>
-                <td className="py-2">{r.rank}</td>
+                <td className="font-pixel py-2">{r.rank <= 3 ? <span aria-hidden="true">{MEDAL[r.rank - 1]} </span> : null}{r.rank}</td>
                 <td className="font-mono tracking-wider">{r.handle}{r.me ? <span className="ml-2 font-sans text-sm">({t("leaderboard.you")})</span> : null}</td>
                 <td className="text-right">{formatNumber(Number(r.points))}</td>
                 <td className="hidden text-right sm:table-cell">{r.answered}</td>
@@ -98,6 +140,7 @@ export default async function LeaderboardPage({ searchParams }: { searchParams: 
             ))}
           </tbody>
         </table>
+        </>
       )}
       <p className="text-sm text-muted">{t("leaderboard.updated")}</p>
 

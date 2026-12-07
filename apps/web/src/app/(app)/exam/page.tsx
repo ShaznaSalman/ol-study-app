@@ -42,14 +42,14 @@ export default async function ExamSetupPage({ searchParams }: { searchParams: Pr
         {error === "rate_limited" ? t("practise.rateLimited") : t("exam.startFailed")}</p> : null}
       {open?.[0] ? (
         <Card>
-          <Link href={`/exam/${open[0].id}`} className="inline-flex min-h-11 items-center rounded-xl bg-brand px-4 font-medium text-white no-underline">
+          <Link href={`/exam/${open[0].id}`} className="inline-flex min-h-11 items-center pixel-btn rounded-xl bg-brand px-4 font-medium text-white no-underline hover:bg-brand-strong">
             {t("exam.continue")}
           </Link>
         </Card>
       ) : null}
       {grades.size === 0 ? <EmptyState title={t("exam.noGrades")} /> : (
-        <form action={startExam} className="flex flex-col gap-5">
-          <fieldset className="flex flex-col gap-2">
+        <form action={startExam} className="flex flex-col gap-5 lg:max-w-4xl">
+          <fieldset className="grid gap-2 sm:grid-cols-2">
             <legend className="mb-2 text-lg font-semibold">{t("exam.subject")}</legend>
             {[...grades].map(([id, g]) => (
               <label key={id} className={chip}>
@@ -64,7 +64,7 @@ export default async function ExamSetupPage({ searchParams }: { searchParams: Pr
             {[...grades].map(([id, g]) => (
               <details key={id} className="rounded-xl border border-line p-3">
                 <summary className="min-h-11 cursor-pointer content-center font-medium">{g.label}</summary>
-                <div className="mt-2 flex flex-col gap-2">
+                <div className="mt-2 grid gap-2 md:grid-cols-2">
                   {g.chapters.map((c) => (
                     <label key={c.chapter_id} className={chip}>
                       <input type="checkbox" name="chapters" value={c.chapter_id ?? ""} className="size-5" />

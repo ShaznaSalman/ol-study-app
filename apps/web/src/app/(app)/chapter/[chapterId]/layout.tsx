@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { ChapterTabs } from "@/components/chapter/ChapterTabs";
+import { gamesForChapter } from "@/lib/games";
 import { getServerSupabase } from "@/lib/supabase/server";
 
 /** Chapter header and tabs. RLS returns only published chapters, so drafts 404. */
@@ -18,7 +19,7 @@ export default async function ChapterLayout({ children, params }: {
         <p className="text-sm text-muted">{chapter.subject_name} · {chapter.grade_label} · {chapter.part ? `${chapter.part} · ` : ""}{chapter.number}</p>
         <h1 className="text-2xl font-semibold leading-tight">{chapter.title}</h1>
       </header>
-      <ChapterTabs chapterId={chapterId} ict={chapterId.includes(".ICT.")} />
+      <ChapterTabs chapterId={chapterId} ict={chapterId.includes(".ICT.")} games={gamesForChapter(chapterId).length > 0} />
       {children}
     </div>
   );
