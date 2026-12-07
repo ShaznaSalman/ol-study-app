@@ -1,6 +1,7 @@
 /*
  * Service worker: caches the app shell and static assets so the app opens offline.
- * - Static assets (/_next/static, icons, fonts, manifest): cache first (their names change on every build).
+ * - Static assets (/_next/static, icons, fonts, sprites, manifest): cache first (their names change on every build;
+ *   bump VERSION when a file in /icons, /fonts or /sprites changes).
  * - Page navigations: network first; if offline, the cached copy of that page, else /offline.
  * - Supabase, API and anything cross-origin: never cached (always fresh, never stored on the device).
  */
@@ -29,7 +30,7 @@ self.addEventListener("fetch", (event) => {
   if (url.origin !== self.location.origin) return;        // Supabase and other hosts: untouched
   if (url.pathname.startsWith("/auth/") || url.pathname.startsWith("/api/")) return;
 
-  if (url.pathname.startsWith("/_next/static/") || url.pathname.startsWith("/icons/") || url.pathname.startsWith("/fonts/") || url.pathname === "/manifest.webmanifest") {
+  if (url.pathname.startsWith("/_next/static/") || url.pathname.startsWith("/icons/") || url.pathname.startsWith("/fonts/") || url.pathname.startsWith("/sprites/") || url.pathname === "/manifest.webmanifest") {
     event.respondWith(
       caches.match(req).then((hit) => hit || fetch(req).then((res) => {
         if (res.ok) { const copy = res.clone(); caches.open(STATIC).then((c) => c.put(req, copy)); }

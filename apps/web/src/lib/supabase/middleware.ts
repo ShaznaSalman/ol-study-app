@@ -7,6 +7,8 @@ import { getPublicEnv } from "@/lib/env";
 const PUBLIC_PATHS = ["/login", "/auth", "/offline", "/unsubscribe", "/privacy", "/terms"];
 
 function isPublicPath(pathname: string): boolean {
+  // /dev holds local previews (e.g. the Science guides); it never opens in production.
+  if (process.env.NODE_ENV !== "production" && (pathname === "/dev" || pathname.startsWith("/dev/"))) return true;
   return PUBLIC_PATHS.some((p) => pathname === p || pathname.startsWith(p + "/"));
 }
 
