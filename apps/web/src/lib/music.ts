@@ -1,0 +1,206 @@
+/**
+ * Background chiptune music, made live with the Web Audio API (no audio files). Two short loops:
+ * - "chill": slow and soft, for revising (C, Am, F, G);
+ * - "arcade": quick and bouncy, for the Science games (Am, F, C, G) with drums.
+ * Off unless the student turns it on (Me > Look and feel, or the 🎵 button in the menu), quiet, and it stops
+ * while the tab is hidden.
+ */
+export type TrackId = "chill" | "arcade";
+
+type Track = {
+  bpm: number;
+  /** One token per eighth note: a note ("E5"), "." rest, "-" hold the previous note. */
+  lead: string;
+  bass: string;
+  /** One chord per bar, played as a soft arpeggio. */
+  chords: string[];
+  /** One token per eighth: k kick, s snare, h hat, . nothing. Repeats every bar. */
+  drums?: string;
+  leadWave: OscillatorType;
+  leadVol: number;
+};
+
+const twice = (line: string) => `${line} ${line}`;
+
+const TRACKS: Record<TrackId, Track> = {
+  chill: {
+    bpm: 84,
+    lead: [
+      "E5 - - G5 E5 - D5 C5", "E5 - - - A4 - C5 -", "F5 - E5 - D5 - C5 -", "D5 - - - G4 - - -",
+      "E5 - G5 - C6 - B5 -", "A5 - G5 - E5 - C5 -", "F5 - A5 - G5 - F5 -", "E5 - D5 - B4 - D5 -",
+    ].join(" "),
+    bass: twice("C3 - - - G3 - - - A2 - - - E3 - - - F2 - - - C3 - - - G2 - - - D3 - - -"),
+    chords: ["C4 E4 G4", "A3 C4 E4", "F3 A3 C4", "G3 B3 D4", "C4 E4 G4", "A3 C4 E4", "F3 A3 C4", "G3 B3 D4"],
+    leadWave: "triangle",
+    leadVol: 0.9,
+  },
+  arcade: {
+    bpm: 140,
+    lead: [
+      "A5 - E5 A5 C6 - B5 A5", "C6 - A5 - F5 - A5 -", "G5 - E5 G5 C6 - G5 E5", "D5 - G5 - B5 - D6 -",
+      "A5 C6 A5 E5 A5 - G5 A5", "F5 A5 C6 A5 F5 - E5 F5", "E5 G5 C6 G5 E5 - D5 E5", "D5 - B4 - G4 - B4 D5",
+    ].join(" "),
+    bass: twice("A2 A2 A3 A2 A2 A2 A3 A2 F2 F2 F3 F2 F2 F2 F3 F2 C3 C3 C4 C3 C3 C3 C4 C3 G2 G2 G3 G2 G2 G2 G3 G2"),
+    chords: ["A4 C5 E5", "F4 A4 C5", "C5 E5 G5", "G4 B4 D5", "A4 C5 E5", "F4 A4 C5", "C5 E5 G5", "G4 B4 D5"],
+    drums: "k h s h k k s h",
+    leadWave: "square",
+    leadVol: 0.55,
+  },
+};
+
+const SEMI: Record<string, number> = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 };
+
+/** "A4" → 440 Hz; "C#5", "Bb3" also work. */
+export function noteFreq(name: string): number {
+  const m = /^([A-G])([#b]?)(\d)$/.exec(name);
+  if (!m) throw new Error(`bad note ${name}`);
+  const midi = 12 * (Number(m[3]) + 1) + SEMI[m[1]] + (m[2] === "#" ? 1 : m[2] === "b" ? -1 : 0);
+  return 440 * 2 ** ((midi - 69) / 12);
+}
+
+type Ev = { f: number; steps: number };
+
+/** A line of tokens as notes with lengths in eighths; rests give null. */
+export function parseLine(line: string): (Ev | null)[] {
+  const tokens = line.trim().split(/\s+/);
+  const out: (Ev | null)[] = tokens.map(() => null);
+  let last = -1;
+  tokens.forEach((tok, i) => {
+    if (tok === "-") { if (last >= 0) out[last]!.steps++; return; }
+    if (tok === ".") { last = -1; return; }
+    out[i] = { f: noteFreq(tok), steps: 1 };
+    last = i;
+  });
+  return out;
+}
+
+class Player {
+  private ac: AudioContext | null = null;
+  private master: GainNode | null = null;
+  private noise: AudioBuffer | null = null;
+  private timer = 0;
+  private step = 0;
+  private next = 0;
+  private track: TrackId | null = null;
+  private parsed: { lead: (Ev | null)[]; bass: (Ev | null)[]; chords: number[][]; drums: string[] } | null = null;
+
+  private ctx(): AudioContext | null {
+    if (typeof window === "undefined") return null;
+    if (!this.ac) {
+      const Ctor = window.AudioContext ?? (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
+      if (!Ctor) return null;
+      this.ac = new Ctor();
+      this.master = this.ac.createGain();
+      this.master.gain.value = 0;
+      this.master.connect(this.ac.destination);
+      const len = this.ac.sampleRate * 0.3;
+      this.noise = this.ac.createBuffer(1, len, this.ac.sampleRate);
+      const data = this.noise.getChannelData(0);
+      for (let i = 0; i < len; i++) data[i] = Math.random() * 2 - 1;
+    }
+    if (this.ac.state === "suspended") void this.ac.resume();
+    return this.ac;
+  }
+
+  get playing() { return this.track; }
+
+  play(id: TrackId, volume = 0.05) {
+    const ac = this.ctx();
+    if (!ac || !this.master) return;
+    if (this.track === id) return;
+    const t = TRACKS[id];
+    this.parsed = {
+      lead: parseLine(t.lead), bass: parseLine(t.bass),
+      chords: t.chords.map((c) => c.split(" ").map(noteFreq)), drums: (t.drums ?? "").split(" "),
+    };
+    this.track = id;
+    this.step = 0;
+    this.next = ac.currentTime + 0.1;
+    this.master.gain.cancelScheduledValues(ac.currentTime);
+    this.master.gain.setValueAtTime(this.master.gain.value, ac.currentTime);
+    this.master.gain.linearRampToValueAtTime(volume, ac.currentTime + 1.2);
+    window.clearInterval(this.timer);
+    this.timer = window.setInterval(() => this.tick(), 25);
+  }
+
+  stop() {
+    window.clearInterval(this.timer);
+    this.timer = 0;
+    this.track = null;
+    if (this.ac && this.master) {
+      const now = this.ac.currentTime;
+      this.master.gain.cancelScheduledValues(now);
+      this.master.gain.setValueAtTime(this.master.gain.value, now);
+      this.master.gain.linearRampToValueAtTime(0, now + 0.4);
+    }
+  }
+
+  private tick() {
+    const ac = this.ac;
+    if (!ac || !this.track || !this.parsed) return;
+    const t = TRACKS[this.track];
+    const eighth = 60 / t.bpm / 2;
+    while (this.next < ac.currentTime + 0.15) {
+      this.schedule(this.step, this.next, eighth, t);
+      this.next += eighth;
+      this.step = (this.step + 1) % this.parsed.lead.length;
+    }
+  }
+
+  private tone(f: number, at: number, dur: number, wave: OscillatorType, vol: number) {
+    const ac = this.ac!;
+    const osc = ac.createOscillator();
+    const g = ac.createGain();
+    osc.type = wave;
+    osc.frequency.setValueAtTime(f, at);
+    g.gain.setValueAtTime(0, at);
+    g.gain.linearRampToValueAtTime(vol, at + 0.01);
+    g.gain.setValueAtTime(vol, at + dur * 0.6);
+    g.gain.linearRampToValueAtTime(0, at + dur * 0.95);
+    osc.connect(g).connect(this.master!);
+    osc.start(at);
+    osc.stop(at + dur);
+  }
+
+  private hit(kind: string, at: number) {
+    const ac = this.ac!;
+    if (kind === "k") {
+      const osc = ac.createOscillator();
+      const g = ac.createGain();
+      osc.frequency.setValueAtTime(150, at);
+      osc.frequency.exponentialRampToValueAtTime(40, at + 0.12);
+      g.gain.setValueAtTime(0.9, at);
+      g.gain.exponentialRampToValueAtTime(0.001, at + 0.14);
+      osc.connect(g).connect(this.master!);
+      osc.start(at);
+      osc.stop(at + 0.15);
+      return;
+    }
+    if (kind !== "s" && kind !== "h") return;
+    const src = ac.createBufferSource();
+    src.buffer = this.noise;
+    const filter = ac.createBiquadFilter();
+    filter.type = kind === "h" ? "highpass" : "bandpass";
+    filter.frequency.value = kind === "h" ? 7000 : 1800;
+    const g = ac.createGain();
+    const len = kind === "h" ? 0.04 : 0.12;
+    g.gain.setValueAtTime(kind === "h" ? 0.25 : 0.5, at);
+    g.gain.exponentialRampToValueAtTime(0.001, at + len);
+    src.connect(filter).connect(g).connect(this.master!);
+    src.start(at);
+    src.stop(at + len + 0.01);
+  }
+
+  private schedule(step: number, at: number, eighth: number, t: Track) {
+    const p = this.parsed!;
+    const lead = p.lead[step];
+    if (lead) this.tone(lead.f, at, lead.steps * eighth, t.leadWave, t.leadVol);
+    const bass = p.bass[step % p.bass.length];
+    if (bass) this.tone(bass.f, at, bass.steps * eighth, "triangle", 0.8);
+    const chord = p.chords[Math.floor(step / 8) % p.chords.length];
+    this.tone(chord[step % chord.length] * (step % 4 === 3 ? 2 : 1), at, eighth * 0.9, "square", 0.12);
+    if (p.drums.length > 1) this.hit(p.drums[step % p.drums.length], at);
+  }
+}
+
+export const music = new Player();
