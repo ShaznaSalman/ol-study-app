@@ -4,8 +4,11 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useT } from "@/i18n/provider";
 
-/** Tab bar shared by every /chapter/[id] page. Science chapters show Activities, ICT chapters Practical. */
-export function ChapterTabs({ chapterId, ict }: { chapterId: string; ict: boolean }) {
+/**
+ * Tab bar shared by every /chapter/[id] page. Science chapters show Activities, ICT chapters Practical;
+ * chapters with Science games show Games.
+ */
+export function ChapterTabs({ chapterId, ict, games = false }: { chapterId: string; ict: boolean; games?: boolean }) {
   const t = useT();
   const path = usePathname();
   const base = `/chapter/${chapterId}`;
@@ -13,6 +16,7 @@ export function ChapterTabs({ chapterId, ict }: { chapterId: string; ict: boolea
     { href: base, key: "quiz" },
     { href: `${base}/notes`, key: "notes" },
     ict ? { href: `${base}/practical`, key: "practical" } : { href: `${base}/activities`, key: "activities" },
+    ...(games ? [{ href: `${base}/games`, key: "games" }] : []),
     { href: `${base}/papers`, key: "papers" },
     { href: `${base}/textbook`, key: "textbook" },
   ];
