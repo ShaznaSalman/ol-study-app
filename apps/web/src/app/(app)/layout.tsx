@@ -13,7 +13,7 @@ export default async function AppLayout({ children }: { children: React.ReactNod
   return (
     <div className="flex min-h-dvh flex-col lg:pl-[17rem]">
       <main id="main" className="mx-auto w-full max-w-xl flex-1 px-4 pt-6 pb-28 md:max-w-3xl lg:max-w-6xl lg:px-8 lg:pt-8 lg:pb-12">{children}</main>
-      <BottomNav teacher={profile.role === "teacher" || profile.role === "admin"} />
+      <BottomNav teacher={profile.role === "teacher" || profile.role === "admin"} handle={profile.handle} avatar={profile.avatar} />
     </div>
   );
 }

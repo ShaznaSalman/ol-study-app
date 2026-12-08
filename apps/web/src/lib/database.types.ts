@@ -1035,6 +1035,7 @@ export type Database = {
       }
       profiles: {
         Row: {
+          avatar: string | null
           created_at: string
           deleted_at: string | null
           exam_year: number | null
@@ -1051,6 +1052,7 @@ export type Database = {
           user_id: string
         }
         Insert: {
+          avatar?: string | null
           created_at?: string
           deleted_at?: string | null
           exam_year?: number | null
@@ -1067,6 +1069,7 @@ export type Database = {
           user_id: string
         }
         Update: {
+          avatar?: string | null
           created_at?: string
           deleted_at?: string | null
           exam_year?: number | null
@@ -1677,6 +1680,7 @@ export type Database = {
       }
       public_profiles: {
         Row: {
+          avatar: string | null
           grade_id: string | null
           handle: string | null
           role: string | null

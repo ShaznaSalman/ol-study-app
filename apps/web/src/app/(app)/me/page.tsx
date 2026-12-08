@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
+import { Avatar } from "@/components/avatar/Avatar";
+import { AvatarEditor } from "@/components/avatar/AvatarEditor";
 import { Card } from "@/components/ui/Card";
 import { createT, toLocale } from "@/i18n";
 import { formatDate } from "@/lib/format";
@@ -35,15 +37,22 @@ export default async function MePage() {
     <div className="grid gap-5 lg:grid-cols-2 lg:items-start">
       <h1 className="text-2xl font-semibold lg:col-span-2">{t("me.title")}</h1>
       <Card title={t("me.profile")}>
-        <dl className="grid grid-cols-2 gap-y-2 text-base">
+        <div className="flex items-start gap-4">
+        <Avatar code={profile.avatar} handle={profile.handle} size={72} />
+        <dl className="grid flex-1 grid-cols-2 gap-y-2 text-base">
           <dt className="text-muted">{t("handle.label")}</dt>
           <dd className="font-mono text-lg font-semibold tracking-widest">{profile.handle}</dd>
           {level ? (<><dt className="text-muted">{t("me.grade")}</dt><dd>{level}</dd></>) : null}
           {profile.exam_year ? (<><dt className="text-muted">{t("me.examYear")}</dt><dd>{profile.exam_year}</dd></>) : null}
         </dl>
+        </div>
       </Card>
       <Card title={t("handle.change")}>
         <HandleChanger current={profile.handle} lockedUntil={locked} />
+      </Card>
+      <Card title={<><span aria-hidden="true">🧑‍🎨 </span>{t("avatar.title")}</>} className="lg:col-span-2">
+        <p className="mb-4 text-sm text-muted">{t("avatar.hint")}</p>
+        <AvatarEditor userId={profile.user_id} handle={profile.handle} code={profile.avatar} />
       </Card>
       <Card title={<><span aria-hidden="true">🎨 </span>{t("look.title")}</>} className="lg:col-span-2">
         <LookSettings />

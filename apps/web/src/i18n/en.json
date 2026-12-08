@@ -1983,6 +1983,8 @@
     "fact_fan_hint": "Read 10 fun facts",
     "stylist": "Stylist",
     "stylist_hint": "Change the colour theme",
+    "fresh_look": "Fresh look",
+    "fresh_look_hint": "Make your own avatar",
     "dj": "DJ",
     "dj_hint": "Turn on the music",
     "night_owl": "Night owl",
@@ -1994,5 +1996,119 @@
     "label": "Music",
     "on": "Music on",
     "off": "Music off"
+  },
+  "avatar": {
+    "title": "My avatar",
+    "hint": "Make a pixel you! It shows beside your handle on Home, in the menu and on the leaderboard.",
+    "preview": "Avatar of {handle}",
+    "random": "Surprise me",
+    "undo": "Undo changes",
+    "save": "Save avatar",
+    "saved": "Avatar saved. Looking good!",
+    "fromHandle": "This one was picked from your handle. Change anything you like, then save.",
+    "locked": "locked",
+    "lockedHint": "Earn the {badge} badge to unlock this",
+    "locksHint": "🔒 Some extras unlock with fun badges: headphones (DJ), lab goggles (Lab explorer), crown (Game master), gold frame (Star collector) and rainbow frame (Rainbow Jelly).",
+    "tabs": {
+      "face": "😊 Face",
+      "hair": "💇 Hair",
+      "clothes": "👕 Clothes",
+      "extras": "✨ Extras"
+    },
+    "slots": {
+      "skin": "Skin",
+      "hair": "Hairstyle",
+      "hairColor": "Hair or scarf colour",
+      "eyes": "Eyes",
+      "mouth": "Mouth",
+      "outfit": "Outfit",
+      "outfitColor": "Outfit colour",
+      "accessory": "Extra",
+      "bg": "Background",
+      "frame": "Frame"
+    },
+    "skin": {
+      "s1": "Skin tone 1",
+      "s2": "Skin tone 2",
+      "s3": "Skin tone 3",
+      "s4": "Skin tone 4",
+      "s5": "Skin tone 5",
+      "s6": "Skin tone 6"
+    },
+    "hair": {
+      "short": "Short",
+      "long": "Long",
+      "bun": "Bun",
+      "curly": "Curly",
+      "spiky": "Spiky",
+      "ponytail": "Ponytail",
+      "scarf": "Headscarf",
+      "buzz": "Buzz cut"
+    },
+    "hairColor": {
+      "black": "Black",
+      "darkBrown": "Dark brown",
+      "brown": "Brown",
+      "auburn": "Auburn",
+      "blonde": "Blonde",
+      "blue": "Blue",
+      "pink": "Pink",
+      "purple": "Purple"
+    },
+    "eyes": {
+      "dots": "Bright",
+      "happy": "Happy",
+      "wink": "Wink",
+      "sparkle": "Sparkly",
+      "glasses": "Glasses",
+      "shades": "Shades"
+    },
+    "mouth": {
+      "smile": "Smile",
+      "grin": "Grin",
+      "neutral": "Calm",
+      "open": "Wow"
+    },
+    "outfit": {
+      "shirt": "School shirt",
+      "tee": "T-shirt",
+      "hoodie": "Hoodie",
+      "labcoat": "Lab coat",
+      "jersey": "Jersey"
+    },
+    "outfitColor": {
+      "red": "Red",
+      "orange": "Orange",
+      "yellow": "Yellow",
+      "green": "Green",
+      "teal": "Teal",
+      "blue": "Blue",
+      "purple": "Purple",
+      "pink": "Pink"
+    },
+    "accessory": {
+      "none": "None",
+      "cap": "Cap",
+      "headphones": "Headphones",
+      "bow": "Bow",
+      "star": "Star clip",
+      "goggles": "Lab goggles",
+      "crown": "Crown"
+    },
+    "bg": {
+      "sky": "Sky",
+      "mint": "Mint",
+      "lemon": "Lemon",
+      "peach": "Peach",
+      "lilac": "Lilac",
+      "pink": "Pink",
+      "slate": "Slate",
+      "night": "Night"
+    },
+    "frame": {
+      "none": "None",
+      "gold": "Gold",
+      "rainbow": "Rainbow"
+    }
   }
 }

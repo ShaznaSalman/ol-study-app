@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Avatar } from "@/components/avatar/Avatar";
 import { Buddy } from "@/components/mascot/Buddy";
 import { EmptyState } from "@/components/ui/EmptyState";
 import { createT, toLocale } from "@/i18n";
@@ -9,7 +10,7 @@ import { getServerSupabase, getSession } from "@/lib/supabase/server";
 export const metadata: Metadata = { title: "Leaderboard" };
 export const dynamic = "force-dynamic";
 
-type Row = { handle: string; points: number; answered: number; accuracy: number; rank: number; me: boolean };
+type Row = { handle: string; avatar?: string | null; points: number; answered: number; accuracy: number; rank: number; me: boolean };
 type Board = {
   enough_players: boolean; ranked_players: number; top: Row[]; private_rank: number | null; opted_in: boolean;
   me: { handle: string; points: number; answered: number; accuracy: number; rank: number | null } | null;
@@ -33,6 +34,7 @@ function Podium({ rows, you }: { rows: Row[]; you: string }) {
         return (
           <li key={r.handle} className="flex flex-col items-center gap-1">
             <span aria-hidden="true" className={`text-3xl ${place === 0 ? "crown-bob" : ""}`}>{place === 0 ? "👑" : MEDAL[place]}</span>
+            <Avatar code={r.avatar} handle={r.handle} size={place === 0 ? 64 : 52} className="shadow-[3px_3px_0_var(--c-shadow)]" />
             <span className={`font-mono text-base font-semibold tracking-wider ${r.me ? "text-brand-text" : ""}`}>
               {r.handle}{r.me ? <span className="block text-center font-sans text-xs">({you})</span> : null}
             </span>
@@ -132,7 +134,12 @@ export default async function LeaderboardPage({ searchParams }: { searchParams: 
               <tr key={r.handle} className={`border-t border-line ${r.me ? "bg-surface-muted font-semibold" : ""}`}
                 aria-current={r.me ? "true" : undefined}>
                 <td className="font-pixel py-2">{r.rank <= 3 ? <span aria-hidden="true">{MEDAL[r.rank - 1]} </span> : null}{r.rank}</td>
-                <td className="font-mono tracking-wider">{r.handle}{r.me ? <span className="ml-2 font-sans text-sm">({t("leaderboard.you")})</span> : null}</td>
+                <td className="font-mono tracking-wider">
+                  <span className="flex items-center gap-2">
+                    <Avatar code={r.avatar} handle={r.handle} size={28} className="border" />
+                    {r.handle}{r.me ? <span className="font-sans text-sm">({t("leaderboard.you")})</span> : null}
+                  </span>
+                </td>
                 <td className="text-right">{formatNumber(Number(r.points))}</td>
                 <td className="hidden text-right sm:table-cell">{r.answered}</td>
                 <td className="text-right">{formatPercent(Number(r.accuracy))}</td>

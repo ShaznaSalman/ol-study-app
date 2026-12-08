@@ -112,9 +112,12 @@ for (const c of T.chapters) {
 T.profiles = Object.values(USERS).map((u) => ({
   user_id: u.id, handle: u.handle, role: u.role, medium: "en", grade_id: "SL_OL.SCI.G11", exam_year: 2027, subject_ids: MY_SUBJECTS,
   leaderboard_opt_in: true, plan_email: true, onboarded_at: iso(NOW - 120 * DAY), created_at: iso(NOW - 120 * DAY),
-  updated_at: iso(NOW - 5 * DAY), deleted_at: null, handle_changed_at: null,
+  updated_at: iso(NOW - 5 * DAY), deleted_at: null, handle_changed_at: null, avatar: null,
 }));
-T.public_profiles = T.profiles.map((p) => ({ user_id: p.user_id, handle: p.handle, role: p.role, grade_id: p.grade_id }));
+/** A few classmates with saved avatars; everyone else gets the one picked from their handle. */
+const AVATARS = { X4MRT: "1543120610", Q2WEP: "4205335521", V7KAS: "0170247432" };
+const syncPublic = () => { T.public_profiles = T.profiles.map((p) => ({ user_id: p.user_id, handle: p.handle, role: p.role, grade_id: p.grade_id, avatar: p.avatar })); };
+syncPublic();
 
 T.my_chapters = T.chapters.filter((c) => MY_SUBJECTS.some((s) => c.grade_id.startsWith(s))).map((c) => {
   const s = stats[c.id], g = gradeById[c.grade_id];
@@ -228,7 +231,7 @@ const RPC = {
     const r = rng("lb" + a.p_scope_kind + last);
     const rows = names.map((h) => { const answered = 25 + Math.floor(r() * 180); const acc = 0.5 + r() * 0.45; const correct = Math.round(answered * acc);
       return { handle: h, answered, accuracy: acc, points: Math.round(correct * acc * 10) / 10 }; }).sort((x, y) => y.points - x.points)
-      .map((x, i) => ({ ...x, rank: i + 1, me: x.handle === "STUD1" }));
+      .map((x, i) => ({ ...x, rank: i + 1, me: x.handle === "STUD1", avatar: x.handle === "STUD1" ? T.profiles.find((p) => p.handle === "STUD1")?.avatar ?? null : AVATARS[x.handle] ?? null }));
     const me = rows.find((x) => x.me);
     return { enough_players: true, ranked_players: rows.length, top: rows.slice(0, 20), private_rank: null, opted_in: true, me };
   },
@@ -435,6 +438,11 @@ http.createServer((req, res) => {
     if (url.pathname.startsWith("/rest/v1/")) {
       const table = url.pathname.slice("/rest/v1/".length);
       if (!T[table]) log("  (no table", table, ")");
+      if (req.method === "PATCH" && table === "profiles") {
+        const me = T.profiles.find((p) => p.user_id === (user ?? USERS.student).id);
+        if (me) { Object.assign(me, JSON.parse(raw || "{}")); syncPublic(); }
+        return send(res, 204, "");
+      }
       if (req.method !== "GET" && req.method !== "HEAD") return send(res, 201, raw || "[]");
       const { rows, total } = query(table, url.searchParams, user ?? USERS.student);
       const headers = { "Content-Range": `0-${Math.max(0, rows.length - 1)}/${total}` };

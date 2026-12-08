@@ -13,7 +13,7 @@ export async function GET() {
 
   const own = <T,>(q: PromiseLike<{ data: T | null }>) => q.then((r) => r.data ?? []);
   const [profile, attempts, sessions, plans, planItems, uploads, badges, notebook, notifications, classes] = await Promise.all([
-    supabase.from("profiles").select("handle, role, grade_id, medium, exam_year, subject_ids, leaderboard_opt_in, plan_email, created_at, onboarded_at")
+    supabase.from("profiles").select("handle, avatar, role, grade_id, medium, exam_year, subject_ids, leaderboard_opt_in, plan_email, created_at, onboarded_at")
       .eq("user_id", user.id).maybeSingle().then((r) => r.data),
     own(supabase.from("attempts").select("question_id, chosen_index, chosen_text, is_correct, time_ms, served_at, answered_at").eq("user_id", user.id).order("answered_at")),
     own(supabase.from("sessions").select("id, mode, chapter_id, started_at, ends_at, submitted_at, flagged, flag_reason").eq("user_id", user.id).order("started_at")),

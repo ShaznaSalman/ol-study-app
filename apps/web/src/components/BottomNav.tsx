@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { FactButton } from "@/components/delight/FactButton";
 import { MusicToggle } from "@/components/delight/MusicBox";
 import { Buddy } from "@/components/mascot/Buddy";
+import { Avatar } from "@/components/avatar/Avatar";
 import { PixelIcon, type PixelIconName } from "@/components/ui/PixelIcon";
 import { useT } from "@/i18n/provider";
 
@@ -37,10 +38,16 @@ const isActive = (path: string, href: string) => (href === "/" ? path === "/" : 
  * Main navigation, styled like a retro game menu. Phones and tablets: a bar fixed to the bottom of the screen.
  * Laptops and desktops (lg and up): a sidebar on the left with every section; a ▶ cursor marks the current page.
  */
-export function BottomNav({ teacher = false }: { teacher?: boolean }) {
+export function BottomNav({ teacher = false, handle = "", avatar = null }: {
+  teacher?: boolean; handle?: string; avatar?: string | null;
+}) {
   const t = useT();
   const path = usePathname();
   const more = teacher ? [...MORE, TEACH] : MORE;
+  // "Me" shows the student's own avatar instead of an icon.
+  const icon = (item: Item, className = "") => item.href === "/me"
+    ? <Avatar code={avatar} handle={handle} size={24} className={`border ${className}`} />
+    : <PixelIcon name={item.icon} size={24} className={className} />;
   const side = (item: Item) => {
     const active = isActive(path, item.href);
     return (
@@ -49,7 +56,7 @@ export function BottomNav({ teacher = false }: { teacher?: boolean }) {
           className={`wiggle-hover font-pixel flex min-h-11 items-center gap-2 border-2 px-2 text-[0.9375rem] no-underline
             ${active ? "border-frame bg-surface-muted text-brand-text" : "border-transparent text-ink hover:border-line hover:bg-surface-muted"}`}>
           <span aria-hidden="true" className={`w-3 text-sm ${active ? "pixel-cursor" : "invisible"}`}>▶</span>
-          <PixelIcon name={item.icon} size={24} />
+          {icon(item)}
           {t(item.key)}
         </Link>
       </li>
@@ -84,7 +91,7 @@ export function BottomNav({ teacher = false }: { teacher?: boolean }) {
                 <Link href={item.href} aria-current={active ? "page" : undefined}
                   className={`font-pixel flex min-h-14 flex-col items-center justify-center gap-0.5 text-sm no-underline
                     ${active ? "bg-surface-muted text-brand-text" : "text-muted"}`}>
-                  <PixelIcon name={item.icon} size={24} className={active ? "pixel-hop" : ""} />
+                  {icon(item, active ? "pixel-hop" : "")}
                   {t(item.key)}
                 </Link>
               </li>

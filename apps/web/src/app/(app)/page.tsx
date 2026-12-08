@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { startQuiz } from "@/app/(app)/practise/actions";
+import { Avatar } from "@/components/avatar/Avatar";
 import { Assignments, type MyAssignment } from "@/components/home/Assignments";
 import { Bell, type Notice } from "@/components/home/Bell";
 import { HomeBuddy } from "@/components/home/HomeBuddy";
@@ -35,10 +36,17 @@ export default async function HomePage() {
     <div className="flex flex-col gap-6">
       <header className="flex items-start justify-between gap-3">
         <div>
-          <h1 className="text-2xl font-semibold">{t("home.greeting", { handle: profile?.handle ?? "" })} <span aria-hidden="true">👋</span></h1>
-          {level && profile?.exam_year ? (
-            <p className="text-base text-muted">{t("home.subtitle", { grade: level, year: profile.exam_year })}</p>
-          ) : null}
+          <div className="flex items-center gap-3">
+            <Link href="/me" title={t("avatar.title")} className="wiggle-hover shrink-0">
+              <Avatar code={profile?.avatar} handle={profile?.handle ?? ""} size={56} label={t("avatar.title")} />
+            </Link>
+            <div>
+              <h1 className="text-2xl font-semibold">{t("home.greeting", { handle: profile?.handle ?? "" })} <span aria-hidden="true">👋</span></h1>
+              {level && profile?.exam_year ? (
+                <p className="text-base text-muted">{t("home.subtitle", { grade: level, year: profile.exam_year })}</p>
+              ) : null}
+            </div>
+          </div>
           <HomeBuddy />
           <DailyFact />
           <ServerBadgeWatcher earned={(badges ?? []).map((b) => b.badge)} />
