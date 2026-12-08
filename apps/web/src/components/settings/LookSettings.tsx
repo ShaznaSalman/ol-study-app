@@ -1,13 +1,25 @@
 "use client";
 
+import { useEffect, useRef, useState } from "react";
 import { Buddy } from "@/components/mascot/Buddy";
 import { useToast } from "@/components/ui/Toast";
 import { useT } from "@/i18n/provider";
 import { unlock } from "@/lib/achievements";
 import { BUDDIES, type BuddyId } from "@/lib/buddies";
-import { DEFAULT_LOOK, LOOK_OPTIONS, type Look, type LookKey } from "@/lib/look";
+import { DEFAULT_LOOK, LOOK_OPTIONS, motionReduced, type Look, type LookKey } from "@/lib/look";
 import { frameStyle } from "@/lib/mascots";
+import { play } from "@/lib/sfx";
 import { useLook } from "@/lib/useLook";
+
+/** A screen of pixel blocks sweeping corner to corner while the colours change underneath. */
+function Wipe({ run }: { run: number }) {
+  if (!run) return null;
+  return (
+    <div key={run} className="look-wipe" aria-hidden="true">
+      {Array.from({ length: 96 }, (_, i) => <i key={i} style={{ "--d": ((i % 12) + Math.floor(i / 12)) * 15 } as React.CSSProperties} />)}
+    </div>
+  );
+}
 
 /** Swatches for the theme picker: page, brand and title-shadow colours (light mode), as in globals.css. */
 const SWATCH: Record<Look["theme"], [string, string, string]> = {
@@ -64,13 +76,29 @@ export function LookSettings() {
   const t = useT();
   const toast = useToast();
   const [look, set] = useLook();
+  const [wipe, setWipe] = useState(0);
+  const timers = useRef<number[]>([]);
+  useEffect(() => () => timers.current.forEach((x) => window.clearTimeout(x)), []);
+  const later = (ms: number, f: () => void) => { timers.current.push(window.setTimeout(f, ms)); };
+
+  /** Colour changes get a chime and a pixel wipe over the new colours; the rest a click, a buddy its own call. */
+  const change = (patch: Partial<Look>, sound: Parameters<typeof play>[0], wiped: boolean) => {
+    set(patch);
+    play(sound);
+    if (!wiped || motionReduced()) return;
+    setWipe(Date.now());
+    later(900, () => setWipe(0));
+  };
   const pick = <K extends LookKey>(k: K) => (v: Look[K]) => {
-    set({ [k]: v } as Partial<Look>);
+    const colour = k === "theme" || k === "scheme" || k === "bg";
+    const sound = colour ? "chime" : k === "buddy" && v in BUDDIES ? BUDDIES[v as BuddyId].sound : "toggle";
+    change({ [k]: v } as Partial<Look>, sound, colour);
     if (k === "theme" && v !== "classic") unlock("stylist");
   };
 
   return (
     <div className="grid gap-5 xl:grid-cols-[minmax(0,1fr)_18rem]">
+      <Wipe run={wipe} />
       <div className="flex flex-col gap-5">
         <p className="text-sm text-muted">{t("look.hint")}</p>
         <Pick name="theme" value={look.theme} onPick={pick("theme")} render={(v) => (
@@ -92,7 +120,7 @@ export function LookSettings() {
           <span aria-hidden="true" className="mascot-sprite block" style={frameStyle(BUDDIES[v as BuddyId].atlas, 0, v === "jelly" || v === "robo" || v === "moss" ? 0.24 : 0.17)} />
         ) : null} />
         <button type="button" className="pixel-btn min-h-11 self-start bg-surface px-4 text-ink hover:bg-surface-muted"
-          onClick={() => { set(DEFAULT_LOOK); toast(t("look.resetDone"), "success"); }}>
+          onClick={() => { change(DEFAULT_LOOK, "whoosh", true); toast(t("look.resetDone"), "success"); }}>
           ↺ {t("look.reset")}
         </button>
       </div>

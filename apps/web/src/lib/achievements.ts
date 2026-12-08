@@ -5,7 +5,7 @@
  */
 export type AchievementId =
   | "first_star" | "game_master" | "explorer" | "star_collector" | "combo_5" | "comeback"
-  | "buddy_friend" | "meet_all" | "rainbow" | "fact_fan" | "stylist" | "dj" | "night_owl" | "early_bird" | "fresh_look";
+  | "buddy_friend" | "meet_all" | "rainbow" | "fact_fan" | "stylist" | "dj" | "night_owl" | "early_bird" | "fresh_look" | "secret_code";
 
 /** Each badge: its emoji and medal colour, and (for counted ones) the counter and target. */
 export const ACHIEVEMENTS: { id: AchievementId; emoji: string; color: string; counter?: string; goal?: number }[] = [
@@ -24,6 +24,7 @@ export const ACHIEVEMENTS: { id: AchievementId; emoji: string; color: string; co
   { id: "dj", emoji: "🎵", color: "#5b3cc4" },
   { id: "night_owl", emoji: "🦉", color: "#1b2433" },
   { id: "early_bird", emoji: "🐦", color: "#39a85a" },
+  { id: "secret_code", emoji: "🕹️", color: "#e04a3a" },
 ];
 
 const KEY = "ol-ach";

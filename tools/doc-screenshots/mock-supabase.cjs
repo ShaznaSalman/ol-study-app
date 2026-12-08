@@ -256,6 +256,21 @@ const RPC = {
     return { plan_id: "p1a00000-0000-4000-8000-000000000001", exam_date: dateOnly(week + weeks * 7 * DAY + 2 * DAY), subject_ids: MY_SUBJECTS, minutes_per_day: 45,
       capacity_per_week: 120, overflow_questions: 0, excluded_chapters: [], this_week: dateOnly(week), behind_by: 16, items };
   },
+  // The quick quiz can be played to the end (for shots of the result card).
+  mark_answer: (a) => {
+    const qid = a.p_question_id, k = qKey[qid]; if (!k) return { error: "not_found" };
+    const right = k.correct_index === a.p_chosen_index;
+    quizAnswers[qid] = { right, chosen: a.p_chosen_index, time: 4200 };
+    return { is_correct: right, correct_index: k.correct_index, correct_text: null, explanation: qText[qid].explanation, time_ms: 4200, chosen_index: a.p_chosen_index };
+  },
+  submit_session: (a) => {
+    const s = T.sessions.find((x) => x.id === a.p_session_id); if (!s) return { error: "not_found" };
+    s.submitted_at = iso(Date.now());
+    const per_question = s.question_ids.map((qid) => { const x = quizAnswers[qid];
+      return { question_id: qid, is_correct: !!x?.right, answered: !!x, correct_index: qKey[qid].correct_index, correct_text: null, explanation: qText[qid].explanation, time_ms: x?.time ?? null }; });
+    const score = per_question.filter((p) => p.is_correct).length, total = per_question.length, percent = Math.round((score / total) * 1000) / 10;
+    return { score, total, percent, grade_letter: percent >= 75 ? "A" : percent >= 65 ? "B" : percent >= 50 ? "C" : percent >= 35 ? "S" : "W", median_time_ms: 4200, flagged: false, per_question };
+  },
   get_session_state: (a) => {
     const s = T.sessions.find((x) => x.id === a.p_session_id); if (!s) return { error: "not_found" };
     const qs = s.question_ids.map((qid, i) => {

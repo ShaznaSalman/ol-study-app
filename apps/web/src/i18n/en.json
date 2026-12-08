@@ -283,6 +283,7 @@
       "title": "Your result",
       "score": "{score} out of {total}",
       "grade": "Grade {grade}",
+      "stars": "{n} of 3 stars",
       "median": "Typical answer time: {time}",
       "flagged": "Many answers were very fast, so this quiz will not count on leaderboards.",
       "review": "Questions to look at again",
@@ -1990,7 +1991,13 @@
     "night_owl": "Night owl",
     "night_owl_hint": "Study after 9 in the evening",
     "early_bird": "Early bird",
-    "early_bird_hint": "Study before 7 in the morning"
+    "early_bird_hint": "Study before 7 in the morning",
+    "secret_code": "Secret finder",
+    "secret_code_hint": "Psst... old arcade games had a secret code"
+  },
+  "secret": {
+    "title": "Secret found!",
+    "body": "Up, up, down, down... you know the old code. Nice!"
   },
   "music": {
     "label": "Music",
@@ -1999,6 +2006,7 @@
   },
   "avatar": {
     "title": "My avatar",
+    "tapMe": "My avatar (tap me!)",
     "hint": "Make a pixel you! It shows beside your handle on Home, in the menu and on the leaderboard.",
     "preview": "Avatar of {handle}",
     "random": "Surprise me",

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Avatar } from "@/components/avatar/Avatar";
+import { TapToy } from "@/components/delight/TapToy";
 import { Buddy } from "@/components/mascot/Buddy";
 import { EmptyState } from "@/components/ui/EmptyState";
 import { createT, toLocale } from "@/i18n";
@@ -24,7 +25,7 @@ const PODIUM = [
   { place: 2, h: "h-14", bg: "bg-[#d9902f]", ink: "text-[#14202e]" },
 ];
 
-/** The top three standing on a pixel podium, the winner with a crown. */
+/** The top three standing on a pixel podium that rises in (third, second, then first), the crown dropping onto the winner. */
 function Podium({ rows, you }: { rows: Row[]; you: string }) {
   return (
     <ol className="grid grid-cols-3 items-end gap-2 sm:gap-4" data-testid="podium">
@@ -33,13 +34,16 @@ function Podium({ rows, you }: { rows: Row[]; you: string }) {
         if (!r) return <li key={place} aria-hidden="true" />;
         return (
           <li key={r.handle} className="flex flex-col items-center gap-1">
-            <span aria-hidden="true" className={`text-3xl ${place === 0 ? "crown-bob" : ""}`}>{place === 0 ? "👑" : MEDAL[place]}</span>
-            <Avatar code={r.avatar} handle={r.handle} size={place === 0 ? 64 : 52} className="shadow-[3px_3px_0_var(--c-shadow)]" />
+            <span aria-hidden="true" className={`text-3xl ${place === 0 ? "crown-drop" : ""}`}>{place === 0 ? "👑" : MEDAL[place]}</span>
+            <TapToy label={r.handle} focusable={false}>
+              <Avatar code={r.avatar} handle={r.handle} size={place === 0 ? 64 : 52} className="shadow-[3px_3px_0_var(--c-shadow)]" />
+            </TapToy>
             <span className={`font-mono text-base font-semibold tracking-wider ${r.me ? "text-brand-text" : ""}`}>
               {r.handle}{r.me ? <span className="block text-center font-sans text-xs">({you})</span> : null}
             </span>
             <span className="font-pixel text-sm text-muted">{formatNumber(Number(r.points))}</span>
-            <span className={`font-pixel flex w-full items-start justify-center border-2 border-frame pt-1 text-3xl font-bold shadow-[4px_4px_0_var(--c-shadow)] ${h} ${bg} ${ink}`}>
+            <span style={{ animationDelay: `${(2 - place) * 0.18}s` }}
+              className={`podium-rise font-pixel flex w-full items-start justify-center border-2 border-frame pt-1 text-3xl font-bold shadow-[4px_4px_0_var(--c-shadow)] ${h} ${bg} ${ink}`}>
               {r.rank}
             </span>
           </li>

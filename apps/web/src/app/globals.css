@@ -464,3 +464,47 @@ input[type="range"].pixel-range:focus-visible { outline: 2px solid var(--c-brand
 @keyframes wiggle { 25% { transform: rotate(-10deg); } 75% { transform: rotate(10deg); } }
 @keyframes title-in { from { transform: translateY(-6px); opacity: 0; } to { transform: none; opacity: 1; } }
 @keyframes music-bar { 0%, 100% { height: 30%; } 33% { height: 100%; } 66% { height: 60%; } }
+
+/* Toys: tappable avatars, result stars, the rising podium, the theme wipe and the ringing bell. */
+.toy { position: relative; display: inline-block; cursor: pointer; background: none; border: 0; padding: 0; line-height: 0; }
+.toy-body { display: inline-block; }
+.toy-emote { position: absolute; left: 50%; top: -8px; font-size: 1.15rem; line-height: 1; pointer-events: none; opacity: 0; transform: translate(-50%, 0); }
+.result-star { display: inline-block; font-size: 2.25rem; line-height: 1; }
+.result-star-off { filter: grayscale(1); opacity: 0.25; }
+.look-wipe {
+  position: fixed; inset: 0; z-index: 70; pointer-events: none;
+  display: grid; grid-template-columns: repeat(12, 1fr); grid-template-rows: repeat(8, 1fr);
+}
+.look-wipe > i { background: var(--c-frame); opacity: 0; }
+.secret-banner { position: fixed; left: 50%; top: 18%; z-index: 65; transform: translateX(-50%); }
+@media (prefers-reduced-motion: no-preference) {
+  .toy-hop { animation: toy-hop 0.45s steps(4, end); }
+  .toy-spin { animation: toy-spin 0.8s steps(8, end); }
+  .toy-emote { animation: toy-emote 0.9s steps(6, end) forwards; }
+  .result-star:not(.result-star-off) { animation: star-land 0.45s steps(5, end) both; }
+  .podium-rise { animation: podium-rise 0.6s steps(6, end) both; transform-origin: 50% 100%; }
+  .crown-drop { display: inline-block; animation: crown-drop 0.5s steps(5, end) 0.8s both, mascot-bob 1s steps(1, end) 1.3s infinite; }
+  .look-wipe > i { animation: look-wipe 0.55s steps(4, end) both; animation-delay: calc(var(--d) * 1ms); }
+  .bell-ring { display: inline-block; transform-origin: 50% 10%; animation: bell-ring 2.4s steps(1, end) infinite; }
+  .secret-banner { animation: pixel-pop 0.25s steps(3, end); }
+}
+@keyframes toy-hop {
+  0%, 100% { transform: translateY(0) scale(1); } 25% { transform: translateY(2px) scale(1.12, 0.85); }
+  50% { transform: translateY(-12px) scale(0.92, 1.1); } 75% { transform: translateY(0) scale(1.06, 0.94); }
+}
+@keyframes toy-spin { 50% { transform: rotate(180deg) scale(1.25); } 100% { transform: rotate(360deg) scale(1); } }
+@keyframes toy-emote {
+  0% { opacity: 0; transform: translate(-50%, 0) scale(0.5); } 20% { opacity: 1; transform: translate(-50%, -10px) scale(1.2); }
+  100% { opacity: 0; transform: translate(-50%, -40px) scale(1); }
+}
+@keyframes star-land {
+  0% { transform: scale(0) rotate(-90deg); opacity: 0; } 60% { transform: scale(1.4) rotate(10deg); opacity: 1; }
+  100% { transform: scale(1) rotate(0); opacity: 1; }
+}
+@keyframes podium-rise { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+@keyframes crown-drop { from { transform: translateY(-40px); opacity: 0; } 70% { transform: translateY(4px); opacity: 1; } to { transform: translateY(0); opacity: 1; } }
+@keyframes look-wipe { 0% { opacity: 0; } 40%, 60% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes bell-ring {
+  0%, 70% { transform: rotate(0); } 75% { transform: rotate(-18deg); } 80% { transform: rotate(16deg); }
+  85% { transform: rotate(-12deg); } 90% { transform: rotate(8deg); } 95% { transform: rotate(0); }
+}

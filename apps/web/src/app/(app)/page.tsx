@@ -5,6 +5,7 @@ import { Assignments, type MyAssignment } from "@/components/home/Assignments";
 import { Bell, type Notice } from "@/components/home/Bell";
 import { HomeBuddy } from "@/components/home/HomeBuddy";
 import { ServerBadgeWatcher } from "@/components/delight/BadgeCase";
+import { TapToy } from "@/components/delight/TapToy";
 import { DailyFact, FactButton } from "@/components/delight/FactButton";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
@@ -37,9 +38,9 @@ export default async function HomePage() {
       <header className="flex items-start justify-between gap-3">
         <div>
           <div className="flex items-center gap-3">
-            <Link href="/me" title={t("avatar.title")} className="wiggle-hover shrink-0">
-              <Avatar code={profile?.avatar} handle={profile?.handle ?? ""} size={56} label={t("avatar.title")} />
-            </Link>
+            <TapToy label={t("avatar.tapMe")} secretTaps={7}>
+              <Avatar code={profile?.avatar} handle={profile?.handle ?? ""} size={56} />
+            </TapToy>
             <div>
               <h1 className="text-2xl font-semibold">{t("home.greeting", { handle: profile?.handle ?? "" })} <span aria-hidden="true">👋</span></h1>
               {level && profile?.exam_year ? (

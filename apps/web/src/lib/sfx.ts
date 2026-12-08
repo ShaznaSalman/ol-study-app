@@ -4,7 +4,7 @@
  * this device (localStorage "ol.sfx").
  */
 export type Sfx = "poke" | "correct" | "wrong" | "celebrate" | "low" | "bubble" | "toggle" | "beep" | "bloop" | "ribbit"
-  | "fanfare" | "sparkle" | "levelup" | "coin" | "heal" | "pop";
+  | "fanfare" | "sparkle" | "levelup" | "coin" | "heal" | "pop" | "tick" | "boing" | "chime" | "whoosh" | "star" | "secret";
 
 type Note = { f: number; t: number; d: number; type?: OscillatorType; slide?: number; vol?: number };
 
@@ -37,6 +37,18 @@ const SOUNDS: Record<Sfx, Note[]> = {
   coin: [{ f: B5, t: 0, d: 0.06, type: "square", vol: 0.7 }, { f: E6, t: 0.06, d: 0.22, type: "square", vol: 0.7 }],
   heal: [C5, E5, G5, C6, E6].map((f, i) => ({ f, t: i * 0.05, d: 0.1, type: "sine" as const, vol: 0.8 })),
   pop: [{ f: 600, t: 0, d: 0.05, type: "sine", slide: 1100, vol: 0.7 }],
+  // A score counting up, or a slot-machine shuffle: one tiny click per step.
+  tick: [{ f: 1760, t: 0, d: 0.02, type: "square", vol: 0.35 }],
+  // Tapping an avatar: a springy cartoon bounce.
+  boing: [{ f: 180, t: 0, d: 0.1, type: "square", slide: 520, vol: 0.6 }, { f: 520, t: 0.1, d: 0.14, type: "triangle", slide: 260, vol: 0.6 }],
+  // A new colour theme: a soft bell chord.
+  chime: [G5, C6, E6].map((f, i) => ({ f, t: i * 0.04, d: 0.5 - i * 0.08, type: "sine" as const, vol: 0.7 })),
+  // Wiping things back to how they were.
+  whoosh: [{ f: 1400, t: 0, d: 0.22, type: "sawtooth", slide: 160, vol: 0.25 }],
+  // Each result star landing; played higher for each star.
+  star: [{ f: E6, t: 0, d: 0.05, type: "square", vol: 0.6 }, { f: G6, t: 0.05, d: 0.14, type: "square", vol: 0.6 }],
+  // The secret code: a little "you found it" tune.
+  secret: [G5, A5, B5, C6, G5, C6, E6, G6].map((f, i) => ({ f, t: i * 0.075, d: i === 7 ? 0.4 : 0.07, type: "square" as const, vol: 0.75 })),
 };
 
 const KEY = "ol.sfx";
@@ -59,8 +71,11 @@ function audio(): AudioContext | null {
   return ctx;
 }
 
-/** Plays a sound unless sound is off or the browser has no Web Audio. Never throws. */
-export function play(name: Sfx, force = false): void {
+/**
+ * Plays a sound unless sound is off or the browser has no Web Audio. Never throws. `pitch` scales every note
+ * (1.5 is a fifth up), so repeated sounds such as result stars can climb.
+ */
+export function play(name: Sfx, force = false, pitch = 1): void {
   if (!force && !soundOn()) return;
   try {
     const ac = audio();
@@ -73,8 +88,8 @@ export function play(name: Sfx, force = false): void {
       const osc = ac.createOscillator();
       const g = ac.createGain();
       osc.type = n.type ?? "square";
-      osc.frequency.setValueAtTime(n.f, now + n.t);
-      if (n.slide) osc.frequency.linearRampToValueAtTime(n.slide, now + n.t + n.d);
+      osc.frequency.setValueAtTime(n.f * pitch, now + n.t);
+      if (n.slide) osc.frequency.linearRampToValueAtTime(n.slide * pitch, now + n.t + n.d);
       // A short envelope so notes click less but still sound "chippy".
       g.gain.setValueAtTime(0, now + n.t);
       g.gain.linearRampToValueAtTime(n.vol ?? 1, now + n.t + 0.005);
