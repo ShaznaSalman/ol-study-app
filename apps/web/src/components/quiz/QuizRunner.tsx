@@ -227,7 +227,7 @@ export function QuizRunner({ initial }: { initial: SessionState }) {
           const isChosen = chosenOriginal === original;
           const isCorrect = revealed ? pos === correctDisplay : false;
           const wrongChoice = revealed && isChosen && !revealed.is_correct;
-          const look = isCorrect ? "border-success bg-success/10" : wrongChoice ? "border-danger bg-danger/10"
+          const look = isCorrect ? "border-success bg-[color-mix(in_srgb,var(--c-success)_10%,var(--c-surface))]" : wrongChoice ? "border-danger bg-[color-mix(in_srgb,var(--c-danger)_10%,var(--c-surface))]"
             : isChosen ? "border-brand bg-surface-muted" : "border-line bg-surface";
           return (
             <button key={original} type="button" aria-pressed={isChosen} disabled={q.answer !== null || pending !== null}

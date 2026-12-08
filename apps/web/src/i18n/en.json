@@ -1862,7 +1862,11 @@
       "terminal": "Terminal",
       "plain": "Plain",
       "readable": "Extra readable",
-      "allpixel": "All pixel"
+      "allpixel": "All pixel",
+      "handwriting": "Handwriting",
+      "scribble": "Marker titles",
+      "comic": "Comic",
+      "bubbly": "Bubbly"
     },
     "size": "Text size",
     "sizes": {

@@ -36,6 +36,7 @@ describe("Science games", () => {
     expect(missingKeys()).toEqual([]);
   });
 
+  // Each run clicks every control of one game; on a busy machine that can pass the 5 s default.
   it.each(GAMES.map((g) => g.slug))("%s: every control can be used without a missing string", (slug) => {
     renderGame(slug);
     for (let i = 0; i < 40; i++) {
@@ -43,7 +44,7 @@ describe("Science games", () => {
       fireEvent.click(controls[(i * 7) % controls.length]);
       expect(missingKeys(), `after click ${i}`).toEqual([]);
     }
-  });
+  }, 20_000);
 
   it("every Science chapter has at least one game", () => {
     const SCI = join(__dirname, "../../../../../content/SL_OL/SCI");

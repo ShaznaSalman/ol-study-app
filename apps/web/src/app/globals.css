@@ -81,44 +81,54 @@
  */
 :root[data-theme="candy"] {
   --c-brand: #a3367a; --c-brand-strong: #85285f; --c-brand-text: #8e2b69; --c-chart: #b8417f;
-  --c-title-shadow: #7fd8cf; --c-page: #fdf6fb; --c-grid: #f5e3ef; --c-surface-muted: #fbeef6; --c-shadow: #d9b3cb;
+  --c-title-shadow: #7fd8cf; --c-surface-muted: #fbeef6;
+  --c-frame: #4a1a3b; --c-shadow: #e0a3c8; --c-page: #fcf0f8; --c-grid: #f3d9ea;
 }
 :root[data-theme="candy"][data-scheme="dark"] {
   --c-brand: #a8387f; --c-brand-strong: #bd4b93; --c-brand-text: #f3a6d6; --c-chart: #e57ab9;
   --c-title-shadow: #6d2a8a; --c-page: #170c16; --c-grid: #24121f; --c-surface-muted: #2a1726; --c-shadow: #050205;
+  --c-frame: #6b7f99;
 }
 :root[data-theme="forest"] {
   --c-brand: #2f6b3a; --c-brand-strong: #24552d; --c-brand-text: #2a5f33; --c-chart: #3f8c4c;
-  --c-title-shadow: #f2b84b; --c-page: #f4f8f0; --c-grid: #e1ebda; --c-surface-muted: #edf4e8; --c-shadow: #b5c9ab;
+  --c-title-shadow: #f2b84b; --c-surface-muted: #edf4e8;
+  --c-frame: #1d3a24; --c-shadow: #a3c495; --c-page: #eef5e8; --c-grid: #d9e8cf;
 }
 :root[data-theme="forest"][data-scheme="dark"] {
   --c-brand: #2f7a40; --c-brand-strong: #3a8d4c; --c-brand-text: #93d6a0; --c-chart: #5cbf6f;
   --c-title-shadow: #2f6b3a; --c-page: #0b140d; --c-grid: #142217; --c-surface-muted: #18271b; --c-shadow: #020503;
+  --c-frame: #6b7f99;
 }
 :root[data-theme="sunset"] {
   --c-brand: #b4461c; --c-brand-strong: #933914; --c-brand-text: #9c3d17; --c-chart: #c8582a;
-  --c-title-shadow: #ffd166; --c-page: #fdf7f1; --c-grid: #f5e6d8; --c-surface-muted: #fcefe4; --c-shadow: #dcc0aa;
+  --c-title-shadow: #ffd166; --c-surface-muted: #fcefe4;
+  --c-frame: #4a2210; --c-shadow: #e8b591; --c-page: #fdf1e6; --c-grid: #f5dcc6;
 }
 :root[data-theme="sunset"][data-scheme="dark"] {
   --c-brand: #b14d1e; --c-brand-strong: #c65d2c; --c-brand-text: #ffb38a; --c-chart: #f08a4b;
   --c-title-shadow: #8a2f12; --c-page: #160d08; --c-grid: #24150c; --c-surface-muted: #2a1a10; --c-shadow: #050201;
+  --c-frame: #6b7f99;
 }
 :root[data-theme="arcade"] {
   --c-brand: #5b3cc4; --c-brand-strong: #4a2fa3; --c-brand-text: #4d33a8; --c-chart: #6c4fd8;
-  --c-title-shadow: #39e6c3; --c-page: #f6f4fd; --c-grid: #e6e0f8; --c-surface-muted: #efebfc; --c-shadow: #bdb2e3;
+  --c-title-shadow: #39e6c3; --c-surface-muted: #efebfc;
+  --c-frame: #2b1d63; --c-shadow: #a493e6; --c-page: #efeafd; --c-grid: #dcd2f7; --c-line: #d3c9f2;
 }
 :root[data-theme="arcade"][data-scheme="dark"] {
   --c-brand: #6646d4; --c-brand-strong: #7b5ce6; --c-brand-text: #c3b2ff; --c-chart: #9d86ff;
   --c-title-shadow: #d63d9a; --c-page: #0d0a1a; --c-grid: #1a1430; --c-surface-muted: #1d1733; --c-shadow: #020105;
+  --c-frame: #6b7f99; --c-line: #2f3d4e;
 }
 /* Pocket: the olive greens of an old hand-held console's screen. */
 :root[data-theme="pocket"] {
   --c-brand: #2f5d2f; --c-brand-strong: #244a24; --c-brand-text: #2a552a; --c-chart: #4f7f2a;
-  --c-title-shadow: #9bbc0f; --c-page: #e6eecb; --c-grid: #d3dfae; --c-surface-muted: #eef3db; --c-shadow: #a7b884;
+  --c-title-shadow: #9bbc0f; --c-surface-muted: #eef3db;
+  --c-frame: #1f3a1f; --c-shadow: #8fa86a; --c-page: #d6e3a8; --c-grid: #c4d595; --c-surface: #f5f8e2; --c-line: #bfcf9b;
 }
 :root[data-theme="pocket"][data-scheme="dark"] {
   --c-brand: #3a6f2f; --c-brand-strong: #4a823c; --c-brand-text: #b8d98a; --c-chart: #8bac0f;
   --c-title-shadow: #306230; --c-page: #0f1a0f; --c-grid: #1a2a14; --c-surface-muted: #1b2a18; --c-shadow: #030603;
+  --c-frame: #6b7f99; --c-surface: #131c27; --c-line: #2f3d4e;
 }
 
 /* Fonts. "pixel" (default): pixel titles and buttons, plain reading text. */
@@ -129,11 +139,30 @@
 :root[data-font="readable"] body { letter-spacing: 0.03em; word-spacing: 0.12em; line-height: 1.75; }
 :root[data-font="readable"] h1 { text-shadow: none; }
 :root[data-font="allpixel"] body { font-family: var(--font-pixel); letter-spacing: 0.01em; }
+/* Fun fonts (SIL OFL, public/fonts). "Handwriting", "Comic" and "Bubbly" are used everywhere; "Scribble" (a quick
+   marker hand, too loose for long reading) only for titles and buttons. Sinhala and Tamil fall back as before. */
+:root[data-font="handwriting"] { --font-pixel: "OL Hand", "Segoe Print", "OL Sinhala", "OL Tamil", cursive; }
+:root[data-font="comic"] { --font-pixel: "OL Comic", "Comic Sans MS", "OL Sinhala", "OL Tamil", sans-serif; }
+:root[data-font="bubbly"] { --font-pixel: "OL Bubbly", system-ui, "OL Sinhala", "OL Tamil", sans-serif; }
+:root[data-font="scribble"] { --font-pixel: "OL Scribble", "Segoe Print", "OL Sinhala", "OL Tamil", cursive; }
+:root:is([data-font="handwriting"], [data-font="comic"], [data-font="bubbly"]) :is(body, .pixel-btn.pixel-btn-plain) {
+  font-family: var(--font-pixel); letter-spacing: normal;
+}
+/* Caveat's letters are small for their size: bring them up to the others. */
+:root[data-font="scribble"] :is(h1, h2, h3, legend, th, .font-pixel, .pixel-btn:not(.pixel-btn-plain)) { font-size-adjust: 0.5; letter-spacing: 0.02em; }
 
 /* Text size: everything in rem grows with it. */
 :root[data-size="s"] { font-size: 87.5%; }
 :root[data-size="l"] { font-size: 112.5%; }
 :root[data-size="xl"] { font-size: 125%; }
+/* Large and extra-large text on a laptop: the side menu gets tighter rows, and on a short screen the visiting buddy
+   steps out and Fun fact / Music sit side by side, so everything still fits without scrolling. */
+:root:is([data-size="l"], [data-size="xl"]) .side-nav .side-item { min-height: 2.3rem; }
+:root:is([data-size="l"], [data-size="xl"]) .side-nav hr { margin-block: 0.4rem; }
+@media (max-height: 940px) {
+  :root:is([data-size="l"], [data-size="xl"]) .side-nav .side-buddy { display: none; }
+  :root:is([data-size="l"], [data-size="xl"]) .side-nav .side-tools { flex-direction: row; }
+}
 
 /* Page backgrounds. "grid" is the default drawn on body above. */
 :root[data-bg="plain"] body { background-image: none; }
@@ -271,6 +300,14 @@ body {
   font-weight: 400 599; font-display: swap; }
 @font-face { font-family: "OL Pixel"; src: url("/fonts/OLPixel-Bold.ttf") format("truetype");
   font-weight: 600 700; font-display: swap; }
+
+/* Fun fonts for Look and feel (SIL OFL; licences in public/fonts/OFL-*.txt). A browser fetches one only when it is
+   picked. "OL Hand" is Shantell Sans (trimmed to Latin): handwritten, but with a clear M and 1/l/I. */
+@font-face { font-family: "OL Hand"; src: url("/fonts/ShantellSans.ttf") format("truetype"); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: "OL Scribble"; src: url("/fonts/Caveat.ttf") format("truetype"); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: "OL Comic"; src: url("/fonts/ComicNeue-Regular.ttf") format("truetype"); font-weight: 400 599; font-display: swap; }
+@font-face { font-family: "OL Comic"; src: url("/fonts/ComicNeue-Bold.ttf") format("truetype"); font-weight: 600 700; font-display: swap; }
+@font-face { font-family: "OL Bubbly"; src: url("/fonts/Fredoka.ttf") format("truetype"); font-weight: 300 700; font-display: swap; }
 
 /* Stage 17: self-hosted Sinhala and Tamil fonts (SIL OFL, public/fonts). unicode-range means a phone
    downloads them only when a page actually contains Sinhala or Tamil text. */

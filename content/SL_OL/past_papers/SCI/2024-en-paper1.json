@@ -1,0 +1,598 @@
+{
+  "paper": {
+    "id": "SL_OL.SCI.PP2024.EN",
+    "subject": "SL_OL.SCI",
+    "year": 2024,
+    "medium": "en",
+    "duration_min": 60
+  },
+  "reviewed_by": "PENDING: a second person must check the chapter mapping",
+  "questions": [
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q01",
+      "stem": "To which of the following tissues does the cell type stone cells belong?",
+      "options": [
+        "meristematic",
+        "parenchyma",
+        "collenchyma",
+        "sclerenchyma"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C01"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q02",
+      "stem": "Of the following pairs, the pair of vector quantities is,",
+      "options": [
+        "force and mass.",
+        "pressure and acceleration.",
+        "speed and work.",
+        "velocity and displacement."
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C02"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q03",
+      "stem": "Which of the following is the element that acts as an intrinsic semiconductor at the room temperature?",
+      "options": [
+        "Cu",
+        "Al",
+        "Si",
+        "Fe"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C11"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q04",
+      "stem": "Which of the following indicates the symbols of the elements zinc, sodium and silver respectively?",
+      "options": [
+        "Sn, S, Si",
+        "Zn, Na, Si",
+        "Zn, Na, Ag",
+        "Sn, Zn, S"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C03"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q05",
+      "stem": "Select the option that correctly indicates the scientific name of plant mango. (The options differ in capital letters and italics: see the picture.)",
+      "options": [
+        "Mangifera indica (upright letters)",
+        "Mangifera indica (in italics)",
+        "mangifera indica (upright letters)",
+        "mangifera indica (in italics)"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C13",
+      "image": "images/SCI/past/PP2024/q05.png",
+      "image_caption": "The four ways of writing the name, in the paper's own type"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q06",
+      "stem": "Which organelle of the cell transmits the hereditory characteristics from generation to generation?",
+      "options": [
+        "mitochondria",
+        "nucleus",
+        "Golgi bodies",
+        "ribosomes"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C06"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q07",
+      "stem": "From which of the following structures in the ovaries of the female reproductive system an ovum is released?",
+      "options": [
+        "corpus luteum",
+        "corpus albicans",
+        "graffian follicle",
+        "primary follicle"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C14"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q08",
+      "stem": "Cutting a yam with a well sharpened knife is easier. The reason for this is,",
+      "options": [
+        "the ability to apply a greater force.",
+        "the ability to apply a greater pressure.",
+        "lessening the friction between the yam and the knife.",
+        "lessening the weight of the knife during sharpening."
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C15"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q09",
+      "stem": "The formula of the compound formed by the element X with oxygen is XO while the formula of the compound formed by the element Y with sodium is NaY. What is the formula of the compound formed by the combination of X and Y?",
+      "options": [
+        "XY",
+        "X₂Y",
+        "XY₂",
+        "XY₄"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C10"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q10",
+      "stem": "Question numbers 10 and 11 are based on the following sketch of the human digestive system.\nWhich of the following options indicates the path the food passes through from A to G in this system respectively?",
+      "options": [
+        "B, C, D",
+        "C, D, E",
+        "D, E, F",
+        "D, C, E"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C06",
+      "image": "images/SCI/past/PP2024/q10.png",
+      "image_caption": "Sketch of the human digestive system with parts A to G"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q11",
+      "stem": "Question numbers 10 and 11 are based on the following sketch of the human digestive system.\nIf a little food is taken out from the sites A and D and pH papers were put into them separately, the pH values which correspond with the colour change occurring in them respectively would be,",
+      "options": [
+        "3.5 and 7.5",
+        "3.5 and 4.0",
+        "7.5 and 3.5",
+        "7.5 and 8.5"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C06",
+      "image": "images/SCI/past/PP2024/q10.png",
+      "image_caption": "Sketch of the human digestive system with parts A to G"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q12",
+      "stem": "Which of the following is the false statement about the resistance of a metallic conductor?",
+      "options": [
+        "It depends on the temperature.",
+        "It is directly proportional to the length.",
+        "It is inversely proportional to the area of cross section.",
+        "It depends on the potential difference across it."
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C19"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q13",
+      "stem": "Which of the following is the correct way of positioning the delivery tubes to collect two samples of the gases carbon dioxide and hydrogen into gas jars?",
+      "options": [
+        "Arrangement (1)",
+        "Arrangement (2)",
+        "Arrangement (3)",
+        "Arrangement (4)"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C16",
+      "image": "images/SCI/past/PP2024/q13.png",
+      "image_caption": "Four arrangements (1) to (4) of delivery tubes and gas jars for carbon dioxide and hydrogen"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q14",
+      "stem": "Which of the following is not a property of synthetic linear polymers?",
+      "options": [
+        "easily biodegradable",
+        "combustible",
+        "resistant to acids",
+        "electrical insulators"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C14"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q15",
+      "stem": "This block diagram indicates some main stages of a route of transmitting electricity from an electrical power station to houses. What is the option that gives the transformer types indicated as A, B and C in it respectively?",
+      "options": [
+        "step-up, step-down, step-down",
+        "step-up, step-up, step-up",
+        "step-down, step-up, step-up",
+        "step-down, step-down, step-up"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C13",
+      "image": "images/SCI/past/PP2024/q15.png",
+      "image_caption": "Power station to house through transformers A, B and C at 11 kV, 220 kV, 22 kV and 220 V"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q16",
+      "stem": "Which chamber of the human heart has the thickest walls?",
+      "options": [
+        "left atrium",
+        "right atrium",
+        "left ventricle",
+        "right ventricle"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C06"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q17",
+      "stem": "The waste water released by a factory was passed through a packing of a solid substance X as shown in the figure before emptying into the environment. Which of the following statement can be true about the waste water and X?",
+      "options": [
+        "Waste water is acidic and X is sand.",
+        "Waste water is basic and X is sand.",
+        "Waste water is acidic and X is limestone.",
+        "Waste water is basic and X is limestone."
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C07",
+      "image": "images/SCI/past/PP2024/q17.png",
+      "image_caption": "Waste water (pH 2.1) flowing through a packing of X, released at pH 6.8"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q18",
+      "stem": "When the cap of a bottle of soda water is opened, carbon dioxide gas bubbles are liberated. More over, carbon dioxide gas bubbles are liberated faster when a bottle of soda water kept outside a refrigerator is opened than when a bottle of soda water kept inside a refrigerator is opened. According to these observations, under which of the following conditions could it be concluded that the solubility of carbon dioxide in water increases?",
+      "options": [
+        "higher pressure and higher temperature",
+        "higher pressure and lower temperature",
+        "lower pressure and higher temperature",
+        "lower pressure and lower temperature"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C03"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q19",
+      "stem": "Which of the following statement is true about the image formed by a plane mirror?",
+      "options": [
+        "The image is formed on the side of the object itself.",
+        "The size of the image depends on the size of the mirror.",
+        "The image is laterally inverted.",
+        "The image distance depends on the geometrical shape of the mirror."
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C05"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q20",
+      "stem": "A telecommunication satellite is orbited at a height of 36 000 km from the level of the Earth. What is the time taken in seconds for a radio wave sent by a transmitting station on the Earth to reach the satellite? (Speed of radio waves in air is 3·0×10⁸ m s⁻¹.)",
+      "options": [
+        "36000 ÷ (3·0×10⁸)",
+        "(3·0×10⁸) ÷ 36000",
+        "(3·0×10⁸) ÷ (3·6×10⁷)",
+        "(3·6×10⁷) ÷ (3·0×10⁸)"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C04"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q21",
+      "stem": "When a small amount of Benedict solution is added to a certain food extract and heated, no colour change occurred. When a little of dilute sulphuric acid is added to it and heated, the solution turned orange. The nutrient contained in this food extract would be,",
+      "options": [
+        "glucose.",
+        "sucrose.",
+        "fat.",
+        "protein."
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C01"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q22",
+      "stem": "Consider the following characteristics possessed by a living species.\nA - An organized nucleus is absent.\nB - can be destroyed by antibiotics\nC - can be either pathogenic or autotrophic\nOf these, the characteristics owned by the organisms belonging to domain bacteria are,",
+      "options": [
+        "only A and B.",
+        "only A and C.",
+        "only B and C.",
+        "all A, B and C."
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C13"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q23",
+      "stem": "The metals P and Q react with dilute acids liberating hydrogen gas while the metal R does not liberate hydrogen with dilute acids. P cannot displace Q from a solution of a salt of Q. What is the sequential order in which the metals P, Q and R are placed in the activity series?",
+      "options": [
+        "P, Q, R",
+        "Q, P, R",
+        "P, R, Q",
+        "R, P, Q"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C16"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q24",
+      "stem": "An arrangement named A has been introduced into a well stoppered plastic bottle filled with water so that it floats immersed. When the bottle is squeezed at its middle the arrangement A moves down the bottle. The reason for this is,",
+      "options": [
+        "increase in the pressure of water.",
+        "increase in the weight of arrangement A.",
+        "decrease in the upthrust exerted on A.",
+        "decrease in the volume of water."
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C15",
+      "image": "images/SCI/past/PP2024/q24.png",
+      "image_caption": "Sealed water bottle with a floating pen clip and clay arrangement A"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q25",
+      "stem": "Given below are three statements relating to motion of waves.\nA - Transverse waves travel in a direction perpendicular to the direction of the vibration of particles in the medium.\nB - Longitudinal waves can travel in free space (vacuum).\nC - Electromagnetic waves travel at the same speed in any medium.\nThe correct statement/s of the above is/are,",
+      "options": [
+        "only A.",
+        "only B.",
+        "only A and B.",
+        "only B and C."
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C04"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q26",
+      "stem": "Of the two solutions A and B, no colour change occurred when a few drops of phenolphthalein was added to solution A. When equal volumes of solutions of A and B of equal concentration were mixed and allowed to react, an aqueous solution of C was obtained and its pH was 7. The solutions A, B and C respectively could be,",
+      "options": [
+        "HCl, NaOH and NaCl.",
+        "HCl, NaCl and NaOH.",
+        "NaOH, HCl and NaCl.",
+        "NaOH, NaCl and HCl."
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C07"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q27",
+      "stem": "The carbohydrate products first formed during photosynthesis, stored temporarily in chloroplasts and translocated through the phloem respectively are,",
+      "options": [
+        "monosaccharides, disaccharides and polysaccharides.",
+        "monosaccharides, polysaccharides and disaccharides.",
+        "disaccharides, polysaccharides and monosaccharides.",
+        "polysaccharides, monosaccharides and disaccharides."
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C02"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q28",
+      "stem": "When the switch S is closed in this circuit,",
+      "options": [
+        "bulbs A and B light.",
+        "bulbs B and C light.",
+        "bulbs A and C light.",
+        "all the bulbs light."
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C11",
+      "image": "images/SCI/past/PP2024/q28.png",
+      "image_caption": "Bulb A with a forward diode, bulb B with a reversed diode, bulb C with a resistor, a 6 V cell and switch S"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q29",
+      "stem": "The number of autosomes and the sex chromosome that can be present in a human ovum respectively are,",
+      "options": [
+        "22 and Y.",
+        "22 and X.",
+        "23 and Y.",
+        "23 and X."
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C20"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q30",
+      "stem": "What is the option which correctly indicates how the curvature of the diaphragm and the volume of the thoracic cavity change when inspiration occurs in the respiratory process of a human?",
+      "options": [
+        "curvature of the diaphragm increases; volume of the thoracic cavity increases",
+        "curvature of the diaphragm increases; volume of the thoracic cavity decreases",
+        "curvature of the diaphragm decreases; volume of the thoracic cavity increases",
+        "curvature of the diaphragm decreases; volume of the thoracic cavity decreases"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C06"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q31",
+      "stem": "The power of an electric heater is 1 000 W. The amount of electrical energy spent when this heater operated for a period of 2 hours was,",
+      "options": [
+        "0.5 kW h.",
+        "2 kW h.",
+        "500 kW h.",
+        "2 000 kW h."
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C10"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q32",
+      "stem": "Which of the following metals can be used for cathodic protection of iron?",
+      "options": [
+        "Ag",
+        "Cu",
+        "Sn",
+        "Zn"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C12"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q33",
+      "stem": "The force exerted vertically upwards on a rocket of mass m due to combustion of fuel is R. If g is the acceleration due to gravity, the acceleration with which the rocket moves is,",
+      "options": [
+        "(R − mg) ÷ m",
+        "R ÷ m",
+        "(R − m) ÷ mg",
+        "R ÷ mg"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C04"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q34",
+      "stem": "Given in the figure are masses of four gaseous hydrocarbons: A - CH₄ 8.0 g, B - C₂H₄ 7.0 g, C - C₂H₆ 10.0 g, D - C₃H₈ 11.0 g. In which of them equal number of molecules are contained? (C=12, H = 1)",
+      "options": [
+        "A and B",
+        "A and C",
+        "B and D",
+        "C and D"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C07",
+      "image": "images/SCI/past/PP2024/q34.png",
+      "image_caption": "Four gases: A CH4 8.0 g, B C2H4 7.0 g, C C2H6 10.0 g, D C3H8 11.0 g"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q35",
+      "stem": "A light, rectangular lamina 0.4 m × 0.3 m is pivoted at point O and two forces 5 N and 4 N are applied on it as shown in the diagram. What is the moment of force on the lamina around the point O?",
+      "options": [
+        "1.6 N m anticlockwise",
+        "1.6 N m clockwise",
+        "1.5 N m anticlockwise",
+        "1.5 N m clockwise"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C11",
+      "image": "images/SCI/past/PP2024/q35.png",
+      "image_caption": "Lamina pivoted at O: sides 0.4 m and 0.3 m, forces of 5 N and 4 N"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q36",
+      "stem": "The boiling points of hydrogen chloride and water are -85 °C and 100 °C respectively. Which of the following statements explains the cause for this difference?",
+      "options": [
+        "The intermolecular forces among hydrogen chloride molecules are weaker than the intermolecular forces among water molecules.",
+        "The relative molecular mass of hydrogen chloride is greater than the relative molecular mass of water.",
+        "The covalent bonds among the atoms are stronger in water than those in hydrogen chloride.",
+        "Water molecules are polar whereas hydrogen chloride molecules are non-polar."
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C10"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q37",
+      "stem": "A sheet of zinc suspended on a spring balance is immersed in a hydrochloride acid solution bringing them to react. Some time after the beginning of the reaction another quantity of the acid solution was added into the reaction mixture. If the spring balance reading (m) was plotted against time (t), which of the following graphs is most likely to be obtained?",
+      "options": [
+        "Graph (1)",
+        "Graph (2)",
+        "Graph (3)",
+        "Graph (4)"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C17",
+      "image": "images/SCI/past/PP2024/q37.png",
+      "image_caption": "Four graphs (1) to (4) of spring balance reading m against time t"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q38",
+      "stem": "Of the following, which one is the false statement?",
+      "options": [
+        "Acid rains occur due to release of chlorofluorocarbons to the atmosphere.",
+        "Greenhouse effect is necessary to maintain life.",
+        "Greenhouse effect affects global warming.",
+        "Oxides of nitrogen affect depletion of the ozone layer."
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C15"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q39",
+      "stem": "Which of the following disaster conditions has the minimum influence of humans?",
+      "options": [
+        "occurrence of tsunami",
+        "occurrence of photochemical smog",
+        "spread of invasive alien plants",
+        "invasion of settlements by wild animals"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C15"
+    },
+    {
+      "id": "SL_OL.SCI.PP2024.EN.Q40",
+      "stem": "In a traditional tank (wewa), what is the structure that prevents the erosion of the tank bund?",
+      "options": [
+        "bisokotuwa",
+        "ralapanawa",
+        "out spill",
+        "wew thaulla"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C15"
+    }
+  ],
+  "answer_keys": {
+    "SL_OL.SCI.PP2024.EN.Q01": {
+      "correct_index": 3,
+      "explanation": "The official marking scheme gives (4) and accepts every answer for this question."
+    },
+    "SL_OL.SCI.PP2024.EN.Q02": {
+      "correct_index": 3
+    },
+    "SL_OL.SCI.PP2024.EN.Q03": {
+      "correct_index": 2
+    },
+    "SL_OL.SCI.PP2024.EN.Q04": {
+      "correct_index": 2
+    },
+    "SL_OL.SCI.PP2024.EN.Q05": {
+      "correct_index": 1
+    },
+    "SL_OL.SCI.PP2024.EN.Q06": {
+      "correct_index": 1
+    },
+    "SL_OL.SCI.PP2024.EN.Q07": {
+      "correct_index": 2
+    },
+    "SL_OL.SCI.PP2024.EN.Q08": {
+      "correct_index": 1
+    },
+    "SL_OL.SCI.PP2024.EN.Q09": {
+      "correct_index": 2
+    },
+    "SL_OL.SCI.PP2024.EN.Q10": {
+      "correct_index": 2
+    },
+    "SL_OL.SCI.PP2024.EN.Q11": {
+      "correct_index": 0
+    },
+    "SL_OL.SCI.PP2024.EN.Q12": {
+      "correct_index": 3
+    },
+    "SL_OL.SCI.PP2024.EN.Q13": {
+      "correct_index": 3
+    },
+    "SL_OL.SCI.PP2024.EN.Q14": {
+      "correct_index": 0
+    },
+    "SL_OL.SCI.PP2024.EN.Q15": {
+      "correct_index": 0
+    },
+    "SL_OL.SCI.PP2024.EN.Q16": {
+      "correct_index": 2
+    },
+    "SL_OL.SCI.PP2024.EN.Q17": {
+      "correct_index": 2
+    },
+    "SL_OL.SCI.PP2024.EN.Q18": {
+      "correct_index": 1
+    },
+    "SL_OL.SCI.PP2024.EN.Q19": {
+      "correct_index": 2
+    },
+    "SL_OL.SCI.PP2024.EN.Q20": {
+      "correct_index": 3
+    },
+    "SL_OL.SCI.PP2024.EN.Q21": {
+      "correct_index": 1
+    },
+    "SL_OL.SCI.PP2024.EN.Q22": {
+      "correct_index": 3
+    },
+    "SL_OL.SCI.PP2024.EN.Q23": {
+      "correct_index": 1
+    },
+    "SL_OL.SCI.PP2024.EN.Q24": {
+      "correct_index": 2
+    },
+    "SL_OL.SCI.PP2024.EN.Q25": {
+      "correct_index": 0
+    },
+    "SL_OL.SCI.PP2024.EN.Q26": {
+      "correct_index": 0
+    },
+    "SL_OL.SCI.PP2024.EN.Q27": {
+      "correct_index": 1
+    },
+    "SL_OL.SCI.PP2024.EN.Q28": {
+      "correct_index": 2
+    },
+    "SL_OL.SCI.PP2024.EN.Q29": {
+      "correct_index": 1,
+      "explanation": "The official marking scheme gives (2) and accepts every answer for this question."
+    },
+    "SL_OL.SCI.PP2024.EN.Q30": {
+      "correct_index": 2
+    },
+    "SL_OL.SCI.PP2024.EN.Q31": {
+      "correct_index": 1
+    },
+    "SL_OL.SCI.PP2024.EN.Q32": {
+      "correct_index": 3
+    },
+    "SL_OL.SCI.PP2024.EN.Q33": {
+      "correct_index": 0
+    },
+    "SL_OL.SCI.PP2024.EN.Q34": {
+      "correct_index": 2
+    },
+    "SL_OL.SCI.PP2024.EN.Q35": {
+      "correct_index": 1
+    },
+    "SL_OL.SCI.PP2024.EN.Q36": {
+      "correct_index": 0
+    },
+    "SL_OL.SCI.PP2024.EN.Q37": {
+      "correct_index": 3
+    },
+    "SL_OL.SCI.PP2024.EN.Q38": {
+      "correct_index": 0
+    },
+    "SL_OL.SCI.PP2024.EN.Q39": {
+      "correct_index": 0
+    },
+    "SL_OL.SCI.PP2024.EN.Q40": {
+      "correct_index": 1
+    }
+  }
+}

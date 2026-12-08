@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from content_service.past_papers import chapter_report, validate_all, validate_paper
+from content_service.past_papers import chapter_report, paper_images, pending_review, validate_all, validate_paper
 from tests.conftest import make_chapter, write_tree
 
 CH = "SL_OL.SCI.G10.C09"
@@ -54,3 +54,31 @@ def test_unknown_chapter_and_order_are_checked(tmp_path: Path):
     _, errors = validate_paper(write(tmp_path, data), {CH})
     assert any("unknown chapter_id" in e for e in errors)
     assert any("official order" in e for e in errors)
+
+
+def test_a_diagram_must_exist_and_is_listed_for_upload(tmp_path: Path):
+    data = paper()
+    data["questions"][2]["image"] = "images/SCI/past/PP2022/q03.png"
+    _, errors = validate_paper(write(tmp_path, data), {CH})
+    assert any("q03.png not found" in e for e in errors)
+    img = tmp_path / "images" / "SCI" / "past" / "PP2022" / "q03.png"
+    img.parent.mkdir(parents=True)
+    img.write_bytes(b"\x89PNG")
+    parsed, errors = validate_paper(write(tmp_path, data), {CH})
+    assert errors == [] and parsed is not None
+    assert paper_images(parsed) == ["images/SCI/past/PP2022/q03.png"]
+
+
+def test_a_paper_waiting_for_its_second_check_is_marked_pending(tmp_path: Path):
+    data = paper()
+    data["reviewed_by"] = "PENDING: a second person must check the chapter mapping"
+    parsed, errors = validate_paper(write(tmp_path, data), {CH})
+    assert errors == [] and parsed is not None and pending_review(parsed)
+    parsed, _ = validate_paper(write(tmp_path, paper()), {CH})
+    assert parsed is not None and not pending_review(parsed)
+
+
+def test_the_real_papers_in_content_are_valid():
+    papers, errors = validate_all(Path(__file__).resolve().parents[3] / "content")
+    assert errors == []
+    assert all(len(p.questions) == 40 for p in papers)

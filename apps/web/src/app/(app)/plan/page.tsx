@@ -208,7 +208,7 @@ export default async function PlanPage({ searchParams }: { searchParams: Promise
       {errorText ? <p role="alert" className="rounded-xl bg-surface-muted p-3 text-base">{errorText}</p> : null}
 
       <p role="status" data-testid="plan-status"
-        className={`rounded-xl border-2 p-3 text-base font-semibold ${plan.behind_by > 0 ? "border-danger" : "border-success"}`}>
+        className={`rounded-xl border-2 bg-surface p-3 text-base font-semibold ${plan.behind_by > 0 ? "border-danger" : "border-success"}`}>
         <span aria-hidden="true">{plan.behind_by > 0 ? "⚠️ " : "🟢 "}</span>
         {plan.behind_by > 0 ? t("plan.behind", { n: plan.behind_by }) : t("plan.onTrack")}
         {plan.behind_by > 0 ? <span className="block text-sm font-normal text-muted">{t("plan.behindHint")}</span> : null}

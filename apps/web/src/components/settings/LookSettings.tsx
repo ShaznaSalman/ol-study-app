@@ -40,7 +40,8 @@ const NAMES: Record<LookKey, string> = {
 const SIZE_PX: Record<Look["size"], string> = { s: "14px", m: "16px", l: "18px", xl: "20px" };
 const FONT_SAMPLE: Record<Look["font"], string> = {
   pixel: "\"OL Pixel\", sans-serif", terminal: "ui-monospace, Consolas, monospace", plain: "system-ui, sans-serif",
-  readable: "system-ui, sans-serif", allpixel: "\"OL Pixel\", sans-serif",
+  readable: "system-ui, sans-serif", allpixel: "\"OL Pixel\", sans-serif", handwriting: "\"OL Hand\", cursive",
+  scribble: "\"OL Scribble\", cursive", comic: "\"OL Comic\", sans-serif", bubbly: "\"OL Bubbly\", sans-serif",
 };
 
 /** A row of pixel-style radio chips for one setting. */

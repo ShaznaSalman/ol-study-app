@@ -42,9 +42,10 @@ const ICONS = {
     "............", ".kkkk.......", "kOOOOk......", "kOOOOkkkkkk.", "kOWWWWWWWWOk", "kYYYYYYYYYYk",
     "kYYYYYYYYYYk", "kYYYYYYYYYYk", "kYYYYYYYYYYk", "kYYYYYYYYYYk", "kkkkkkkkkkkk", "............",
   ],
+  // Three wide spines with gold bands, so the colours still read on a dark background.
   books: [
-    "............", ".kkk........", ".kRk.kkk....", ".kRk.kGk.kkk", ".kRk.kGk.kBk", ".kWk.kWk.kBk",
-    ".kRk.kGk.kWk", ".kRk.kGk.kBk", ".kRk.kGk.kBk", ".kRk.kGk.kBk", "kkkkkkkkkkkk", "............",
+    "............", "kkkk........", "kRRkkkkk....", "kRRkkGGkkkkk", "kYYkkGGkkBBk", "kRRkkWWkkBBk",
+    "kRRkkGGkkWWk", "kRRkkGGkkBBk", "kYYkkGGkkBBk", "kRRkkGGkkBBk", "kkkkkkkkkkkk", "............",
   ],
   trophy: [
     "..kkkkkkkk..", "kkkYYYYYYkkk", "kYkYYWYYYkYk", "kYkYYWYYYkYk", ".kkYYYYYYkk.", "...kYYYYk...",

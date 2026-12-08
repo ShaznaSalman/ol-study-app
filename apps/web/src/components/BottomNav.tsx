@@ -53,7 +53,7 @@ export function BottomNav({ teacher = false, handle = "", avatar = null }: {
     return (
       <li key={item.href}>
         <Link href={item.href} aria-current={active ? "page" : undefined}
-          className={`wiggle-hover font-pixel flex min-h-11 items-center gap-2 border-2 px-2 text-[0.9375rem] no-underline
+          className={`side-item wiggle-hover font-pixel flex min-h-11 items-center gap-2 border-2 px-2 text-[0.9375rem] no-underline
             ${active ? "border-frame bg-surface-muted text-brand-text" : "border-transparent text-ink hover:border-line hover:bg-surface-muted"}`}>
           <span aria-hidden="true" className={`w-3 text-sm ${active ? "pixel-cursor" : "invisible"}`}>▶</span>
           {icon(item)}
@@ -65,7 +65,7 @@ export function BottomNav({ teacher = false, handle = "", avatar = null }: {
   return (
     <>
       <nav aria-label={t("nav.main")}
-        className="fixed inset-y-0 left-0 z-30 hidden w-[17rem] flex-col gap-1 overflow-y-auto border-r-4 border-frame bg-surface px-3 py-4 lg:flex">
+        className="side-nav fixed inset-y-0 left-0 z-30 hidden w-[17rem] flex-col gap-1 overflow-y-auto border-r-4 border-frame bg-surface px-3 py-4 lg:flex">
         <Link href="/" className="font-pixel mb-3 flex items-center gap-2 px-2 text-xl font-bold text-ink no-underline">
           <PixelIcon name="gamepad" size={28} />{APP_NAME}
         </Link>
@@ -74,8 +74,8 @@ export function BottomNav({ teacher = false, handle = "", avatar = null }: {
         <ul className="flex flex-col gap-1">{more.map(side)}</ul>
         {/* A different visitor for each section and time of day. */}
         <div className="mt-auto flex items-end justify-center gap-3 pt-4">
-          <Buddy place={`nav:${path.split("/")[1] ?? ""}`} scale={0.5} />
-          <div className="flex flex-col gap-2">
+          <span className="side-buddy"><Buddy place={`nav:${path.split("/")[1] ?? ""}`} scale={0.5} /></span>
+          <div className="side-tools flex flex-col gap-2">
             <FactButton className="pixel-btn-plain" />
             <MusicToggle className="pixel-btn-plain" />
           </div>

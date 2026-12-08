@@ -1,0 +1,592 @@
+{
+  "paper": {
+    "id": "SL_OL.SCI.PP2025.EN",
+    "subject": "SL_OL.SCI",
+    "year": 2025,
+    "medium": "en",
+    "duration_min": 60
+  },
+  "reviewed_by": "PENDING: a second person must check the chapter mapping",
+  "questions": [
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q01",
+      "stem": "All biomolecules carbohydrates, proteins, lipids and nucleic acids contain,",
+      "options": [
+        "carbon, hydrogen and oxygen.",
+        "carbon, oxygen and nitrogen.",
+        "hydrogen, oxygen and nitrogen.",
+        "carbon, hydrogen and phosphorus."
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C01"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q02",
+      "stem": "An organelle that can be seen when cheek cells are observed under the optical microscope is,",
+      "options": [
+        "Golgi complex.",
+        "mitochondrion.",
+        "nucleus.",
+        "ribosome."
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C06"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q03",
+      "stem": "On a block of wood placed on a smooth horizontal table, horizontal, parallel forces act as shown in the diagram. What is the resultant force acting on the object?",
+      "options": [
+        "12 N to left",
+        "12 N to right",
+        "22 N to left",
+        "22 N to right"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C09",
+      "image": "images/SCI/past/PP2025/q03.png",
+      "image_caption": "Forces of 5 N and 7 N to the left and 24 N to the right on a block"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q04",
+      "stem": "The cause for the pain when stung by red ants is the formic acid which they apply on the sting. Application of which of the following on the sting is most effective to relieve the pain?",
+      "options": [
+        "salt water",
+        "water",
+        "lime water",
+        "vinegar"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C07"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q05",
+      "stem": "Of the following which statement is true?",
+      "options": [
+        "All non- flowering plants are gymnosperms.",
+        "Flowering plants are also called gymnosperms.",
+        "Monocotyledonous and dicotyledonous plants are commonly referred to as angiosperms.",
+        "There are two groups of flowering plants as seed plants and seedless plants."
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C13"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q06",
+      "stem": "A cell, a tissue and an organ in the blood circulatory system respectively are,",
+      "options": [
+        "neutrophils, blood and blood vessels.",
+        "platelets, blood plasma and blood vessels.",
+        "blood capillaries, arteries and heart.",
+        "eusinophils, blood capillaries and heart."
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C06"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q07",
+      "stem": "Which of the following species contains 10 electrons, 11 protons and 12 neutrons?",
+      "options": [
+        "²⁴₁₂Mg²⁺",
+        "²³₁₁Na⁺",
+        "²³₁₁Na",
+        "¹⁹₉F⁻"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C03"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q08",
+      "stem": "The essential oil methyl jasmonate is the cause for the fragrance of jasmine flowers. Which following method could be used to separate methyl jasmonate industrially from jasmine flowers?",
+      "options": [
+        "simple distillation",
+        "steam distillation",
+        "fractional distillation",
+        "paper chromatography"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C03"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q09",
+      "stem": "Which pair of following disorders is an example for the genetic disorders caused by gene mutation?",
+      "options": [
+        "haemophilia and red-green colour blindness",
+        "haemophilia and albinism",
+        "red-green colour blindness and thalassemia",
+        "albinism and thalassemia"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C20"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q10",
+      "stem": "Which of the following option correctly indicates a type of an underground stem and an example relevant to it?",
+      "options": [
+        "rhizome - manioc",
+        "corm - ginger",
+        "bulb - sweet potato",
+        "stem tuber - potato"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C14"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q11",
+      "stem": "The diagram shows the paths of a pair of rays emitted by an object 'O' placed at a certain point on the principal axis perpendicular to it in front of a concave mirror. The image of this object is,",
+      "options": [
+        "real, inverted and magnified.",
+        "real, inverted and equal to the object in size.",
+        "real, upright and reduced.",
+        "virtual, upright and magnified."
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C05",
+      "image": "images/SCI/past/PP2025/q11.png",
+      "image_caption": "Two rays from object O meeting a concave mirror"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q12",
+      "stem": "A transformer is supplied with a power of 690 W from a supply of 230 V. How much is the current supplied to the coil?",
+      "options": [
+        "1 A",
+        "2 A",
+        "3 A",
+        "4 A"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C13"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q13",
+      "stem": "Which option correctly indicates the nature of radio waves and waves created on a water surface?",
+      "options": [
+        "Radio waves: transverse - mechanical; Waves on a water surface: transverse - electromagnetic",
+        "Radio waves: transverse - electromagnetic; Waves on a water surface: transverse - mechanical",
+        "Radio waves: longitudinal - mechanical; Waves on a water surface: longitudinal - mechanical",
+        "Radio waves: longitudinal - electromagnetic; Waves on a water surface: longitudinal - electromagnetic"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C04"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q14",
+      "stem": "A force of 15 N is applied by a light string tied to the end B of a light rod AB which is pivoted at point A as shown in the diagram. How much is the moment of force acting on the rod?",
+      "options": [
+        "(15×5) N clockwise",
+        "(15×5) N anti-clockwise",
+        "(15×3) N clockwise",
+        "(15×3) N anti-clockwise"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C11",
+      "image": "images/SCI/past/PP2025/q14.png",
+      "image_caption": "Rod AB pivoted at A; a 15 N force at B, 3 m from A at right angles"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q15",
+      "stem": "X, Y and Z are three successive elements in the periodic table and X is a noble gas. As which of the following species is Z most likely to exist in its compounds?",
+      "options": [
+        "Z⁺",
+        "Z²⁺",
+        "Z",
+        "Z⁻"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C10"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q16",
+      "stem": "Four rules relating to electromagnetism and electromagnetic induction are given below.\nA - Maxwell's corkscrew rule\nB - Right hand rule\nC - Fleming's left hand rule\nD - Fleming's right hand rule\nOf these, the two rules that can be used to find the direction of the magnetic field around a conductor carrying an electric current are,",
+      "options": [
+        "A and B.",
+        "A and C.",
+        "B and C.",
+        "B and D."
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C13"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q17",
+      "stem": "Consider the following statements.\nA - An unbalanced force does not act on an object at rest freely suspended by a string.\nB - An unbalanced force acts on an object moving with a uniform velocity.\nC - The force exerted on the table by an object kept at rest on a horizontal table is equal to the force exerted by the table on the object in the opposite direction.\nOf the above, the true statement/statements is/are,",
+      "options": [
+        "only A.",
+        "only A and B.",
+        "only A and C.",
+        "only B and C."
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C04"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q18",
+      "stem": "Which of the following option is true about the muscle tissue shown in the figure?",
+      "options": [
+        "uninucleate, has cross striations, is not fatigued whatever",
+        "multinucleate, no cross striations, is not fatigued whatever",
+        "uninucleate, no cross striations, is fatigued on excessive action",
+        "uninucleate, has cross striations, is fatigued on excessive action"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C01",
+      "image": "images/SCI/past/PP2025/q18.png",
+      "image_caption": "The muscle tissue in the question"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q19",
+      "stem": "Of the following factors essential for photosynthesis, which factor cannot be tested in the school laboratory?",
+      "options": [
+        "water",
+        "chlorophyll",
+        "light",
+        "carbon dioxide"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C02"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q20",
+      "stem": "The hydrocarbon with molecular formula C₅H₁₂,",
+      "options": [
+        "is an alkene.",
+        "is a component of biogas.",
+        "can be polymerised.",
+        "forms 6 moles of water on complete combustion of one mole."
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C14"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q21",
+      "stem": "The main reason for the easy flow of electrons across the p-n junction of a forward biased diode is,",
+      "options": [
+        "high energy in the electrons.",
+        "very low value of the potential barrier.",
+        "that the depletion region is very narrow.",
+        "that the doping level is very low."
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C11"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q22",
+      "stem": "There are two immiscible liquids A and B whose densities are ρA and ρB respectively. Three solid spheres X, Y and Z equal in radius and with densities ρX, ρY and ρZ respectively are in the liquids as shown in the diagram. What is the correct statement about them?",
+      "options": [
+        "ρA < ρB and ρX = ρY < ρZ",
+        "ρA < ρB and ρX < ρY < ρZ",
+        "ρA = ρX = ρY and ρB < ρZ",
+        "ρA = ρY < ρX and ρB = ρZ"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C15",
+      "image": "images/SCI/past/PP2025/q22.png",
+      "image_caption": "Spheres X and Y in liquid A above liquid B, and Z at the bottom"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q23",
+      "stem": "u, v and w are three metals lying above hydrogen in the activity series. The method proposed by a group of students to compare their activity was taking a piece from each metal, reacting them with hydrochloric acid separately and comparing the volumes of hydrogen gas liberated within a fixed short period. Which of the following factors is not essential to be kept constant during the experiment?",
+      "options": [
+        "surface area of the metals",
+        "mass of the metals",
+        "temperature of the reaction mixture",
+        "acid concentration of the reaction mixture"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C17"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q24",
+      "stem": "During inspiration,",
+      "options": [
+        "intercostal muscles and the muscles in the diaphragm relax.",
+        "intercostal muscles relax while muscles in the diaphragm contract.",
+        "intercostal muscles contract while muscles in the diaphragm relax.",
+        "intercostal muscles and muscles in the diaphragm contract."
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C06"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q25",
+      "stem": "Consider the following statements about amoeba.\nA - Reproduction occurs by binary fission.\nB - Binary fission occurs only by mitotic division.\nOf the above statements,",
+      "options": [
+        "only statement A is true.",
+        "only statement B is true.",
+        "both statements A and B are true.",
+        "both statements A and B are false."
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C06"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q26",
+      "stem": "Of P, Q, R and S, in which pair of resistor systems is the value of the equivalent resistance the same between X and Y?",
+      "options": [
+        "P and Q",
+        "P and S",
+        "Q and R",
+        "R and S"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C19",
+      "image": "images/SCI/past/PP2025/q26.png",
+      "image_caption": "Resistor systems P, Q, R and S between X and Y"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q27",
+      "stem": "Two metals Q and R react as indicated by the following equations.\nQ(s) + H₂SO₄(aq) → QSO₄(aq) + H₂(g)\nR(s) + H₂SO₄(aq) → RSO₄(aq) + H₂(g)\nR(s) + QSO₄(aq) → no reaction\nWhich of the following can be Q and R respectively?",
+      "options": [
+        "Cu and Zn",
+        "Zn and Mg",
+        "Mg and Cu",
+        "Mg and Zn"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C16"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q28",
+      "stem": "A gas jar filled with a gas X was inverted and placed vertically in a beaker of water. Then, it was seen that the water level inside the gas jar rises rapidly. Gas X can be,",
+      "options": [
+        "Ne.",
+        "N₂.",
+        "CO₂.",
+        "NH₃."
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C16"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q29",
+      "stem": "Which of the following is most likely to be the change represented by the energy level diagram given?",
+      "options": [
+        "dissolving of glucose in water",
+        "combustion of the hydrocarbon, methane",
+        "reaction between zinc and hydrochloric acid",
+        "neutralization between sodium hydroxide and hydrochloric acid"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C08",
+      "image": "images/SCI/past/PP2025/q29.png",
+      "image_caption": "Energy level diagram: products higher than reactants"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q30",
+      "stem": "The heart beat of a person whose head was injured by an accident became irregular and respiration occurred without a control. He happened to vomit also. Thus, it can be inferred that in his brain,",
+      "options": [
+        "cerebellum is damaged.",
+        "medulla oblongata (brain stem) is damaged.",
+        "left cerebral hemisphere is damaged.",
+        "right cerebral hemisphere is damaged."
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C06"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q31",
+      "stem": "The magnetic train operated in Japan is lifted a bit up above the rails after it acquires an adequate speed and made to run forward. What is the main advantage obtained by this modern technological strategy?",
+      "options": [
+        "minimizing train maintenance activities",
+        "minimizing the wear of the rails",
+        "minimizing air resistance acting on the train",
+        "running the train under minimal friction"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C05"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q32",
+      "stem": "Two reactions used to prepare the gases H₂ and CO₂ in the laboratory are given below.\nZn + 2HCl → ZnCl₂ + H₂\nCaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂\nWhat is the mass of CaCO₃ that should be reacted to obtain an amount of moles of CO₂ gas which is equal to the maximum amount of moles of H₂ gas obtainable from 32g of zinc (Zn)? (H = 1; C = 12; O = 16; Ca = 40; Zn = 64)",
+      "options": [
+        "22 g",
+        "44 g",
+        "50 g",
+        "100 g"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C07"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q33",
+      "stem": "In the form of a thin layer, metal X is applied on the iron sheet A and metal Y is applied on the iron sheet B. A small scratch was made at the centre of both sheets. Later, rusting has spread rapidly on A, but B has not been subjected to a considerable damage. The metals X and Y respectively can be,",
+      "options": [
+        "Sn and Zn.",
+        "Zn and Sn.",
+        "Cu and Ag.",
+        "Ag and Cu."
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C12"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q34",
+      "stem": "600 g of water at temperature 80°C were added to a vessel containing 200 g of water at 0°C. What is the final temperature of the mixture? (specific heat capacity of water = 4200 J kg⁻¹°C⁻¹; assume that the vessel does not absorb heat.)",
+      "options": [
+        "53°C",
+        "60°C",
+        "66°C",
+        "70°C"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C09"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q35",
+      "stem": "The areas of cross section of the pistons of a hydraulic jack are x m² and 4x m². How much is the force exerted on the larger piston when a force of 50 N is applied on the smaller piston?",
+      "options": [
+        "50 N",
+        "100 N",
+        "150 N",
+        "200 N"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C15"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q36",
+      "stem": "A, B and C are three sets of simple cells. In the external circuits of the cells A, B and C above, an electric current flows only in,",
+      "options": [
+        "A.",
+        "B.",
+        "A and B.",
+        "A and C."
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C12",
+      "image": "images/SCI/past/PP2025/q36.png",
+      "image_caption": "Simple cells A (zinc and copper), B (zinc and copper electrodes touching) and C (zinc and zinc) in dilute sulphuric acid"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q37",
+      "stem": "Which of the following is a disease which cannot be either controlled or prevented by changing the life style?",
+      "options": [
+        "diabetes",
+        "gastritis",
+        "chronic kidney disease",
+        "haemophilia"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C15"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q38",
+      "stem": "In which phase of the growth curve of population does the number of organisms in the population reach its carrying capacity?",
+      "options": [
+        "first phase",
+        "second phase",
+        "third phase",
+        "fourth phase"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C15"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q39",
+      "stem": "Which of the following statements is true about the ecological pyramids?",
+      "options": [
+        "Number pyramids are always upright.",
+        "In a biomass pyramid, omnivores can exist only as secondary consumers.",
+        "Heavy metals accumulate most in the highest level of a biomass pyramid.",
+        "Biomagnification is the incorporation of a higher amount of energy in the higher trophic levels of an energy pyramid."
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C15"
+    },
+    {
+      "id": "SL_OL.SCI.PP2025.EN.Q40",
+      "stem": "As a student says, nitrogenous nutrients in a soil decrease after a flood due to following reasons.\nA - occurrence of denitrification\nB - percolation deeper into soil (leaching)\nC - getting washed away from the surface soil\nD - decomposition of organic matter\nOf these only,",
+      "options": [
+        "A, B and C are true.",
+        "A, B and D are true.",
+        "A, C and D are true.",
+        "B, C and D are true."
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C15"
+    }
+  ],
+  "answer_keys": {
+    "SL_OL.SCI.PP2025.EN.Q01": {
+      "correct_index": 0
+    },
+    "SL_OL.SCI.PP2025.EN.Q02": {
+      "correct_index": 2
+    },
+    "SL_OL.SCI.PP2025.EN.Q03": {
+      "correct_index": 1
+    },
+    "SL_OL.SCI.PP2025.EN.Q04": {
+      "correct_index": 2
+    },
+    "SL_OL.SCI.PP2025.EN.Q05": {
+      "correct_index": 2
+    },
+    "SL_OL.SCI.PP2025.EN.Q06": {
+      "correct_index": 0
+    },
+    "SL_OL.SCI.PP2025.EN.Q07": {
+      "correct_index": 1
+    },
+    "SL_OL.SCI.PP2025.EN.Q08": {
+      "correct_index": 1
+    },
+    "SL_OL.SCI.PP2025.EN.Q09": {
+      "correct_index": 3
+    },
+    "SL_OL.SCI.PP2025.EN.Q10": {
+      "correct_index": 3
+    },
+    "SL_OL.SCI.PP2025.EN.Q11": {
+      "correct_index": 0,
+      "explanation": "The official marking scheme accepts (1) or (2) for this question."
+    },
+    "SL_OL.SCI.PP2025.EN.Q12": {
+      "correct_index": 2
+    },
+    "SL_OL.SCI.PP2025.EN.Q13": {
+      "correct_index": 1
+    },
+    "SL_OL.SCI.PP2025.EN.Q14": {
+      "correct_index": 2,
+      "explanation": "The official marking scheme gives (3) and accepts every answer for this question."
+    },
+    "SL_OL.SCI.PP2025.EN.Q15": {
+      "correct_index": 1
+    },
+    "SL_OL.SCI.PP2025.EN.Q16": {
+      "correct_index": 0
+    },
+    "SL_OL.SCI.PP2025.EN.Q17": {
+      "correct_index": 2
+    },
+    "SL_OL.SCI.PP2025.EN.Q18": {
+      "correct_index": 0
+    },
+    "SL_OL.SCI.PP2025.EN.Q19": {
+      "correct_index": 0
+    },
+    "SL_OL.SCI.PP2025.EN.Q20": {
+      "correct_index": 3
+    },
+    "SL_OL.SCI.PP2025.EN.Q21": {
+      "correct_index": 2
+    },
+    "SL_OL.SCI.PP2025.EN.Q22": {
+      "correct_index": 1
+    },
+    "SL_OL.SCI.PP2025.EN.Q23": {
+      "correct_index": 1
+    },
+    "SL_OL.SCI.PP2025.EN.Q24": {
+      "correct_index": 3
+    },
+    "SL_OL.SCI.PP2025.EN.Q25": {
+      "correct_index": 2
+    },
+    "SL_OL.SCI.PP2025.EN.Q26": {
+      "correct_index": 1
+    },
+    "SL_OL.SCI.PP2025.EN.Q27": {
+      "correct_index": 3
+    },
+    "SL_OL.SCI.PP2025.EN.Q28": {
+      "correct_index": 3
+    },
+    "SL_OL.SCI.PP2025.EN.Q29": {
+      "correct_index": 0
+    },
+    "SL_OL.SCI.PP2025.EN.Q30": {
+      "correct_index": 1
+    },
+    "SL_OL.SCI.PP2025.EN.Q31": {
+      "correct_index": 3
+    },
+    "SL_OL.SCI.PP2025.EN.Q32": {
+      "correct_index": 2
+    },
+    "SL_OL.SCI.PP2025.EN.Q33": {
+      "correct_index": 0
+    },
+    "SL_OL.SCI.PP2025.EN.Q34": {
+      "correct_index": 1
+    },
+    "SL_OL.SCI.PP2025.EN.Q35": {
+      "correct_index": 3
+    },
+    "SL_OL.SCI.PP2025.EN.Q36": {
+      "correct_index": 0
+    },
+    "SL_OL.SCI.PP2025.EN.Q37": {
+      "correct_index": 3
+    },
+    "SL_OL.SCI.PP2025.EN.Q38": {
+      "correct_index": 3
+    },
+    "SL_OL.SCI.PP2025.EN.Q39": {
+      "correct_index": 2
+    },
+    "SL_OL.SCI.PP2025.EN.Q40": {
+      "correct_index": 0
+    }
+  }
+}

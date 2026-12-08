@@ -59,7 +59,7 @@ export function Seesaw({ back }: { back: string }) {
           {SLOTS.map((at) => (
             <button key={at} type="button" onClick={() => put(at)} disabled={balanced}
               aria-label={t("games.seesaw.slot", { d: Math.abs(at), side: t(at < 0 ? "games.seesaw.left" : "games.seesaw.right") })}
-              className={`min-h-11 rounded-lg border text-sm font-semibold ${pick !== null && !balanced ? "border-brand bg-brand/10" : "border-line"}`}>
+              className={`min-h-11 rounded-lg border text-sm font-semibold ${pick !== null && !balanced ? "border-brand bg-[color-mix(in_srgb,var(--c-brand)_10%,var(--c-surface))]" : "border-line"}`}>
               {Math.abs(at)}
             </button>
           ))}

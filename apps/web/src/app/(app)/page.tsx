@@ -82,7 +82,7 @@ export default async function HomePage() {
       </div>
 
       <div className="flex flex-col gap-3">
-      <nav aria-label={t("home.quickLinks")} className="grid grid-cols-2 gap-3">
+      <nav aria-label={t("home.quickLinks")} className="grid grid-cols-[repeat(auto-fill,minmax(min(100%,11rem),1fr))] gap-3">
         {QUICK.map(([href, icon, key]) => (
           <Link key={href} href={href}
             className="wiggle-hover font-pixel flex min-h-14 items-center gap-3 rounded-2xl border border-line bg-surface p-3 text-ink no-underline hover:-translate-y-0.5 hover:bg-surface-muted">

@@ -7,7 +7,7 @@
 export const LOOK_OPTIONS = {
   theme: ["classic", "candy", "forest", "sunset", "arcade", "pocket"],
   scheme: ["system", "light", "dark"],
-  font: ["pixel", "terminal", "plain", "readable", "allpixel"],
+  font: ["pixel", "terminal", "plain", "readable", "allpixel", "handwriting", "scribble", "comic", "bubbly"],
   size: ["s", "m", "l", "xl"],
   bg: ["grid", "dots", "stars", "checker", "crt", "plain"],
   motion: ["full", "calm"],

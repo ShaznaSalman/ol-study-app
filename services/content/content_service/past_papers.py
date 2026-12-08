@@ -18,6 +18,7 @@ Department of Examinations, Sri Lanka); it is never edited afterwards.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 import sys
@@ -97,6 +98,8 @@ def validate_paper(path: Path, known_chapters: set[str]) -> tuple[PastPaperFile 
             errors.append(f"{q.id}: chapter {q.chapter_id} is not in {p.subject}")
         if len(q.options) != 4:
             errors.append(f"{q.id}: needs 4 options, has {len(q.options)}")
+        if q.image and not (path.parents[3] / q.image).is_file():
+            errors.append(f"{q.id}: image {q.image} not found")
         key = data.answer_keys.get(q.id)
         if key is None:
             errors.append(f"{q.id}: no answer key")
@@ -110,6 +113,16 @@ def validate_paper(path: Path, known_chapters: set[str]) -> tuple[PastPaperFile 
     if extra:
         errors.append(f"{p.id}: answer keys for unknown questions {sorted(extra)[:3]}")
     return data, errors
+
+
+def pending_review(p: PastPaperFile) -> bool:
+    """A paper whose chapter mapping no second person has checked yet: it may be imported, not published."""
+    return p.reviewed_by.strip().upper().startswith("PENDING")
+
+
+def paper_images(p: PastPaperFile) -> list[str]:
+    """The diagrams a paper's questions show (relative to the content root), without duplicates."""
+    return list(dict.fromkeys(q.image for q in p.questions if q.image))
 
 
 def paper_files(root: Path) -> list[Path]:
@@ -180,7 +193,23 @@ def main(argv: list[str] | None = None) -> int:
     try:
         with SupabaseClient(settings.supabase_url, settings.supabase_service_role_key) as client:
             if args.command == "import":
+                waiting = [p.paper.id for p in papers if pending_review(p)]
+                if args.publish and waiting:
+                    print(f"Not published: {', '.join(waiting)} still wait for a second person to check the chapter mapping "
+                          "(reviewed_by). Import without --publish, or add the reviewer's name first.")
+                    return 1
+                known = client.content_file_hashes()
                 for p in papers:
+                    # Diagrams first, so a question never points at a file that is not there yet.
+                    new_rows = []
+                    for rel in paper_images(p):
+                        data = (root / rel).read_bytes()
+                        digest = hashlib.sha256(data).hexdigest()
+                        if known.get(rel) != digest:
+                            client.upload_image(rel, data)
+                            new_rows.append({"path": rel, "sha256": digest, "size_bytes": len(data)})
+                            known[rel] = digest
+                    client.record_content_files(new_rows)
                     res = client.rpc("import_past_paper", {"p_payload": p.model_dump(), "p_publish": args.publish})
                     print(f"{p.paper.id}: {res['questions']} questions")
             else:

@@ -155,7 +155,7 @@ export function PowerBill({ back }: P) {
         {(Object.keys(APPLIANCES) as Appliance[]).map((a) => (
           <button key={a} type="button" onClick={() => toggle(a)} aria-pressed={on.has(a)}
             className={`flex min-h-20 flex-col items-center justify-center rounded-xl border-2 p-1 text-center text-xs font-semibold
-              ${on.has(a) ? "border-brand bg-brand/10" : "border-line opacity-60"} focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand`}>
+              ${on.has(a) ? "border-brand bg-[color-mix(in_srgb,var(--c-brand)_10%,var(--c-surface))]" : "border-line opacity-60"} focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand`}>
             <span aria-hidden="true" className="text-2xl">{APPLIANCES[a].e}</span>
             {t(`games.power-bill.items.${a}`)}
             <span className="font-normal text-muted">{APPLIANCES[a].w} W · {APPLIANCES[a].h} h</span>

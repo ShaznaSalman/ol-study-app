@@ -1,0 +1,594 @@
+{
+  "paper": {
+    "id": "SL_OL.SCI.PP2023.EN",
+    "subject": "SL_OL.SCI",
+    "year": 2023,
+    "medium": "en",
+    "duration_min": 60
+  },
+  "reviewed_by": "PENDING: a second person must check the chapter mapping",
+  "questions": [
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q01",
+      "stem": "Urea which is an excretory product is produced in",
+      "options": [
+        "kidneys.",
+        "liver.",
+        "urinary bladder.",
+        "nephrons."
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C06"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q02",
+      "stem": "What is the unit of power?",
+      "options": [
+        "W s",
+        "W s⁻¹",
+        "J s",
+        "J s⁻¹"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C18"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q03",
+      "stem": "The formula of an isopropyl alcohol molecule is (CH₃)₂CHOH. What is the number of atoms in this molecule?",
+      "options": [
+        "8",
+        "10",
+        "11",
+        "12"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C14"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q04",
+      "stem": "What is the tissue that transports food produced in plant leaves throughout the plant body?",
+      "options": [
+        "xylem",
+        "phloem",
+        "cambium",
+        "sclerenchyma"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C01"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q05",
+      "stem": "When two objects are rubbed together and one of them gets positively charged, transferred to the other are",
+      "options": [
+        "electrons.",
+        "protons.",
+        "neutrons.",
+        "electrons and protons."
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C03"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q06",
+      "stem": "Which of the following includes an acidic oxide, an amphoteric oxide and a basic oxide in respective order?",
+      "options": [
+        "SO₃, Al₂O₃, SiO₂",
+        "SO₃, Al₂O₃, MgO",
+        "CO₂, SiO₂, MgO",
+        "SiO₂, CO₂, Al₂O₃"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C07"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q07",
+      "stem": "In a plant cell ........ can be called a non-living structure.",
+      "options": [
+        "cell wall",
+        "plasma membrane",
+        "ribosomes",
+        "Golgi body"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C06"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q08",
+      "stem": "Another morphological feature of a plant bearing the leaves with the venation shown in the diagram is",
+      "options": [
+        "presence of a tap root system.",
+        "having a branched stem.",
+        "having one cotyledon in the seed.",
+        "bearing tetramerous or pentamerous flowers."
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C13",
+      "image": "images/SCI/past/PP2023/q08.png",
+      "image_caption": "A leaf with veins running side by side from base to tip"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q09",
+      "stem": "Which of the following statements on electromagnetic waves is false?",
+      "options": [
+        "They transmit energy.",
+        "They travel with a speed of 3×10⁸ m s⁻¹ in vacuum.",
+        "Frequency is less in a material medium than in vacuum.",
+        "Speed is less in a material medium than in vacuum."
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C04"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q10",
+      "stem": "Which of the following statements is true about ionic compounds?",
+      "options": [
+        "They conduct electricity in the solid state.",
+        "All dissolve well in water.",
+        "Boiling points and melting points take high values.",
+        "They do not conduct electricity in the fused state."
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C10"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q11",
+      "stem": "Following symptoms are seen in a person suffering from a disease in the respiratory system.\n• release of blood with cough\n• loss in body weight\n• high fatigue\nThis person would have contracted",
+      "options": [
+        "pneumonia.",
+        "bronchitis.",
+        "tuberculosis.",
+        "silicosis."
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C06"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q12",
+      "stem": "Questions 12 and 13 are based on the cell in the figure: zinc and copper plates in dilute sulphuric acid, joined by a wire.\nIn the direction shown by the arrow, which of the following flow(s) in the external circuit?",
+      "options": [
+        "conventional current",
+        "electrons",
+        "Zn²⁺ ions",
+        "Cu²⁺ ions"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C12",
+      "image": "images/SCI/past/PP2023/q12.png",
+      "image_caption": "Zinc and copper plates in dilute sulphuric acid, joined by a wire with an arrow"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q13",
+      "stem": "Questions 12 and 13 are based on the cell in the figure: zinc and copper plates in dilute sulphuric acid, joined by a wire.\nWhat is the cathodic reaction taking place in the above cell?",
+      "options": [
+        "Zn²⁺(aq) + 2e → Zn(s)",
+        "Cu²⁺(aq) + 2e → Cu(s)",
+        "2H⁺(aq) + 2e → H₂(g)",
+        "4OH⁻(aq) + 4e → O₂(g) + 2H₂O(l)"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C12",
+      "image": "images/SCI/past/PP2023/q12.png",
+      "image_caption": "Zinc and copper plates in dilute sulphuric acid, joined by a wire with an arrow"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q14",
+      "stem": "Consider the following statements regarding refraction of light.\nA - Light refracts only when it travels from a rarer medium to a denser medium.\nB - Reason for the refraction is the difference in the speed of light in the two media.\nC - Frequency of light changes during refraction.\nOf the above, true statement(s) is/are",
+      "options": [
+        "only A.",
+        "only B.",
+        "only A and C.",
+        "only B and C."
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C05"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q15",
+      "stem": "The acceleration due to gravity on the Earth is 10 m s⁻². On the moon its value is 1/6 the value on the Earth. What is the weight of an object on the moon if it weighs 60 N on the Earth?",
+      "options": [
+        "10 N",
+        "60 N",
+        "100 N",
+        "360 N"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C04"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q16",
+      "stem": "Of the following characteristics, what are the characteristics common only to Aves and Mammalia belonging to the vertebrate animal group?\nA - warm bloodedness\nB - skin covered with hair\nC - bony internal skeleton\nD - four chambered heart",
+      "options": [
+        "A and B",
+        "A and D",
+        "B and C",
+        "C and D"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C13"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q17",
+      "stem": "Which of the following is false about metals?",
+      "options": [
+        "Majority of the elements are metals.",
+        "All metals conduct electricity.",
+        "Metal atoms lose electrons and form positive ions.",
+        "All metals react with acids and liberate hydrogen."
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C16"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q18",
+      "stem": "When a few drops of methyl orange were added to a certain solution, it turned red. Which of the following is most likely to be the pH value of that solution?",
+      "options": [
+        "2",
+        "7",
+        "12",
+        "14"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C07"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q19",
+      "stem": "It takes four seconds for an ultrasonic wave sent by a ship to the bottom of the sea to be reflected and come back to the ship. If the depth to the bottom of the sea is 2880 m, what is the speed of the ultrasonic wave in sea water?",
+      "options": [
+        "720 m s⁻¹",
+        "1440 m s⁻¹",
+        "2880 m s⁻¹",
+        "3700 m s⁻¹"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C04"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q20",
+      "stem": "Given below are some properties of a gas.\n• can be burnt easily\n• density is less than that of air\n• slightly soluble in water\nThis gas is",
+      "options": [
+        "hydrogen.",
+        "nitrogen.",
+        "oxygen.",
+        "carbon dioxide."
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C16"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q21",
+      "stem": "What is the part belonging to the central nervous system which controls the rate of heart beat?",
+      "options": [
+        "cerebrum",
+        "cerebellum",
+        "spinal cord",
+        "medulla oblongata"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C06"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q22",
+      "stem": "Consider the following statements about the resistance of a conductor.\nA - depends on the potential difference between the two ends of the conductor\nB - directly proportional to the length of the conductor\nC - depends on the current flowing through the conductor\nOf the above, the true statement(s) is/are,",
+      "options": [
+        "only A.",
+        "only B.",
+        "only A and B.",
+        "only A and C."
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C19"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q23",
+      "stem": "What is the amount of moles of calcium carbonate in 10 g of calcium carbonate? (CaCO₃ = 100)",
+      "options": [
+        "0.01",
+        "0.1",
+        "1",
+        "10"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C07"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q24",
+      "stem": "Select the correct statement about carbohydrates.",
+      "options": [
+        "All carbohydrates are water-soluble.",
+        "All carbohydrates are crystalline.",
+        "In carbohydrates, ratio between C and H is 1 : 2.",
+        "Glucose is the structural unit of carbohydrates."
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C01"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q25",
+      "stem": "The figure at the top shows a bimetal strip made of two metals A and B. Of these, the metal expanding more is A while the metal expanding less is B. In which of the following ways does the shape of the bimetal strip change when its temperature is increased?",
+      "options": [
+        "Shape (1)",
+        "Shape (2)",
+        "Shape (3)",
+        "Shape (4)"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C09",
+      "image": "images/SCI/past/PP2023/q25.png",
+      "image_caption": "Top: a straight bimetal strip, A above B. Below: four shapes (1) to (4)"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q26",
+      "stem": "If an object made up of a solid substance is to float in a liquid,",
+      "options": [
+        "the density of the solid substance should be less than the density of the liquid.",
+        "the mass of the solid object should be equal to the mass of the liquid displaced.",
+        "weight of the solid object should be equal to the weight of the liquid volume displaced by it.",
+        "weight of the solid object should be less than the upthrust acting on it."
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C15"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q27",
+      "stem": "Of the offspring produced by the interbreeding of two organisms with the genotype Tt, the numbers of the genotypes and the phenotypes differing from one another respectively are",
+      "options": [
+        "2 and 1.",
+        "3 and 2.",
+        "4 and 2.",
+        "4 and 3."
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C20"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q28",
+      "stem": "The figure indicates how three identical bulbs A, B and C and a resistor R are connected in a circuit. Which statement correctly indicates the relationship among the brightness of the bulbs A, B and C?",
+      "options": [
+        "A < B < C",
+        "A = B = C",
+        "A = B < C",
+        "A < C < B"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C19",
+      "image": "images/SCI/past/PP2023/q28.png",
+      "image_caption": "Bulb A in series with resistor R, in parallel with bulb B, then in series with bulb C and a cell"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q29",
+      "stem": "Indicated below is the reaction between haematite and carbon monoxide.\nFe₂O₃ + 3CO → 2Fe + 3CO₂\nWhat is the mass of Fe that can be produced using one mole of Fe₂O₃? (Fe = 56)",
+      "options": [
+        "28 g",
+        "56 g",
+        "112 g",
+        "168 g"
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C07"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q30",
+      "stem": "The amount of platelets in the blood of a person subjected to a viral infection has decreased below the normal value. As a result of it, in his body,",
+      "options": [
+        "transport of oxygen becomes faster.",
+        "production of antibodies is suppressed.",
+        "clotting of blood does not occur properly.",
+        "transport of hormones becomes slower."
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C06"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q31",
+      "stem": "Figures A, B and C show how coplanar forces are applied on three rectangular sheets. Of the above, the sheet(s) in equilibrium is/are",
+      "options": [
+        "only A.",
+        "only B.",
+        "only A and C.",
+        "all A, B and C."
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C12",
+      "image": "images/SCI/past/PP2023/q31.png",
+      "image_caption": "Sheet A: 5 N and 5 N up, 10 N down. Sheet B: 5 N up-left, 5 N up-right, 10 N down. Sheet C: 5 N up at one side, 5 N down at the other"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q32",
+      "stem": "A - Catalysts increase the rate of a chemical reaction.\nB - At the end of the reaction, the chemical composition of the catalyst changes.\nOf the above,",
+      "options": [
+        "both the statements A and B are true.",
+        "statement A is true while statement B is false.",
+        "both the statements A and B are false.",
+        "statement A is false while statement B is true."
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C17"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q33",
+      "stem": "The set ups (1), (2), (3) and (4) shown in the figures were prepared by adding equal volumes of water with equal concentration of carbon dioxide to four identical test tubes. In which set up will there be the lowest carbon dioxide concentration after exposing these four set ups for three hours to identical conditions of light?",
+      "options": [
+        "Set up (1)",
+        "Set up (2)",
+        "Set up (3)",
+        "Set up (4)"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C02",
+      "image": "images/SCI/past/PP2023/q33.png",
+      "image_caption": "Four test tubes: (1) plant and snail under oil, (2) the same wrapped in black paper, (3) plant only, (4) snail only"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q34",
+      "stem": "Consider the following statements on polymers.\nA - have a very high relative molecular mass\nB - small molecules contributing to make them are known as repeating units\nC - can be classified as artificial and natural based on origin\nOf these, the true statement(s) is/are,",
+      "options": [
+        "only A.",
+        "only B.",
+        "only A and C.",
+        "only B and C."
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C14"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q35",
+      "stem": "The figure illustrates how two insulated copper coils A and B are wound around a soft iron core. Which of the following statement is true about this arrangement?",
+      "options": [
+        "The moment the switch S is closed, a current flows in A while no current flows in B.",
+        "When the switch S is kept continuously closed, a current flows in A and a current flows in B too.",
+        "Only the moment the switch S is closed, a current flows in B.",
+        "Only the moment the switch S is opened and is closed, a current flows in B."
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C13",
+      "image": "images/SCI/past/PP2023/q35.png",
+      "image_caption": "Coils A and B on one soft iron core: A with switch S and a cell, B with a galvanometer G"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q36",
+      "stem": "Of the following statements on the velocity-time graphs, which one is false?",
+      "options": [
+        "The area covered by the graph gives the displacement of the object.",
+        "The graph starts from the origin for the objects starting their motion from the state of rest.",
+        "The gradient of the graph is zero in a motion where the velocity varies with time.",
+        "The gradient of the graph gives the acceleration / deceleration."
+      ],
+      "chapter_id": "SL_OL.SCI.G10.C02"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q37",
+      "stem": "What is the pollutant that contributes to the abnormal growth of algae population in oceanic ecosystems?",
+      "options": [
+        "heavy metals",
+        "sulphate",
+        "nuclear waste",
+        "phosphate"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C15"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q38",
+      "stem": "During the discussions held with a few adults living in coastal areas, they stated that at present, they witness an increase in the number of outbreaks of storms occurring per year and their severity while coastal erosion occurs largely. Which of the following environmental phenomenon contributes most to this condition?",
+      "options": [
+        "global warming",
+        "greenhouse effect",
+        "ozone layer depletion",
+        "eutrophication"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C15"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q39",
+      "stem": "The environmental pyramids always indicated in an upright way are,",
+      "options": [
+        "biomass pyramids.",
+        "number pyramids.",
+        "energy pyramids.",
+        "energy pyramids and biomass pyramids."
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C15"
+    },
+    {
+      "id": "SL_OL.SCI.PP2023.EN.Q40",
+      "stem": "Which of the following practices is an example for the principle of recycling?",
+      "options": [
+        "making door mats from the Denim trousers no more in use",
+        "younger brother wearing the clothes used by his elder brother",
+        "using the same cloth bag to carry foodstuffs bought day-to-day",
+        "restitching and wearing a clothe whose stitches have gone undone"
+      ],
+      "chapter_id": "SL_OL.SCI.G11.C15"
+    }
+  ],
+  "answer_keys": {
+    "SL_OL.SCI.PP2023.EN.Q01": {
+      "correct_index": 1
+    },
+    "SL_OL.SCI.PP2023.EN.Q02": {
+      "correct_index": 3
+    },
+    "SL_OL.SCI.PP2023.EN.Q03": {
+      "correct_index": 3
+    },
+    "SL_OL.SCI.PP2023.EN.Q04": {
+      "correct_index": 1
+    },
+    "SL_OL.SCI.PP2023.EN.Q05": {
+      "correct_index": 0
+    },
+    "SL_OL.SCI.PP2023.EN.Q06": {
+      "correct_index": 1
+    },
+    "SL_OL.SCI.PP2023.EN.Q07": {
+      "correct_index": 0
+    },
+    "SL_OL.SCI.PP2023.EN.Q08": {
+      "correct_index": 2
+    },
+    "SL_OL.SCI.PP2023.EN.Q09": {
+      "correct_index": 2,
+      "explanation": "The official marking scheme gives (3) and accepts every answer for this question."
+    },
+    "SL_OL.SCI.PP2023.EN.Q10": {
+      "correct_index": 2
+    },
+    "SL_OL.SCI.PP2023.EN.Q11": {
+      "correct_index": 2
+    },
+    "SL_OL.SCI.PP2023.EN.Q12": {
+      "correct_index": 1
+    },
+    "SL_OL.SCI.PP2023.EN.Q13": {
+      "correct_index": 2
+    },
+    "SL_OL.SCI.PP2023.EN.Q14": {
+      "correct_index": 1
+    },
+    "SL_OL.SCI.PP2023.EN.Q15": {
+      "correct_index": 0
+    },
+    "SL_OL.SCI.PP2023.EN.Q16": {
+      "correct_index": 1
+    },
+    "SL_OL.SCI.PP2023.EN.Q17": {
+      "correct_index": 3
+    },
+    "SL_OL.SCI.PP2023.EN.Q18": {
+      "correct_index": 0
+    },
+    "SL_OL.SCI.PP2023.EN.Q19": {
+      "correct_index": 1
+    },
+    "SL_OL.SCI.PP2023.EN.Q20": {
+      "correct_index": 0
+    },
+    "SL_OL.SCI.PP2023.EN.Q21": {
+      "correct_index": 3
+    },
+    "SL_OL.SCI.PP2023.EN.Q22": {
+      "correct_index": 1
+    },
+    "SL_OL.SCI.PP2023.EN.Q23": {
+      "correct_index": 1
+    },
+    "SL_OL.SCI.PP2023.EN.Q24": {
+      "correct_index": 3,
+      "explanation": "The official marking scheme gives (4) and accepts every answer for this question."
+    },
+    "SL_OL.SCI.PP2023.EN.Q25": {
+      "correct_index": 3
+    },
+    "SL_OL.SCI.PP2023.EN.Q26": {
+      "correct_index": 2,
+      "explanation": "The official marking scheme accepts (3) or (2): a floating object displaces its own mass of liquid, so its weight equals the weight of liquid displaced."
+    },
+    "SL_OL.SCI.PP2023.EN.Q27": {
+      "correct_index": 1
+    },
+    "SL_OL.SCI.PP2023.EN.Q28": {
+      "correct_index": 0
+    },
+    "SL_OL.SCI.PP2023.EN.Q29": {
+      "correct_index": 2
+    },
+    "SL_OL.SCI.PP2023.EN.Q30": {
+      "correct_index": 2
+    },
+    "SL_OL.SCI.PP2023.EN.Q31": {
+      "correct_index": 0
+    },
+    "SL_OL.SCI.PP2023.EN.Q32": {
+      "correct_index": 1
+    },
+    "SL_OL.SCI.PP2023.EN.Q33": {
+      "correct_index": 2
+    },
+    "SL_OL.SCI.PP2023.EN.Q34": {
+      "correct_index": 2
+    },
+    "SL_OL.SCI.PP2023.EN.Q35": {
+      "correct_index": 3
+    },
+    "SL_OL.SCI.PP2023.EN.Q36": {
+      "correct_index": 2
+    },
+    "SL_OL.SCI.PP2023.EN.Q37": {
+      "correct_index": 3
+    },
+    "SL_OL.SCI.PP2023.EN.Q38": {
+      "correct_index": 0
+    },
+    "SL_OL.SCI.PP2023.EN.Q39": {
+      "correct_index": 2,
+      "explanation": "The official marking scheme gives (3) and accepts every answer for this question."
+    },
+    "SL_OL.SCI.PP2023.EN.Q40": {
+      "correct_index": 0
+    }
+  }
+}

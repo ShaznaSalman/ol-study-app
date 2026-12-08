@@ -50,10 +50,10 @@ export function SortGame({ slug, rounds, back }: { slug: GameSlug; rounds: SortR
         {round.bins.map((b) => (
           <button key={b} type="button" onClick={() => drop(b)}
             className={`flex min-h-20 flex-col items-stretch gap-1 rounded-xl border-2 border-dashed p-2 text-left
-              ${pick ? "border-brand bg-brand/5" : "border-line"} focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand`}>
+              ${pick ? "border-brand bg-[color-mix(in_srgb,var(--c-brand)_5%,var(--c-surface))]" : "border-line"} focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand`}>
             <span className="text-sm font-bold">{t(`games.${slug}.bins.${b}`)}</span>
             {Object.entries(placed).filter(([, bin]) => bin === b).map(([i]) => (
-              <span key={i} className="rounded-lg bg-success/15 px-2 py-0.5 text-sm">✓ {t(`games.${slug}.items.${i}`)}</span>
+              <span key={i} className="rounded-lg bg-[color-mix(in_srgb,var(--c-success)_15%,var(--c-surface))] px-2 py-0.5 text-sm">✓ {t(`games.${slug}.items.${i}`)}</span>
             ))}
           </button>
         ))}
@@ -103,7 +103,7 @@ export function SequenceGame({ slug, rounds, back }: { slug: GameSlug; rounds: S
       <ol className="flex flex-wrap items-center justify-center gap-1.5" aria-label={t(`games.${slug}.roundNames.${round.id}`)}>
         {round.steps.map((s, i) => (
           <li key={s} className="flex items-center gap-1.5">
-            <span className={`rounded-xl border-2 px-2.5 py-1.5 text-sm font-semibold ${i < count ? "border-success bg-success/15" : "border-dashed border-line text-muted"}`}>
+            <span className={`rounded-xl border-2 px-2.5 py-1.5 text-sm font-semibold ${i < count ? "border-success bg-[color-mix(in_srgb,var(--c-success)_15%,var(--c-surface))]" : "border-dashed border-line text-muted"}`}>
               {i < count ? t(`games.${slug}.steps.${s}`) : i + 1}
             </span>
             {i + 1 < round.steps.length ? <span aria-hidden="true" className="text-muted">→</span> : null}

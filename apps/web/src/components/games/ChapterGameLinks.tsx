@@ -8,7 +8,7 @@ export function ChapterGameLinks({ chapterId, t }: { chapterId: string; t: (key:
   if (!games.length) return null;
   const from = encodeURIComponent(`/chapter/${chapterId}/activities`);
   return (
-    <section aria-labelledby="try-game" className="flex flex-col gap-2 rounded-2xl border-2 border-brand/40 bg-brand/5 p-4">
+    <section aria-labelledby="try-game" className="flex flex-col gap-2 rounded-2xl border-2 border-brand/40 bg-[color-mix(in_srgb,var(--c-brand)_5%,var(--c-surface))] p-4">
       <h2 id="try-game" className="text-lg font-semibold"><span aria-hidden="true">🎮 </span>{t("chapter.tryAsGame")}</h2>
       <p className="text-sm text-muted">{t("chapter.tryAsGameHint")}</p>
       <ul className="flex flex-wrap gap-2">
