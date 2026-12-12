@@ -5,6 +5,9 @@
  *
  *   node tools/doc-screenshots/mock-supabase.cjs        (then run the app with `pnpm dev`)
  *
+ * Signing in: the app's login sends an email link, which the mock cannot send. Open
+ * http://localhost:54321/dev-login instead and pick a test user: it sets the session cookie and opens the app.
+ *
  * Never point a deployed app at this: it trusts any token and has no security at all.
  */
 const http = require("node:http");
@@ -26,7 +29,7 @@ function rng(seed) {
 }
 
 /* ---------- users ---------- */
-const { USERS, S } = require("./ids.cjs");
+const { USERS, S, sessionCookie } = require("./ids.cjs");
 const userById = (id) => Object.values(USERS).find((u) => u.id === id);
 
 /* ---------- content tables from the real chapter files ---------- */
@@ -416,6 +419,16 @@ http.createServer((req, res) => {
     const user = userFromToken(req.headers.authorization);
     log(req.method, url.pathname + url.search, user?.handle ?? "-");
 
+    if (url.pathname === "/dev-login") {
+      const u = USERS[url.searchParams.get("as")];
+      if (u) {
+        const c = sessionCookie(u);
+        return send(res, 302, "", { Location: "http://localhost:3000/", "Set-Cookie": `${c.name}=${c.value}; Path=/; SameSite=Lax; Max-Age=604800` });
+      }
+      const links = Object.entries(USERS).map(([k, x]) => `<li><a href="?as=${k}">${k}</a> (${x.handle}, ${x.email})</li>`).join("");
+      return send(res, 200, `<!doctype html><meta charset=utf-8><title>Dev sign-in</title><body style="font:18px system-ui;margin:3rem">
+<h1>Sign in to the local app as</h1><ul>${links}</ul><p>Mock only: no password, no email.</p>`, { "Content-Type": "text/html; charset=utf-8" });
+    }
     if (url.pathname === "/auth/v1/user") return user ? send(res, 200, authUser(user)) : send(res, 401, { code: 401, msg: "invalid JWT" });
     if (url.pathname.startsWith("/auth/v1/")) return send(res, 200, {});
 
@@ -470,4 +483,5 @@ http.createServer((req, res) => {
     send(res, 404, { message: "not mocked" });
   });
 }).listen(PORT, () => console.log(`mock Supabase on http://localhost:${PORT}: ${T.chapters.length} chapters, ${T.questions.length} questions`));
+
 
