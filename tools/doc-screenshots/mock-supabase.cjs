@@ -7,6 +7,7 @@
  *
  * Signing in: the app's login sends an email link, which the mock cannot send. Open
  * http://localhost:54321/dev-login instead and pick a test user: it sets the session cookie and opens the app.
+ * Paper downloads: the mock also stands in for the content service on :8000, returning a sample PDF.
  *
  * Never point a deployed app at this: it trusts any token and has no security at all.
  */
@@ -485,3 +486,24 @@ http.createServer((req, res) => {
 }).listen(PORT, () => console.log(`mock Supabase on http://localhost:${PORT}: ${T.chapters.length} chapters, ${T.questions.length} questions`));
 
 
+/*
+ * Stand-in for the content service (services/content) on :8000, which the app calls for paper and class-set
+ * downloads. The real service checks that the token is truly signed, so it cannot run against this mock.
+ * Here any mock session gets a sample PDF; no session gets 401, as in the real service.
+ */
+const CONTENT_PORT = 8000;
+http.createServer((req, res) => {
+  const cors = { "Access-Control-Allow-Origin": "http://localhost:3000", "Access-Control-Allow-Headers": "Authorization",
+    "Access-Control-Expose-Headers": "Content-Disposition" };
+  if (req.method === "OPTIONS") { res.writeHead(204, cors); return res.end(); }
+  const url = new URL(req.url, `http://localhost:${CONTENT_PORT}`);
+  const json = (status, body) => { res.writeHead(status, { ...cors, "Content-Type": "application/json" }); res.end(JSON.stringify(body)); };
+  if (url.pathname === "/health") return json(200, { status: "ok", env: "mock" });
+  const m = url.pathname.match(/^\/(papers|chapters)\/([^/]+)\/(download|class-set)$/);
+  if (!m) return json(404, { detail: "not mocked" });
+  const user = userFromToken(req.headers.authorization);
+  if (!user) return json(401, { detail: "sign in to download" });
+  const id = decodeURIComponent(m[2]), name = `${id.replace(/[^\w.-]+/g, "-")}${m[3] === "class-set" ? "-class-set" : ""}.pdf`;
+  res.writeHead(200, { ...cors, "Content-Type": "application/pdf", "Content-Disposition": `attachment; filename="${name}"` });
+  res.end(pdf(`${id} (sample PDF from the mock)`));
+}).listen(CONTENT_PORT, () => console.log(`mock content service on http://localhost:${CONTENT_PORT}`));
