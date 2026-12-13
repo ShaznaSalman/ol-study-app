@@ -1,11 +1,23 @@
 /**
- * Background chiptune music, made live with the Web Audio API (no audio files). Two short loops:
- * - "chill": slow and soft, for revising (C, Am, F, G);
- * - "arcade": quick and bouncy, for the Science games (Am, F, C, G) with drums.
+ * Background chiptune music, made live with the Web Audio API (no audio files). Short original loops:
+ * - calm, for revising: "chill" (C Am F G), "lofi" (jazzy sevenths, soft beat), "space" (slow and dreamy),
+ *   "rain" (gentle, in G);
+ * - bouncy, for the Science games: "arcade" (Am F C G with drums), "island" (sunny marimba), "boss" (fast, E minor).
+ * A playlist of several tracks moves to the next one every two loops (see MIXES).
  * Off unless the student turns it on (Me > Look and feel, or the 🎵 button in the menu), quiet, and it stops
  * while the tab is hidden.
  */
-export type TrackId = "chill" | "arcade";
+export type TrackId = "chill" | "lofi" | "space" | "rain" | "arcade" | "island" | "boss";
+
+/** Track groups: Auto plays the calm mix while studying and the game mix in the games; Shuffle plays them all. */
+export const MIXES = {
+  calm: ["chill", "lofi", "rain", "space"],
+  games: ["arcade", "island", "boss"],
+  all: ["chill", "arcade", "lofi", "island", "rain", "boss", "space"],
+} satisfies Record<string, TrackId[]>;
+
+/** Loops of one track before a playlist moves on. */
+const LOOPS_PER_TRACK = 2;
 
 type Track = {
   bpm: number;
@@ -18,7 +30,12 @@ type Track = {
   drums?: string;
   leadWave: OscillatorType;
   leadVol: number;
+  /** The soft arpeggio: square by default, quiet. */
+  chordWave?: OscillatorType;
+  chordVol?: number;
 };
+
+const bars = (...b: string[]) => b.join(" ");
 
 const twice = (line: string) => `${line} ${line}`;
 
@@ -46,7 +63,65 @@ const TRACKS: Record<TrackId, Track> = {
     leadWave: "square",
     leadVol: 0.55,
   },
+  lofi: {
+    bpm: 78,
+    lead: bars("A4 - C5 - E5 - D5 C5", "B4 - - - G4 - . .", "A4 - F4 - A4 C5 D5 -", "E5 - - - . . G4 -",
+      "A4 - C5 - E5 - G5 E5", "D5 - B4 - G4 - B4 D5", "C5 - A4 - F4 - A4 C5", "E5 - - - - - . ."),
+    bass: twice("F2 - - - F2 - C3 - E2 - - - E2 - B2 - D2 - - - D2 - A2 - C2 - - - C2 - G2 -"),
+    chords: ["F3 A3 C4 E4", "E3 G3 B3 D4", "D3 F3 A3 C4", "C3 E3 G3 B3", "F3 A3 C4 E4", "E3 G3 B3 D4", "D3 F3 A3 C4", "C3 E3 G3 B3"],
+    drums: "k . h . s . h .",
+    leadWave: "sine",
+    leadVol: 1,
+    chordWave: "triangle",
+    chordVol: 0.2,
+  },
+  space: {
+    bpm: 66,
+    lead: bars("D5 - - - - - F5 -", "E5 - - - D5 - - -", "C5 - - - - - A4 -", "G4 - - - - - - -",
+      "D5 - - - A5 - - -", "G5 - F5 - D5 - - -", "C5 - - - F5 - E5 -", "C5 - - - - - . ."),
+    bass: twice("D2 - - - - - - - Bb1 - - - - - - - F2 - - - - - - - C2 - - - - - - -"),
+    chords: ["D4 F4 A4", "Bb3 D4 F4", "F3 A3 C4", "C4 E4 G4", "D4 F4 A4", "Bb3 D4 F4", "F3 A3 C4", "C4 E4 G4"],
+    leadWave: "sine",
+    leadVol: 0.9,
+    chordWave: "sine",
+    chordVol: 0.25,
+  },
+  rain: {
+    bpm: 72,
+    lead: bars("B4 - D5 - G5 - - -", "F#5 - E5 - D5 - - -", "E5 - G5 - B5 - A5 G5", "E5 - - - . . . .",
+      "B4 - D5 - G5 - A5 -", "B5 - A5 - F#5 - D5 -", "E5 - D5 - B4 - G4 -", "C5 - - - - - . ."),
+    bass: twice("G2 - - - D3 - - - D2 - - - A2 - - - E2 - - - B2 - - - C2 - - - G2 - - -"),
+    chords: ["G3 B3 D4", "D3 F#3 A3", "E3 G3 B3", "C3 E3 G3", "G3 B3 D4", "D3 F#3 A3", "E3 G3 B3", "C3 E3 G3"],
+    leadWave: "triangle",
+    leadVol: 0.8,
+    chordWave: "triangle",
+    chordVol: 0.22,
+  },
+  island: {
+    bpm: 112,
+    lead: bars("E5 G5 . G5 E5 . C5 .", "F5 A5 . A5 C6 . A5 .", "G5 . B5 . D6 . B5 G5", "E5 - C5 - . . G4 .",
+      "A4 C5 E5 . A5 . E5 .", "F5 . A5 . C6 A5 F5 .", "D5 . G5 . B5 . D6 .", "C6 - . . G5 . C6 ."),
+    bass: bars("C3 . G2 . C3 . G2 .", "F2 . C3 . F2 . C3 .", "G2 . D3 . G2 . D3 .", "C3 . G2 . C3 - - -",
+      "A2 . E3 . A2 . E3 .", "F2 . C3 . F2 . C3 .", "G2 . D3 . G2 . B2 .", "C3 . G2 . C3 - - -"),
+    chords: ["C4 E4 G4", "F4 A4 C5", "G4 B4 D5", "C4 E4 G4", "A3 C4 E4", "F4 A4 C5", "G4 B4 D5", "C4 E4 G4"],
+    drums: "k h . h s h . h",
+    leadWave: "sine",
+    leadVol: 1,
+  },
+  boss: {
+    bpm: 156,
+    lead: bars("E5 . E5 G5 B5 - A5 G5", "E5 - G5 - C6 - B5 G5", "F#5 . F#5 A5 D6 - C6 A5", "B5 - - - D#5 - F#5 -",
+      "E5 G5 B5 E6 B5 G5 E5 G5", "C6 - B5 - G5 - E5 -", "D5 F#5 A5 D6 A5 F#5 D5 F#5", "B5 - A5 - G5 - F#5 -"),
+    bass: twice(bars("E2 E2 E3 E2 E2 E2 E3 E2", "C2 C2 C3 C2 C2 C2 C3 C2", "D2 D2 D3 D2 D2 D2 D3 D2", "B1 B1 B2 B1 B1 B1 B2 B1")),
+    chords: ["E4 G4 B4", "C4 E4 G4", "D4 F#4 A4", "B3 D#4 F#4", "E4 G4 B4", "C4 E4 G4", "D4 F#4 A4", "B3 D#4 F#4"],
+    drums: "k h s h k k s s",
+    leadWave: "square",
+    leadVol: 0.5,
+  },
 };
+
+/** For tests: every track's lines, to check they parse and fill whole bars. */
+export const TRACK_LINES = Object.fromEntries(Object.entries(TRACKS).map(([id, t]) => [id, { lead: t.lead, bass: t.bass, chords: t.chords, drums: t.drums }]));
 
 const SEMI: Record<string, number> = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 };
 
@@ -82,6 +157,8 @@ class Player {
   private step = 0;
   private next = 0;
   private track: TrackId | null = null;
+  private list: TrackId[] = [];
+  private loops = 0;
   private parsed: { lead: (Ev | null)[]; bass: (Ev | null)[]; chords: number[][]; drums: string[] } | null = null;
 
   private ctx(): AudioContext | null {
@@ -104,17 +181,14 @@ class Player {
 
   get playing() { return this.track; }
 
-  play(id: TrackId, volume = 0.05) {
+  /** Plays one track, or a playlist that moves on every few loops (a playlist already playing carries on). */
+  play(ids: TrackId | TrackId[], volume = 0.05) {
     const ac = this.ctx();
     if (!ac || !this.master) return;
-    if (this.track === id) return;
-    const t = TRACKS[id];
-    this.parsed = {
-      lead: parseLine(t.lead), bass: parseLine(t.bass),
-      chords: t.chords.map((c) => c.split(" ").map(noteFreq)), drums: (t.drums ?? "").split(" "),
-    };
-    this.track = id;
-    this.step = 0;
+    const list = Array.isArray(ids) ? ids : [ids];
+    if (this.track && list.join() === this.list.join()) return;
+    this.list = list;
+    this.load(list[Math.floor(Math.random() * list.length)]);
     this.next = ac.currentTime + 0.1;
     this.master.gain.cancelScheduledValues(ac.currentTime);
     this.master.gain.setValueAtTime(this.master.gain.value, ac.currentTime);
@@ -123,10 +197,22 @@ class Player {
     this.timer = window.setInterval(() => this.tick(), 25);
   }
 
+  private load(id: TrackId) {
+    const t = TRACKS[id];
+    this.parsed = {
+      lead: parseLine(t.lead), bass: parseLine(t.bass),
+      chords: t.chords.map((c) => c.split(" ").map(noteFreq)), drums: (t.drums ?? "").split(" "),
+    };
+    this.track = id;
+    this.step = 0;
+    this.loops = 0;
+  }
+
   stop() {
     window.clearInterval(this.timer);
     this.timer = 0;
     this.track = null;
+    this.list = [];
     if (this.ac && this.master) {
       const now = this.ac.currentTime;
       this.master.gain.cancelScheduledValues(now);
@@ -138,12 +224,16 @@ class Player {
   private tick() {
     const ac = this.ac;
     if (!ac || !this.track || !this.parsed) return;
-    const t = TRACKS[this.track];
-    const eighth = 60 / t.bpm / 2;
     while (this.next < ac.currentTime + 0.15) {
+      const t = TRACKS[this.track];
+      const eighth = 60 / t.bpm / 2;
       this.schedule(this.step, this.next, eighth, t);
       this.next += eighth;
       this.step = (this.step + 1) % this.parsed.lead.length;
+      if (this.step === 0 && this.list.length > 1 && ++this.loops >= LOOPS_PER_TRACK) {
+        this.load(this.list[(this.list.indexOf(this.track) + 1) % this.list.length]);
+        this.next += eighth * 2;    // a short breath between songs
+      }
     }
   }
 
@@ -198,7 +288,7 @@ class Player {
     const bass = p.bass[step % p.bass.length];
     if (bass) this.tone(bass.f, at, bass.steps * eighth, "triangle", 0.8);
     const chord = p.chords[Math.floor(step / 8) % p.chords.length];
-    this.tone(chord[step % chord.length] * (step % 4 === 3 ? 2 : 1), at, eighth * 0.9, "square", 0.12);
+    this.tone(chord[step % chord.length] * (step % 4 === 3 ? 2 : 1), at, eighth * 0.9, t.chordWave ?? "square", t.chordVol ?? 0.12);
     if (p.drums.length > 1) this.hit(p.drums[step % p.drums.length], at);
   }
 }

@@ -3,7 +3,7 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 import en from "@/i18n/en.json";
 import { ACH_EVENT, ACHIEVEMENTS, badgeProgress, bump, checkClock, collect, setCount, unlock, unlockedBadges } from "./achievements";
 import { FACTS, firstTimeToday, pickFact } from "./facts";
-import { noteFreq, parseLine } from "./music";
+import { MIXES, TRACK_LINES, noteFreq, parseLine } from "./music";
 import { trackFor } from "@/components/delight/MusicBox";
 
 beforeEach(() => localStorage.clear());
@@ -20,12 +20,28 @@ describe("music", () => {
     const p = parseLine("C4 - - . E4 -");
     expect(p.map((e) => e?.steps ?? 0)).toEqual([3, 0, 0, 0, 2, 0]);
   });
-  it("picks a track for the page", () => {
+  it("picks a track or playlist for the page", () => {
     expect(trackFor("off", "/games/x")).toBeNull();
-    expect(trackFor("auto", "/games/reaction-lab")).toBe("arcade");
-    expect(trackFor("auto", "/practise")).toBe("chill");
+    expect(trackFor("auto", "/games/reaction-lab")).toEqual(MIXES.games);
+    expect(trackFor("auto", "/practise")).toEqual(MIXES.calm);
     expect(trackFor("auto", "/exam/123")).toBeNull();
-    expect(trackFor("chill", "/exam/123")).toBe("chill");
+    expect(trackFor("shuffle", "/exam/123")).toBeNull();
+    expect(trackFor("shuffle", "/practise")).toEqual(MIXES.all);
+    expect(trackFor("chill", "/exam/123")).toEqual(["chill"]);
+  });
+  it("has whole bars of valid notes in every track, all in a mix and named", () => {
+    const names = (en as unknown as { look: { musics: Record<string, string> } }).look.musics;
+    for (const [id, t] of Object.entries(TRACK_LINES)) {
+      const lead = parseLine(t.lead), bass = parseLine(t.bass);
+      expect(lead.length % 8, id).toBe(0);
+      expect(lead.length % bass.length, id).toBe(0);
+      expect(t.chords.length * 8, id).toBe(lead.length);
+      t.chords.forEach((c) => c.split(" ").forEach(noteFreq));
+      if (t.drums) expect(t.drums.split(" "), id).toHaveLength(8);
+      expect(MIXES.all, id).toContain(id);
+      expect(names[id], id).toBeTruthy();
+    }
+    expect(new Set([...MIXES.calm, ...MIXES.games])).toEqual(new Set(MIXES.all));
   });
 });
 

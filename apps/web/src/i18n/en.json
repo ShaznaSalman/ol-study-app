@@ -1910,8 +1910,14 @@
     "musics": {
       "off": "Off",
       "auto": "Auto (calm, games bouncy) 🎵",
+      "shuffle": "Shuffle all 🔀",
       "chill": "Calm study 🎧",
-      "arcade": "Arcade 🕹️"
+      "lofi": "Lo-fi beats ☕",
+      "rain": "Rainy day 🌧️",
+      "space": "Space drift 🌌",
+      "arcade": "Arcade 🕹️",
+      "island": "Island 🏝️",
+      "boss": "Boss battle ⚔️"
     }
   },
   "facts": {

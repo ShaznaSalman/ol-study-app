@@ -12,7 +12,7 @@ export const LOOK_OPTIONS = {
   bg: ["grid", "dots", "stars", "checker", "crt", "plain"],
   motion: ["full", "calm"],
   buddy: ["random", "kemi", "fiz", "bino", "jelly", "robo", "moss", "off"],
-  music: ["off", "auto", "chill", "arcade"],
+  music: ["off", "auto", "shuffle", "chill", "lofi", "rain", "space", "arcade", "island", "boss"],
 } as const;
 
 type Options = typeof LOOK_OPTIONS;

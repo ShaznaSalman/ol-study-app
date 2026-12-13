@@ -4,15 +4,19 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { useT } from "@/i18n/provider";
 import { unlock } from "@/lib/achievements";
-import { music, type TrackId } from "@/lib/music";
+import { MIXES, music, type TrackId } from "@/lib/music";
 import { useLook } from "@/lib/useLook";
 
-/** Which track plays for a setting on a page: "auto" is calm, bouncy in the games, silent in a timed paper. */
-export function trackFor(setting: string, path: string): TrackId | null {
+/**
+ * What plays for a setting on a page: one chosen track, or a playlist. "auto" mixes the calm tracks, and the
+ * bouncy ones in the games; "shuffle" mixes them all. Both stay silent in a timed paper.
+ */
+export function trackFor(setting: string, path: string): TrackId[] | null {
   if (setting === "off") return null;
-  if (setting === "chill" || setting === "arcade") return setting;
+  if (setting !== "auto" && setting !== "shuffle") return [setting as TrackId];
   if (/^\/exam\/[^/]+$/.test(path)) return null;
-  return path.startsWith("/games") ? "arcade" : "chill";
+  if (setting === "shuffle") return MIXES.all;
+  return path.startsWith("/games") ? MIXES.games : MIXES.calm;
 }
 
 /**
@@ -32,11 +36,12 @@ export function MusicBox() {
     return () => { window.removeEventListener("pointerdown", go); window.removeEventListener("keydown", go); };
   }, [touched]);
 
-  const track = trackFor(look.music, path);
+  const list = trackFor(look.music, path);
+  const track = list?.join() ?? "";
   useEffect(() => {
     if (!touched || !track) { music.stop(); return; }
     unlock("dj");
-    const sync = () => (document.hidden ? music.stop() : music.play(track));
+    const sync = () => (document.hidden ? music.stop() : music.play(track.split(",") as TrackId[]));
     sync();
     document.addEventListener("visibilitychange", sync);
     return () => document.removeEventListener("visibilitychange", sync);
